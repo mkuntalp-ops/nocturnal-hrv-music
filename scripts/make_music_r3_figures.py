@@ -7,10 +7,13 @@ Figure 2: delta-C (M1 + index vs M1) from three separately labelled sources (A p
           prespecified +0.01 benchmark marked. Same result files as Table 6.
 Output: docs/manuscript/figures/fig1_synthetic_controls.png, fig2_delta_c_sources.png (draft v0.6 onward;
         fig2_delta_c_summary.png is the v0.5 version and is left unchanged)
-Usage: python scripts/make_music_r3_figures.py
+Usage: python scripts/make_music_r3_figures.py [--format png|pdf]
+       --format pdf writes vector copies (fig1_synthetic_controls.pdf, fig2_delta_c_sources.pdf) for journals that
+       do not accept PNG (BMJ Open: TIFF, EPS, JPEG or PDF); the PNG files are then left untouched.
 """
 from __future__ import annotations
 
+import argparse
 from pathlib import Path
 
 import matplotlib
@@ -40,7 +43,7 @@ def _style(ax):
     ax.set_axisbelow(True)
 
 
-def fig_synthetic() -> Path:
+def fig_synthetic(fmt: str = "png") -> Path:
     sc = pd.read_csv(RES / "music_index_synthetic_controls.csv")
     sc = sc[sc.sampling == "continuous"]
     floor = pd.read_csv(RES / "music_r2_surrogate_floor.csv")
@@ -66,7 +69,7 @@ def fig_synthetic() -> Path:
     h, lab = axes[0].get_legend_handles_labels()
     fig.legend(h, lab, loc="lower center", ncol=4, fontsize=7, frameon=False, bbox_to_anchor=(0.5, -0.01))
     fig.tight_layout(rect=(0, 0.08, 1, 1))
-    p = OUT / "fig1_synthetic_controls.png"
+    p = OUT / f"fig1_synthetic_controls.{fmt}"
     fig.savefig(p, facecolor="white")
     plt.close(fig)
     return p
@@ -102,7 +105,7 @@ def _rows(idx: str) -> list[tuple[str, float, float | None, float | None, str]]:
     ]
 
 
-def fig_delta_c() -> Path:
+def fig_delta_c(fmt: str = "png") -> Path:
     fig, axes = plt.subplots(1, 2, figsize=(7.4, 3.6), dpi=300, sharey=True, sharex=True, facecolor="white")
     marker = {"ci": "o", "point": "o", "gpoint": "D", "refit": "D", "range": "s"}
     hollow = {"point", "gpoint"}
@@ -131,16 +134,19 @@ def fig_delta_c() -> Path:
         ax.set_title(title, fontsize=9, color=INK, loc="left")
         ax.set_ylim(-0.6, len(rows) - 0.1)
     fig.tight_layout()
-    p = OUT / "fig2_delta_c_sources.png"
+    p = OUT / f"fig2_delta_c_sources.{fmt}"
     fig.savefig(p, facecolor="white")
     plt.close(fig)
     return p
 
 
 def main() -> None:
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--format", choices=("png", "pdf"), default="png")
+    fmt = ap.parse_args().format
     OUT.mkdir(parents=True, exist_ok=True)
-    print(fig_synthetic())
-    print(fig_delta_c())
+    print(fig_synthetic(fmt))
+    print(fig_delta_c(fmt))
 
 
 if __name__ == "__main__":

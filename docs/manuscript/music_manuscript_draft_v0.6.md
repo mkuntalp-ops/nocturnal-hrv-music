@@ -8,15 +8,19 @@ scripts/make_music_manuscript_tables.py) unless marked otherwise. Items in [squa
 completed by the authors. v0.1–v0.5 are kept unchanged.
 -->
 
-# Incremental prognostic discrimination of two nocturnal heart rate variability indices in chronic heart failure: an internal evaluation in the MUSIC cohort
+# Incremental discrimination of all-cause mortality by two nocturnal heart rate variability indices in chronic heart failure: an internal evaluation in the MUSIC cohort
 
-[Authors, affiliations, corresponding author]
+Mehmet Kuntalp, Damla Gürkan Kuntalp
+
+Department of Electrical and Electronics Engineering, Dokuz Eylül University, İzmir, Türkiye
+
+Corresponding author: Mehmet Kuntalp (mehmet.kuntalp@deu.edu.tr)
 
 ## Abstract
 
-**Background.** Two time-irreversibility indices derived from RR series have been proposed: Poincaré flow curl (PFC) and a tie-aware ordinal transition irreversibility asymmetry (OTIA). In exploratory comparisons in open development data, OTIA differed between recordings from patients with heart failure (HF) and controls across 24-h windows but not in post hoc selected low-heart-rate windows, and PFC did so only in those low-heart-rate windows. Whether either adds prognostic discrimination to established clinical and HRV predictors is unknown.
+**Background.** Two time-irreversibility indices derived from RR series have been proposed: Poincaré flow curl (PFC) and a tie-aware ordinal transition irreversibility asymmetry (OTIA). In exploratory comparisons in open development data, OTIA differed between recordings from patients with heart failure (HF) and controls across 24-h windows but not in post hoc selected low-heart-rate windows, and PFC did so only in those low-heart-rate windows. Whether either adds prognostic discrimination to established clinical and HRV predictors is unknown. We therefore evaluated, by internal cross-validation, whether either index improves the discrimination of all-cause death beyond such predictors; no model was developed for clinical use.
 
-**Methods.** We studied ambulatory patients with chronic HF in sinus rhythm (NYHA II–III) from the open MUSIC cohort. Both indices were computed from clean 15-min windows recorded between 00:00 and 06:00. Signal processing and feature extraction were performed blind to outcomes. The PFC protocol was frozen before the data were downloaded; one outcome-coding error was corrected afterwards and is disclosed. The OTIA protocol was frozen after the PFC results were known, but before any association between OTIA and outcome had been examined. The primary outcome was all-cause death. Ridge Cox models were evaluated by nested 5-fold cross-validation. For each index, the prespecified criterion was a lower 95% confidence limit of the difference in Harrell's C (ΔC) above zero when the index was added to a model with 11 clinical covariates, 4 linear and 7 nonlinear HRV indices (M1). Post hoc analyses addressed measurement validity, split sensitivity and model-refitting uncertainty.
+**Methods.** We studied ambulatory patients with chronic HF (NYHA II–III) enrolled in 2003–2004 at the HF clinics of eight Spanish university hospitals (open MUSIC cohort, PhysioNet version 1.0.1), restricted to sinus rhythm without pacing devices and with at least two clean night windows and complete data. Both indices were computed from clean 15-min windows recorded between 00:00 and 06:00. Signal processing and feature extraction were performed blind to outcomes. The PFC protocol was frozen before the data were downloaded; one outcome-coding error was corrected afterwards and is disclosed. The OTIA protocol was frozen after the PFC results were known, but before any association between OTIA and outcome had been examined. The primary outcome was all-cause death over the whole follow-up (median 1,839 days). Ridge Cox models were evaluated by nested 5-fold cross-validation. For each index, the prespecified criterion was a lower 95% confidence limit of the difference in Harrell's C (ΔC) above zero when the index was added to a model with 11 clinical covariates, 4 linear and 7 nonlinear HRV indices (M1). Discrimination was the only performance measure; calibration was not assessed. Post hoc analyses addressed measurement validity, split sensitivity and model-refitting uncertainty.
 
 **Results.** The analysis cohort comprised 508 of 992 enrolled patients, with 116 deaths. M1 had a cross-validated C of 0.702.
 - **PFC:** ΔC −0.0019 (95% CI −0.0042 to 0.0001).
@@ -25,6 +29,8 @@ completed by the authors. v0.1–v0.5 are kept unchanged.
 Neither index met the criterion. In post hoc analyses with model refitting (1,000 bootstrap resamples), approximate percentile ranges for ΔC were −0.0098 to 0.0081 (PFC) and −0.0083 to 0.0141 (OTIA) for the pooled ΔC, and −0.0106 to 0.0071 and −0.0073 to 0.0144 for a within-fold ΔC in which both patients of every pair are scored by the same fitted model. In the 563-patient signal-eligible cohort, the patient median of each index over night windows exceeded the corresponding median of window-matched IAAFT surrogate references (mean of three surrogates per window) in 96% of patients for PFC and 99% for OTIA (descriptive contrast), and ties were present in at least one analysis window in 173 patients.
 
 **Conclusions.** In this selected MUSIC cohort, adding PFC or OTIA to a prespecified clinical and HRV model did not meet the criterion for improved all-cause mortality discrimination. The refit-inclusive sensitivity analyses did not rule out a ΔC of 0.01 for OTIA. Both indices were generally higher in observed recordings than in matched IAAFT surrogates, but this comparison does not establish that either index specifically measures physiological time irreversibility.
+
+**Registration.** Not registered. The protocols were frozen with SHA-256 digests and are available with the code at <https://github.com/mkuntalp-ops/nocturnal-hrv-music>.
 
 **Keywords:** heart rate variability; time irreversibility; heart failure; prognosis; incremental value; Holter
 
@@ -98,7 +104,7 @@ The target population is therefore patients with chronic HF in sinus rhythm, wit
 
 The mapping from the raw exit and cause codes to event indicators is shown at each cohort stage in Supplementary Table S3.
 
-Median follow-up in the analysis cohort was 1,839 days observed and 1,875 days by reverse Kaplan–Meier [source: results/music_r1_summary.json]. Both are longer than the 44-month median follow-up reported in 2008 for the MUSIC sinus-rhythm cohort [Cygankiewicz 2008] and in 2009 for all 992 patients [Vázquez 2009]. The reason for this difference is unknown: neither report's abstract nor the dataset documentation explains it. The earlier analyses may have used a different data cut or definition of follow-up; we did not examine this further. Event counts also differ slightly: the PhysioNet distribution (version 1.0.1) contains 266 deaths among the 992 patients, 205 of them cardiac (Table 2; Supplementary Table S3), whereas the risk-score report gives 267 and 213 [Vázquez 2009]. The source of this difference is not documented.
+Median follow-up in the analysis cohort was 1,839 days observed and 1,875 days by reverse Kaplan–Meier [source: results/music_r1_summary.json]. Both are longer than the 44-month median follow-up reported in 2008 for the MUSIC sinus-rhythm cohort [Cygankiewicz 2008], in 2009 for all 992 patients [Vázquez 2009] and in the dataset documentation [MUSIC dataset]. The reason for this difference is unknown: neither the reports' abstracts nor the dataset documentation explains it. The earlier analyses may have used a different data cut or definition of follow-up; we did not examine this further. Event counts also differ slightly: the PhysioNet distribution (version 1.0.1) contains 266 deaths among the 992 patients, 205 of them cardiac (Table 2; Supplementary Table S3), consistent with the dataset documentation (94 sudden cardiac, 111 pump failure and 61 non-cardiac deaths), whereas the risk-score report gives 267 and 213 [Vázquez 2009]. The source of this difference is not documented.
 
 ### 2.5 ECG processing and index definitions
 
@@ -234,9 +240,9 @@ To separate "the index does not measure the intended property" from "the propert
 
 ### 2.9 Ethics
 
-[To be completed: MUSIC was approved by the ethics committees of the participating hospitals and patients gave informed consent according to the original publications. Confirm wording against the dataset documentation and the target journal's policy for secondary analysis of de-identified open data.]
+This is a secondary analysis of publicly available, de-identified databases distributed by PhysioNet (MUSIC version 1.0.1, and nsr2db, chf2db and fantasia for the development work), used under the terms of their public releases. No new data were collected and no identifiable information was accessed; ethical approval was therefore not required. According to the dataset documentation, the original MUSIC study protocol was approved by the institutional investigation committees of the participating hospitals, and all patients signed informed consent [MUSIC dataset].
 
-Patient and public involvement: [none — to be confirmed by the authors].
+Patient and public involvement: patients and the public were not involved in the design, conduct or reporting of this study, which used only publicly available datasets.
 
 ## 3. Results
 
@@ -423,7 +429,7 @@ Adding the nonlinear HRV indices to clinical covariates and linear HRV also chan
 - **Uncertainty of ΔC:** The primary intervals do not capture refitting variability and were narrower than the refit-inclusive ranges in this study. The refit-inclusive ranges are approximate, based on 1,000 replicates, and their endpoints still carry Monte Carlo error. The choice of splitter and pooled vs within-fold aggregation shifted ΔC by a few thousandths (Table 6).
 - **Selected cohort:** The rhythm and device exclusions removed 104 of the 253 deaths among patients with a Holter recording (rhythm 100, device 4). All eligibility steps together removed 150 of 266 deaths. The results apply to patients in sinus rhythm without pacing devices who have adequate night recordings. Imputation does not address this selection.
 - **Sample size:** No formal sample size calculation or precision target was set, and the data do not resolve increments of the size discussed here (about 0.01 in C) precisely.
-- **Outcome adjudication:** Causes of death and their adjudication come from the original MUSIC study. [Authors to confirm from the original publications how deaths were adjudicated and whether adjudicators were blinded; this is separate from the blinding of our feature extraction.]
+- **Outcome adjudication:** Causes of death come from the original MUSIC study. The dataset documentation defines sudden cardiac death (a witnessed death within 60 min of new symptoms unless a non-cardiac cause was obvious, an unwitnessed death within 24 h without preexisting progressive circulatory failure or another cause, or a death during attempted resuscitation) and pump failure death (an in-hospital death from refractory progressive end-stage heart failure), with follow-up visits every 6 months [MUSIC dataset]. It does not describe who classified the deaths or whether they were blinded to baseline data, so we cannot report outcome-assessor blinding; we used the distributed cause codes as given. This is separate from the blinding of our own feature extraction (Section 2.2).
 - **Scope of evaluation:**
   - Calibration and decision-curve analysis were not done, because the question is limited to ranking; no usable risk model was developed or validated, and no absolute risk predictions are reported.
   - Heterogeneity across centres, subgroups and fairness were not examined.
@@ -444,7 +450,13 @@ MUSIC is available from PhysioNet (doi:10.13026/z3m7-rf58). Code, frozen protoco
 
 ## Funding, competing interests, author contributions
 
-[To be completed by the authors.]
+**Funding.** This research did not receive any specific grant from funding agencies in the public, commercial, or not-for-profit sectors.
+
+**Competing interests.** The authors declare no known competing financial interests or personal relationships that could have appeared to influence the work reported in this paper.
+
+**Author contributions (CRediT).** Mehmet Kuntalp: Conceptualization, Methodology, Validation, Investigation, Data curation, Supervision, Project administration. Damla Gürkan Kuntalp: Formal analysis, Visualization, Writing – review & editing.
+
+**Declaration of generative AI and AI-assisted technologies.** During the preparation of this work the authors used Claude Code (Anthropic; model Claude Opus 5.5) to write the analysis code (signal processing, index computation, model evaluation, sensitivity analyses, and table and figure generation), to recompute reported values independently, to check references against bibliographic databases, and to assist in drafting and editing the text from the authors' protocols and results. The code was reviewed with Antigravity (Google; Gemini 4 Carbon), and drafts of the manuscript were reviewed with Perplexity (GPT-6.2 Sol) and Antigravity (Google; Gemini 4 Carbon). The authors defined the research questions, approved and froze the protocols, made all methodological and interpretive decisions, executed all code locally and checked all outputs and statements against the stored results. After using these tools, the authors reviewed and edited the content as needed and take full responsibility for the content of the published article.
 
 ## References
 

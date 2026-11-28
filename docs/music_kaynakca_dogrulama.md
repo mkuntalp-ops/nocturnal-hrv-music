@@ -42,8 +42,8 @@
 | Zanin M ve ark. Assessing Time Series Reversibility through Permutation Patterns. *Entropy* 2018 | [10.3390/e20090665](https://doi.org/10.3390/e20090665) | Crossref |
 | Zanin M, Papo D. Algorithmic Approaches for Assessing Irreversibility in Time Series: Review and Comparison. *Entropy* 2021 | [10.3390/e23111474](https://doi.org/10.3390/e23111474) | Crossref |
 | Bian C ve ark. Modified permutation-entropy analysis of heartbeat dynamics. *Phys Rev E* 2012 | [10.1103/physreve.85.021906](https://doi.org/10.1103/physreve.85.021906) | Crossref |
-| Yao W ve ark. Equal heartbeat intervals and their effects on the nonlinearity of permutation-based time irreversibility. *Phys Lett A* 2019 | [10.1016/j.physleta.2019.03.002](https://doi.org/10.1016/j.physleta.2019.03.002) | Crossref |
-| Porta A ve ark. Assessment of cardiovascular regulation through irreversibility analysis of heart period variability. *Phil Trans R Soc A* 2009 | [10.1098/rsta.2008.0265](https://doi.org/10.1098/rsta.2008.0265) | Crossref |
+| Yao W ve ark. Equal heartbeat intervals and their effects on the nonlinearity of permutation-based time irreversibility in heart rate. *Phys Lett A* 2019 | [10.1016/j.physleta.2019.03.002](https://doi.org/10.1016/j.physleta.2019.03.002) | Crossref |
+| Porta A ve ark. Assessment of cardiovascular regulation through irreversibility analysis of heart period variability: a 24 hours Holter study in healthy and chronic heart failure populations. *Phil Trans R Soc A* 2009 | [10.1098/rsta.2008.0265](https://doi.org/10.1098/rsta.2008.0265) | Crossref |
 | Guzik P ve ark. Heart rate asymmetry by Poincaré plots of RR intervals. *Biomed Tech* 2006 | [10.1515/bmt.2006.054](https://doi.org/10.1515/bmt.2006.054) | Crossref |
 | Parlitz U ve ark. Classifying cardiac biosignals using ordinal pattern statistics and symbolic dynamics. *Comput Biol Med* | [10.1016/j.compbiomed.2011.03.017](https://doi.org/10.1016/j.compbiomed.2011.03.017) | Crossref: yıl **2012** (proje belgelerinde 2011 yazıyor; büyük olasılıkla çevrimiçi yayın yılı). Kaynakçada 2012 kullanılmalı |
 | McCullough M ve ark. Time lagged ordinal partition networks. *Chaos* 2015 | [10.1063/1.4919075](https://doi.org/10.1063/1.4919075) | Crossref |
@@ -98,3 +98,13 @@ Makale v0.6 kaynakçasındaki 26 kaydın (G27'de McCullough 2015 eklendi; öncek
 | 24 | Yao 2019 | 10.1016/j.physleta.2019.03.002 | Crossref (§4) | §1 | Eşit RR aralıkları permütasyon tabanlı tersinmezliği etkiler | Tam metin (yayıncı PDF'i, Phys Lett A 383:1764–1771, 28 Kasım): kalp atımı serilerinde eşit aralıklar sık (KKY'de yaklaşık %20); eşitliklerin hesaba katılıp katılmaması permütasyon tabanlı tersinmezlik sonucunu değiştiriyor. §1'deki ifadeyi destekliyor (ilk sağlanan arXiv 1801.05421 dosyası farklı bir makaleydi) | Yok |
 | 25 | Zanin 2018 | 10.3390/e20090665 | Crossref (§4) | §1 | Permütasyon örüntüleriyle tersinirlik | Özet (Crossref): permütasyon örüntüleriyle tersinmezlik | Yok |
 | 26 | Zanin 2021 | 10.3390/e23111474 | Crossref (§4) | §1 | Tersinmezlik yöntemleri derlemesi | Özet (Crossref): tersinmezlik yöntemleri derlemesi | Yok |
+
+## 7. Başlık denetimi, taslak v0.8 (28 Kasım 2026)
+
+Dış bir denetim notu (araştırmacı tarafından paylaşıldı) Yao 2019 başlığının eksik olduğunu bildirdi. Bunun üzerine 26
+kaynağın tamamı yeniden sorgulandı (Crossref API; MUSIC veri seti için DataCite API) ve her kaydın başlığı ile yılı
+kaynakçadaki metinle karşılaştırıldı. 26 DOI'nin tamamı çözüldü ve yılların tamamı eşleşti. İki başlık eksikti:
+Porta 2009 (alt başlık "a 24 hours Holter study in healthy and chronic heart failure populations" yoktu) ve Yao 2019
+("in heart rate" yoktu); ikisi de v0.8'de ve yukarıdaki tabloda tamamlandı. Diğer üç fark (Richman 2000, Verweij 1993,
+Uno 2011) yalnızca Crossref kaydındaki çift boşluk ve U+2010 tire karakterinden kaynaklanıyor. v0.7 kaynakçası ve
+gönderim dosyaları değiştirilmedi; o sürümde bu iki başlık eksik.

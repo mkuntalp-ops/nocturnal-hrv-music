@@ -48,7 +48,7 @@ All manuscript tables and figures can be rebuilt directly from the tracked aggre
 .venv/bin/python scripts/build_music_manuscript.py --version v0.6
 ```
 
-Pass `--no-banner` to `scripts/build_music_manuscript.py` to omit the internal draft status banner above the abstract.
+Pass `--no-banner` to `scripts/build_music_manuscript.py` to omit the internal draft status banner above the abstract. The BMJ Open version (v0.7) is built with `scripts/make_music_r3_figures.py --format pdf` (vector figure copies; BMJ does not accept PNG) and `scripts/build_music_manuscript.py --version v0.7 --bmj`, which places the main tables after the paragraph that first cites them, replaces the figures with their legends and file names, and writes the supplement to `docs/manuscript/music_manuscript_supplement_v0.7.{md,docx,pdf}` (files and digests: `docs/manuscript/submission_record_v0.7.md`). Draft v0.8 (paragraph style, not yet a submission version) is built with `--version v0.8 --bmj --no-file-labels`; `--no-file-labels` drops the file names after the figure legends (record: `docs/manuscript/bmjopen_uyum_kontrolu.md`). `--separate-figures` alone keeps the v0.6 layout without embedded figures. If `docs/manuscript/tripod_ai_checklist_music_<version>.md` exists, it is used instead of `tripod_ai_checklist_music.md`.
 
 ## Full numerical regeneration from raw PhysioNet MUSIC files
 
@@ -84,5 +84,5 @@ To compare a regenerated `results/` directory against the archived `results/` di
 | MIMIC-IV-derived exploratory outputs (private development repository only) | Not distributed; no licence is granted to MIMIC-IV data, whose use remains subject to the PhysioNet credentialed data use agreement |
 | Literature search records: `literature/raw/`, `literature/summary_index.json` | Third-party metadata under the terms of the source services (`.licenses/`) |
 
-Copyright (c) 2026 The authors. The author names will be added when the author list is final.
+Copyright (c) 2026 Mehmet Kuntalp and Damla Gürkan Kuntalp.
 
