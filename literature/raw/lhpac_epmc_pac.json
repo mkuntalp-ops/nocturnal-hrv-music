@@ -1,0 +1,4501 @@
+{
+  "hitCount": 172,
+  "nextCursorMark": "AoIIQMKIbyg1NjQxNTA1Mg==",
+  "results": [
+    {
+      "id": "PMC13667539",
+      "source": "PMC",
+      "pmcid": "PMC13667539",
+      "fullTextIdList": {
+        "fullTextId": [
+          "PMC13667539"
+        ]
+      },
+      "title": "Individuality in Visual Representation of Pulse: A Comprehensive Analysis",
+      "authorString": "Sun L, Wang L, Liu C, Bai F, Ma Z.",
+      "authorList": {
+        "author": [
+          {
+            "fullName": "Sun L",
+            "lastName": "Sun",
+            "firstName": "Lu",
+            "initials": "L",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Mathematical Sciences, , Beijing 100084, China"
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Wang L",
+            "lastName": "Wang",
+            "firstName": "Liting",
+            "initials": "L",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Electronic Engineering, , Beijing 100084, China"
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Liu C",
+            "lastName": "Liu",
+            "firstName": "Changsong",
+            "initials": "C",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Electronic Engineering, , Beijing 100084, China"
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Bai F",
+            "lastName": "Bai",
+            "firstName": "Fengshan",
+            "initials": "F",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Mathematical Sciences, , Beijing 100084, China"
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Ma Z",
+            "lastName": "Ma",
+            "firstName": "Zhiyi",
+            "initials": "Z",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "School of Clinical Medicine, , Beijing 100084, China"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "journalInfo": {
+        "issue": "19",
+        "volume": "26",
+        "journalIssueId": 4270038,
+        "dateOfPublication": "2026 Sep",
+        "monthOfPublication": 9,
+        "yearOfPublication": 2026,
+        "journal": {
+          "medlineAbbreviation": "Sensors (Basel)",
+          "title": "Sensors (Basel, Switzerland)",
+          "essn": "1424-8220",
+          "issn": "1424-8220",
+          "nlmid": "101204366",
+          "isoabbreviation": "Sensors (Basel)"
+        },
+        "printPublicationDate": "2026-09-01"
+      },
+      "pubYear": "2026",
+      "language": "eng",
+      "pubModel": "Undetermined",
+      "pubTypeList": {
+        "pubType": [
+          "research-article",
+          "Journal Article"
+        ]
+      },
+      "keywordList": {
+        "keyword": [
+          "Individuality",
+          "Wearable",
+          "Phase\u2013amplitude Coupling",
+          "Photoplethysmography (Ppg)",
+          "Personalized Health"
+        ]
+      },
+      "fullTextUrlList": {
+        "fullTextUrl": [
+          {
+            "availability": "Free",
+            "availabilityCode": "F",
+            "documentStyle": "html",
+            "site": "PubMedCentral",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13667539/?tool=EBI"
+          },
+          {
+            "availability": "Free",
+            "availabilityCode": "F",
+            "documentStyle": "pdf",
+            "site": "PubMedCentral",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13667539/pdf/?tool=EBI"
+          },
+          {
+            "availability": "Free",
+            "availabilityCode": "F",
+            "documentStyle": "html",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC13667539"
+          },
+          {
+            "availability": "Free",
+            "availabilityCode": "F",
+            "documentStyle": "pdf",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC13667539?pdf=render"
+          }
+        ]
+      },
+      "isOpenAccess": "Y",
+      "inEPMC": "Y",
+      "inPMC": "Y",
+      "citedByCount": 0,
+      "hasReferences": "N",
+      "hasTextMinedTerms": "Y",
+      "hasDbCrossReferences": "N",
+      "hasPDF": "Y",
+      "hasBook": "N",
+      "hasSuppl": "N",
+      "hasLabsLinks": "N",
+      "hasData": "N",
+      "license": "cc by",
+      "authMan": "N",
+      "epmcAuthMan": "N",
+      "nihAuthMan": "N",
+      "hasTMAccessionNumbers": "N",
+      "dateOfCreation": "2026-10-16",
+      "dateOfRevision": "2026-10-16",
+      "electronicPublicationDate": "2026-09-30",
+      "firstPublicationDate": "2026-09-30",
+      "firstIndexDate": "2026-10-16",
+      "fullTextReceivedDate": "2026-10-16",
+      "hasEvaluations": "N"
+    },
+    {
+      "id": "40818995",
+      "source": "MED",
+      "pmid": "40818995",
+      "pmcid": "PMC12357881",
+      "fullTextIdList": {
+        "fullTextId": [
+          "PMC12357881"
+        ]
+      },
+      "doi": "10.1038/s42003-025-08685-6",
+      "title": "Dynamic brain-heart interaction in sleep characterized by variational phase-amplitude coupling framework.",
+      "authorString": "Lyu J, Yeh CH, Shi W, Penzel T.",
+      "authorList": {
+        "author": [
+          {
+            "fullName": "Lyu J",
+            "lastName": "Lyu",
+            "firstName": "Juntong",
+            "initials": "J",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0009-0007-5796-6198"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "School of Information and Electronics, Beijing Institute of Technology, Beijing, China."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Yeh CH",
+            "lastName": "Yeh",
+            "firstName": "Chien-Hung",
+            "initials": "CH",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0002-6886-2964"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "School of Information and Electronics, Beijing Institute of Technology, Beijing, China. chien-hung.yeh@bit.edu.cn."
+                },
+                {
+                  "affiliation": "Key Laboratory of Brain Health Intelligent Evaluation and Intervention, Ministry of Education, Beijing, China. chien-hung.yeh@bit.edu.cn."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Shi W",
+            "lastName": "Shi",
+            "firstName": "Wenbin",
+            "initials": "W",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0002-4332-6305"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "School of Information and Electronics, Beijing Institute of Technology, Beijing, China."
+                },
+                {
+                  "affiliation": "Key Laboratory of Brain Health Intelligent Evaluation and Intervention, Ministry of Education, Beijing, China."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Penzel T",
+            "lastName": "Penzel",
+            "firstName": "Thomas",
+            "initials": "T",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0002-4304-0112"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Interdisciplinary Center of Sleep Medicine, Charit\u00e9-Universit\u00e4tsmedizin Berlin, Berlin, Germany."
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "authorIdList": {
+        "authorId": [
+          {
+            "type": "ORCID",
+            "value": "0000-0002-4304-0112"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0002-4332-6305"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0002-6886-2964"
+          },
+          {
+            "type": "ORCID",
+            "value": "0009-0007-5796-6198"
+          }
+        ]
+      },
+      "dataLinksTagsList": {
+        "dataLinkstag": [
+          "altmetrics",
+          "supporting_data"
+        ]
+      },
+      "journalInfo": {
+        "issue": "1",
+        "volume": "8",
+        "journalIssueId": 3987292,
+        "dateOfPublication": "2025 Aug",
+        "monthOfPublication": 8,
+        "yearOfPublication": 2025,
+        "journal": {
+          "medlineAbbreviation": "Commun Biol",
+          "title": "Communications biology",
+          "essn": "2399-3642",
+          "issn": "2399-3642",
+          "nlmid": "101719179",
+          "isoabbreviation": "Commun Biol"
+        },
+        "printPublicationDate": "2025-08-01"
+      },
+      "pubYear": "2025",
+      "pageInfo": "1235",
+      "abstractText": "Sleep is a complex physiological state characterized by synchronized cortical and cardiac oscillations, which reflect dynamic communication and interaction between the central (CNS) and autonomic (ANS) nervous systems, crucial for maintaining homeostasis and overall health. However, the dynamic interplay between CNS and ANS rhythmicities in sleep remains unclear. Here, we present a variational phase-amplitude coupling framework that associates frequency modulations of the electroencephalogram and cardiac R-peak intervals across sleep dynamics. We validate the robustness of our method on spurious couplings by nonlinear or nonstationary simulations. Moreover, delta-range slow cortical oscillations exhibit robust coupling with both the low- (HRV-LF) and high-frequency (HRV-HF) constituents of RR-interval heart-rate variability, thereby constituting a cardinal electrophysiological signature of ANS-CNS modulation. Furthermore, we highlight the significance of the \"decoupling phenomenon\" in a transitional period from wake to sleep for sleep preparation, and discover stronger couplings between the HRV-LF component and EEG-\u03b4 wave, and weaker couplings between the HRV-HF component and EEG-\u03b4 activity for obstructive sleep apnea (OSA) patients compared to healthy individuals, and finally uncover the key patterns of brain-heart interaction in both healthy cohorts and OSA patients during sleep.",
+      "affiliation": "School of Information and Electronics, Beijing Institute of Technology, Beijing, China.",
+      "publicationStatus": "epublish",
+      "language": "eng",
+      "pubModel": "Electronic",
+      "pubTypeList": {
+        "pubType": [
+          "research-article",
+          "Journal Article"
+        ]
+      },
+      "grantsList": {
+        "grant": [
+          {
+            "agency": "Natural Science Foundation of Beijing Municipality",
+            "grantId": "L232139",
+            "orderIn": 0
+          },
+          {
+            "agency": "Natural Science Foundation of Beijing Municipality (Beijing Natural Science Foundation)",
+            "grantId": "L232139",
+            "orderIn": 0
+          }
+        ]
+      },
+      "meshHeadingList": {
+        "meshHeading": [
+          {
+            "majorTopic_YN": "Y",
+            "descriptorName": "Heart",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "PH",
+                  "qualifierName": "physiology"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "Y",
+            "descriptorName": "Brain",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "PH",
+                  "qualifierName": "physiology"
+                },
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "PP",
+                  "qualifierName": "physiopathology"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "Y",
+            "descriptorName": "Autonomic Nervous System",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "PH",
+                  "qualifierName": "physiology"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Humans"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Sleep Apnea, Obstructive",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "PP",
+                  "qualifierName": "physiopathology"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Electroencephalography"
+          },
+          {
+            "majorTopic_YN": "Y",
+            "descriptorName": "Sleep",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "PH",
+                  "qualifierName": "physiology"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "Y",
+            "descriptorName": "Heart Rate",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "PH",
+                  "qualifierName": "physiology"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Adult"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Middle Aged"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Female"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Male"
+          }
+        ]
+      },
+      "subsetList": {
+        "subset": [
+          {
+            "code": "IM",
+            "name": "Index Medicus"
+          }
+        ]
+      },
+      "fullTextUrlList": {
+        "fullTextUrl": [
+          {
+            "availability": "Subscription required",
+            "availabilityCode": "S",
+            "documentStyle": "doi",
+            "site": "DOI",
+            "url": "https://doi.org/10.1038/s42003-025-08685-6"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "html",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC12357881"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "pdf",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC12357881?pdf=render"
+          }
+        ]
+      },
+      "isOpenAccess": "Y",
+      "inEPMC": "Y",
+      "inPMC": "Y",
+      "citedByCount": 8,
+      "hasReferences": "Y",
+      "hasTextMinedTerms": "Y",
+      "hasDbCrossReferences": "N",
+      "hasPDF": "Y",
+      "hasBook": "N",
+      "hasSuppl": "Y",
+      "hasLabsLinks": "Y",
+      "hasData": "Y",
+      "license": "cc by-nc-nd",
+      "authMan": "N",
+      "epmcAuthMan": "N",
+      "nihAuthMan": "N",
+      "hasTMAccessionNumbers": "Y",
+      "tmAccessionTypeList": {
+        "accessionType": [
+          "doi"
+        ]
+      },
+      "dateOfCompletion": "2025-08-26",
+      "dateOfCreation": "2025-08-16",
+      "dateOfRevision": "2025-08-26",
+      "electronicPublicationDate": "2025-08-16",
+      "firstPublicationDate": "2025-08-16",
+      "firstIndexDate": "2025-08-21",
+      "fullTextReceivedDate": "2025-11-29",
+      "hasEvaluations": "N"
+    },
+    {
+      "id": "42369175",
+      "source": "MED",
+      "pmid": "42369175",
+      "pmcid": "PMC13310093",
+      "fullTextIdList": {
+        "fullTextId": [
+          "PMC13310093"
+        ]
+      },
+      "doi": "10.1093/nc/niag028",
+      "title": "I sync, therefore I am: brain-body synchrony in typical and disordered consciousness.",
+      "authorString": "Young A, Ericson M, Schooler JW.",
+      "authorList": {
+        "author": [
+          {
+            "fullName": "Young A",
+            "lastName": "Young",
+            "firstName": "Asa",
+            "initials": "A",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0002-2375-6930"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Psychological and Brain Sciences, University of California Santa Barbara, 551 UCEN Road, Santa Barbara, CA 93106, United States."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Ericson M",
+            "lastName": "Ericson",
+            "firstName": "Marissa",
+            "initials": "M",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0003-0385-2797"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Psychology, University of Southern California, Seeley G. Mudd Building, 3620 McClintock Ave, Los Angeles, CA 90089, United States."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Schooler JW",
+            "lastName": "Schooler",
+            "firstName": "Jonathan W",
+            "initials": "JW",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Psychological and Brain Sciences, University of California Santa Barbara, 551 UCEN Road, Santa Barbara, CA 93106, United States."
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "authorIdList": {
+        "authorId": [
+          {
+            "type": "ORCID",
+            "value": "0000-0002-2375-6930"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0003-0385-2797"
+          }
+        ]
+      },
+      "dataLinksTagsList": {
+        "dataLinkstag": [
+          "supporting_data"
+        ]
+      },
+      "journalInfo": {
+        "issue": "1",
+        "volume": "2026",
+        "journalIssueId": 4096471,
+        "dateOfPublication": "2026 ",
+        "monthOfPublication": 0,
+        "yearOfPublication": 2026,
+        "journal": {
+          "medlineAbbreviation": "Neurosci Conscious",
+          "title": "Neuroscience of consciousness",
+          "essn": "2057-2107",
+          "issn": "2057-2107",
+          "nlmid": "101679109",
+          "isoabbreviation": "Neurosci Conscious"
+        },
+        "printPublicationDate": "2026-01-01"
+      },
+      "pubYear": "2026",
+      "pageInfo": "niag028",
+      "abstractText": "Consciousness is often treated as a property of the brain alone, yet accumulating evidence suggests that it is shaped by a recurrent dialogue between the brain and body. In this review, we discuss how cognition associated with consciousness-processes that define the observer, their observations, and arising qualia-depend on structured rhythmic correspondences between bodily rhythms and brain signals. We first review how cardiac, respiratory, and gastric rhythms modulate neuroelectric and neurovascular fluctuations in support of interoception-perception of the bodily state-and functionally related faculties such as emotion and selfhood, which draw upon interoceptive representations. We then discuss how clinical and subclinical conditions are associated with dysrhythmia in underlying bodily rhythms and atypical increases or decreases in a bodily rhythm's modulation of brain processes. Across bodily systems, an emergent pattern suggests both an optimal window of brain-body synchrony, beyond which adverse effects are likely to occur, and that non-clinical, stress-related increases in brain-body synchrony may promote the utility of bodily rhythms for coordinating disparate entrained cognitive systems to facilitate functions such as multisensory integration. We conclude that these converging lines of research support a categorical difference between an embodied agent and the proverbial brain-in-a-vat because disturbing bodily rhythms or their coupling to the brain alters phenomenological experience-at times to such a degree as to warrant labeling the resulting states as meeting clinical criteria.",
+      "affiliation": "Department of Psychological and Brain Sciences, University of California Santa Barbara, 551 UCEN Road, Santa Barbara, CA 93106, United States.",
+      "publicationStatus": "epublish",
+      "language": "eng",
+      "pubModel": "Electronic-eCollection",
+      "pubTypeList": {
+        "pubType": [
+          "review-article",
+          "Review",
+          "Journal Article"
+        ]
+      },
+      "keywordList": {
+        "keyword": [
+          "Resonance",
+          "Consciousness",
+          "Embodiment",
+          "Cross-frequency Coupling",
+          "Interoception",
+          "Binding And Multisensory Integration"
+        ]
+      },
+      "fullTextUrlList": {
+        "fullTextUrl": [
+          {
+            "availability": "Subscription required",
+            "availabilityCode": "S",
+            "documentStyle": "doi",
+            "site": "DOI",
+            "url": "https://doi.org/10.1093/nc/niag028"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "html",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC13310093"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "pdf",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC13310093?pdf=render"
+          }
+        ]
+      },
+      "isOpenAccess": "Y",
+      "inEPMC": "Y",
+      "inPMC": "Y",
+      "citedByCount": 1,
+      "hasReferences": "Y",
+      "hasTextMinedTerms": "Y",
+      "hasDbCrossReferences": "N",
+      "hasPDF": "Y",
+      "hasBook": "N",
+      "hasSuppl": "N",
+      "hasLabsLinks": "N",
+      "hasData": "Y",
+      "license": "cc by",
+      "authMan": "N",
+      "epmcAuthMan": "N",
+      "nihAuthMan": "N",
+      "hasTMAccessionNumbers": "Y",
+      "tmAccessionTypeList": {
+        "accessionType": [
+          "doi"
+        ]
+      },
+      "dateOfCompletion": "2026-06-29",
+      "dateOfCreation": "2026-06-29",
+      "dateOfRevision": "2026-08-13",
+      "electronicPublicationDate": "2026-06-27",
+      "firstPublicationDate": "2026-06-27",
+      "firstIndexDate": "2026-07-02",
+      "fullTextReceivedDate": "2026-08-19",
+      "hasEvaluations": "N"
+    },
+    {
+      "id": "42827990",
+      "source": "MED",
+      "pmid": "42827990",
+      "pmcid": "PMC13631055",
+      "fullTextIdList": {
+        "fullTextId": [
+          "PMC13631055"
+        ]
+      },
+      "doi": "10.3389/fnint.2026.1841714",
+      "title": "Emergent flow theory: autonomic coherence as a gain parameter for the temporal architecture of conscious integration.",
+      "authorString": "Parra AL.",
+      "authorList": {
+        "author": [
+          {
+            "fullName": "Parra AL",
+            "lastName": "Parra",
+            "firstName": "Alfredo L\u00f3pez",
+            "initials": "AL",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Independent Researcher, Mexico City, Mexico."
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "dataLinksTagsList": {
+        "dataLinkstag": [
+          "supporting_data"
+        ]
+      },
+      "journalInfo": {
+        "volume": "20",
+        "journalIssueId": 4125216,
+        "dateOfPublication": "2026 ",
+        "monthOfPublication": 0,
+        "yearOfPublication": 2026,
+        "journal": {
+          "medlineAbbreviation": "Front Integr Neurosci",
+          "title": "Frontiers in integrative neuroscience",
+          "essn": "1662-5145",
+          "issn": "1662-5145",
+          "nlmid": "101477950",
+          "isoabbreviation": "Front Integr Neurosci"
+        },
+        "printPublicationDate": "2026-01-01"
+      },
+      "pubYear": "2026",
+      "pageInfo": "1841714",
+      "abstractText": "Contemporary neuroscientific theories of consciousness-including Global Neuronal Workspace Theory (GNW), Integrated Information Theory (IIT), and the Predictive Processing/Free Energy Principle (PP/FEP)-have not formalized autonomic and neuromodulatory state as explicit dynamic control parameters within models of conscious integration. This gap constitutes the explanatory niche addressed by the Emergent Flow Theory (EFT). EFT proposes that consciousness-supporting cortical integration is organized across three nested temporal regimes: \u0394T\u1d62 (autonomic-interoceptive, ~50-200\u202fms), \u0394T\u209a (conscious access, ~200-500\u202fms), and \u0394T\u1da0 (phenomenological-narrative, ~500\u202fms-3\u202fs)-understood as functional approximations of dominant processing epochs rather than discrete neural compartments. The core theoretical claim is that autonomic coherence (\u03b3), operationally indexed by heart rate variability (HRV), functions as a system-level gain parameter modulating the probability and quality of transitions between these regimes. This relationship is formalized in a phenomenological dynamic equation for a latent integrated-complexity state Q, constrained observationally by measures such as the Perturbational Complexity Index (PCI): dQ/dt\u202f=\u202f\u03ba\u00b7\u03b3\u00b7\u03a3(n,k) [\u03b1nk \u00b7 g(\u0394Tnk)]\u202f-\u202f\u03b2Q\u202f+\u202f\u03be(t) [<i>Master Equation - Integrated Cortical Complexity Q</i> (<i>\u03b3 denotes the dimensionless, latent effective autonomic gain parameter; \u03b3\u0302 is its empirical estimator, used for calibration and testing but not written into the equation itself</i>)]. Five empirical predictions (P1-P5), each with explicit adjudication criteria, are derived from this architecture - with P4 comprising a falsifiable existence test (P4a) followed by conditional model discrimination (P4b) - targeting the HRV-PCI covariation profile, transcutaneous vagus nerve stimulation effects on conscious access markers, stress-induced \u0394T\u1da0 disruption, the functional form of the observable \u03b3\u0302-PCI relationship as an empirical constraint on the latent \u03b3-Q hypothesis, and salience network causal contributions. EFT is offered as a Tier-2 theoretical framework complementary to GNW, IIT, and PP/FEP, situating autonomic coherence as a proposed physiological precondition within which the integrative capacities described by these frameworks may be realized.",
+      "affiliation": "Independent Researcher, Mexico City, Mexico.",
+      "publicationStatus": "epublish",
+      "language": "eng",
+      "pubModel": "Electronic-eCollection",
+      "pubTypeList": {
+        "pubType": [
+          "research-article",
+          "Journal Article"
+        ]
+      },
+      "keywordList": {
+        "keyword": [
+          "Locus coeruleus",
+          "Consciousness",
+          "heart rate variability",
+          "Salience Network",
+          "Perturbational Complexity Index",
+          "Temporal Architecture",
+          "Autonomic Coherence",
+          "Emergent Flow Theory"
+        ]
+      },
+      "fullTextUrlList": {
+        "fullTextUrl": [
+          {
+            "availability": "Subscription required",
+            "availabilityCode": "S",
+            "documentStyle": "doi",
+            "site": "DOI",
+            "url": "https://doi.org/10.3389/fnint.2026.1841714"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "html",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC13631055"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "pdf",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC13631055?pdf=render"
+          }
+        ]
+      },
+      "isOpenAccess": "Y",
+      "inEPMC": "Y",
+      "inPMC": "Y",
+      "citedByCount": 0,
+      "hasReferences": "Y",
+      "hasTextMinedTerms": "Y",
+      "hasDbCrossReferences": "N",
+      "hasPDF": "Y",
+      "hasBook": "N",
+      "hasSuppl": "Y",
+      "hasLabsLinks": "N",
+      "hasData": "Y",
+      "license": "cc by",
+      "authMan": "N",
+      "epmcAuthMan": "N",
+      "nihAuthMan": "N",
+      "hasTMAccessionNumbers": "Y",
+      "tmAccessionTypeList": {
+        "accessionType": [
+          "doi"
+        ]
+      },
+      "dateOfCompletion": "2026-10-03",
+      "dateOfCreation": "2026-10-03",
+      "dateOfRevision": "2026-10-05",
+      "electronicPublicationDate": "2026-09-18",
+      "firstPublicationDate": "2026-09-18",
+      "firstIndexDate": "2026-10-04",
+      "fullTextReceivedDate": "2026-10-05",
+      "hasEvaluations": "N"
+    },
+    {
+      "id": "41725548",
+      "source": "MED",
+      "pmid": "41725548",
+      "pmcid": "PMC12994912",
+      "fullTextIdList": {
+        "fullTextId": [
+          "PMC12994912"
+        ]
+      },
+      "doi": "10.1161/circep.125.013875",
+      "title": "Distinct Subdivisions of the Cingulo-Insular Region and Their Role in Modulating the Cardiac Sympathetic-Parasympathetic Balance.",
+      "authorString": "Li Y, Pan NC, Xu C, Qiao L, Wang X, Shu W, Yu T, Wang Y.",
+      "authorList": {
+        "author": [
+          {
+            "fullName": "Li Y",
+            "lastName": "Li",
+            "firstName": "Yingxuan",
+            "initials": "Y",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0001-7057-6687"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Neurology (Y.L., N.C.P., Y.W.), Xuanwu Hospital, Beijing, China."
+                },
+                {
+                  "affiliation": "Beijing Key Laboratory of Neuromodulation, China (Y.L., N.C.P.)."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Pan NC",
+            "lastName": "Pan",
+            "firstName": "Na Clara",
+            "initials": "NC",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0002-7860-220X"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Neurology (Y.L., N.C.P., Y.W.), Xuanwu Hospital, Beijing, China."
+                },
+                {
+                  "affiliation": "Beijing Key Laboratory of Neuromodulation, China (Y.L., N.C.P.)."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Xu C",
+            "lastName": "Xu",
+            "firstName": "Cuiping",
+            "initials": "C",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Neurosurgery (C.X., L.Q., X.W., W.S., T.Y.), Xuanwu Hospital, Beijing, China."
+                },
+                {
+                  "affiliation": "Beijing Institute of Functional Neurosurgery, China (C.X., L.Q., X.W., W.S., T.Y.)."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Qiao L",
+            "lastName": "Qiao",
+            "firstName": "Liang",
+            "initials": "L",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0001-6405-5332"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Neurosurgery (C.X., L.Q., X.W., W.S., T.Y.), Xuanwu Hospital, Beijing, China."
+                },
+                {
+                  "affiliation": "Beijing Institute of Functional Neurosurgery, China (C.X., L.Q., X.W., W.S., T.Y.)."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Wang X",
+            "lastName": "Wang",
+            "firstName": "Xueyuan",
+            "initials": "X",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0003-2463-748X"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Neurosurgery (C.X., L.Q., X.W., W.S., T.Y.), Xuanwu Hospital, Beijing, China."
+                },
+                {
+                  "affiliation": "Beijing Institute of Functional Neurosurgery, China (C.X., L.Q., X.W., W.S., T.Y.)."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Shu W",
+            "lastName": "Shu",
+            "firstName": "Wei",
+            "initials": "W",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0002-4611-6864"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Neurosurgery (C.X., L.Q., X.W., W.S., T.Y.), Xuanwu Hospital, Beijing, China."
+                },
+                {
+                  "affiliation": "Beijing Institute of Functional Neurosurgery, China (C.X., L.Q., X.W., W.S., T.Y.)."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Yu T",
+            "lastName": "Yu",
+            "firstName": "Tao",
+            "initials": "T",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0001-6885-7105"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Neurosurgery (C.X., L.Q., X.W., W.S., T.Y.), Xuanwu Hospital, Beijing, China."
+                },
+                {
+                  "affiliation": "Beijing Institute of Functional Neurosurgery, China (C.X., L.Q., X.W., W.S., T.Y.)."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Wang Y",
+            "lastName": "Wang",
+            "firstName": "Yuping",
+            "initials": "Y",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0002-6482-9710"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Neurology (Y.L., N.C.P., Y.W.), Xuanwu Hospital, Beijing, China."
+                },
+                {
+                  "affiliation": "Institute of Sleep and Consciousness Disorders, Center of Epilepsy, Beijing Institute for Brain Disorders, Capital Medical University, China (Y.W.)."
+                },
+                {
+                  "affiliation": "Neuromedical Technology Innovation Center of Hebei Province, Shijiazhuang, China (Y.W.)."
+                },
+                {
+                  "affiliation": "Department of Neurology, Hebei Hospital of Xuanwu Hospital, Capital Medical University, the First Hospital of Hebei Medical University, Shijiazhuang, China (Y.W.)."
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "authorIdList": {
+        "authorId": [
+          {
+            "type": "ORCID",
+            "value": "0000-0001-6405-5332"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0001-6885-7105"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0001-7057-6687"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0002-4611-6864"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0002-6482-9710"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0002-7860-220X"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0003-2463-748X"
+          }
+        ]
+      },
+      "dataLinksTagsList": {
+        "dataLinkstag": [
+          "altmetrics"
+        ]
+      },
+      "journalInfo": {
+        "issue": "3",
+        "volume": "19",
+        "journalIssueId": 4153014,
+        "dateOfPublication": "2026 Mar",
+        "monthOfPublication": 3,
+        "yearOfPublication": 2026,
+        "journal": {
+          "medlineAbbreviation": "Circ Arrhythm Electrophysiol",
+          "title": "Circulation. Arrhythmia and electrophysiology",
+          "essn": "1941-3084",
+          "issn": "1941-3149",
+          "nlmid": "101474365",
+          "isoabbreviation": "Circ Arrhythm Electrophysiol"
+        },
+        "printPublicationDate": "2026-03-01"
+      },
+      "pubYear": "2026",
+      "pageInfo": "e013875",
+      "abstractText": "<h4>Background</h4>The cingulo-insular region is crucial for modulating cardiac activity. However, the distinct roles of its anatomic subdivisions in modulating sympathetic-parasympathetic balance remain poorly defined. We aimed to explore the distinct contributions of subdivisions within the cingulo-insular region to modulating cardio-autonomic balance.<h4>Methods</h4>In this prospective observational study, patients with drug-resistant epilepsy undergoing stereo-electroencephalography with electrical cortical stimulation of the cingulo-insular region were enrolled. Stereo-electroencephalography and ECG signals were synchronously recorded during electrical cortical stimulation of the cingulo-insular region. Heart rate variability and R-R interval analyses were conducted to assess cardiac sympathetic-parasympathetic balance. The correlation coefficient between heart rate variability and the strength of phase-amplitude coupling in stereo-electroencephalography was calculated before and after stimulation.<h4>Results</h4>Data from 33 patients (70 electrode contacts, 287 trials) were analyzed. Stimulation of the anterior cingulate gyrus enhanced parasympathetic activity, correlated with increased local phase-amplitude coupling strength. The left anterior cingulate gyrus stimulation increased pNN50 (median difference, -5.00% [95% CI, -17.99 to -0.16]; <i>P</i>=0.044); right anterior cingulate gyrus stimulation increased the SD of all normal-to-normal intervals (median difference, -14.22 ms [95% CI, -26.68 to -1.63]; <i>P</i>=0.019) and SD2 (median difference, -19.49 ms [95% CI, -33.26 to -3.22]; <i>P</i>=0.013). Meanwhile, stimulation of the posterior insula significantly reduced the parasympathetic component of heart rate variability and short-term R-R interval. The left posterior insula decreased the SD1/SD2 ratio (median difference, 0.08 [95% CI, 0.03-0.15]; <i>P</i>=0.005); right posterior insula decreased power in the high-frequency range (median difference, 25.30 ms<sup>2</sup> [95% CI, 3.98-49.35]; <i>P</i>=0.013) and the approximate entropy (median difference, 0.15 [95% CI, 0.04-0.29]; <i>P</i>=0.004).<h4>Conclusions</h4>Within the cingulo-insular region, the anterior cingulate gyrus is associated with a relative cardio-parasympathetic dominance, while the posterior insula is linked to a relative cardio-sympathetic dominance. These findings provide a deeper understanding of the neural modulation of cardio-autonomic balance, and may have implications for the prevention and treatment of cardio-autonomic dysfunction in neurological disorders.",
+      "affiliation": "Department of Neurology (Y.L., N.C.P., Y.W.), Xuanwu Hospital, Beijing, China.",
+      "publicationStatus": "ppublish",
+      "language": "eng",
+      "pubModel": "Print-Electronic",
+      "pubTypeList": {
+        "pubType": [
+          "research-article",
+          "Journal Article",
+          "Observational Study"
+        ]
+      },
+      "meshHeadingList": {
+        "meshHeading": [
+          {
+            "majorTopic_YN": "Y",
+            "descriptorName": "Heart",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "IR",
+                  "qualifierName": "innervation"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "Y",
+            "descriptorName": "Gyrus Cinguli",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "PP",
+                  "qualifierName": "physiopathology"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "Y",
+            "descriptorName": "Parasympathetic Nervous System",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "PP",
+                  "qualifierName": "physiopathology"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "Y",
+            "descriptorName": "Sympathetic Nervous System",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "PP",
+                  "qualifierName": "physiopathology"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Humans"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Electrocardiography"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Electroencephalography"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Prospective Studies"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Electric Stimulation"
+          },
+          {
+            "majorTopic_YN": "Y",
+            "descriptorName": "Heart Rate",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "PH",
+                  "qualifierName": "physiology"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Adolescent"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Adult"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Female"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Male"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Young Adult"
+          },
+          {
+            "majorTopic_YN": "Y",
+            "descriptorName": "Drug Resistant Epilepsy",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "DI",
+                  "qualifierName": "diagnosis"
+                },
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "PP",
+                  "qualifierName": "physiopathology"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "Y",
+            "descriptorName": "Insular Cortex",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "PP",
+                  "qualifierName": "physiopathology"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "keywordList": {
+        "keyword": [
+          "Electric stimulation",
+          "Heart rate",
+          "Autonomic nervous system",
+          "Insular cortex",
+          "Gyrus Cinguli"
+        ]
+      },
+      "subsetList": {
+        "subset": [
+          {
+            "code": "IM",
+            "name": "Index Medicus"
+          }
+        ]
+      },
+      "fullTextUrlList": {
+        "fullTextUrl": [
+          {
+            "availability": "Subscription required",
+            "availabilityCode": "S",
+            "documentStyle": "doi",
+            "site": "DOI",
+            "url": "https://doi.org/10.1161/CIRCEP.125.013875"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "html",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC12994912"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "pdf",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC12994912?pdf=render"
+          }
+        ]
+      },
+      "isOpenAccess": "Y",
+      "inEPMC": "Y",
+      "inPMC": "Y",
+      "citedByCount": 2,
+      "hasReferences": "Y",
+      "hasTextMinedTerms": "Y",
+      "hasDbCrossReferences": "N",
+      "hasPDF": "Y",
+      "hasBook": "N",
+      "hasSuppl": "Y",
+      "hasLabsLinks": "Y",
+      "hasData": "Y",
+      "license": "cc by-nc-nd",
+      "authMan": "N",
+      "epmcAuthMan": "N",
+      "nihAuthMan": "N",
+      "hasTMAccessionNumbers": "N",
+      "dateOfCompletion": "2026-07-08",
+      "dateOfCreation": "2026-02-23",
+      "dateOfRevision": "2026-08-13",
+      "electronicPublicationDate": "2026-02-23",
+      "firstPublicationDate": "2026-02-23",
+      "firstIndexDate": "2026-02-23",
+      "fullTextReceivedDate": "2026-03-18",
+      "hasEvaluations": "N"
+    },
+    {
+      "id": "41389016",
+      "source": "MED",
+      "pmid": "41389016",
+      "pmcid": "PMC13075621",
+      "fullTextIdList": {
+        "fullTextId": [
+          "PMC13075621"
+        ]
+      },
+      "doi": "10.1002/epi.70057",
+      "title": "Cardiorespiratory cross-frequency coupling biomarker for sudden unexpected death in epilepsy.",
+      "authorString": "Gravitis AC, Wennberg R, Carlen PL, Chinvarun Y, Lira V, Laze J, Devinsky O, Bardakjian BL.",
+      "authorList": {
+        "author": [
+          {
+            "fullName": "Gravitis AC",
+            "lastName": "Gravitis",
+            "firstName": "Adam C",
+            "initials": "AC",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0001-9178-5496"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Institute of Biomedical Engineering, University of Toronto, Toronto, Ontario, Canada."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Wennberg R",
+            "lastName": "Wennberg",
+            "firstName": "Richard",
+            "initials": "R",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0002-1865-2280"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Medicine, University of Toronto, Toronto, Ontario, Canada."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Carlen PL",
+            "lastName": "Carlen",
+            "firstName": "Peter L",
+            "initials": "PL",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0002-3339-8102"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Institute of Biomedical Engineering, University of Toronto, Toronto, Ontario, Canada."
+                },
+                {
+                  "affiliation": "Department of Medicine, University of Toronto, Toronto, Ontario, Canada."
+                },
+                {
+                  "affiliation": "Department of Physiology, University of Toronto, Toronto, Ontario, Canada."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Chinvarun Y",
+            "lastName": "Chinvarun",
+            "firstName": "Yotin",
+            "initials": "Y",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0003-3630-5423"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Comprehensive Epilepsy Program and Neurology Unit, Phramongkutklao Hospital, Bangkok, Thailand."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Lira V",
+            "lastName": "Lira",
+            "firstName": "Victor",
+            "initials": "V",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0003-0236-4361"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Medicine, University of Toronto, Toronto, Ontario, Canada."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Laze J",
+            "lastName": "Laze",
+            "firstName": "Juliana",
+            "initials": "J",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Grossman School of Medicine, New York University, New York, New York, USA."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Devinsky O",
+            "lastName": "Devinsky",
+            "firstName": "Orrin",
+            "initials": "O",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0003-0044-4632"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Grossman School of Medicine, New York University, New York, New York, USA."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Bardakjian BL",
+            "lastName": "Bardakjian",
+            "firstName": "Berj L",
+            "initials": "BL",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0001-9969-4775"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Institute of Biomedical Engineering, University of Toronto, Toronto, Ontario, Canada."
+                },
+                {
+                  "affiliation": "Edward S. Rogers Sr. Department of Electrical and Computer Engineering, University of Toronto, Toronto, Ontario, Canada."
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "authorIdList": {
+        "authorId": [
+          {
+            "type": "ORCID",
+            "value": "0000-0001-9178-5496"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0001-9969-4775"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0002-1865-2280"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0002-3339-8102"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0003-0044-4632"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0003-0236-4361"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0003-3630-5423"
+          }
+        ]
+      },
+      "dataLinksTagsList": {
+        "dataLinkstag": [
+          "altmetrics"
+        ]
+      },
+      "journalInfo": {
+        "issue": "4",
+        "volume": "67",
+        "journalIssueId": 4179267,
+        "dateOfPublication": "2026 Apr",
+        "monthOfPublication": 4,
+        "yearOfPublication": 2026,
+        "journal": {
+          "medlineAbbreviation": "Epilepsia",
+          "title": "Epilepsia",
+          "essn": "1528-1167",
+          "issn": "0013-9580",
+          "nlmid": "2983306R",
+          "isoabbreviation": "Epilepsia"
+        },
+        "printPublicationDate": "2026-04-01"
+      },
+      "pubYear": "2026",
+      "pageInfo": "1849-1860",
+      "abstractText": "<h4>Objective</h4>Sudden unexpected death in epilepsy (SUDEP) often follows generalized tonic-clonic seizures during sleep, likely resulting from impaired brainstem cardiorespiratory function. We used ictal electrocardiogram (ECG)-based cross-frequency phase-amplitude coupling (PAC) to detect cardiorespiratory disruptions, comparing SUDEP to non-SUDEP cohorts. Leveraging respiratory modulation of ECG signals can provide a robust indirect proxy of respiratory monitoring despite high-amplitude noise.<h4>Methods</h4>We analyzed ictal ECG and electroencephalographic recordings in 21 SUDEP cases and 21 non-SUDEP epilepsy controls. Ictal ECG segments from 76 seizures (38 SUDEP, 38 non-SUDEP) were processed using continuous wavelet transformation to compute PAC between respiratory (.1-.55\u2009Hz, 6-33 breaths per minute) and cardiac (.7-3.7\u2009Hz, 42-222 beats per minute) frequencies. Relative PAC coupling strength was evaluated for respiratory frequencies > .25\u2009Hz (15 breaths per minute) and cardiac frequencies >\u20091.7\u2009Hz (102 beats per minute). Furthermore, a 3\u2009\u00d7\u20093 grid of PAC ranges was derived for each 20-s window, yielding 18 features (mean and SD) as inputs to a logistic regression model.<h4>Results</h4>Elevated ictal PAC at higher respiratory (>.25\u2009Hz, p\u2009<\u2009.0001) and cardiac (>1.7\u2009Hz, p\u2009<\u2009.0142) frequencies in SUDEP patients suggests ictal respiration modulates ictal tachycardia, leading to cardiorespiratory dysfunction, probably brainstem-mediated. The logistic model accurately distinguished 38 seizures in SUDEP cases from 38 seizures in non-SUDEP cases (receiver operating characteristic area under the curve\u2009=\u200991%). Seizures in SUDEP patients had higher propensity scores (p\u2009<\u2009.001) both per seizure and per patient. All six test seizures (three SUDEP, three non-SUDEP) were correctly classified using the optimal threshold.<h4>Significance</h4>Ictal ECG-based PAC analysis is a potential noninvasive biomarker for SUDEP risk, capturing cardiorespiratory dysregulation during seizures. Its integration into wearable ECG devices could enable real-time risk assessment, informing clinical interventions such as rescue medications, antiseizure medication adjustments, or surgical evaluations.",
+      "affiliation": "Institute of Biomedical Engineering, University of Toronto, Toronto, Ontario, Canada.",
+      "publicationStatus": "ppublish",
+      "language": "eng",
+      "pubModel": "Print-Electronic",
+      "pubTypeList": {
+        "pubType": [
+          "research-article",
+          "Journal Article"
+        ]
+      },
+      "grantsList": {
+        "grant": [
+          {
+            "agency": "Natural Sciences and Engineering Research Council of Canada",
+            "orderIn": 0
+          },
+          {
+            "agency": "Finding A Cure for Epilepsy and Seizures",
+            "orderIn": 0
+          }
+        ]
+      },
+      "meshHeadingList": {
+        "meshHeading": [
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Humans"
+          },
+          {
+            "majorTopic_YN": "Y",
+            "descriptorName": "Epilepsy",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "CO",
+                  "qualifierName": "complications"
+                },
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "PP",
+                  "qualifierName": "physiopathology"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Electrocardiography"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Electroencephalography"
+          },
+          {
+            "majorTopic_YN": "Y",
+            "descriptorName": "Heart Rate",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "PH",
+                  "qualifierName": "physiology"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Adolescent"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Adult"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Middle Aged"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Female"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Male"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Young Adult"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Biomarkers"
+          },
+          {
+            "majorTopic_YN": "Y",
+            "descriptorName": "Sudden Unexpected Death in Epilepsy",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "ET",
+                  "qualifierName": "etiology"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "keywordList": {
+        "keyword": [
+          "Logistic model",
+          "Brainstem",
+          "risk assessment",
+          "Neurodynamics",
+          "Phase\u2013amplitude Coupling (Pac)"
+        ]
+      },
+      "chemicalList": {
+        "chemical": [
+          {
+            "name": "Biomarkers",
+            "registryNumber": "0"
+          }
+        ]
+      },
+      "subsetList": {
+        "subset": [
+          {
+            "code": "IM",
+            "name": "Index Medicus"
+          }
+        ]
+      },
+      "fullTextUrlList": {
+        "fullTextUrl": [
+          {
+            "availability": "Subscription required",
+            "availabilityCode": "S",
+            "documentStyle": "doi",
+            "site": "DOI",
+            "url": "https://doi.org/10.1002/epi.70057"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "html",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC13075621"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "pdf",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC13075621?pdf=render"
+          }
+        ]
+      },
+      "isOpenAccess": "Y",
+      "inEPMC": "Y",
+      "inPMC": "Y",
+      "citedByCount": 1,
+      "hasReferences": "Y",
+      "hasTextMinedTerms": "Y",
+      "hasDbCrossReferences": "N",
+      "hasPDF": "Y",
+      "hasBook": "N",
+      "hasSuppl": "Y",
+      "hasLabsLinks": "Y",
+      "hasData": "Y",
+      "license": "cc by-nc-nd",
+      "authMan": "N",
+      "epmcAuthMan": "N",
+      "nihAuthMan": "N",
+      "hasTMAccessionNumbers": "N",
+      "dateOfCompletion": "2026-04-13",
+      "dateOfCreation": "2025-12-13",
+      "dateOfRevision": "2026-08-13",
+      "electronicPublicationDate": "2025-12-13",
+      "firstPublicationDate": "2025-12-13",
+      "firstIndexDate": "2025-12-14",
+      "fullTextReceivedDate": "2026-04-20",
+      "hasEvaluations": "N"
+    },
+    {
+      "id": "42577516",
+      "source": "MED",
+      "pmid": "42577516",
+      "pmcid": "PMC13454494",
+      "fullTextIdList": {
+        "fullTextId": [
+          "PMC13454494"
+        ]
+      },
+      "doi": "10.3389/fnagi.2026.1889176",
+      "title": "Multimodal EEG and explainable machine learning characterize neuroticism-related neurodynamic heterogeneity in mild cognitive impairment during visuospatial working memory.",
+      "authorString": "Wei W, Ziwei Z, Yong L, Junlin H, Zhongpeng Q, Heyun H, Zhuo C, Jubo W, Peiling S, Xianghong Z.",
+      "authorList": {
+        "author": [
+          {
+            "fullName": "Wei W",
+            "lastName": "Wei",
+            "firstName": "Wang",
+            "initials": "W",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Basic Theory of Traditional Chinese Medicine, Traditional Chinese Medicine (Zhong Jing) School, Henan University of Chinese Medicine, Zhengzhou, China."
+                },
+                {
+                  "affiliation": "Zhengzhou Key Laboratory for Chinese and Western Integrative Prevention and Treatment of Brain Cognitive Disease, Zhengzhou, China."
+                },
+                {
+                  "affiliation": "Henan Province Engineering Technology Research Center for Chinese and Western Integrative Prevention and Treatment of Brain Cognitive Disease, Zhengzhou, China."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Ziwei Z",
+            "lastName": "Ziwei",
+            "firstName": "Zhao",
+            "initials": "Z",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Zhengzhou Key Laboratory for Chinese and Western Integrative Prevention and Treatment of Brain Cognitive Disease, Zhengzhou, China."
+                },
+                {
+                  "affiliation": "Henan Province Engineering Technology Research Center for Chinese and Western Integrative Prevention and Treatment of Brain Cognitive Disease, Zhengzhou, China."
+                },
+                {
+                  "affiliation": "Research and Experimental Center, Traditional Chinese Medicine (Zhong Jing) School, Henan University of Chinese Medicine, Zhengzhou, China."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Yong L",
+            "lastName": "Yong",
+            "firstName": "Liu",
+            "initials": "L",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Zhengzhou Key Laboratory for Chinese and Western Integrative Prevention and Treatment of Brain Cognitive Disease, Zhengzhou, China."
+                },
+                {
+                  "affiliation": "Henan Province Engineering Technology Research Center for Chinese and Western Integrative Prevention and Treatment of Brain Cognitive Disease, Zhengzhou, China."
+                },
+                {
+                  "affiliation": "Department of Physiology, School of Medicine, Henan University of Chinese Medicine, Zhengzhou, China."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Junlin H",
+            "lastName": "Junlin",
+            "firstName": "Hou",
+            "initials": "H",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Zhengzhou Key Laboratory for Chinese and Western Integrative Prevention and Treatment of Brain Cognitive Disease, Zhengzhou, China."
+                },
+                {
+                  "affiliation": "Henan Province Engineering Technology Research Center for Chinese and Western Integrative Prevention and Treatment of Brain Cognitive Disease, Zhengzhou, China."
+                },
+                {
+                  "affiliation": "Department of Basic Teaching for Integrated Traditional Chinese and Western Medicine, Traditional Chinese Medicine (Zhong Jing) School, Henan University of Chinese Medicine, Zhengzhou, China."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Zhongpeng Q",
+            "lastName": "Zhongpeng",
+            "firstName": "Qin",
+            "initials": "Q",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Basic Theory of Traditional Chinese Medicine, Traditional Chinese Medicine (Zhong Jing) School, Henan University of Chinese Medicine, Zhengzhou, China."
+                },
+                {
+                  "affiliation": "Zhengzhou Key Laboratory for Chinese and Western Integrative Prevention and Treatment of Brain Cognitive Disease, Zhengzhou, China."
+                },
+                {
+                  "affiliation": "Henan Province Engineering Technology Research Center for Chinese and Western Integrative Prevention and Treatment of Brain Cognitive Disease, Zhengzhou, China."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Heyun H",
+            "lastName": "Heyun",
+            "firstName": "Han",
+            "initials": "H",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Basic Theory of Traditional Chinese Medicine, Traditional Chinese Medicine (Zhong Jing) School, Henan University of Chinese Medicine, Zhengzhou, China."
+                },
+                {
+                  "affiliation": "Zhengzhou Key Laboratory for Chinese and Western Integrative Prevention and Treatment of Brain Cognitive Disease, Zhengzhou, China."
+                },
+                {
+                  "affiliation": "Henan Province Engineering Technology Research Center for Chinese and Western Integrative Prevention and Treatment of Brain Cognitive Disease, Zhengzhou, China."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Zhuo C",
+            "lastName": "Zhuo",
+            "firstName": "Chen",
+            "initials": "C",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Zhengzhou Key Laboratory for Chinese and Western Integrative Prevention and Treatment of Brain Cognitive Disease, Zhengzhou, China."
+                },
+                {
+                  "affiliation": "Henan Province Engineering Technology Research Center for Chinese and Western Integrative Prevention and Treatment of Brain Cognitive Disease, Zhengzhou, China."
+                },
+                {
+                  "affiliation": "Department of Rehabilitation, Henan Province Hospital of Traditional Chinese Medicine (The Second Affiliated Hospital of Henan University of Chinese Medicine), Zhengzhou, China."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Jubo W",
+            "lastName": "Jubo",
+            "firstName": "Wang",
+            "initials": "W",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Zhengzhou Key Laboratory for Chinese and Western Integrative Prevention and Treatment of Brain Cognitive Disease, Zhengzhou, China."
+                },
+                {
+                  "affiliation": "Henan Province Engineering Technology Research Center for Chinese and Western Integrative Prevention and Treatment of Brain Cognitive Disease, Zhengzhou, China."
+                },
+                {
+                  "affiliation": "Department of Integrated Traditional Chinese and Western Medicine, Traditional Chinese Medicine (Zhong Jing) School, Henan University of Chinese Medicine, Zhengzhou, China."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Peiling S",
+            "lastName": "Peiling",
+            "firstName": "Song",
+            "initials": "S",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Zhengzhou Key Laboratory for Chinese and Western Integrative Prevention and Treatment of Brain Cognitive Disease, Zhengzhou, China."
+                },
+                {
+                  "affiliation": "Henan Province Engineering Technology Research Center for Chinese and Western Integrative Prevention and Treatment of Brain Cognitive Disease, Zhengzhou, China."
+                },
+                {
+                  "affiliation": "Department of Integrated Traditional Chinese and Western Medicine, Traditional Chinese Medicine (Zhong Jing) School, Henan University of Chinese Medicine, Zhengzhou, China."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Xianghong Z",
+            "lastName": "Xianghong",
+            "firstName": "Zhan",
+            "initials": "Z",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Zhengzhou Key Laboratory for Chinese and Western Integrative Prevention and Treatment of Brain Cognitive Disease, Zhengzhou, China."
+                },
+                {
+                  "affiliation": "Henan Province Engineering Technology Research Center for Chinese and Western Integrative Prevention and Treatment of Brain Cognitive Disease, Zhengzhou, China."
+                },
+                {
+                  "affiliation": "Department of Basic Teaching for Integrated Traditional Chinese and Western Medicine, Traditional Chinese Medicine (Zhong Jing) School, Henan University of Chinese Medicine, Zhengzhou, China."
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "dataLinksTagsList": {
+        "dataLinkstag": [
+          "supporting_data"
+        ]
+      },
+      "journalInfo": {
+        "volume": "18",
+        "journalIssueId": 4112214,
+        "dateOfPublication": "2026 ",
+        "monthOfPublication": 0,
+        "yearOfPublication": 2026,
+        "journal": {
+          "medlineAbbreviation": "Front Aging Neurosci",
+          "title": "Frontiers in aging neuroscience",
+          "essn": "1663-4365",
+          "issn": "1663-4365",
+          "nlmid": "101525824",
+          "isoabbreviation": "Front Aging Neurosci"
+        },
+        "printPublicationDate": "2026-01-01"
+      },
+      "pubYear": "2026",
+      "pageInfo": "1889176",
+      "abstractText": "<h4>Background</h4>As a personality trait associated with emotional instability and negative emotional tendencies, neuroticism is considered to be closely related to the risk of cognitive decline in old age. However, the neurodynamic abnormalities associated with elevated neuroticism among individuals with MCI remain unclear.<h4>Methods</h4>Cognitive screening based in the community was performed in Zhumadian, Henan Province, and Xingtai, Hebei Province, China. Based on converted scores on the Neuroticism subscale of the Eysenck Personality Questionnaire, individuals with MCI were categorized into high-neuroticism MCI (HN-MCI) and non-elevated neuroticism MCI (NEN-MCI) groups. After EEG recruitment, behavioral-task completion, EEG quality control, and frequency matching by sex, age, and years of education, 53 participants with HN-MCI and 53 with NEN-MCI were included. All participants engaged in a modified visuospatial working memory test during the recording of 64-channel EEG data. Behavioral measures, event-related potentials, time-frequency power, phase-amplitude coupling, and dwPLI-based functional connectivity features were extracted. A stacking ensemble learning model integrated with SHAP-based interpretability analysis was employed for multimodal feature fusion and classification.<h4>Results</h4>In comparison to the NEN-MCI group, the HN-MCI group exhibited lower Montreal Cognitive Assessment (MoCA) total and visuospatial/executive scores, prolonged reaction times, and elevated inverse efficiency scores. EEG analyses indicated increased P2 and P3 amplitudes, reduced N2 amplitude, increased theta activity, enhanced theta-to-low-alpha phase-amplitude coupling, and reinforced theta-band functional connectivity in the HN-MCI group. The stacking model differentiated the two groups with an AUC of 0.858, and permutation testing indicated that model performance was significantly above chance (permutation <i>p</i>\u202f<\u202f0.001). SHAP analysis identified parietal P3 amplitude as the most influential feature.<h4>Conclusion</h4>Individuals with HN-MCI exhibit multilevel neurodynamic abnormalities across temporal, spectral, cross-frequency, and network domains during visuospatial working memory processing, accompanied by impaired visuospatial/executive function and reduced behavioral efficiency. Neuroticism-related emotional traits may contribute to a sustained high-load and low-efficiency neural processing pattern in individuals with MCI. Multimodal EEG combined with explainable machine learning provides a useful framework for characterizing personality-related neurodynamic heterogeneity in MCI.",
+      "affiliation": "Department of Basic Theory of Traditional Chinese Medicine, Traditional Chinese Medicine (Zhong Jing) School, Henan University of Chinese Medicine, Zhengzhou, China.",
+      "publicationStatus": "epublish",
+      "language": "eng",
+      "pubModel": "Electronic-eCollection",
+      "pubTypeList": {
+        "pubType": [
+          "research-article",
+          "Journal Article"
+        ]
+      },
+      "keywordList": {
+        "keyword": [
+          "Electroencephalography",
+          "Event-related potentials",
+          "Functional Connectivity",
+          "Neuroticism",
+          "Mild Cognitive Impairment",
+          "Visuospatial Working Memory",
+          "Phase-amplitude Coupling",
+          "Explainable Machine Learning"
+        ]
+      },
+      "fullTextUrlList": {
+        "fullTextUrl": [
+          {
+            "availability": "Subscription required",
+            "availabilityCode": "S",
+            "documentStyle": "doi",
+            "site": "DOI",
+            "url": "https://doi.org/10.3389/fnagi.2026.1889176"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "html",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC13454494"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "pdf",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC13454494?pdf=render"
+          }
+        ]
+      },
+      "isOpenAccess": "Y",
+      "inEPMC": "Y",
+      "inPMC": "Y",
+      "citedByCount": 0,
+      "hasReferences": "Y",
+      "hasTextMinedTerms": "Y",
+      "hasDbCrossReferences": "N",
+      "hasPDF": "Y",
+      "hasBook": "N",
+      "hasSuppl": "Y",
+      "hasLabsLinks": "N",
+      "hasData": "Y",
+      "license": "cc by",
+      "authMan": "N",
+      "epmcAuthMan": "N",
+      "nihAuthMan": "N",
+      "hasTMAccessionNumbers": "Y",
+      "tmAccessionTypeList": {
+        "accessionType": [
+          "doi"
+        ]
+      },
+      "dateOfCompletion": "2026-08-11",
+      "dateOfCreation": "2026-08-11",
+      "dateOfRevision": "2026-08-13",
+      "electronicPublicationDate": "2026-07-27",
+      "firstPublicationDate": "2026-07-27",
+      "firstIndexDate": "2026-08-13",
+      "fullTextReceivedDate": "2026-09-09",
+      "hasEvaluations": "N"
+    },
+    {
+      "id": "41965685",
+      "source": "MED",
+      "pmid": "41965685",
+      "pmcid": "PMC13261821",
+      "fullTextIdList": {
+        "fullTextId": [
+          "PMC13261821"
+        ]
+      },
+      "doi": "10.1186/s12984-026-01971-2",
+      "title": "Predicting neurological recovery following cardiac arrest based on dynamic brain-heart coupling.",
+      "authorString": "Niu Y, Tan R, Chen X, Fan J, Liu Z, Meng X, Liu Y, Lu L, Zhao Z, Fan H.",
+      "authorList": {
+        "author": [
+          {
+            "fullName": "Niu Y",
+            "lastName": "Niu",
+            "firstName": "Yanxiang",
+            "initials": "Y",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "School of Disaster and Emergency Medicine, Tianjin University, Tianjin, China."
+                },
+                {
+                  "affiliation": "Wenzhou Safety (Emergency) Institute, Tianjin University, Wenzhou, 325000, China."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Tan R",
+            "lastName": "Tan",
+            "firstName": "Ruxin",
+            "initials": "R",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "School of Disaster and Emergency Medicine, Tianjin University, Tianjin, China."
+                },
+                {
+                  "affiliation": "Wenzhou Safety (Emergency) Institute, Tianjin University, Wenzhou, 325000, China."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Chen X",
+            "lastName": "Chen",
+            "firstName": "Xin",
+            "initials": "X",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0009-0000-2718-7504"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "School of Disaster and Emergency Medicine, Tianjin University, Tianjin, China."
+                },
+                {
+                  "affiliation": "College of Intelligence and Computing, Tianjin University, Tianjin, China."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Fan J",
+            "lastName": "Fan",
+            "firstName": "Jianqi",
+            "initials": "J",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "School of Disaster and Emergency Medicine, Tianjin University, Tianjin, China."
+                },
+                {
+                  "affiliation": "Wenzhou Safety (Emergency) Institute, Tianjin University, Wenzhou, 325000, China."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Liu Z",
+            "lastName": "Liu",
+            "firstName": "Ziquan",
+            "initials": "Z",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "School of Disaster and Emergency Medicine, Tianjin University, Tianjin, China."
+                },
+                {
+                  "affiliation": "Wenzhou Safety (Emergency) Institute, Tianjin University, Wenzhou, 325000, China."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Meng X",
+            "lastName": "Meng",
+            "firstName": "Xiangyan",
+            "initials": "X",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "School of Disaster and Emergency Medicine, Tianjin University, Tianjin, China."
+                },
+                {
+                  "affiliation": "Wenzhou Safety (Emergency) Institute, Tianjin University, Wenzhou, 325000, China."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Liu Y",
+            "lastName": "Liu",
+            "firstName": "Yanqing",
+            "initials": "Y",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "School of Disaster and Emergency Medicine, Tianjin University, Tianjin, China."
+                },
+                {
+                  "affiliation": "Wenzhou Safety (Emergency) Institute, Tianjin University, Wenzhou, 325000, China."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Lu L",
+            "lastName": "Lu",
+            "firstName": "Lu",
+            "initials": "L",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "School of Disaster and Emergency Medicine, Tianjin University, Tianjin, China. lulu_998543@tju.edu.cn."
+                },
+                {
+                  "affiliation": "Wenzhou Safety (Emergency) Institute, Tianjin University, Wenzhou, 325000, China. lulu_998543@tju.edu.cn."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Zhao Z",
+            "lastName": "Zhao",
+            "firstName": "Zongya",
+            "initials": "Z",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "School of Mathematical Medicine, School of Medical Engineering, Xinxiang Medical University, Xinxiang, China. zhaozongya_paper@126.com."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Fan H",
+            "lastName": "Fan",
+            "firstName": "Haojun",
+            "initials": "H",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "School of Disaster and Emergency Medicine, Tianjin University, Tianjin, China. haojunfan86@163.com."
+                },
+                {
+                  "affiliation": "Wenzhou Safety (Emergency) Institute, Tianjin University, Wenzhou, 325000, China. haojunfan86@163.com."
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "authorIdList": {
+        "authorId": [
+          {
+            "type": "ORCID",
+            "value": "0009-0000-2718-7504"
+          }
+        ]
+      },
+      "dataLinksTagsList": {
+        "dataLinkstag": [
+          "altmetrics"
+        ]
+      },
+      "journalInfo": {
+        "issue": "1",
+        "volume": "23",
+        "journalIssueId": 4173569,
+        "dateOfPublication": "2026 Apr",
+        "monthOfPublication": 4,
+        "yearOfPublication": 2026,
+        "journal": {
+          "medlineAbbreviation": "J Neuroeng Rehabil",
+          "title": "Journal of neuroengineering and rehabilitation",
+          "essn": "1743-0003",
+          "issn": "1743-0003",
+          "nlmid": "101232233",
+          "isoabbreviation": "J Neuroeng Rehabil"
+        },
+        "printPublicationDate": "2026-04-01"
+      },
+      "pubYear": "2026",
+      "pageInfo": "185",
+      "abstractText": "BACKGROUND: Cardiac arrest (CA) often results in severe neurological injury, with both the central (CNS) and autonomic nervous systems (ANS) playing critical roles in recovery. Brain\u2013heart coupling (BHC) and heartbeat-evoked potentials (HEP) reflect CNS and ANS interactions, yet their temporal evolution after return of spontaneous circulation (ROSC) and prognostic relevance remain unclear. OBJECTIVE: This study aims to examine frequency-specific variations in BHC and HEP within the first 96\u00a0h after ROSC in cardiac arrest patients and evaluate their prognostic value for neurological recovery. METHODS: We analyzed physiological data from 277 CA patients, focusing on BHC and HEP metrics. Unlike previous studies, hourly analyses were performed for each patient in order to investigate the temporal evolution of BHC and HEP following cardiac arrest. EEG and ECG data were preprocessed, and the Poincar\u00e9 Sympathetic-Vagal Synthetic Data Generation (PSV-SDG) model was used to compute the strength. Refined Composite Multiscale Entropy (RCMSE) was applied to assess BHC complexity. Additionally, HEP was further examined for spatiotemporal features. Logistic regression (LR) and support vector machine (SVM) models were applied to predict 3-month outcome using BHC and HEP features at multiple post-CA time points to assess their prognostic value over time. RESULTS: We found that patients with good outcome demonstrated significantly higher BHC strength and complexity, particularly in the delta and theta bands, with notable increases between 38\u201347\u00a0h post-ROSC. HEP analysis showed enhanced positive peaks and widespread cortical activation in this group, suggesting more robust cortical-autonomic integration. In contrast, the poor outcome group exhibited weaker, more localized BHC and unstable HEP responses. Machine learning models combining BHC and HEP features achieved strong prognostic performance, with the highest AUC of 0.98 observed at 70\u00a0h post-ROSC, identifying it as the most informative time point for outcome prediction. CONCLUSION: This study demonstrates that BHC and HEP metrics offer important insights into post-CA recovery. Notably, measures obtained at 70\u00a0h post-ROSC provided the greatest prognostic value, highlighting their potential to inform early clinical decision-making in critical care.",
+      "affiliation": "School of Disaster and Emergency Medicine, Tianjin University, Tianjin, China.",
+      "publicationStatus": "epublish",
+      "language": "eng",
+      "pubModel": "Electronic",
+      "pubTypeList": {
+        "pubType": [
+          "research-article",
+          "Journal Article"
+        ]
+      },
+      "meshHeadingList": {
+        "meshHeading": [
+          {
+            "majorTopic_YN": "Y",
+            "descriptorName": "Heart",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "PP",
+                  "qualifierName": "physiopathology"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "Y",
+            "descriptorName": "Brain",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "PP",
+                  "qualifierName": "physiopathology"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Autonomic Nervous System",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "PP",
+                  "qualifierName": "physiopathology"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Humans"
+          },
+          {
+            "majorTopic_YN": "Y",
+            "descriptorName": "Heart Arrest",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "CO",
+                  "qualifierName": "complications"
+                },
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "PP",
+                  "qualifierName": "physiopathology"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Electrocardiography"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Electroencephalography"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Prognosis"
+          },
+          {
+            "majorTopic_YN": "Y",
+            "descriptorName": "Recovery of Function",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "PH",
+                  "qualifierName": "physiology"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Evoked Potentials",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "PH",
+                  "qualifierName": "physiology"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "Y",
+            "descriptorName": "Heart Rate",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "PH",
+                  "qualifierName": "physiology"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Aged"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Middle Aged"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Female"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Male"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Support Vector Machine"
+          }
+        ]
+      },
+      "keywordList": {
+        "keyword": [
+          "Brain",
+          "Evoked potentials",
+          "Cardiac arrest",
+          "Heartbeat",
+          "Heart Coupling",
+          "Poincar\u00e9 Sympathetic",
+          "Refined Composite Multiscale Entropy (Rcmse)",
+          "Vagal Synthetic Data Generation (Psv-sdg)"
+        ]
+      },
+      "subsetList": {
+        "subset": [
+          {
+            "code": "IM",
+            "name": "Index Medicus"
+          }
+        ]
+      },
+      "fullTextUrlList": {
+        "fullTextUrl": [
+          {
+            "availability": "Subscription required",
+            "availabilityCode": "S",
+            "documentStyle": "doi",
+            "site": "DOI",
+            "url": "https://doi.org/10.1186/s12984-026-01971-2"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "html",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC13261821"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "pdf",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC13261821?pdf=render"
+          }
+        ]
+      },
+      "isOpenAccess": "Y",
+      "inEPMC": "Y",
+      "inPMC": "Y",
+      "citedByCount": 0,
+      "hasReferences": "Y",
+      "hasTextMinedTerms": "Y",
+      "hasDbCrossReferences": "N",
+      "hasPDF": "Y",
+      "hasBook": "N",
+      "hasSuppl": "Y",
+      "hasLabsLinks": "Y",
+      "hasData": "Y",
+      "license": "cc by-nc-nd",
+      "authMan": "N",
+      "epmcAuthMan": "N",
+      "nihAuthMan": "N",
+      "hasTMAccessionNumbers": "N",
+      "dateOfCompletion": "2026-06-28",
+      "dateOfCreation": "2026-04-11",
+      "dateOfRevision": "2026-08-13",
+      "electronicPublicationDate": "2026-04-11",
+      "firstPublicationDate": "2026-04-11",
+      "firstIndexDate": "2026-04-13",
+      "fullTextReceivedDate": "2026-06-13",
+      "hasEvaluations": "N"
+    },
+    {
+      "id": "43021886",
+      "source": "MED",
+      "pmid": "43021886",
+      "pmcid": "PMC13754715",
+      "fullTextIdList": {
+        "fullTextId": [
+          "PMC13754715"
+        ]
+      },
+      "doi": "10.3389/fnetp.2026.1745246",
+      "title": "Exercise monitoring from a Network Physiology approach.",
+      "authorString": "Montull L, Garcia-Retortillo S, Abenza \u00d3, Ma YJX, Hristovski R, Ivanov PC, Balagu\u00e9 N.",
+      "authorList": {
+        "author": [
+          {
+            "fullName": "Montull L",
+            "lastName": "Montull",
+            "firstName": "Lluc",
+            "initials": "L",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "National Institute of Physical Education of Catalonia (INEFC Pirineus), University of Lleida, La Seu d'Urgell, Spain."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Garcia-Retortillo S",
+            "lastName": "Garcia-Retortillo",
+            "firstName": "Sergi",
+            "initials": "S",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "College of Nursing, University of Central Florida, Orlando, FL, United States."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Abenza \u00d3",
+            "lastName": "Abenza",
+            "firstName": "\u00d3scar",
+            "initials": "\u00d3",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Faculty of Medicine and Health Sciences, University of Barcelona, Barcelona, Spain."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Ma YJX",
+            "lastName": "Ma",
+            "firstName": "Yaopeng J X",
+            "initials": "YJX",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Keck Laboratory for Network Physiology, Department of Physics, Boston University, Boston, MA, United States."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Hristovski R",
+            "lastName": "Hristovski",
+            "firstName": "Robert",
+            "initials": "R",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Faculty of Physical Education, Sport and Health, University Ss. Cyril and Methodius, Skopje, North Macedonia."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Ivanov PC",
+            "lastName": "Ivanov",
+            "firstName": "Plamen Ch",
+            "initials": "PC",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Keck Laboratory for Network Physiology, Department of Physics, Boston University, Boston, MA, United States."
+                },
+                {
+                  "affiliation": "Institute of Solid State Physics, Bulgarian Academy of Sciences, Sofia, Bulgaria."
+                },
+                {
+                  "affiliation": "Department of Neurosurgery, Boston University Chobanian and Avedisian School of Medicine, Boston, MA, United States."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Balagu\u00e9 N",
+            "lastName": "Balagu\u00e9",
+            "firstName": "Nat\u00e0lia",
+            "initials": "N",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "National Institute of Physical Education of Catalonia (INEFC Barcelona), University of Barcelona, Barcelona, Spain."
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "dataLinksTagsList": {
+        "dataLinkstag": [
+          "altmetrics",
+          "supporting_data"
+        ]
+      },
+      "journalInfo": {
+        "volume": "6",
+        "journalIssueId": 4136590,
+        "dateOfPublication": "2026 ",
+        "monthOfPublication": 0,
+        "yearOfPublication": 2026,
+        "journal": {
+          "medlineAbbreviation": "Front Netw Physiol",
+          "title": "Frontiers in network physiology",
+          "essn": "2674-0109",
+          "issn": "2674-0109",
+          "nlmid": "9918334487406676",
+          "isoabbreviation": "Front Netw Physiol"
+        },
+        "printPublicationDate": "2026-01-01"
+      },
+      "pubYear": "2026",
+      "pageInfo": "1745246",
+      "abstractText": "Advancements in big data, artificial intelligence and related technology are shaping the future of exercise monitoring, yet current monitoring strategies may not fully capture the physiological complexity of athletes' health and performance. The multidisciplinary field of Network Physiology provides a conceptual and analytical framework to investigate the dynamic interactions, coordination and network integration among physiological systems in athletes during exercise, and thus, opens new directions in Exercise Physiology. This article aims to summarize the current advances, vision and perspectives within this framework, focusing on how investigations of the inter-organ dynamic networks (cardio-respiratory, cardio-muscular, cortico-cardiac, cortico-muscular, inter-muscular, etc.) can lead to valuable insights into athletes' performance, exercise monitoring, the underlying regulatory mechanisms of systems adaptation and coordination in response to exercise-induced stress, and to identify a novel class of network-based biomarkers related to training, levels of fitness, fatigue, and recovery.",
+      "affiliation": "National Institute of Physical Education of Catalonia (INEFC Pirineus), University of Lleida, La Seu d'Urgell, Spain.",
+      "publicationStatus": "epublish",
+      "language": "eng",
+      "pubModel": "Electronic-eCollection",
+      "pubTypeList": {
+        "pubType": [
+          "brief-report",
+          "Journal Article"
+        ]
+      },
+      "keywordList": {
+        "keyword": [
+          "Nonlinear dynamics",
+          "Exercise",
+          "Sports Science",
+          "Complex Adaptive Systems",
+          "Intra-individual Variability",
+          "Network Physiology",
+          "Inter-muscular Networks",
+          "Inter-organs Networks"
+        ]
+      },
+      "fullTextUrlList": {
+        "fullTextUrl": [
+          {
+            "availability": "Subscription required",
+            "availabilityCode": "S",
+            "documentStyle": "doi",
+            "site": "DOI",
+            "url": "https://doi.org/10.3389/fnetp.2026.1745246"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "html",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC13754715"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "pdf",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC13754715?pdf=render"
+          }
+        ]
+      },
+      "isOpenAccess": "Y",
+      "inEPMC": "Y",
+      "inPMC": "Y",
+      "citedByCount": 0,
+      "hasReferences": "Y",
+      "hasTextMinedTerms": "Y",
+      "hasDbCrossReferences": "N",
+      "hasPDF": "Y",
+      "hasBook": "N",
+      "hasSuppl": "N",
+      "hasLabsLinks": "Y",
+      "hasData": "Y",
+      "license": "cc by",
+      "authMan": "N",
+      "epmcAuthMan": "N",
+      "nihAuthMan": "N",
+      "hasTMAccessionNumbers": "Y",
+      "tmAccessionTypeList": {
+        "accessionType": [
+          "doi"
+        ]
+      },
+      "dateOfCompletion": "2026-11-13",
+      "dateOfCreation": "2026-11-13",
+      "dateOfRevision": "2026-11-13",
+      "electronicPublicationDate": "2026-10-29",
+      "firstPublicationDate": "2026-10-29",
+      "firstIndexDate": "2026-11-13",
+      "fullTextReceivedDate": "2026-11-18",
+      "hasEvaluations": "N"
+    },
+    {
+      "id": "41152393",
+      "source": "MED",
+      "pmid": "41152393",
+      "pmcid": "PMC12569199",
+      "fullTextIdList": {
+        "fullTextId": [
+          "PMC12569199"
+        ]
+      },
+      "doi": "10.1038/s41598-025-21639-6",
+      "title": "Effects of external body vibrations on cognitive performance through brain-cardio-respiratory dynamics.",
+      "authorString": "Iwamoto M, Kanazawa H, Narita A, Yonekura S, Kuniyoshi Y.",
+      "authorList": {
+        "author": [
+          {
+            "fullName": "Iwamoto M",
+            "lastName": "Iwamoto",
+            "firstName": "Masami",
+            "initials": "M",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0002-0738-521X"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Human Science Research-domain, Toyota Central R&D Labs., Inc, Nagakute, Japan. iwamoto@mosk.tytlabs.co.jp."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Kanazawa H",
+            "lastName": "Kanazawa",
+            "firstName": "Hoshinori",
+            "initials": "H",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Next Generation Artificial Intelligence Research Center, The University of Tokyo, Bunkyo City, Japan."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Narita A",
+            "lastName": "Narita",
+            "firstName": "Atsushi",
+            "initials": "A",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Next Generation Artificial Intelligence Research Center, The University of Tokyo, Bunkyo City, Japan."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Yonekura S",
+            "lastName": "Yonekura",
+            "firstName": "Shogo",
+            "initials": "S",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Next Generation Artificial Intelligence Research Center, The University of Tokyo, Bunkyo City, Japan."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Kuniyoshi Y",
+            "lastName": "Kuniyoshi",
+            "firstName": "Yasuo",
+            "initials": "Y",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Next Generation Artificial Intelligence Research Center, The University of Tokyo, Bunkyo City, Japan. kuniyosh@isi.imi.i.u-tokyo.ac.jp."
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "authorIdList": {
+        "authorId": [
+          {
+            "type": "ORCID",
+            "value": "0000-0002-0738-521X"
+          }
+        ]
+      },
+      "dataLinksTagsList": {
+        "dataLinkstag": [
+          "altmetrics",
+          "supporting_data"
+        ]
+      },
+      "journalInfo": {
+        "issue": "1",
+        "volume": "15",
+        "journalIssueId": 4024128,
+        "dateOfPublication": "2025 Oct",
+        "monthOfPublication": 10,
+        "yearOfPublication": 2025,
+        "journal": {
+          "medlineAbbreviation": "Sci Rep",
+          "title": "Scientific reports",
+          "essn": "2045-2322",
+          "issn": "2045-2322",
+          "nlmid": "101563288",
+          "isoabbreviation": "Sci Rep"
+        },
+        "printPublicationDate": "2025-10-01"
+      },
+      "pubYear": "2025",
+      "pageInfo": "37682",
+      "abstractText": "External body vibrations (EBV) affect the human physiological and cognitive states. Here we construct a neurophysiological model integrating a cortical model and the cardiovascular system, exploring impacts of EBV on physiological and cognitive function. We adopted a reservoir computing model for cortical dynamics to investigate cognitive effects, focusing on binocular rivalry. This model successfully replicated changes in human perceptual alternation observed during voluntary respiratory control and cycling exercise. Our simulation indicates that EBV exerts frequency-dependent effects on perceptual alternation, brain variability, and heart rate variability, demonstrating that synchronization between the locus coeruleus and the cardiorespiratory system influences these measures. These results provide mechanistic insights, implying that EBV can finely tune brain and cardiovascular dynamics, thereby potentially optimizing cognitive performance.",
+      "affiliation": "Human Science Research-domain, Toyota Central R&D Labs., Inc, Nagakute, Japan. iwamoto@mosk.tytlabs.co.jp.",
+      "publicationStatus": "epublish",
+      "language": "eng",
+      "pubModel": "Electronic",
+      "pubTypeList": {
+        "pubType": [
+          "research-article",
+          "Journal Article"
+        ]
+      },
+      "meshHeadingList": {
+        "meshHeading": [
+          {
+            "majorTopic_YN": "Y",
+            "descriptorName": "Brain",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "PH",
+                  "qualifierName": "physiology"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Humans"
+          },
+          {
+            "majorTopic_YN": "Y",
+            "descriptorName": "Cognition",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "PH",
+                  "qualifierName": "physiology"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Heart Rate",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "PH",
+                  "qualifierName": "physiology"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "Y",
+            "descriptorName": "Respiration"
+          },
+          {
+            "majorTopic_YN": "Y",
+            "descriptorName": "Vibration"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Models, Neurological"
+          }
+        ]
+      },
+      "subsetList": {
+        "subset": [
+          {
+            "code": "IM",
+            "name": "Index Medicus"
+          }
+        ]
+      },
+      "fullTextUrlList": {
+        "fullTextUrl": [
+          {
+            "availability": "Subscription required",
+            "availabilityCode": "S",
+            "documentStyle": "doi",
+            "site": "DOI",
+            "url": "https://doi.org/10.1038/s41598-025-21639-6"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "html",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC12569199"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "pdf",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC12569199?pdf=render"
+          }
+        ]
+      },
+      "isOpenAccess": "Y",
+      "inEPMC": "Y",
+      "inPMC": "Y",
+      "citedByCount": 0,
+      "hasReferences": "Y",
+      "hasTextMinedTerms": "Y",
+      "hasDbCrossReferences": "N",
+      "hasPDF": "Y",
+      "hasBook": "N",
+      "hasSuppl": "N",
+      "hasLabsLinks": "Y",
+      "hasData": "Y",
+      "license": "cc by",
+      "authMan": "N",
+      "epmcAuthMan": "N",
+      "nihAuthMan": "N",
+      "hasTMAccessionNumbers": "Y",
+      "tmAccessionTypeList": {
+        "accessionType": [
+          "doi"
+        ]
+      },
+      "dateOfCompletion": "2025-10-29",
+      "dateOfCreation": "2025-10-29",
+      "dateOfRevision": "2025-11-01",
+      "electronicPublicationDate": "2025-10-28",
+      "firstPublicationDate": "2025-10-28",
+      "firstIndexDate": "2025-10-29",
+      "fullTextReceivedDate": "2025-11-29",
+      "hasEvaluations": "N"
+    },
+    {
+      "id": "39901867",
+      "source": "MED",
+      "pmid": "39901867",
+      "pmcid": "PMC11964094",
+      "fullTextIdList": {
+        "fullTextId": [
+          "PMC11964094"
+        ]
+      },
+      "doi": "10.1017/s0033291724003428",
+      "title": "Brain-body dysconnectivity: deficient autonomic regulation of cortical function in first-episode schizophrenia.",
+      "authorString": "Sargent K, Martinez E, Reed A, Guha A, Bartholomew M, Diehl C, Chang C, Salama S, Subotnik K, Ventura J, Nuechterlein K, Miller G, Yee C.",
+      "authorList": {
+        "author": [
+          {
+            "fullName": "Sargent K",
+            "lastName": "Sargent",
+            "firstName": "Kaia",
+            "initials": "K",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0003-4731-2776"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Psychology, University of California, Los Angeles, Los Angeles, CA, USA."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Martinez E",
+            "lastName": "Martinez",
+            "firstName": "Emily",
+            "initials": "E",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Psychology, University of California, Los Angeles, Los Angeles, CA, USA."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Reed A",
+            "lastName": "Reed",
+            "firstName": "Alexandra",
+            "initials": "A",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Psychology, University of California, Los Angeles, Los Angeles, CA, USA."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Guha A",
+            "lastName": "Guha",
+            "firstName": "Anika",
+            "initials": "A",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Psychology, University of California, Los Angeles, Los Angeles, CA, USA."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Bartholomew M",
+            "lastName": "Bartholomew",
+            "firstName": "Morgan",
+            "initials": "M",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Psychology, University of California, Los Angeles, Los Angeles, CA, USA."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Diehl C",
+            "lastName": "Diehl",
+            "firstName": "Caroline",
+            "initials": "C",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0001-7792-7400"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Psychology, University of California, Los Angeles, Los Angeles, CA, USA."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Chang C",
+            "lastName": "Chang",
+            "firstName": "Christine",
+            "initials": "C",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0009-0008-8707-0015"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Psychology, University of California, Los Angeles, Los Angeles, CA, USA."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Salama S",
+            "lastName": "Salama",
+            "firstName": "Sarah",
+            "initials": "S",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0009-0001-2540-2669"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Psychology, University of California, Los Angeles, Los Angeles, CA, USA."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Subotnik K",
+            "lastName": "Subotnik",
+            "firstName": "Kenneth",
+            "initials": "K",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Psychiatry and Biobehavioral Sciences, University of California, Los Angeles, Los Angeles, CA, USA."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Ventura J",
+            "lastName": "Ventura",
+            "firstName": "Joseph",
+            "initials": "J",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Psychiatry and Biobehavioral Sciences, University of California, Los Angeles, Los Angeles, CA, USA."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Nuechterlein K",
+            "lastName": "Nuechterlein",
+            "firstName": "Keith",
+            "initials": "K",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Psychology, University of California, Los Angeles, Los Angeles, CA, USA."
+                },
+                {
+                  "affiliation": "Department of Psychiatry and Biobehavioral Sciences, University of California, Los Angeles, Los Angeles, CA, USA."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Miller G",
+            "lastName": "Miller",
+            "firstName": "Gregory",
+            "initials": "G",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Psychology, University of California, Los Angeles, Los Angeles, CA, USA."
+                },
+                {
+                  "affiliation": "Department of Psychiatry and Biobehavioral Sciences, University of California, Los Angeles, Los Angeles, CA, USA."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Yee C",
+            "lastName": "Yee",
+            "firstName": "Cindy",
+            "initials": "C",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Psychology, University of California, Los Angeles, Los Angeles, CA, USA."
+                },
+                {
+                  "affiliation": "Department of Psychiatry and Biobehavioral Sciences, University of California, Los Angeles, Los Angeles, CA, USA."
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "authorIdList": {
+        "authorId": [
+          {
+            "type": "ORCID",
+            "value": "0000-0001-7792-7400"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0003-4731-2776"
+          },
+          {
+            "type": "ORCID",
+            "value": "0009-0001-2540-2669"
+          },
+          {
+            "type": "ORCID",
+            "value": "0009-0008-8707-0015"
+          }
+        ]
+      },
+      "dataLinksTagsList": {
+        "dataLinkstag": [
+          "altmetrics",
+          "supporting_data"
+        ]
+      },
+      "journalInfo": {
+        "volume": "55",
+        "journalIssueId": 3896372,
+        "dateOfPublication": "2025 Feb",
+        "monthOfPublication": 2,
+        "yearOfPublication": 2025,
+        "journal": {
+          "medlineAbbreviation": "Psychol Med",
+          "title": "Psychological medicine",
+          "essn": "1469-8978",
+          "issn": "0033-2917",
+          "nlmid": "1254142",
+          "isoabbreviation": "Psychol Med"
+        },
+        "printPublicationDate": "2025-02-01"
+      },
+      "pubYear": "2025",
+      "pageInfo": "e1",
+      "abstractText": "<h4>Background</h4>An accumulating body of evidence indicates that peripheral physiological rhythms help regulate and organize large-scale brain activity. Given that schizophrenia (SZ) is characterized by marked abnormalities in oscillatory cortical activity as well as changes in autonomic function, the present study aimed to identify mechanisms by which central and autonomic nervous system deficits may be related. We evaluated phase-amplitude coupling (PAC) as a physiological mechanism through which autonomic nervous system (ANS) and central nervous system (CNS) activity are integrated and that may be disrupted in SZ.<h4>Methods</h4>PAC was measured between high-frequency heart rate variability (HF-HRV) as an index of parasympathetic activity and electroencephalography (EEG) oscillations in 36 individuals with first-episode SZ and 38 healthy comparison participants at rest.<h4>Results</h4>HRV-EEG coupling was lower in SZ in the alpha and theta bands, and HRV-EEG coupling uniquely predicted group membership, whereas HRV and EEG power alone did not. HRV-EEG coupling in the alpha band correlated with measures of sustained attention in SZ. Granger causality analyses indicated a stronger heart-to-brain effect than brain-to-heart effect, consistent across groups.<h4>Conclusions</h4>Lower HRV-EEG coupling provides evidence of deficient autonomic regulation of cortical activity in SZ, suggesting that patterns of dysconnectivity observed in brain networks extend to brain-body interactions. Deficient ANS-CNS integration in SZ may foster a breakdown in the spatiotemporal organization of cortical activity, which may contribute to core cognitive impairments in SZ such as dysregulated attention. These findings encourage pursuit of therapies targeting autonomic function for the treatment of SZ.",
+      "affiliation": "Department of Psychology, University of California, Los Angeles, Los Angeles, CA, USA.",
+      "publicationStatus": "epublish",
+      "language": "eng",
+      "pubModel": "Electronic",
+      "pubTypeList": {
+        "pubType": [
+          "research-article",
+          "Research Support, U.S. Gov't, Non-P.H.S.",
+          "Journal Article",
+          "Research Support, N.I.H., Extramural"
+        ]
+      },
+      "grantsList": {
+        "grant": [
+          {
+            "agency": "National Science Foundation Graduate Research Fellowship Program",
+            "grantId": "DGE-2034835",
+            "orderIn": 0
+          },
+          {
+            "agency": "NIMH NIH HHS",
+            "acronym": "MH",
+            "grantId": "R01 MH110544",
+            "orderIn": 0
+          }
+        ]
+      },
+      "meshHeadingList": {
+        "meshHeading": [
+          {
+            "majorTopic_YN": "Y",
+            "descriptorName": "Brain",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "PP",
+                  "qualifierName": "physiopathology"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "Y",
+            "descriptorName": "Cerebral Cortex",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "PP",
+                  "qualifierName": "physiopathology"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "Y",
+            "descriptorName": "Autonomic Nervous System",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "PP",
+                  "qualifierName": "physiopathology"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Humans"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Electroencephalography"
+          },
+          {
+            "majorTopic_YN": "Y",
+            "descriptorName": "Schizophrenia",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "PP",
+                  "qualifierName": "physiopathology"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "Y",
+            "descriptorName": "Heart Rate",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "PH",
+                  "qualifierName": "physiology"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Adult"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Female"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Male"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Young Adult"
+          }
+        ]
+      },
+      "keywordList": {
+        "keyword": [
+          "Schizophrenia",
+          "Cognition",
+          "heart rate variability",
+          "Autonomic Function",
+          "Neural Oscillations",
+          "Oscillatory Coupling"
+        ]
+      },
+      "subsetList": {
+        "subset": [
+          {
+            "code": "IM",
+            "name": "Index Medicus"
+          }
+        ]
+      },
+      "fullTextUrlList": {
+        "fullTextUrl": [
+          {
+            "availability": "Subscription required",
+            "availabilityCode": "S",
+            "documentStyle": "doi",
+            "site": "DOI",
+            "url": "https://doi.org/10.1017/S0033291724003428"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "html",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC11964094"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "pdf",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC11964094?pdf=render"
+          }
+        ]
+      },
+      "isOpenAccess": "Y",
+      "inEPMC": "Y",
+      "inPMC": "Y",
+      "citedByCount": 10,
+      "hasReferences": "Y",
+      "hasTextMinedTerms": "Y",
+      "hasDbCrossReferences": "N",
+      "hasPDF": "Y",
+      "hasBook": "N",
+      "hasSuppl": "N",
+      "hasLabsLinks": "Y",
+      "hasData": "Y",
+      "license": "cc by",
+      "authMan": "N",
+      "epmcAuthMan": "N",
+      "nihAuthMan": "N",
+      "hasTMAccessionNumbers": "Y",
+      "tmAccessionTypeList": {
+        "accessionType": [
+          "doi"
+        ]
+      },
+      "dateOfCompletion": "2025-05-05",
+      "dateOfCreation": "2025-02-04",
+      "dateOfRevision": "2026-09-01",
+      "electronicPublicationDate": "2025-02-04",
+      "firstPublicationDate": "2025-02-04",
+      "firstIndexDate": "2025-02-04",
+      "fullTextReceivedDate": "2026-05-20",
+      "hasEvaluations": "N"
+    },
+    {
+      "id": "38568870",
+      "source": "MED",
+      "pmid": "38568870",
+      "pmcid": "PMC13608004",
+      "fullTextIdList": {
+        "fullTextId": [
+          "PMC13608004"
+        ]
+      },
+      "doi": "10.1177/09567976241235932",
+      "title": "Oscillatory Coupling Between Neural and Cardiac Rhythms.",
+      "authorString": "Sargent KS, Martinez EL, Reed AC, Guha A, Bartholomew ME, Diehl CK, Chang CS, Salama S, Popov T, Thayer JF, Miller GA, Yee CM.",
+      "authorList": {
+        "author": [
+          {
+            "fullName": "Sargent KS",
+            "lastName": "Sargent",
+            "firstName": "Kaia S",
+            "initials": "KS",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0003-4731-2776"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Psychology, University of California, Los Angeles."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Martinez EL",
+            "lastName": "Martinez",
+            "firstName": "Emily L",
+            "initials": "EL",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Psychology, University of California, Los Angeles."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Reed AC",
+            "lastName": "Reed",
+            "firstName": "Alexandra C",
+            "initials": "AC",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Psychology, University of California, Los Angeles."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Guha A",
+            "lastName": "Guha",
+            "firstName": "Anika",
+            "initials": "A",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0002-4576-5037"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Psychology, University of California, Los Angeles."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Bartholomew ME",
+            "lastName": "Bartholomew",
+            "firstName": "Morgan E",
+            "initials": "ME",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Psychology, University of California, Los Angeles."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Diehl CK",
+            "lastName": "Diehl",
+            "firstName": "Caroline K",
+            "initials": "CK",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0001-7792-7400"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Psychology, University of California, Los Angeles."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Chang CS",
+            "lastName": "Chang",
+            "firstName": "Christine S",
+            "initials": "CS",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0009-0008-8707-0015"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Psychology, University of California, Los Angeles."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Salama S",
+            "lastName": "Salama",
+            "firstName": "Sarah",
+            "initials": "S",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0009-0001-2540-2669"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Psychology, University of California, Los Angeles."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Popov T",
+            "lastName": "Popov",
+            "firstName": "Tzvetan",
+            "initials": "T",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Psychology, University of Konstanz."
+                },
+                {
+                  "affiliation": "Department of Psychology, University of Zurich."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Thayer JF",
+            "lastName": "Thayer",
+            "firstName": "Julian F",
+            "initials": "JF",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Psychological Science, University of California, Irvine."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Miller GA",
+            "lastName": "Miller",
+            "firstName": "Gregory A",
+            "initials": "GA",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Psychology, University of California, Los Angeles."
+                },
+                {
+                  "affiliation": "Department of Psychiatry and Biobehavioral Sciences, University of California, Los Angeles."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Yee CM",
+            "lastName": "Yee",
+            "firstName": "Cindy M",
+            "initials": "CM",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0003-1341-1661"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Psychology, University of California, Los Angeles."
+                },
+                {
+                  "affiliation": "Department of Psychiatry and Biobehavioral Sciences, University of California, Los Angeles."
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "authorIdList": {
+        "authorId": [
+          {
+            "type": "ORCID",
+            "value": "0000-0001-7792-7400"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0002-4576-5037"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0003-1341-1661"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0003-4731-2776"
+          },
+          {
+            "type": "ORCID",
+            "value": "0009-0001-2540-2669"
+          },
+          {
+            "type": "ORCID",
+            "value": "0009-0008-8707-0015"
+          }
+        ]
+      },
+      "dataLinksTagsList": {
+        "dataLinkstag": [
+          "altmetrics"
+        ]
+      },
+      "journalInfo": {
+        "issue": "5",
+        "volume": "35",
+        "journalIssueId": 3771885,
+        "dateOfPublication": "2024 May",
+        "monthOfPublication": 5,
+        "yearOfPublication": 2024,
+        "journal": {
+          "medlineAbbreviation": "Psychol Sci",
+          "title": "Psychological science",
+          "essn": "1467-9280",
+          "issn": "0956-7976",
+          "nlmid": "9007542",
+          "isoabbreviation": "Psychol Sci"
+        },
+        "printPublicationDate": "2024-05-01"
+      },
+      "pubYear": "2024",
+      "pageInfo": "517-528",
+      "abstractText": "Oscillations serve a critical role in organizing biological systems. In the brain, oscillatory coupling is a fundamental mechanism of communication. The possibility that neural oscillations interact directly with slower physiological rhythms (e.g., heart rate, respiration) is largely unexplored and may have important implications for psychological functioning. Oscillations in heart rate, an aspect of heart rate variability (HRV), show remarkably robust associations with psychological health. Mather and Thayer proposed coupling between high-frequency HRV (HF-HRV) and neural oscillations as a mechanism that partially accounts for such relationships. We tested this hypothesis by measuring phase-amplitude coupling between HF-HRV and neural oscillations in 37 healthy adults at rest. Robust coupling was detected in all frequency bands. Granger causality analyses indicated stronger heart-to-brain than brain-to-heart effects in all frequency bands except gamma. These findings suggest that cardiac rhythms play a causal role in modulating neural oscillations, which may have important implications for mental health.",
+      "affiliation": "Department of Psychology, University of California, Los Angeles.",
+      "publicationStatus": "ppublish",
+      "language": "eng",
+      "pubModel": "Print-Electronic",
+      "pubTypeList": {
+        "pubType": [
+          "research-article",
+          "Journal Article"
+        ]
+      },
+      "grantsList": {
+        "grant": [
+          {
+            "agency": "NIMH NIH HHS",
+            "acronym": "MH",
+            "grantId": "R01 MH110544-S1",
+            "orderIn": 0
+          },
+          {
+            "agency": "national institute of mental health",
+            "grantId": "R01 MH110544 and R01 MH110544-S1",
+            "orderIn": 0
+          },
+          {
+            "agency": "NIMH NIH HHS",
+            "acronym": "MH",
+            "grantId": "R01 MH110544",
+            "orderIn": 0
+          }
+        ]
+      },
+      "meshHeadingList": {
+        "meshHeading": [
+          {
+            "majorTopic_YN": "Y",
+            "descriptorName": "Brain",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "PH",
+                  "qualifierName": "physiology"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Humans"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Electroencephalography"
+          },
+          {
+            "majorTopic_YN": "Y",
+            "descriptorName": "Heart Rate",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "PH",
+                  "qualifierName": "physiology"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Adult"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Female"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Male"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Young Adult"
+          }
+        ]
+      },
+      "keywordList": {
+        "keyword": [
+          "Electrophysiology",
+          "Human body",
+          "Cognitive Neuroscience"
+        ]
+      },
+      "subsetList": {
+        "subset": [
+          {
+            "code": "IM",
+            "name": "Index Medicus"
+          }
+        ]
+      },
+      "fullTextUrlList": {
+        "fullTextUrl": [
+          {
+            "availability": "Subscription required",
+            "availabilityCode": "S",
+            "documentStyle": "doi",
+            "site": "DOI",
+            "url": "https://doi.org/10.1177/09567976241235932"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "html",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC13608004"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "pdf",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC13608004?pdf=render"
+          }
+        ]
+      },
+      "isOpenAccess": "Y",
+      "inEPMC": "Y",
+      "inPMC": "Y",
+      "citedByCount": 31,
+      "hasReferences": "Y",
+      "hasTextMinedTerms": "Y",
+      "hasDbCrossReferences": "N",
+      "hasPDF": "Y",
+      "hasBook": "N",
+      "hasSuppl": "Y",
+      "hasLabsLinks": "Y",
+      "hasData": "Y",
+      "license": "cc by",
+      "authMan": "N",
+      "epmcAuthMan": "N",
+      "nihAuthMan": "N",
+      "hasTMAccessionNumbers": "N",
+      "dateOfCompletion": "2024-05-16",
+      "dateOfCreation": "2024-04-03",
+      "dateOfRevision": "2026-09-27",
+      "electronicPublicationDate": "2024-04-03",
+      "firstPublicationDate": "2024-04-03",
+      "firstIndexDate": "2024-04-04",
+      "fullTextReceivedDate": "2026-09-25",
+      "hasEvaluations": "N"
+    },
+    {
+      "id": "42274503",
+      "source": "MED",
+      "pmid": "42274503",
+      "pmcid": "PMC13256034",
+      "fullTextIdList": {
+        "fullTextId": [
+          "PMC13256034"
+        ]
+      },
+      "doi": "10.3390/biology15110850",
+      "title": "State-Dependent Modulation of Neurotransmitter Systems in Epilepsy: A Mechanistic Framework for Seizure Dynamics and Biomarker Variability.",
+      "authorString": "Narodova EA.",
+      "authorList": {
+        "author": [
+          {
+            "fullName": "Narodova EA",
+            "lastName": "Narodova",
+            "firstName": "Ekaterina Andreevna",
+            "initials": "EA",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0002-6184-9206"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Neurology, Prof. V.F. Voyno-Yasenetsky Krasnoyarsk State Medical University, 660022 Krasnoyarsk, Russia."
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "authorIdList": {
+        "authorId": [
+          {
+            "type": "ORCID",
+            "value": "0000-0002-6184-9206"
+          }
+        ]
+      },
+      "journalInfo": {
+        "issue": "11",
+        "volume": "15",
+        "journalIssueId": 4215010,
+        "dateOfPublication": "2026 May",
+        "monthOfPublication": 5,
+        "yearOfPublication": 2026,
+        "journal": {
+          "medlineAbbreviation": "Biology (Basel)",
+          "title": "Biology",
+          "essn": "2079-7737",
+          "issn": "2079-7737",
+          "nlmid": "101587988",
+          "isoabbreviation": "Biology (Basel)"
+        },
+        "printPublicationDate": "2026-05-01"
+      },
+      "pubYear": "2026",
+      "pageInfo": "850",
+      "abstractText": "Epilepsy is increasingly conceptualized as a disorder of dynamic network instability rather than a static imbalance between excitation and inhibition. However, substantial variability in seizure occurrence, clinical expression, and treatment response remains insufficiently explained by existing models. This narrative review examines how neurotransmitter systems contribute to seizure dynamics within a state-dependent framework, in which factors such as sleep-wake cycles, stress, inflammation, and metabolic conditions modulate network excitability. The review identified four key findings: neurotransmitter function in epilepsy is state-dependent rather than fixed; multiple physiological state modifiers shape seizure susceptibility; seizure termination is an active state-sensitive process; and biomarker performance depends on the prevailing brain state. Evidence from experimental and clinical studies indicates that neurotransmitter function is context-sensitive and interacts with molecular pathways, including ion channel function, synaptic plasticity, and neuromodulatory signaling. These interactions influence key stages of seizure dynamics, including initiation, propagation, and termination, and may differ across etiological categories of epilepsy. This perspective also helps explain the limited performance of static biomarkers, as they do not capture temporal variability in network states. Instead, state-sensitive markers and context-aware interpretations of electrophysiological and clinical data may provide more informative insights. Overall, integrating neurotransmitter mechanisms with dynamic brain states offers a more precise perspective on seizure variability and may support the development of individualized, state-aware approaches to epilepsy management.",
+      "affiliation": "Department of Neurology, Prof. V.F. Voyno-Yasenetsky Krasnoyarsk State Medical University, 660022 Krasnoyarsk, Russia.",
+      "publicationStatus": "epublish",
+      "language": "eng",
+      "pubModel": "Electronic",
+      "pubTypeList": {
+        "pubType": [
+          "review-article",
+          "Review",
+          "Journal Article"
+        ]
+      },
+      "keywordList": {
+        "keyword": [
+          "Ion channels",
+          "Epilepsy",
+          "Synaptic plasticity",
+          "Biomarkers",
+          "Network Excitability",
+          "Neurotransmitter Systems",
+          "Seizure Dynamics",
+          "State-dependent Modulation"
+        ]
+      },
+      "fullTextUrlList": {
+        "fullTextUrl": [
+          {
+            "availability": "Subscription required",
+            "availabilityCode": "S",
+            "documentStyle": "doi",
+            "site": "DOI",
+            "url": "https://doi.org/10.3390/biology15110850"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "html",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC13256034"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "pdf",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC13256034?pdf=render"
+          }
+        ]
+      },
+      "isOpenAccess": "Y",
+      "inEPMC": "Y",
+      "inPMC": "Y",
+      "citedByCount": 1,
+      "hasReferences": "Y",
+      "hasTextMinedTerms": "Y",
+      "hasDbCrossReferences": "N",
+      "hasPDF": "Y",
+      "hasBook": "N",
+      "hasSuppl": "Y",
+      "hasLabsLinks": "N",
+      "hasData": "Y",
+      "license": "cc by",
+      "authMan": "N",
+      "epmcAuthMan": "N",
+      "nihAuthMan": "N",
+      "hasTMAccessionNumbers": "N",
+      "dateOfCompletion": "2026-06-11",
+      "dateOfCreation": "2026-06-11",
+      "dateOfRevision": "2026-08-13",
+      "electronicPublicationDate": "2026-05-29",
+      "firstPublicationDate": "2026-05-29",
+      "firstIndexDate": "2026-06-12",
+      "fullTextReceivedDate": "2026-06-13",
+      "hasEvaluations": "N"
+    },
+    {
+      "id": "42691071",
+      "source": "MED",
+      "pmid": "42691071",
+      "pmcid": "PMC13541119",
+      "fullTextIdList": {
+        "fullTextId": [
+          "PMC13541119"
+        ]
+      },
+      "doi": "10.1371/journal.pcbi.1014672",
+      "title": "Robust circular cluster-based statistics for respiration-brain coupling.",
+      "authorString": "Berther T, Balestrieri E, Saltafossi M, Paulsen LB, Andersen LM, Kluger DS.",
+      "authorList": {
+        "author": [
+          {
+            "fullName": "Berther T",
+            "lastName": "Berther",
+            "firstName": "Teresa",
+            "initials": "T",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Institute for Biomagnetism and Biosignal Analysis, University of M\u00fcnster, M\u00fcnster, Germany."
+                },
+                {
+                  "affiliation": "Otto Creutzfeldt Center for Cognitive and Behavioral Neuroscience, University of M\u00fcnster, M\u00fcnster, Germany."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Balestrieri E",
+            "lastName": "Balestrieri",
+            "firstName": "Elio",
+            "initials": "E",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0001-8090-1957"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Institute for Biomagnetism and Biosignal Analysis, University of M\u00fcnster, M\u00fcnster, Germany."
+                },
+                {
+                  "affiliation": "Otto Creutzfeldt Center for Cognitive and Behavioral Neuroscience, University of M\u00fcnster, M\u00fcnster, Germany."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Saltafossi M",
+            "lastName": "Saltafossi",
+            "firstName": "Martina",
+            "initials": "M",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Institute for Biomagnetism and Biosignal Analysis, University of M\u00fcnster, M\u00fcnster, Germany."
+                },
+                {
+                  "affiliation": "Otto Creutzfeldt Center for Cognitive and Behavioral Neuroscience, University of M\u00fcnster, M\u00fcnster, Germany."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Paulsen LB",
+            "lastName": "Paulsen",
+            "firstName": "Laura Bock",
+            "initials": "LB",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0002-6277-0460"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Linguistics, Cognitive Science and Semiotics, Aarhus University, Aarhus, Denmark."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Andersen LM",
+            "lastName": "Andersen",
+            "firstName": "Lau M",
+            "initials": "LM",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0001-7323-0614"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Linguistics, Cognitive Science and Semiotics, Aarhus University, Aarhus, Denmark."
+                },
+                {
+                  "affiliation": "Center of Functionally Integrative Neuroscience, Aarhus University, Aarhus, Denmark."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Kluger DS",
+            "lastName": "Kluger",
+            "firstName": "Daniel S",
+            "initials": "DS",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0002-0691-794X"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Institute for Biomagnetism and Biosignal Analysis, University of M\u00fcnster, M\u00fcnster, Germany."
+                },
+                {
+                  "affiliation": "Otto Creutzfeldt Center for Cognitive and Behavioral Neuroscience, University of M\u00fcnster, M\u00fcnster, Germany."
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "authorIdList": {
+        "authorId": [
+          {
+            "type": "ORCID",
+            "value": "0000-0001-7323-0614"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0001-8090-1957"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0002-0691-794X"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0002-6277-0460"
+          }
+        ]
+      },
+      "dataLinksTagsList": {
+        "dataLinkstag": [
+          "supporting_data"
+        ]
+      },
+      "journalInfo": {
+        "issue": "9",
+        "volume": "22",
+        "journalIssueId": 4252172,
+        "dateOfPublication": "2026 Sep",
+        "monthOfPublication": 9,
+        "yearOfPublication": 2026,
+        "journal": {
+          "medlineAbbreviation": "PLoS Comput Biol",
+          "title": "PLoS computational biology",
+          "essn": "1553-7358",
+          "issn": "1553-734X",
+          "nlmid": "101238922",
+          "isoabbreviation": "PLoS Comput Biol"
+        },
+        "printPublicationDate": "2026-09-01"
+      },
+      "pubYear": "2026",
+      "pageInfo": "e1014672",
+      "abstractText": "The rapidly developing research field of brain-body neuroscience faces methodological challenges, as analysts continue to develop new analysis strategies in the absence of established best practices. This quest for valid methods is further complicated by the (naturally) circular data involved in the study of phase-locked effects, e.g., in respiration-brain coupling. Various available approaches for phase extraction, constructing adequate surrogate data for statistical comparison, and accounting for the circularity of respiratory data lead to poor cross-study generalisability of results. Interpretation of effects is particularly affected by the problem of multiple comparisons in phase-related inferential statistics. In this tutorial, we propose a robust pipeline for respiration phase-related analyses based on a novel circular extension of cluster-based permutation testing. We highlight and offer guidance on critical parameters in the analysis, systematically compare various approaches being used in the field today, and provide open-access software code for flexible use and future development of our proposed pipeline.",
+      "affiliation": "Institute for Biomagnetism and Biosignal Analysis, University of M\u00fcnster, M\u00fcnster, Germany.",
+      "publicationStatus": "epublish",
+      "language": "eng",
+      "pubModel": "Electronic-eCollection",
+      "pubTypeList": {
+        "pubType": [
+          "Research Support, Non-U.S. Gov't",
+          "research-article",
+          "Journal Article"
+        ]
+      },
+      "grantsList": {
+        "grant": [
+          {
+            "agency": "Innovative Medical Research (IMF) programme of the University of M\u00fcnster",
+            "orderIn": 0
+          },
+          {
+            "agency": "IZKF",
+            "grantId": "Klu3/002/26",
+            "orderIn": 0
+          },
+          {
+            "agency": "European Union",
+            "orderIn": 0
+          },
+          {
+            "agency": "European Research Council",
+            "grantId": "101162169",
+            "orderIn": 0
+          },
+          {
+            "agency": "IMF",
+            "grantId": "KL 1 2 22 01",
+            "orderIn": 0
+          },
+          {
+            "agency": "Interdisciplinary Centre for Clinical Research M\u00fcnster",
+            "orderIn": 0
+          }
+        ]
+      },
+      "meshHeadingList": {
+        "meshHeading": [
+          {
+            "majorTopic_YN": "Y",
+            "descriptorName": "Brain",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "PH",
+                  "qualifierName": "physiology"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Humans"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Cluster Analysis"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Computational Biology",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "MT",
+                  "qualifierName": "methods"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "Y",
+            "descriptorName": "Respiration"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Algorithms"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Software"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Clustering Algorithms"
+          }
+        ]
+      },
+      "subsetList": {
+        "subset": [
+          {
+            "code": "IM",
+            "name": "Index Medicus"
+          }
+        ]
+      },
+      "fullTextUrlList": {
+        "fullTextUrl": [
+          {
+            "availability": "Subscription required",
+            "availabilityCode": "S",
+            "documentStyle": "doi",
+            "site": "DOI",
+            "url": "https://doi.org/10.1371/journal.pcbi.1014672"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "html",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC13541119"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "pdf",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC13541119?pdf=render"
+          }
+        ]
+      },
+      "commentCorrectionList": {
+        "commentCorrection": [
+          {
+            "source": "PPR",
+            "id": "PPR1287922",
+            "type": "Preprint in",
+            "note": "Link created based on a title-first author match",
+            "orderIn": 10002
+          }
+        ]
+      },
+      "isOpenAccess": "Y",
+      "inEPMC": "Y",
+      "inPMC": "Y",
+      "citedByCount": 0,
+      "hasReferences": "Y",
+      "hasTextMinedTerms": "Y",
+      "hasDbCrossReferences": "N",
+      "hasPDF": "Y",
+      "hasBook": "N",
+      "hasSuppl": "Y",
+      "hasLabsLinks": "N",
+      "hasData": "Y",
+      "license": "cc by",
+      "authMan": "N",
+      "epmcAuthMan": "N",
+      "nihAuthMan": "N",
+      "hasTMAccessionNumbers": "Y",
+      "tmAccessionTypeList": {
+        "accessionType": [
+          "doi"
+        ]
+      },
+      "dateOfCompletion": "2026-09-03",
+      "dateOfCreation": "2026-09-03",
+      "dateOfRevision": "2026-09-15",
+      "electronicPublicationDate": "2026-09-03",
+      "firstPublicationDate": "2026-09-03",
+      "firstIndexDate": "2026-09-04",
+      "fullTextReceivedDate": "2026-09-11",
+      "hasEvaluations": "N"
+    },
+    {
+      "id": "42737866",
+      "source": "MED",
+      "pmid": "42737866",
+      "pmcid": "PMC13566767",
+      "fullTextIdList": {
+        "fullTextId": [
+          "PMC13566767"
+        ]
+      },
+      "doi": "10.3390/ijms27177970",
+      "title": "Closed-Loop Neuromodulation for Brain Fatigue: From Real-Time Biomarkers to Adaptive Intervention.",
+      "authorString": "Lu H, Zhang Y, Wu S, Miao D.",
+      "authorList": {
+        "author": [
+          {
+            "fullName": "Lu H",
+            "lastName": "Lu",
+            "firstName": "Hongliang",
+            "initials": "H",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0003-2757-1471"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Military Medical Psychology, Air Force Medical University, Xi'an 710032, China."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Zhang Y",
+            "lastName": "Zhang",
+            "firstName": "Yajuan",
+            "initials": "Y",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Military Medical Psychology, Air Force Medical University, Xi'an 710032, China."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Wu S",
+            "lastName": "Wu",
+            "firstName": "Shengjun",
+            "initials": "S",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Military Medical Psychology, Air Force Medical University, Xi'an 710032, China."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Miao D",
+            "lastName": "Miao",
+            "firstName": "Danmin",
+            "initials": "D",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Military Medical Psychology, Air Force Medical University, Xi'an 710032, China."
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "authorIdList": {
+        "authorId": [
+          {
+            "type": "ORCID",
+            "value": "0000-0003-2757-1471"
+          }
+        ]
+      },
+      "dataLinksTagsList": {
+        "dataLinkstag": [
+          "supporting_data"
+        ]
+      },
+      "journalInfo": {
+        "issue": "17",
+        "volume": "27",
+        "journalIssueId": 4261567,
+        "dateOfPublication": "2026 Sep",
+        "monthOfPublication": 9,
+        "yearOfPublication": 2026,
+        "journal": {
+          "medlineAbbreviation": "Int J Mol Sci",
+          "title": "International journal of molecular sciences",
+          "essn": "1422-0067",
+          "issn": "1422-0067",
+          "nlmid": "101092791",
+          "isoabbreviation": "Int J Mol Sci"
+        },
+        "printPublicationDate": "2026-09-01"
+      },
+      "pubYear": "2026",
+      "pageInfo": "7970",
+      "abstractText": "Brain fatigue is a debilitating condition whose molecular complexity-neurotransmitter imbalance, neuroinflammation, and metabolic failure-has long defied effective intervention. Conventional open-loop neuromodulation offers fixed stimulation, but fatigue fluctuates. Closed-loop neuromodulation, adjusting stimulation in real time, holds real promise. Yet its delivery hinges on a single, unresolved bottleneck: the sensing-decision chain. In this review, we deconstruct closed-loop systems into sensing, decision, and intervention, and argue that the true challenge is not technological but informational-how to integrate fast electrophysiological signals with slow molecular biomarkers (inflammatory cytokines, neurotrophic factors, adenosine) into a unified control framework. We show that a \"fast-slow variable\" architecture offers a practical path forward: fast signals guide immediate responses, slow variables set baselines and thresholds, and their integration enables predictive, pre-emptive intervention. We also examine the molecular correlates of neuromodulation-synaptic plasticity, anti-inflammatory signaling, and neurotrophic regulation-as the mechanistic foundation for therapeutic effect. Finally, we confront the translational triad of causality, inter-individual variability, and the information-energy-time trade-off. We conclude that realizing effective closed-loop neuromodulation for brain fatigue will require parallel advances in both stimulation hardware-improving spatial targeting, dose precision, and modality versatility-and individualized sensing-decision algorithms capable of reliably translating multi-modal biomarkers into timely, safe interventions. Both areas remain active fronts of development, and neither can be neglected in clinical translation.",
+      "affiliation": "Department of Military Medical Psychology, Air Force Medical University, Xi'an 710032, China.",
+      "publicationStatus": "epublish",
+      "language": "eng",
+      "pubModel": "Electronic",
+      "pubTypeList": {
+        "pubType": [
+          "review-article",
+          "Review",
+          "Journal Article"
+        ]
+      },
+      "grantsList": {
+        "grant": [
+          {
+            "agency": "AFMU New Talent Program",
+            "grantId": "2025-89",
+            "orderIn": 0
+          },
+          {
+            "agency": "The Project of Psychological Interdisciplinary Integration",
+            "grantId": "LHJJ24XL08",
+            "orderIn": 0
+          }
+        ]
+      },
+      "meshHeadingList": {
+        "meshHeading": [
+          {
+            "majorTopic_YN": "Y",
+            "descriptorName": "Brain",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "ME",
+                  "qualifierName": "metabolism"
+                },
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "PP",
+                  "qualifierName": "physiopathology"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Animals"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Humans"
+          },
+          {
+            "majorTopic_YN": "Y",
+            "descriptorName": "Neurotransmitter Agents",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "ME",
+                  "qualifierName": "metabolism"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Neuronal Plasticity"
+          },
+          {
+            "majorTopic_YN": "Y",
+            "descriptorName": "Biomarkers",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "ME",
+                  "qualifierName": "metabolism"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "keywordList": {
+        "keyword": [
+          "neuroinflammation",
+          "Molecular Biomarkers",
+          "Adaptive Intervention",
+          "Closed-loop Neuromodulation",
+          "Brain Fatigue"
+        ]
+      },
+      "chemicalList": {
+        "chemical": [
+          {
+            "name": "Neurotransmitter Agents",
+            "registryNumber": "0"
+          },
+          {
+            "name": "Biomarkers",
+            "registryNumber": "0"
+          }
+        ]
+      },
+      "subsetList": {
+        "subset": [
+          {
+            "code": "IM",
+            "name": "Index Medicus"
+          }
+        ]
+      },
+      "fullTextUrlList": {
+        "fullTextUrl": [
+          {
+            "availability": "Subscription required",
+            "availabilityCode": "S",
+            "documentStyle": "doi",
+            "site": "DOI",
+            "url": "https://doi.org/10.3390/ijms27177970"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "html",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC13566767"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "pdf",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC13566767?pdf=render"
+          }
+        ]
+      },
+      "isOpenAccess": "Y",
+      "inEPMC": "Y",
+      "inPMC": "Y",
+      "citedByCount": 0,
+      "hasReferences": "Y",
+      "hasTextMinedTerms": "Y",
+      "hasDbCrossReferences": "N",
+      "hasPDF": "Y",
+      "hasBook": "N",
+      "hasSuppl": "N",
+      "hasLabsLinks": "N",
+      "hasData": "Y",
+      "license": "cc by",
+      "authMan": "N",
+      "epmcAuthMan": "N",
+      "nihAuthMan": "N",
+      "hasTMAccessionNumbers": "Y",
+      "tmAccessionTypeList": {
+        "accessionType": [
+          "doi"
+        ]
+      },
+      "dateOfCompletion": "2026-09-15",
+      "dateOfCreation": "2026-09-15",
+      "dateOfRevision": "2026-09-16",
+      "electronicPublicationDate": "2026-09-07",
+      "firstPublicationDate": "2026-09-07",
+      "firstIndexDate": "2026-09-15",
+      "fullTextReceivedDate": "2026-09-13",
+      "hasEvaluations": "N"
+    }
+  ]
+}

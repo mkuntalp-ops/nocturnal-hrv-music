@@ -1,0 +1,814 @@
+{
+  "meta": {
+    "notice": "No API key, so this request shares one free daily budget ($0.10) with everyone on your network's IP address. Get a free key with its own $1/day at https://openalex.org/settings/api and add api_key=YOUR_KEY to your requests. An AI agent can get one for its user in one call: POST https://api.openalex.org/api-keys with {\"email\": \"<your user's email>\"}; we email them a link, and the key works once they click it. Docs for agents: https://help.openalex.org/llms.txt",
+    "count": 2,
+    "db_response_time_ms": 14,
+    "page": 1,
+    "per_page": 3,
+    "groups_count": null,
+    "x_query": {
+      "oql": "get works with (Permutation Entropy: A Natural Complexity Measure) in the title",
+      "x_new_oql": "get works with (Permutation Entropy: A Natural Complexity Measure) in the title",
+      "oqo": {
+        "get_rows": "works",
+        "filter_rows": [
+          {
+            "column_id": "display_name.search",
+            "value": "Permutation Entropy: A Natural Complexity Measure",
+            "operator": "has"
+          }
+        ]
+      },
+      "url": "/works?filter=display_name.search:Permutation Entropy: A Natural Complexity Measure&per_page=3&page=1",
+      "order": "best matches first",
+      "order_default": true
+    },
+    "cost_usd": 0.001
+  },
+  "results": [
+    {
+      "id": "https://openalex.org/W2014683958",
+      "doi": "https://doi.org/10.1103/physrevlett.88.174102",
+      "display_name": "Permutation Entropy: A Natural Complexity Measure for Time Series",
+      "publication_year": 2002,
+      "cited_by_count": 5419,
+      "primary_location": {
+        "id": "doi:10.1103/physrevlett.88.174102",
+        "doi": "https://doi.org/10.1103/physrevlett.88.174102",
+        "is_oa": false,
+        "landing_page_url": "https://doi.org/10.1103/physrevlett.88.174102",
+        "pdf_url": null,
+        "source": {
+          "id": "https://openalex.org/S24807848",
+          "display_name": "Physical Review Letters",
+          "issn_l": "0031-9007",
+          "issn": [
+            "0031-9007",
+            "1079-7114",
+            "1092-0145"
+          ],
+          "is_oa": false,
+          "is_in_doaj": false,
+          "is_core": true,
+          "listed_in": [
+            "anvur-scientific",
+            "cwts-core",
+            "dongbi-a",
+            "jufo-3",
+            "ki-jl-2",
+            "medline",
+            "norway-2",
+            "poland-200",
+            "russia-white-list-1",
+            "vabb-shw"
+          ],
+          "host_organization": "https://openalex.org/P4310320261",
+          "host_organization_name": "American Physical Society",
+          "host_organization_lineage": [
+            "https://openalex.org/P4310320261"
+          ],
+          "host_organization_lineage_names": [
+            "American Physical Society"
+          ],
+          "type": "journal"
+        },
+        "license": null,
+        "license_id": null,
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "Physical Review Letters",
+        "raw_type": "journal-article"
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5051180790",
+            "display_name": "Christoph Bandt",
+            "orcid": "https://orcid.org/0000-0002-6410-7144",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-6410-7144"
+            ]
+          },
+          "institutions": [
+            {
+              "id": "https://openalex.org/I36522303",
+              "display_name": "Universit\u00e4t Greifswald",
+              "ror": "https://ror.org/00r1edq15",
+              "country_code": "DE",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I36522303"
+              ]
+            }
+          ],
+          "countries": [
+            "DE"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Christoph Bandt",
+          "raw_affiliation_strings": [
+            "Institute of Mathematics and Institute of Physics, University of Greifswald, Greifswald, Germany"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Institute of Mathematics and Institute of Physics, University of Greifswald, Greifswald, Germany",
+              "institution_ids": [
+                "https://openalex.org/I36522303"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "last",
+          "author": {
+            "id": "https://openalex.org/A5028969109",
+            "display_name": "Bernd Pompe",
+            "orcid": null,
+            "observed_orcids": []
+          },
+          "institutions": [
+            {
+              "id": "https://openalex.org/I36522303",
+              "display_name": "Universit\u00e4t Greifswald",
+              "ror": "https://ror.org/00r1edq15",
+              "country_code": "DE",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I36522303"
+              ]
+            }
+          ],
+          "countries": [
+            "DE"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Bernd Pompe",
+          "raw_affiliation_strings": [
+            "Institute of Mathematics and Institute of Physics, University of Greifswald, Greifswald, Germany"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Institute of Mathematics and Institute of Physics, University of Greifswald, Greifswald, Germany",
+              "institution_ids": [
+                "https://openalex.org/I36522303"
+              ]
+            }
+          ]
+        }
+      ],
+      "ids": {
+        "openalex": "https://openalex.org/W2014683958",
+        "doi": "https://doi.org/10.1103/physrevlett.88.174102",
+        "mag": "2014683958",
+        "pmid": "https://pubmed.ncbi.nlm.nih.gov/12005759"
+      },
+      "abstract_inverted_index": {
+        "We": [
+          0
+        ],
+        "introduce": [
+          1
+        ],
+        "complexity": [
+          2,
+          32
+        ],
+        "parameters": [
+          3
+        ],
+        "for": [
+          4
+        ],
+        "time": [
+          5
+        ],
+        "series": [
+          6
+        ],
+        "based": [
+          7
+        ],
+        "on": [
+          8
+        ],
+        "comparison": [
+          9
+        ],
+        "of": [
+          10,
+          45,
+          52
+        ],
+        "neighboring": [
+          11
+        ],
+        "values.": [
+          12
+        ],
+        "The": [
+          13,
+          50
+        ],
+        "definition": [
+          14
+        ],
+        "directly": [
+          15
+        ],
+        "applies": [
+          16
+        ],
+        "to": [
+          17,
+          35,
+          66
+        ],
+        "arbitrary": [
+          18
+        ],
+        "real-world": [
+          19
+        ],
+        "data.": [
+          20
+        ],
+        "For": [
+          21
+        ],
+        "some": [
+          22
+        ],
+        "well-known": [
+          23
+        ],
+        "chaotic": [
+          24
+        ],
+        "dynamical": [
+          25,
+          46
+        ],
+        "systems": [
+          26
+        ],
+        "it": [
+          27
+        ],
+        "is": [
+          28,
+          39
+        ],
+        "shown": [
+          29
+        ],
+        "that": [
+          30
+        ],
+        "our": [
+          31,
+          53
+        ],
+        "behaves": [
+          33
+        ],
+        "similar": [
+          34
+        ],
+        "Lyapunov": [
+          36
+        ],
+        "exponents,": [
+          37
+        ],
+        "and": [
+          38,
+          62
+        ],
+        "particularly": [
+          40
+        ],
+        "useful": [
+          41
+        ],
+        "in": [
+          42
+        ],
+        "the": [
+          43
+        ],
+        "presence": [
+          44
+        ],
+        "or": [
+          47
+        ],
+        "observational": [
+          48
+        ],
+        "noise.": [
+          49
+        ],
+        "advantages": [
+          51
+        ],
+        "method": [
+          54
+        ],
+        "are": [
+          55
+        ],
+        "its": [
+          56
+        ],
+        "simplicity,": [
+          57
+        ],
+        "extremely": [
+          58
+        ],
+        "fast": [
+          59
+        ],
+        "calculation,": [
+          60
+        ],
+        "robustness,": [
+          61
+        ],
+        "invariance": [
+          63
+        ],
+        "with": [
+          64
+        ],
+        "respect": [
+          65
+        ],
+        "nonlinear": [
+          67
+        ],
+        "monotonous": [
+          68
+        ],
+        "transformations.": [
+          69
+        ]
+      }
+    },
+    {
+      "id": "https://openalex.org/W2095067567",
+      "doi": "https://doi.org/10.1088/1674-1056/18/7/011",
+      "display_name": "Fine-grained permutation entropy as a measure of natural complexity for time series",
+      "publication_year": 2009,
+      "cited_by_count": 68,
+      "primary_location": {
+        "id": "doi:10.1088/1674-1056/18/7/011",
+        "doi": "https://doi.org/10.1088/1674-1056/18/7/011",
+        "is_oa": false,
+        "landing_page_url": "https://doi.org/10.1088/1674-1056/18/7/011",
+        "pdf_url": null,
+        "source": {
+          "id": "https://openalex.org/S33442941",
+          "display_name": "Chinese Physics B",
+          "issn_l": "1674-1056",
+          "issn": [
+            "1674-1056",
+            "2058-3834"
+          ],
+          "is_oa": false,
+          "is_in_doaj": false,
+          "is_core": true,
+          "listed_in": [
+            "cwts-core",
+            "dongbi-d",
+            "jufo-1",
+            "ki-jl-1",
+            "norway-1",
+            "poland-40",
+            "russia-white-list-2"
+          ],
+          "host_organization": "https://openalex.org/P4310320083",
+          "host_organization_name": "IOP Publishing",
+          "host_organization_lineage": [
+            "https://openalex.org/P4310320083",
+            "https://openalex.org/P4310311669"
+          ],
+          "host_organization_lineage_names": [
+            "IOP Publishing",
+            "Institute of Physics"
+          ],
+          "type": "journal"
+        },
+        "license": null,
+        "license_id": null,
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "Chinese Physics B",
+        "raw_type": "journal-article"
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5100359306",
+            "display_name": "Xiaofeng Liu",
+            "orcid": "https://orcid.org/0009-0007-6147-7119",
+            "observed_orcids": [
+              "https://orcid.org/0009-0007-6147-7119"
+            ]
+          },
+          "institutions": [
+            {
+              "id": "https://openalex.org/I80143920",
+              "display_name": "Shandong University of Science and Technology",
+              "ror": "https://ror.org/04gtjhw98",
+              "country_code": "CN",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I80143920"
+              ]
+            },
+            {
+              "id": "https://openalex.org/I87445476",
+              "display_name": "Xi'an Jiaotong University",
+              "ror": "https://ror.org/017zhmm22",
+              "country_code": "CN",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I87445476"
+              ]
+            }
+          ],
+          "countries": [
+            "CN"
+          ],
+          "is_corresponding": true,
+          "contributor_roles": [],
+          "raw_author_name": "Liu Xiao-Feng",
+          "raw_affiliation_strings": [
+            "Institute of Artificial Intelligence and Robot, Xi'an Jiaotong University, Xi'an 710049, China",
+            "The Key Laboratory of Robot and Intelligent Technology of Shandong Province, and College of Information and Electrical Engineering, Shandong University of Science and Technology, Qingdao 266510, China"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Institute of Artificial Intelligence and Robot, Xi'an Jiaotong University, Xi'an 710049, China",
+              "institution_ids": [
+                "https://openalex.org/I87445476"
+              ]
+            },
+            {
+              "raw_affiliation_string": "The Key Laboratory of Robot and Intelligent Technology of Shandong Province, and College of Information and Electrical Engineering, Shandong University of Science and Technology, Qingdao 266510, China",
+              "institution_ids": [
+                "https://openalex.org/I80143920"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "last",
+          "author": {
+            "id": "https://openalex.org/A5100658422",
+            "display_name": "Yue Wang",
+            "orcid": "https://orcid.org/0000-0002-1142-0858",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-1142-0858"
+            ]
+          },
+          "institutions": [
+            {
+              "id": "https://openalex.org/I80143920",
+              "display_name": "Shandong University of Science and Technology",
+              "ror": "https://ror.org/04gtjhw98",
+              "country_code": "CN",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I80143920"
+              ]
+            }
+          ],
+          "countries": [
+            "CN"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Wang Yue",
+          "raw_affiliation_strings": [
+            "The Key Laboratory of Robot and Intelligent Technology of Shandong Province, and College of Information and Electrical Engineering, Shandong University of Science and Technology, Qingdao 266510, China"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "The Key Laboratory of Robot and Intelligent Technology of Shandong Province, and College of Information and Electrical Engineering, Shandong University of Science and Technology, Qingdao 266510, China",
+              "institution_ids": [
+                "https://openalex.org/I80143920"
+              ]
+            }
+          ]
+        }
+      ],
+      "ids": {
+        "openalex": "https://openalex.org/W2095067567",
+        "doi": "https://doi.org/10.1088/1674-1056/18/7/011",
+        "mag": "2095067567"
+      },
+      "abstract_inverted_index": {
+        "In": [
+          0
+        ],
+        "a": [
+          1,
+          18,
+          40,
+          79
+        ],
+        "recent": [
+          2
+        ],
+        "paper": [
+          3,
+          46
+        ],
+        "[2002": [
+          4
+        ],
+        "Phys.": [
+          5
+        ],
+        "Rev.": [
+          6
+        ],
+        "Lett.": [
+          7
+        ],
+        "88": [
+          8
+        ],
+        "174102],": [
+          9
+        ],
+        "Bandt": [
+          10
+        ],
+        "and": [
+          11,
+          50,
+          63,
+          90,
+          110
+        ],
+        "Pompe": [
+          12
+        ],
+        "propose": [
+          13
+        ],
+        "permutation": [
+          14,
+          88
+        ],
+        "entropy": [
+          15
+        ],
+        "(PE)": [
+          16
+        ],
+        "as": [
+          17
+        ],
+        "natural": [
+          19
+        ],
+        "complexity": [
+          20
+        ],
+        "measure": [
+          21,
+          72
+        ],
+        "for": [
+          22
+        ],
+        "arbitrary": [
+          23
+        ],
+        "time": [
+          24,
+          101
+        ],
+        "series": [
+          25,
+          102
+        ],
+        "which": [
+          26
+        ],
+        "may": [
+          27
+        ],
+        "be": [
+          28
+        ],
+        "stationary": [
+          29
+        ],
+        "or": [
+          30,
+          33
+        ],
+        "nonstationary,": [
+          31
+        ],
+        "deterministic": [
+          32
+        ],
+        "stochastic.": [
+          34
+        ],
+        "Their": [
+          35
+        ],
+        "method": [
+          36
+        ],
+        "is": [
+          37
+        ],
+        "based": [
+          38
+        ],
+        "on": [
+          39
+        ],
+        "comparison": [
+          41
+        ],
+        "of": [
+          42,
+          54,
+          65,
+          100
+        ],
+        "neighbouring": [
+          43,
+          69
+        ],
+        "values.": [
+          44,
+          70
+        ],
+        "This": [
+          45,
+          71
+        ],
+        "further": [
+          47
+        ],
+        "develops": [
+          48
+        ],
+        "PE,": [
+          49,
+          105
+        ],
+        "proposes": [
+          51
+        ],
+        "the": [
+          52,
+          60,
+          66,
+          74,
+          86,
+          97
+        ],
+        "concept": [
+          53
+        ],
+        "fine-grained": [
+          55
+        ],
+        "PE": [
+          56
+        ],
+        "(FGPE)": [
+          57
+        ],
+        "defined": [
+          58
+        ],
+        "by": [
+          59
+        ],
+        "order": [
+          61
+        ],
+        "pattern": [
+          62
+        ],
+        "magnitude": [
+          64
+        ],
+        "difference": [
+          67
+        ],
+        "between": [
+          68
+        ],
+        "excludes": [
+          73
+        ],
+        "case": [
+          75
+        ],
+        "where": [
+          76
+        ],
+        "vectors": [
+          77
+        ],
+        "with": [
+          78
+        ],
+        "distinct": [
+          80
+        ],
+        "appearance": [
+          81
+        ],
+        "are": [
+          82
+        ],
+        "mistakenly": [
+          83
+        ],
+        "mapped": [
+          84
+        ],
+        "onto": [
+          85
+        ],
+        "same": [
+          87
+        ],
+        "type,": [
+          89
+        ],
+        "consequently": [
+          91
+        ],
+        "FGPE": [
+          92
+        ],
+        "becomes": [
+          93
+        ],
+        "more": [
+          94
+        ],
+        "sensitive": [
+          95
+        ],
+        "to": [
+          96,
+          107
+        ],
+        "dynamical": [
+          98
+        ],
+        "change": [
+          99
+        ],
+        "than": [
+          103
+        ],
+        "does": [
+          104
+        ],
+        "according": [
+          106
+        ],
+        "our": [
+          108
+        ],
+        "simulation": [
+          109
+        ],
+        "experimental": [
+          111
+        ],
+        "results.": [
+          112
+        ]
+      }
+    }
+  ],
+  "group_by": []
+}

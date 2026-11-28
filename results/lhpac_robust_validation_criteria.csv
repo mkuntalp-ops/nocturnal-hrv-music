@@ -1,0 +1,8 @@
+criterion,passed,detail
+C1_type1_all_nulls<=0.075,False,max=1.000 (N5_IPFM_uncoupled_x2)
+C2_power_m0.4>=0.80,True,"HR-domain=1.000, RR-domain=1.000"
+C3_dose_response,True,"A_HRdomain_IPFM: monotone=True, rho=0.968; A_RRdomain_additive: monotone=True, rho=0.968"
+C4_null_effect<=10%_of_m0.2,False,"max null median=0.000091 (N_IPFM_uncoupled_scale3.0), 10% ref=0.000073"
+C5_amplitude_|rho|<=0.20,False,robust rho=0.908 (RR-only rho=0.934)
+C6_CV_m0.4<=0.30,True,"A_HRdomain_IPFM_m0.4=0.057, A_RRdomain_additive_m0.4=0.095"
+C7_quantization_125hz,False,"type-I: {'A_HRdomain_IPFM_m0.4': 1.0, 'A_RRdomain_additive_m0.4': 1.0, 'N1_white_noise_RR': 0.025, 'N4_IPFM_uncoupled': 0.61}; rel change: {'A_HRdomain_IPFM_m0.4': 0.004, 'A_RRdomain_additive_m0.4': -0.002}"

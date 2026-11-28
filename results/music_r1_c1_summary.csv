@@ -1,0 +1,5 @@
+analysis,model,vs,pooled_delta_c,pair_weighted_delta_c,mean_fold_delta_c,folds_delta_c_gt_0,consistent
+v2_pfc,M2_ClinLinProposed,M0_ClinLinear,-0.00160648864682722,-0.0008855652858408195,-0.0009133579918379154,1,True
+v2_pfc,M3_FullCombined,M1_ClinLinNonlin,-0.0019199498462080244,-0.00039358457148484154,-0.0003909219446911694,2,True
+v3_otia,M2_ClinLinProposed,M0_ClinLinear,-0.0015477146719433676,0.0004919807143559576,0.0004853356558559119,4,False
+v3_otia,M3_FullCombined,M1_ClinLinNonlin,0.0032913425934996132,0.003935845714847961,0.003925385193763731,4,True

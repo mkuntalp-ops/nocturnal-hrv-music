@@ -1,0 +1,6 @@
+stage,n,deaths,death_or_tx,cardiac_deaths,exit_blank_survivor,lost_to_followup,transplant
+1_all_992,992,266,286,205,695,11,20
+2_min2windows_563,563,126,132,97,424,7,6
+3_complete_case_508,508,116,122,88,382,4,6
+invalid_run_consistent_outcome,139,126,132,97,0,7,6
+invalid_run_complete_case,126,116,122,88,0,4,6

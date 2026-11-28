@@ -1,0 +1,4773 @@
+{
+  "hitCount": 123,
+  "nextCursorMark": "AoJVAyg0NTU2Njg5OA==",
+  "results": [
+    {
+      "id": "19641160",
+      "source": "MED",
+      "pmid": "19641160",
+      "pmcid": "PMC2768214",
+      "fullTextIdList": {
+        "fullTextId": [
+          "PMC2768214"
+        ]
+      },
+      "doi": "10.2337/dc09-0284",
+      "title": "Insomnia with objective short sleep duration is associated with type 2 diabetes: A population-based study.",
+      "authorString": "Vgontzas AN, Liao D, Pejovic S, Calhoun S, Karataraki M, Bixler EO.",
+      "authorList": {
+        "author": [
+          {
+            "fullName": "Vgontzas AN",
+            "lastName": "Vgontzas",
+            "firstName": "Alexandros N",
+            "initials": "AN",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Sleep Research and Treatment Center, Department of Psychiatry, Pennsylvania State University College of Medicine, Hershey, Pennsylvania, USA. avgontzas@psu.edu"
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Liao D",
+            "lastName": "Liao",
+            "firstName": "Duanping",
+            "initials": "D"
+          },
+          {
+            "fullName": "Pejovic S",
+            "lastName": "Pejovic",
+            "firstName": "Slobodanka",
+            "initials": "S"
+          },
+          {
+            "fullName": "Calhoun S",
+            "lastName": "Calhoun",
+            "firstName": "Susan",
+            "initials": "S"
+          },
+          {
+            "fullName": "Karataraki M",
+            "lastName": "Karataraki",
+            "firstName": "Maria",
+            "initials": "M"
+          },
+          {
+            "fullName": "Bixler EO",
+            "lastName": "Bixler",
+            "firstName": "Edward O",
+            "initials": "EO"
+          }
+        ]
+      },
+      "dataLinksTagsList": {
+        "dataLinkstag": [
+          "altmetrics"
+        ]
+      },
+      "journalInfo": {
+        "issue": "11",
+        "volume": "32",
+        "journalIssueId": 1661400,
+        "dateOfPublication": "2009 Nov",
+        "monthOfPublication": 11,
+        "yearOfPublication": 2009,
+        "journal": {
+          "medlineAbbreviation": "Diabetes Care",
+          "title": "Diabetes care",
+          "essn": "1935-5548",
+          "issn": "0149-5992",
+          "nlmid": "7805975",
+          "isoabbreviation": "Diabetes Care"
+        },
+        "printPublicationDate": "2009-11-01"
+      },
+      "pubYear": "2009",
+      "pageInfo": "1980-1985",
+      "abstractText": "<h4>Objective</h4>We examined the joint effects of insomnia and objective short sleep duration, the combination of which is associated with higher morbidity, on diabetes risk.<h4>Research design and methods</h4>A total of 1,741 men and women randomly selected from Central Pennsylvania were studied in the sleep laboratory. Insomnia was defined by a complaint of insomnia with duration of >or=1 year, whereas poor sleep was defined as a complaint of difficulty falling asleep, staying asleep, or early final awakening. Polysomnographic sleep duration was classified into three categories: >or=6 h of sleep (top 50% of the sample); 5-6 h (approximately third quartile of the sample); and <or=5 h (approximately the bottom quartile of the sample). Diabetes was defined either based on a fasting blood glucose >126 mg/dl or use of medication. In the logistic regression model, we simultaneously adjusted for age, race, sex, BMI, smoking, alcohol use, depression, sleep-disordered breathing, and periodic limb movement.<h4>Results</h4>Chronic insomnia but not poor sleep was associated with a higher risk for diabetes. Compared with the normal sleeping and >or=6 h sleep duration group, the highest risk of diabetes was in individuals with insomnia and <or=5 h sleep duration group (odds ratio [95% CI] 2.95 [1.2-7.0]) and in insomniacs who slept 5-6 h (2.07 [0.68-6.4]).<h4>Conclusions</h4>Insomnia with short sleep duration is associated with increased odds of diabetes. Objective sleep duration may predict cardiometabolic morbidity of chronic insomnia, the medical impact of which has been underestimated.",
+      "affiliation": "Sleep Research and Treatment Center, Department of Psychiatry, Pennsylvania State University College of Medicine, Hershey, Pennsylvania, USA. avgontzas@psu.edu",
+      "publicationStatus": "ppublish",
+      "language": "eng",
+      "pubModel": "Print-Electronic",
+      "pubTypeList": {
+        "pubType": [
+          "research-article",
+          "Journal Article",
+          "Research Support, N.I.H., Extramural"
+        ]
+      },
+      "grantsList": {
+        "grant": [
+          {
+            "agency": "NHLBI NIH HHS",
+            "acronym": "HL",
+            "grantId": "R01 HL051931",
+            "orderIn": 0
+          },
+          {
+            "agency": "NHLBI NIH HHS",
+            "acronym": "HL",
+            "grantId": "R01 HL040916",
+            "orderIn": 0
+          },
+          {
+            "agency": "NHLBI NIH HHS",
+            "acronym": "HL",
+            "grantId": "R01 HL064415",
+            "orderIn": 0
+          },
+          {
+            "agency": "NHLBI NIH HHS",
+            "acronym": "HL",
+            "grantId": "R01HL 40916",
+            "orderIn": 0
+          },
+          {
+            "agency": "NHLBI NIH HHS",
+            "acronym": "HL",
+            "grantId": "R01HL 64415",
+            "orderIn": 0
+          },
+          {
+            "agency": "NHLBI NIH HHS",
+            "acronym": "HL",
+            "grantId": "R01HL 51931",
+            "orderIn": 0
+          }
+        ]
+      },
+      "meshHeadingList": {
+        "meshHeading": [
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Humans"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Sleep Initiation and Maintenance Disorders",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "Y",
+                  "abbreviation": "PP",
+                  "qualifierName": "physiopathology"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Hypertension",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "EP",
+                  "qualifierName": "epidemiology"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Diabetes Mellitus, Type 2",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "Y",
+                  "abbreviation": "EP",
+                  "qualifierName": "epidemiology"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Obesity",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "EP",
+                  "qualifierName": "epidemiology"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Multivariate Analysis"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Odds Ratio"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Risk Factors"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Depression",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "EP",
+                  "qualifierName": "epidemiology"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Time Factors"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Pennsylvania",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "EP",
+                  "qualifierName": "epidemiology"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Female"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Male"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Interviews as Topic"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Sleep Wake Disorders",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "EP",
+                  "qualifierName": "epidemiology"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Racial Groups"
+          }
+        ]
+      },
+      "subsetList": {
+        "subset": [
+          {
+            "code": "IM",
+            "name": "Index Medicus"
+          }
+        ]
+      },
+      "fullTextUrlList": {
+        "fullTextUrl": [
+          {
+            "availability": "Free after 6 months",
+            "availabilityCode": "F6",
+            "documentStyle": "html",
+            "site": "intl-care.diabetesjournals.org",
+            "url": "http://intl-care.diabetesjournals.org/cgi/content/full/32/11/1980"
+          },
+          {
+            "availability": "Free",
+            "availabilityCode": "F",
+            "documentStyle": "abs",
+            "site": "intl-care.diabetesjournals.org",
+            "url": "http://intl-care.diabetesjournals.org/cgi/content/abstract/32/11/1980"
+          },
+          {
+            "availability": "Free after 6 months",
+            "availabilityCode": "F6",
+            "documentStyle": "pdf",
+            "site": "intl-care.diabetesjournals.org",
+            "url": "http://intl-care.diabetesjournals.org/cgi/reprint/32/11/1980.pdf"
+          },
+          {
+            "availability": "Subscription required",
+            "availabilityCode": "S",
+            "documentStyle": "doi",
+            "site": "DOI",
+            "url": "https://doi.org/10.2337/dc09-0284"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "html",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC2768214"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "pdf",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC2768214?pdf=render"
+          }
+        ]
+      },
+      "isOpenAccess": "Y",
+      "inEPMC": "Y",
+      "inPMC": "Y",
+      "citedByCount": 402,
+      "hasReferences": "Y",
+      "hasTextMinedTerms": "Y",
+      "hasDbCrossReferences": "N",
+      "hasPDF": "Y",
+      "hasBook": "N",
+      "hasSuppl": "N",
+      "hasLabsLinks": "Y",
+      "hasData": "N",
+      "license": "cc by-nc-nd",
+      "authMan": "N",
+      "epmcAuthMan": "N",
+      "nihAuthMan": "N",
+      "hasTMAccessionNumbers": "N",
+      "dateOfCompletion": "2010-01-13",
+      "dateOfCreation": "2009-07-31",
+      "dateOfRevision": "2022-04-08",
+      "electronicPublicationDate": "2009-07-29",
+      "firstPublicationDate": "2009-07-29",
+      "firstIndexDate": "2010-11-04",
+      "fullTextReceivedDate": "2025-02-02",
+      "hasEvaluations": "N"
+    },
+    {
+      "id": "27601926",
+      "source": "MED",
+      "pmid": "27601926",
+      "pmcid": "PMC5003523",
+      "fullTextIdList": {
+        "fullTextId": [
+          "PMC5003523"
+        ]
+      },
+      "doi": "10.2147/dmso.s95120",
+      "title": "Role of sleep quality in the metabolic syndrome.",
+      "authorString": "Koren D, Dumin M, Gozal D.",
+      "authorList": {
+        "author": [
+          {
+            "fullName": "Koren D",
+            "lastName": "Koren",
+            "firstName": "Dorit",
+            "initials": "D",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Section of Adult and Pediatric Endocrinology, Diabetes, and Metabolism, Department of Medicine; Section of Pediatric Sleep Medicine."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Dumin M",
+            "lastName": "Dumin",
+            "firstName": "Magdalena",
+            "initials": "M",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0001-7346-1893"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Section of Adult and Pediatric Endocrinology, Diabetes, and Metabolism, Department of Medicine."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Gozal D",
+            "lastName": "Gozal",
+            "firstName": "David",
+            "initials": "D",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Section of Pediatric Sleep Medicine; Section of Pulmonology, Department of Pediatrics, Pritzker School of Medicine, Biological Sciences Division, The University of Chicago, Chicago, IL, USA."
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "authorIdList": {
+        "authorId": [
+          {
+            "type": "ORCID",
+            "value": "0000-0001-7346-1893"
+          }
+        ]
+      },
+      "dataLinksTagsList": {
+        "dataLinkstag": [
+          "altmetrics",
+          "supporting_data"
+        ]
+      },
+      "journalInfo": {
+        "volume": "9",
+        "journalIssueId": 2380155,
+        "dateOfPublication": "2016 ",
+        "monthOfPublication": 0,
+        "yearOfPublication": 2016,
+        "journal": {
+          "medlineAbbreviation": "Diabetes Metab Syndr Obes",
+          "title": "Diabetes, metabolic syndrome and obesity : targets and therapy",
+          "essn": "1178-7007",
+          "issn": "1178-7007",
+          "nlmid": "101515585",
+          "isoabbreviation": "Diabetes Metab Syndr Obes"
+        },
+        "printPublicationDate": "2016-01-01"
+      },
+      "pubYear": "2016",
+      "pageInfo": "281-310",
+      "abstractText": "Emerging evidence has assigned an important role to sleep as a modulator of metabolic homeostasis. The impact of variations in sleep duration, sleep-disordered breathing, and chronotype to cardiometabolic function encompasses a wide array of perturbations spanning from obesity, insulin resistance, type 2 diabetes, the metabolic syndrome, and cardiovascular disease risk and mortality in both adults and children. Here, we critically and extensively review the published literature on such important issues and provide a comprehensive overview of the most salient pathophysiologic pathways underlying the links between sleep, sleep disorders, and cardiometabolic functioning.",
+      "affiliation": "Section of Adult and Pediatric Endocrinology, Diabetes, and Metabolism, Department of Medicine; Section of Pediatric Sleep Medicine.",
+      "publicationStatus": "epublish",
+      "language": "eng",
+      "pubModel": "Electronic-eCollection",
+      "pubTypeList": {
+        "pubType": [
+          "review-article",
+          "Review",
+          "Journal Article"
+        ]
+      },
+      "keywordList": {
+        "keyword": [
+          "Obesity",
+          "Insulin resistance",
+          "Circadian clock",
+          "Cardiovascular Risk",
+          "Sleep Apnea"
+        ]
+      },
+      "fullTextUrlList": {
+        "fullTextUrl": [
+          {
+            "availability": "Free",
+            "availabilityCode": "F",
+            "documentStyle": "pdf",
+            "site": "Unpaywall",
+            "url": "https://www.dovepress.com/getfile.php?fileID=32072"
+          },
+          {
+            "availability": "Subscription required",
+            "availabilityCode": "S",
+            "documentStyle": "doi",
+            "site": "DOI",
+            "url": "https://doi.org/10.2147/DMSO.S95120"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "html",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC5003523"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "pdf",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC5003523?pdf=render"
+          }
+        ]
+      },
+      "isOpenAccess": "Y",
+      "inEPMC": "Y",
+      "inPMC": "Y",
+      "citedByCount": 126,
+      "hasReferences": "Y",
+      "hasTextMinedTerms": "Y",
+      "hasDbCrossReferences": "N",
+      "hasPDF": "Y",
+      "hasBook": "N",
+      "hasSuppl": "N",
+      "hasLabsLinks": "Y",
+      "hasData": "Y",
+      "license": "cc by-nc",
+      "authMan": "N",
+      "epmcAuthMan": "N",
+      "nihAuthMan": "N",
+      "hasTMAccessionNumbers": "Y",
+      "tmAccessionTypeList": {
+        "accessionType": [
+          "doi"
+        ]
+      },
+      "dateOfCompletion": "2016-09-07",
+      "dateOfCreation": "2016-09-08",
+      "dateOfRevision": "2024-03-25",
+      "electronicPublicationDate": "2016-08-25",
+      "firstPublicationDate": "2016-08-25",
+      "firstIndexDate": "2016-09-08",
+      "fullTextReceivedDate": "2020-07-10",
+      "hasEvaluations": "N"
+    },
+    {
+      "id": "37494945",
+      "source": "MED",
+      "pmid": "37494945",
+      "pmcid": "PMC10686289",
+      "fullTextIdList": {
+        "fullTextId": [
+          "PMC10686289"
+        ]
+      },
+      "doi": "10.1088/1361-6579/acead2",
+      "title": "The 2023 wearable photoplethysmography roadmap.",
+      "authorString": "Charlton PH, Allen J, Bail\u00f3n R, Baker S, Behar JA, Chen F, Clifford GD, Clifton DA, Davies HJ, Ding C, Ding X, Dunn J, Elgendi M, Ferdoushi M, Franklin D, Gil E, Hassan MF, Hernesniemi J, Hu X, Ji N, Khan Y, Kontaxis S, Korhonen I, Kyriacou PA, Laguna P, L\u00e1zaro J, Lee C, Levy J, Li Y, Liu C, Liu J, Lu L, Mandic DP, Marozas V, Mej\u00eda-Mej\u00eda E, Mukkamala R, Nitzan M, Pereira T, Poon CCY, Ramella-Roman JC, Saarinen H, Shandhi MMH, Shin H, Stansby G, Tamura T, Vehkaoja A, Wang WK, Zhang YT, Zhao N, Zheng D, Zhu T.",
+      "authorList": {
+        "author": [
+          {
+            "fullName": "Charlton PH",
+            "lastName": "Charlton",
+            "firstName": "Peter H",
+            "initials": "PH",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0003-3836-8655"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Public Health and Primary Care, University of Cambridge, Cambridge, CB1 8RN, United Kingdom."
+                },
+                {
+                  "affiliation": "Research Centre for Biomedical Engineering, City, University of London, London, EC1V 0HB, United Kingdom."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Allen J",
+            "lastName": "Allen",
+            "firstName": "John",
+            "initials": "J",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0002-7263-0533"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Research Centre for Intelligent Healthcare, Coventry University, Coventry, CV1 5RW, United Kingdom."
+                },
+                {
+                  "affiliation": "Faculty of Medical Sciences, Newcastle University, Newcastle upon Tyne, NE2 4HH, United Kingdom."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Bail\u00f3n R",
+            "lastName": "Bail\u00f3n",
+            "firstName": "Raquel",
+            "initials": "R",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0003-1272-0550"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Biomedical Signal Interpretation and Computational Simulation (BSICoS) Group, Aragon Institute of Engineering Research (I3A), IIS Aragon, University of Zaragoza, E-50018 Zaragoza, Spain."
+                },
+                {
+                  "affiliation": "CIBER-BBN, Instituto de Salud Carlos III, C/Monforte de Lemos 3-5, E-28029 Madrid, Spain."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Baker S",
+            "lastName": "Baker",
+            "firstName": "Stephanie",
+            "initials": "S",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0003-0467-7791"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "College of Science and Engineering, James Cook University, Cairns, 4878 Queensland, Australia."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Behar JA",
+            "lastName": "Behar",
+            "firstName": "Joachim A",
+            "initials": "JA",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0001-5956-7034"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Faculty of Biomedical Engineering, Technion Israel Institute of Technology, Haifa, 3200003, Israel."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Chen F",
+            "lastName": "Chen",
+            "firstName": "Fei",
+            "initials": "F",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0002-6988-492X"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Electrical and Electronic Engineering, Southern University of Science and Technology, Shenzhen, 518055 Guandong, People's Republic of China."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Clifford GD",
+            "lastName": "Clifford",
+            "firstName": "Gari D",
+            "initials": "GD",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0002-5709-201X"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Biomedical Informatics, Emory University, Atlanta, GA 30322, United States of America."
+                },
+                {
+                  "affiliation": "Coulter Department of Biomedical Engineering, Georgia Institute of Technology, Atlanta, GA 30332, United States of America."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Clifton DA",
+            "lastName": "Clifton",
+            "firstName": "David A",
+            "initials": "DA",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Engineering Science, University of Oxford, Oxford, OX3 7DQ, United Kingdom."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Davies HJ",
+            "lastName": "Davies",
+            "firstName": "Harry J",
+            "initials": "HJ",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0001-7506-2300"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Electrical and Electronic Engineering, Imperial College London, London, SW7 2AZ, United Kingdom."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Ding C",
+            "lastName": "Ding",
+            "firstName": "Cheng",
+            "initials": "C",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0001-8641-9299"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Biomedical Engineering, Georgia Institute of Technology, Atlanta, GA 30332, United States of America."
+                },
+                {
+                  "affiliation": "Department of Biomedical Engineering, Emory University, Atlanta, GA 30322, United States of America."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Ding X",
+            "lastName": "Ding",
+            "firstName": "Xiaorong",
+            "initials": "X",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0002-3269-2852"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "School of Life Science and Technology, University of Electronic Science and Technology of China, Chengdu, 611731, People's Republic of China."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Dunn J",
+            "lastName": "Dunn",
+            "firstName": "Jessilyn",
+            "initials": "J",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0002-3241-8183"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Biomedical Engineering, Duke University, Durham, NC 27708-0187, United States of America."
+                },
+                {
+                  "affiliation": "Department of Biostatistics & Bioinformatics, Duke University, Durham, NC 27708-0187, United States of America."
+                },
+                {
+                  "affiliation": "Duke Clinical Research Institute, Durham, NC 27705-3976, United States of America."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Elgendi M",
+            "lastName": "Elgendi",
+            "firstName": "Mohamed",
+            "initials": "M",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0003-1831-0202"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Biomedical and Mobile Health Technology Laboratory, Department of Health Sciences and Technology, ETH Zurich, Zurich, 8008, Switzerland."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Ferdoushi M",
+            "lastName": "Ferdoushi",
+            "firstName": "Munia",
+            "initials": "M",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0009-0008-0416-5423"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Electrical and Computer Engineering, University of Southern California, 90089, Los Angeles, California, United States of America."
+                },
+                {
+                  "affiliation": "The Institute for Technology and Medical Systems (ITEMS), Keck School of Medicine, University of Southern California, Los Angeles, CA 90033, United States of America."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Franklin D",
+            "lastName": "Franklin",
+            "firstName": "Daniel",
+            "initials": "D",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0002-6453-5114"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Institute of Biomedical Engineering, Translational Biology & Engineering Program, Ted Rogers Centre for Heart Research, University of Toronto, Toronto, M5G 1M1, Canada."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Gil E",
+            "lastName": "Gil",
+            "firstName": "Eduardo",
+            "initials": "E",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0001-7285-0715"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Biomedical Signal Interpretation and Computational Simulation (BSICoS) Group, Aragon Institute of Engineering Research (I3A), IIS Aragon, University of Zaragoza, E-50018 Zaragoza, Spain."
+                },
+                {
+                  "affiliation": "CIBER-BBN, Instituto de Salud Carlos III, C/Monforte de Lemos 3-5, E-28029 Madrid, Spain."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Hassan MF",
+            "lastName": "Hassan",
+            "firstName": "Md Farhad",
+            "initials": "MF",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Electrical and Computer Engineering, University of Southern California, 90089, Los Angeles, California, United States of America."
+                },
+                {
+                  "affiliation": "The Institute for Technology and Medical Systems (ITEMS), Keck School of Medicine, University of Southern California, Los Angeles, CA 90033, United States of America."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Hernesniemi J",
+            "lastName": "Hernesniemi",
+            "firstName": "Jussi",
+            "initials": "J",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0002-8111-6421"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Finnish Cardiovascular Research Center Tampere, Faculty of Medicine and Health Technology, Tampere University, Tampere, 33720, Finland."
+                },
+                {
+                  "affiliation": "Tampere Heart Hospital, Wellbeing Services County of Pirkanmaa, Tampere, 33520, Finland."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Hu X",
+            "lastName": "Hu",
+            "firstName": "Xiao",
+            "initials": "X",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0001-9478-5571"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Nell Hodgson Woodruff School of Nursing, Emory University, Atlanta, 30322, Georgia, United States of America."
+                },
+                {
+                  "affiliation": "Department of Biomedical Informatics, School of Medicine, Emory University, Atlanta, 30322, Georgia, United States of America."
+                },
+                {
+                  "affiliation": "Department of Computer Sciences, College of Arts and Sciences, Emory University, Atlanta, GA 30322, United States of America."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Ji N",
+            "lastName": "Ji",
+            "firstName": "Nan",
+            "initials": "N",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0001-5102-6540"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Hong Kong Center for Cerebrocardiovascular Health Engineering (COCHE), Hong Kong Science and Technology Park, Hong Kong, 999077, People's Republic of China."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Khan Y",
+            "lastName": "Khan",
+            "firstName": "Yasser",
+            "initials": "Y",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0003-2290-0854"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Electrical and Computer Engineering, University of Southern California, 90089, Los Angeles, California, United States of America."
+                },
+                {
+                  "affiliation": "The Institute for Technology and Medical Systems (ITEMS), Keck School of Medicine, University of Southern California, Los Angeles, CA 90033, United States of America."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Kontaxis S",
+            "lastName": "Kontaxis",
+            "firstName": "Spyridon",
+            "initials": "S",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0002-1297-0691"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Biomedical Signal Interpretation and Computational Simulation (BSICoS) Group, Aragon Institute of Engineering Research (I3A), IIS Aragon, University of Zaragoza, E-50018 Zaragoza, Spain."
+                },
+                {
+                  "affiliation": "CIBER-BBN, Instituto de Salud Carlos III, C/Monforte de Lemos 3-5, E-28029 Madrid, Spain."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Korhonen I",
+            "lastName": "Korhonen",
+            "firstName": "Ilkka",
+            "initials": "I",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0002-5322-8469"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Finnish Cardiovascular Research Center Tampere, Faculty of Medicine and Health Technology, Tampere University, Tampere, 33720, Finland."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Kyriacou PA",
+            "lastName": "Kyriacou",
+            "firstName": "Panicos A",
+            "initials": "PA",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0002-2868-485X"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Research Centre for Biomedical Engineering, City, University of London, London, EC1V 0HB, United Kingdom."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Laguna P",
+            "lastName": "Laguna",
+            "firstName": "Pablo",
+            "initials": "P",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0003-3434-9254"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Biomedical Signal Interpretation and Computational Simulation (BSICoS) Group, Aragon Institute of Engineering Research (I3A), IIS Aragon, University of Zaragoza, E-50018 Zaragoza, Spain."
+                },
+                {
+                  "affiliation": "CIBER-BBN, Instituto de Salud Carlos III, C/Monforte de Lemos 3-5, E-28029 Madrid, Spain."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "L\u00e1zaro J",
+            "lastName": "L\u00e1zaro",
+            "firstName": "Jes\u00fas",
+            "initials": "J",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0001-8742-0072"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Biomedical Signal Interpretation and Computational Simulation (BSICoS) Group, Aragon Institute of Engineering Research (I3A), IIS Aragon, University of Zaragoza, E-50018 Zaragoza, Spain."
+                },
+                {
+                  "affiliation": "CIBER-BBN, Instituto de Salud Carlos III, C/Monforte de Lemos 3-5, E-28029 Madrid, Spain."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Lee C",
+            "lastName": "Lee",
+            "firstName": "Chungkeun",
+            "initials": "C",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0002-4863-776X"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Digital Health Devices Division, Medical Device Evaluation Department, National Institute of Food and Drug Safety Evaluation, Ministry of Food and Drug Safety, Cheongju, 28159, Republic of Korea."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Levy J",
+            "lastName": "Levy",
+            "firstName": "Jeremy",
+            "initials": "J",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0001-7498-6413"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Faculty of Biomedical Engineering, Technion Israel Institute of Technology, Haifa, 3200003, Israel."
+                },
+                {
+                  "affiliation": "Faculty of Electrical and Computer Engineering, Technion Institute of Technology, Haifa, 3200003, Israel."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Li Y",
+            "lastName": "Li",
+            "firstName": "Yumin",
+            "initials": "Y",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0002-3557-5969"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "State Key Laboratory of Bioelectronics, School of Instrument Science and Engineering, Southeast University, Nanjing 210096, People's Republic of China."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Liu C",
+            "lastName": "Liu",
+            "firstName": "Chengyu",
+            "initials": "C",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0003-1965-3020"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "State Key Laboratory of Bioelectronics, School of Instrument Science and Engineering, Southeast University, Nanjing 210096, People's Republic of China."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Liu J",
+            "lastName": "Liu",
+            "firstName": "Jing",
+            "initials": "J",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0003-3088-1673"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Analog Devices Inc, San Jose, CA 95124, United States of America."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Lu L",
+            "lastName": "Lu",
+            "firstName": "Lei",
+            "initials": "L",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0001-9139-8955"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Engineering Science, University of Oxford, Oxford, OX3 7DQ, United Kingdom."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Mandic DP",
+            "lastName": "Mandic",
+            "firstName": "Danilo P",
+            "initials": "DP",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0001-8432-3963"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Electrical and Electronic Engineering, Imperial College London, London, SW7 2AZ, United Kingdom."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Marozas V",
+            "lastName": "Marozas",
+            "firstName": "Vaidotas",
+            "initials": "V",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0002-6879-5845"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Electronics Engineering, Kaunas University of Technology, 44249 Kaunas, Lithuania."
+                },
+                {
+                  "affiliation": "Biomedical Engineering Institute, Kaunas University of Technology, 44249 Kaunas, Lithuania."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Mej\u00eda-Mej\u00eda E",
+            "lastName": "Mej\u00eda-Mej\u00eda",
+            "firstName": "Elisa",
+            "initials": "E",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0002-5357-4329"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Research Centre for Biomedical Engineering, City, University of London, London, EC1V 0HB, United Kingdom."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Mukkamala R",
+            "lastName": "Mukkamala",
+            "firstName": "Ramakrishna",
+            "initials": "R",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0001-8918-4050"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Bioengineering and Department of Anesthesiology and Perioperative Medicine, University of Pittsburgh, Pittsburgh, Pennsylvania, United States of America."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Nitzan M",
+            "lastName": "Nitzan",
+            "firstName": "Meir",
+            "initials": "M",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0001-9555-1435"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Physics/Electro-Optic Engineering, Lev Academic Center, 91160 Jerusalem, Israel."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Pereira T",
+            "lastName": "Pereira",
+            "firstName": "Tania",
+            "initials": "T",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0003-1681-2436"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "INESC TEC-Institute for Systems and Computer Engineering, Technology and Science, Porto, 4200-465, Portugal."
+                },
+                {
+                  "affiliation": "Faculty of Engineering, University of Porto, Porto, 4200-465, Portugal."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Poon CCY",
+            "lastName": "Poon",
+            "firstName": "Carmen C Y",
+            "initials": "CCY",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0001-7717-4752"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "GMed IT, Hong Kong, People's Republic of China."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Ramella-Roman JC",
+            "lastName": "Ramella-Roman",
+            "firstName": "Jessica C",
+            "initials": "JC",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0002-5710-6004"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Biomedical Engineering and Herbert Wertheim College of Medicine, Florida International University, Miami, FL 33174, United States of America."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Saarinen H",
+            "lastName": "Saarinen",
+            "firstName": "Harri",
+            "initials": "H",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0002-9807-6681"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Tampere Heart Hospital, Wellbeing Services County of Pirkanmaa, Tampere, 33520, Finland."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Shandhi MMH",
+            "lastName": "Shandhi",
+            "firstName": "Md Mobashir Hasan",
+            "initials": "MMH",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0001-9541-529X"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Biomedical Engineering, Duke University, Durham, NC 27708-0187, United States of America."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Shin H",
+            "lastName": "Shin",
+            "firstName": "Hangsik",
+            "initials": "H",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0002-3353-0310"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Digital Medicine, Asan Medical Center, University of Ulsan College of Medicine, Seoul, 05505, Republic of Korea."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Stansby G",
+            "lastName": "Stansby",
+            "firstName": "Gerard",
+            "initials": "G",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0001-5539-3049"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Faculty of Medical Sciences, Newcastle University, Newcastle upon Tyne, NE2 4HH, United Kingdom."
+                },
+                {
+                  "affiliation": "Northern Vascular Centre, Freeman Hospital, Newcastle upon Tyne, NE7 7DN, United Kingdom."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Tamura T",
+            "lastName": "Tamura",
+            "firstName": "Toshiyo",
+            "initials": "T",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0002-8514-4200"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Future Robotics Organization, Waseda University, Tokyo, 1698050, Japan."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Vehkaoja A",
+            "lastName": "Vehkaoja",
+            "firstName": "Antti",
+            "initials": "A",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0003-3721-3467"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Finnish Cardiovascular Research Center Tampere, Faculty of Medicine and Health Technology, Tampere University, Tampere, 33720, Finland."
+                },
+                {
+                  "affiliation": "PulseOn Ltd, Espoo, 02150, Finland."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Wang WK",
+            "lastName": "Wang",
+            "firstName": "Will Ke",
+            "initials": "WK",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0003-1444-5468"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Biomedical Engineering, Duke University, Durham, NC 27708-0187, United States of America."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Zhang YT",
+            "lastName": "Zhang",
+            "firstName": "Yuan-Ting",
+            "initials": "YT",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0003-4150-5470"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Hong Kong Center for Cerebrocardiovascular Health Engineering (COCHE), Hong Kong Science and Technology Park, Hong Kong, 999077, People's Republic of China."
+                },
+                {
+                  "affiliation": "Department of Biomedical Engineering, City University of Hong Kong, Hong Kong, 999077, People's Republic of China."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Zhao N",
+            "lastName": "Zhao",
+            "firstName": "Ni",
+            "initials": "N",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0002-1536-8516"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Electronic Engineering, The Chinese University of Hong Kong, Hong Kong."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Zheng D",
+            "lastName": "Zheng",
+            "firstName": "Dingchang",
+            "initials": "D",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0001-8077-4548"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Research Centre for Intelligent Healthcare, Coventry University, Coventry, CV1 5RW, United Kingdom."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Zhu T",
+            "lastName": "Zhu",
+            "firstName": "Tingting",
+            "initials": "T",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0002-1552-5630"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Engineering Science, University of Oxford, Oxford, OX3 7DQ, United Kingdom."
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "authorIdList": {
+        "authorId": [
+          {
+            "type": "ORCID",
+            "value": "0000-0001-5102-6540"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0001-5539-3049"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0001-5956-7034"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0001-7285-0715"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0001-7498-6413"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0001-7506-2300"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0001-7717-4752"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0001-8077-4548"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0001-8432-3963"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0001-8641-9299"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0001-8742-0072"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0001-8918-4050"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0001-9139-8955"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0001-9478-5571"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0001-9541-529X"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0001-9555-1435"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0002-1297-0691"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0002-1536-8516"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0002-1552-5630"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0002-2868-485X"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0002-3241-8183"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0002-3269-2852"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0002-3353-0310"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0002-3557-5969"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0002-4863-776X"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0002-5322-8469"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0002-5357-4329"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0002-5709-201X"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0002-5710-6004"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0002-6453-5114"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0002-6879-5845"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0002-6988-492X"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0002-7263-0533"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0002-8111-6421"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0002-8514-4200"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0002-9807-6681"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0003-0467-7791"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0003-1272-0550"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0003-1444-5468"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0003-1681-2436"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0003-1831-0202"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0003-1965-3020"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0003-2290-0854"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0003-3088-1673"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0003-3434-9254"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0003-3721-3467"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0003-3836-8655"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0003-4150-5470"
+          },
+          {
+            "type": "ORCID",
+            "value": "0009-0008-0416-5423"
+          }
+        ]
+      },
+      "dataLinksTagsList": {
+        "dataLinkstag": [
+          "altmetrics"
+        ]
+      },
+      "journalInfo": {
+        "issue": "11",
+        "volume": "44",
+        "journalIssueId": 3659996,
+        "dateOfPublication": "2023 Nov",
+        "monthOfPublication": 11,
+        "yearOfPublication": 2023,
+        "journal": {
+          "medlineAbbreviation": "Physiol Meas",
+          "title": "Physiological measurement",
+          "essn": "1361-6579",
+          "issn": "0967-3334",
+          "nlmid": "9306921",
+          "isoabbreviation": "Physiol Meas"
+        },
+        "printPublicationDate": "2023-11-01"
+      },
+      "pubYear": "2023",
+      "abstractText": "Photoplethysmography is a key sensing technology which is used in wearable devices such as smartwatches and fitness trackers. Currently, photoplethysmography sensors are used to monitor physiological parameters including heart rate and heart rhythm, and to track activities like sleep and exercise. Yet, wearable photoplethysmography has potential to provide much more information on health and wellbeing, which could inform clinical decision making. This Roadmap outlines directions for research and development to realise the full potential of wearable photoplethysmography. Experts discuss key topics within the areas of sensor design, signal processing, clinical applications, and research directions. Their perspectives provide valuable guidance to researchers developing wearable photoplethysmography technology.",
+      "affiliation": "Department of Public Health and Primary Care, University of Cambridge, Cambridge, CB1 8RN, United Kingdom.",
+      "publicationStatus": "epublish",
+      "language": "eng",
+      "pubModel": "Electronic",
+      "pubTypeList": {
+        "pubType": [
+          "Research Support, Non-U.S. Gov't",
+          "review-article",
+          "Review",
+          "Journal Article",
+          "Research Support, N.I.H., Extramural"
+        ]
+      },
+      "grantsList": {
+        "grant": [
+          {
+            "agency": "Sichuan Science and Technology Program",
+            "grantId": "2021YFH0179",
+            "orderIn": 0
+          },
+          {
+            "agency": "British Heart Foundation",
+            "acronym": "BHF_",
+            "grantId": "FS/20/20/34626",
+            "orderIn": 0
+          },
+          {
+            "agency": "National Institutes of Health",
+            "grantId": "HL146470",
+            "orderIn": 0
+          },
+          {
+            "agency": "Instituto de Salud Carlos III",
+            "orderIn": 0
+          },
+          {
+            "agency": "Japan Agency for Medical Research and Development",
+            "grantId": "20dk0310111h0201",
+            "orderIn": 0
+          },
+          {
+            "agency": "National Institute of Mental Health",
+            "grantId": "U01MH110925",
+            "orderIn": 0
+          },
+          {
+            "agency": "Gobierno de Aragon",
+            "grantId": "BSICoS T39-20R",
+            "orderIn": 0
+          },
+          {
+            "agency": "NIHR Oxford Biomedical Research Centre",
+            "orderIn": 0
+          },
+          {
+            "agency": "Ministry of Education, Culture, Sports, Science and Technology",
+            "grantId": "21K12760",
+            "orderIn": 0
+          },
+          {
+            "agency": "European Cooperation in Science and Technology",
+            "grantId": "CA18216",
+            "orderIn": 0
+          },
+          {
+            "agency": "Royal Academy of Engineering",
+            "orderIn": 0
+          },
+          {
+            "agency": "Lietuvos Mokslo Taryba",
+            "grantId": "01.2.2-LMT-K-718-01-0030",
+            "orderIn": 0
+          },
+          {
+            "agency": "Engineering and Physical Sciences Research Council",
+            "grantId": "EP/P008461",
+            "orderIn": 0
+          },
+          {
+            "agency": "National Research Foundation of Korea",
+            "grantId": "NRF-2018R1D1A3B07046442",
+            "orderIn": 0
+          },
+          {
+            "agency": "European Regional Development Fund",
+            "grantId": "PID2021-126734OB-C21",
+            "orderIn": 0
+          },
+          {
+            "agency": "NIMH NIH HHS",
+            "acronym": "MH",
+            "grantId": "U01 MH110925",
+            "orderIn": 0
+          },
+          {
+            "agency": "Hong Kong Innovation and Technology Commission",
+            "orderIn": 0
+          },
+          {
+            "agency": "Innovation and Technology Commission",
+            "orderIn": 0
+          },
+          {
+            "agency": "UK Research and Innovation",
+            "orderIn": 0
+          },
+          {
+            "agency": "Oxford Suzhou Centre for Advanced Research",
+            "orderIn": 0
+          },
+          {
+            "agency": "National Science Foundation Engineering Research Center for Precise Advanced Technologies and Health Systems for Underserved Populations",
+            "grantId": "1648451",
+            "orderIn": 0
+          },
+          {
+            "agency": "Fondo Europeo de Desarrollo Regional",
+            "grantId": "BSICoS T39-20R",
+            "orderIn": 0
+          },
+          {
+            "agency": "NHLBI NIH HHS",
+            "acronym": "HL",
+            "grantId": "R01 HL146470",
+            "orderIn": 0
+          },
+          {
+            "agency": "Research Grants Council of Hong Kong",
+            "grantId": "RGC 14209620",
+            "orderIn": 0
+          },
+          {
+            "agency": "NCATS NIH HHS",
+            "acronym": "TR",
+            "grantId": "UL1 TR002378",
+            "orderIn": 0
+          },
+          {
+            "agency": "National Center for Advancing Translational Sciences",
+            "grantId": "UL1TR002378",
+            "orderIn": 0
+          }
+        ]
+      },
+      "meshHeadingList": {
+        "meshHeading": [
+          {
+            "majorTopic_YN": "Y",
+            "descriptorName": "Photoplethysmography"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Heart Rate",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "PH",
+                  "qualifierName": "physiology"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Signal Processing, Computer-Assisted"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Fitness Trackers"
+          },
+          {
+            "majorTopic_YN": "Y",
+            "descriptorName": "Wearable Electronic Devices"
+          }
+        ]
+      },
+      "keywordList": {
+        "keyword": [
+          "Blood pressure",
+          "Sensor",
+          "Fitness",
+          "Signal processing",
+          "cardiovascular",
+          "Physiological Monitoring",
+          "Smartwatch"
+        ]
+      },
+      "subsetList": {
+        "subset": [
+          {
+            "code": "IM",
+            "name": "Index Medicus"
+          }
+        ]
+      },
+      "fullTextUrlList": {
+        "fullTextUrl": [
+          {
+            "availability": "Subscription required",
+            "availabilityCode": "S",
+            "documentStyle": "doi",
+            "site": "DOI",
+            "url": "https://doi.org/10.1088/1361-6579/acead2"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "html",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC10686289"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "pdf",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC10686289?pdf=render"
+          }
+        ]
+      },
+      "isOpenAccess": "Y",
+      "inEPMC": "Y",
+      "inPMC": "Y",
+      "citedByCount": 121,
+      "hasReferences": "Y",
+      "hasTextMinedTerms": "Y",
+      "hasDbCrossReferences": "N",
+      "hasPDF": "Y",
+      "hasBook": "N",
+      "hasSuppl": "N",
+      "hasLabsLinks": "Y",
+      "hasData": "N",
+      "license": "cc by",
+      "authMan": "N",
+      "epmcAuthMan": "N",
+      "nihAuthMan": "N",
+      "hasTMAccessionNumbers": "N",
+      "dateOfCompletion": "2023-11-30",
+      "dateOfCreation": "2023-07-26",
+      "dateOfRevision": "2026-05-14",
+      "electronicPublicationDate": "2023-11-29",
+      "firstPublicationDate": "2023-11-29",
+      "firstIndexDate": "2023-07-28",
+      "fullTextReceivedDate": "2025-02-04",
+      "hasEvaluations": "N"
+    },
+    {
+      "id": "22912423",
+      "source": "MED",
+      "pmid": "22912423",
+      "pmcid": "PMC3476882",
+      "fullTextIdList": {
+        "fullTextId": [
+          "PMC3476882"
+        ]
+      },
+      "doi": "10.2337/dc12-0841",
+      "title": "Obstructive sleep apnea in young lean men: impact on insulin sensitivity and secretion.",
+      "authorString": "Pamidi S, Wroblewski K, Broussard J, Day A, Hanlon EC, Abraham V, Tasali E.",
+      "authorList": {
+        "author": [
+          {
+            "fullName": "Pamidi S",
+            "lastName": "Pamidi",
+            "firstName": "Sushmita",
+            "initials": "S",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Medicine, University of Chicago, Chicago, IL, USA. sushmita.pamidi@mail.mcgill.ca"
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Wroblewski K",
+            "lastName": "Wroblewski",
+            "firstName": "Kristen",
+            "initials": "K"
+          },
+          {
+            "fullName": "Broussard J",
+            "lastName": "Broussard",
+            "firstName": "Josiane",
+            "initials": "J"
+          },
+          {
+            "fullName": "Day A",
+            "lastName": "Day",
+            "firstName": "Andrew",
+            "initials": "A",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0002-1797-7438"
+            }
+          },
+          {
+            "fullName": "Hanlon EC",
+            "lastName": "Hanlon",
+            "firstName": "Erin C",
+            "initials": "EC"
+          },
+          {
+            "fullName": "Abraham V",
+            "lastName": "Abraham",
+            "firstName": "Varghese",
+            "initials": "V"
+          },
+          {
+            "fullName": "Tasali E",
+            "lastName": "Tasali",
+            "firstName": "Esra",
+            "initials": "E"
+          }
+        ]
+      },
+      "authorIdList": {
+        "authorId": [
+          {
+            "type": "ORCID",
+            "value": "0000-0002-1797-7438"
+          }
+        ]
+      },
+      "dataLinksTagsList": {
+        "dataLinkstag": [
+          "altmetrics",
+          "recommended_reviews"
+        ]
+      },
+      "journalInfo": {
+        "issue": "11",
+        "volume": "35",
+        "journalIssueId": 1977182,
+        "dateOfPublication": "2012 Nov",
+        "monthOfPublication": 11,
+        "yearOfPublication": 2012,
+        "journal": {
+          "medlineAbbreviation": "Diabetes Care",
+          "title": "Diabetes care",
+          "essn": "1935-5548",
+          "issn": "0149-5992",
+          "nlmid": "7805975",
+          "isoabbreviation": "Diabetes Care"
+        },
+        "printPublicationDate": "2012-11-01"
+      },
+      "pubYear": "2012",
+      "pageInfo": "2384-2389",
+      "abstractText": "<h4>Objective</h4>To assess whether the presence of obstructive sleep apnea (OSA) affects glucose metabolism in young, lean individuals who are healthy and free of cardiometabolic disease.<h4>Research design and methods</h4>In a prospective design, 52 healthy men (age 18-30 years; BMI 18-25 kg/m(2)) underwent laboratory polysomnogram followed by a morning oral glucose tolerance test (OGTT). We stratified all subjects according to the presence or absence of ethnicity-based diabetes risk and family history of diabetes. We then used a frequency-matching approach and randomly selected individuals without OSA, yielding a total of 20 control men without OSA and 12 men with OSA. Indices of glucose tolerance, insulin sensitivity, and insulin secretion (early phase and total) were compared between men with OSA and control subjects. The incremental areas under the glucose (incAUC(glu)) and insulin (incAUC(ins)) curves were calculated using the trapezoidal method from 0 to 120 min during the OGTT.<h4>Results</h4>Men with OSA and control subjects were similar in terms of age, BMI, ethnicity-based diabetes risk, family history of diabetes, and level of exercise. Both groups had normal systolic and diastolic blood pressure and fasting lipid levels. After ingestion of a glucose load, men with OSA had 27% lower insulin sensitivity (estimated by Matsuda index) and 37% higher total insulin secretion (incAUC(ins)) than the control subjects, despite comparable glucose levels (incAUC(glu)).<h4>Conclusions</h4>In young, lean, and healthy men who are free of cardiometabolic disease, the presence of OSA is associated with insulin resistance and a compensatory rise in insulin secretion to maintain normal glucose tolerance. Thus, OSA may increase the risk of type 2 diabetes independently of traditional cardiometabolic risk factors.",
+      "affiliation": "Department of Medicine, University of Chicago, Chicago, IL, USA. sushmita.pamidi@mail.mcgill.ca",
+      "publicationStatus": "ppublish",
+      "language": "eng",
+      "pubModel": "Print-Electronic",
+      "pubTypeList": {
+        "pubType": [
+          "Research Support, Non-U.S. Gov't",
+          "research-article",
+          "Journal Article",
+          "Research Support, N.I.H., Extramural"
+        ]
+      },
+      "grantsList": {
+        "grant": [
+          {
+            "agency": "NCATS NIH HHS",
+            "acronym": "TR",
+            "grantId": "KL2 TR000431",
+            "orderIn": 0
+          },
+          {
+            "agency": "NIA NIH HHS",
+            "acronym": "AG",
+            "grantId": "P01 AG11412",
+            "orderIn": 0
+          },
+          {
+            "agency": "NICHD NIH HHS",
+            "acronym": "HD",
+            "grantId": "P50 HD057796",
+            "orderIn": 0
+          },
+          {
+            "agency": "NHLBI NIH HHS",
+            "acronym": "HL",
+            "grantId": "R01 HL86459",
+            "orderIn": 0
+          },
+          {
+            "agency": "NHLBI NIH HHS",
+            "acronym": "HL",
+            "grantId": "R01 HL086459",
+            "orderIn": 0
+          },
+          {
+            "agency": "NCRR NIH HHS",
+            "acronym": "RR",
+            "grantId": "UL1 RR024999",
+            "orderIn": 0
+          },
+          {
+            "agency": "NCRR NIH HHS",
+            "acronym": "RR",
+            "grantId": "P41 RR013642",
+            "orderIn": 0
+          }
+        ]
+      },
+      "meshHeadingList": {
+        "meshHeading": [
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Humans"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Sleep Apnea, Obstructive",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "Y",
+                  "abbreviation": "ME",
+                  "qualifierName": "metabolism"
+                },
+                {
+                  "majorTopic_YN": "Y",
+                  "abbreviation": "PP",
+                  "qualifierName": "physiopathology"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Insulin Resistance",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "Y",
+                  "abbreviation": "PH",
+                  "qualifierName": "physiology"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Thinness",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "Y",
+                  "abbreviation": "ME",
+                  "qualifierName": "metabolism"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Insulin",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "Y",
+                  "abbreviation": "ME",
+                  "qualifierName": "metabolism"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Prospective Studies"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Adolescent"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Adult"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Male"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Young Adult"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Insulin Secretion"
+          }
+        ]
+      },
+      "chemicalList": {
+        "chemical": [
+          {
+            "name": "Insulin",
+            "registryNumber": "0"
+          }
+        ]
+      },
+      "subsetList": {
+        "subset": [
+          {
+            "code": "IM",
+            "name": "Index Medicus"
+          }
+        ]
+      },
+      "fullTextUrlList": {
+        "fullTextUrl": [
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "pdf",
+            "site": "Unpaywall",
+            "url": "https://care.diabetesjournals.org/content/diacare/35/11/2384.full.pdf"
+          },
+          {
+            "availability": "Subscription required",
+            "availabilityCode": "S",
+            "documentStyle": "doi",
+            "site": "DOI",
+            "url": "https://doi.org/10.2337/dc12-0841"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "html",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC3476882"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "pdf",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC3476882?pdf=render"
+          }
+        ]
+      },
+      "isOpenAccess": "Y",
+      "inEPMC": "Y",
+      "inPMC": "Y",
+      "citedByCount": 99,
+      "hasReferences": "Y",
+      "hasTextMinedTerms": "Y",
+      "hasDbCrossReferences": "N",
+      "hasPDF": "Y",
+      "hasBook": "N",
+      "hasSuppl": "N",
+      "hasLabsLinks": "Y",
+      "hasData": "N",
+      "license": "cc by-nc-nd",
+      "authMan": "N",
+      "epmcAuthMan": "N",
+      "nihAuthMan": "N",
+      "hasTMAccessionNumbers": "N",
+      "dateOfCompletion": "2013-04-17",
+      "dateOfCreation": "2012-08-23",
+      "dateOfRevision": "2026-11-08",
+      "electronicPublicationDate": "2012-08-21",
+      "firstPublicationDate": "2012-08-21",
+      "firstIndexDate": "2012-08-23",
+      "fullTextReceivedDate": "2025-02-02",
+      "hasEvaluations": "N"
+    },
+    {
+      "id": "35609941",
+      "source": "MED",
+      "pmid": "35609941",
+      "pmcid": "PMC9539471",
+      "fullTextIdList": {
+        "fullTextId": [
+          "PMC9539471"
+        ]
+      },
+      "doi": "10.1111/jsr.13616",
+      "title": "Obstructive sleep apnea: transition from pathophysiology to an integrative disease model.",
+      "authorString": "McNicholas WT, Pevernagie D.",
+      "authorList": {
+        "author": [
+          {
+            "fullName": "McNicholas WT",
+            "lastName": "McNicholas",
+            "firstName": "Walter T",
+            "initials": "WT",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0001-5927-2738"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Respiratory and Sleep Medicine, St Vincent's Hospital Group, School of Medicine, University College Dublin, Dublin, Ireland."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Pevernagie D",
+            "lastName": "Pevernagie",
+            "firstName": "Dirk",
+            "initials": "D",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0002-7372-8583"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Respiratory Medicine, Ghent University Hospital, Ghent, Belgium."
+                },
+                {
+                  "affiliation": "Department of Internal Medicine and Paediatrics, Faculty of Medicine and Health Sciences, Ghent University, Ghent, Belgium."
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "authorIdList": {
+        "authorId": [
+          {
+            "type": "ORCID",
+            "value": "0000-0001-5927-2738"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0002-7372-8583"
+          }
+        ]
+      },
+      "dataLinksTagsList": {
+        "dataLinkstag": [
+          "altmetrics",
+          "supporting_data"
+        ]
+      },
+      "journalInfo": {
+        "issue": "4",
+        "volume": "31",
+        "journalIssueId": 3397358,
+        "dateOfPublication": "2022 Aug",
+        "monthOfPublication": 8,
+        "yearOfPublication": 2022,
+        "journal": {
+          "medlineAbbreviation": "J Sleep Res",
+          "title": "Journal of sleep research",
+          "essn": "1365-2869",
+          "issn": "0962-1105",
+          "nlmid": "9214441",
+          "isoabbreviation": "J Sleep Res"
+        },
+        "printPublicationDate": "2022-08-01"
+      },
+      "pubYear": "2022",
+      "pageInfo": "e13616",
+      "abstractText": "Obstructive sleep apnea (OSA) is characterised by recurring episodes of upper airway obstruction during sleep and the fundamental abnormality reflects the inability of the upper airway dilating muscles to withstand the negative forces generated within the upper airway during inspiration. Factors that result in narrowing of the oropharynx such as abnormal craniofacial anatomy, soft tissue accumulation in the neck, and rostral fluid shift in the recumbent position increase the collapsing forces within the airway. The counteracting forces of upper airway dilating muscles, especially the genioglossus, are negatively influenced by sleep onset, inadequacy of the genioglossus responsiveness, ventilatory instability, especially post arousal, and loop gain. OSA is frequently associated with comorbidities that include metabolic, cardiovascular, renal, pulmonary, and neuropsychiatric, and there is growing evidence of bidirectional relationships between OSA and comorbidity, especially for heart failure, metabolic syndrome, and stroke. A detailed understanding of the complex pathophysiology of OSA encourages the development of therapies targeted at pathophysiological endotypes and facilitates a move towards precision medicine as a potential alternative to continuous positive airway pressure therapy in selected patients.",
+      "affiliation": "Department of Respiratory and Sleep Medicine, St Vincent's Hospital Group, School of Medicine, University College Dublin, Dublin, Ireland.",
+      "publicationStatus": "ppublish",
+      "language": "eng",
+      "pubModel": "Print-Electronic",
+      "pubTypeList": {
+        "pubType": [
+          "review-article",
+          "Review",
+          "Journal Article"
+        ]
+      },
+      "meshHeadingList": {
+        "meshHeading": [
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Tongue"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Humans"
+          },
+          {
+            "majorTopic_YN": "Y",
+            "descriptorName": "Sleep Apnea, Obstructive",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "CO",
+                  "qualifierName": "complications"
+                },
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "TH",
+                  "qualifierName": "therapy"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Continuous Positive Airway Pressure"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Arousal",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "PH",
+                  "qualifierName": "physiology"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Sleep",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "PH",
+                  "qualifierName": "physiology"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "keywordList": {
+        "keyword": [
+          "Diagnosis",
+          "Treatment",
+          "Pathophysiology",
+          "epidemiology",
+          "obstructive sleep apnea",
+          "Comorbidity"
+        ]
+      },
+      "subsetList": {
+        "subset": [
+          {
+            "code": "IM",
+            "name": "Index Medicus"
+          }
+        ]
+      },
+      "fullTextUrlList": {
+        "fullTextUrl": [
+          {
+            "availability": "Subscription required",
+            "availabilityCode": "S",
+            "documentStyle": "doi",
+            "site": "DOI",
+            "url": "https://doi.org/10.1111/jsr.13616"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "html",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC9539471"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "pdf",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC9539471?pdf=render"
+          }
+        ]
+      },
+      "isOpenAccess": "Y",
+      "inEPMC": "Y",
+      "inPMC": "Y",
+      "citedByCount": 97,
+      "hasReferences": "Y",
+      "hasTextMinedTerms": "Y",
+      "hasDbCrossReferences": "N",
+      "hasPDF": "Y",
+      "hasBook": "N",
+      "hasSuppl": "N",
+      "hasLabsLinks": "Y",
+      "hasData": "Y",
+      "license": "cc by-nc-nd",
+      "authMan": "N",
+      "epmcAuthMan": "N",
+      "nihAuthMan": "N",
+      "hasTMAccessionNumbers": "Y",
+      "tmAccessionTypeList": {
+        "accessionType": [
+          "nct",
+          "doi"
+        ]
+      },
+      "dateOfCompletion": "2022-07-29",
+      "dateOfCreation": "2022-05-24",
+      "dateOfRevision": "2025-07-28",
+      "electronicPublicationDate": "2022-05-24",
+      "firstPublicationDate": "2022-05-24",
+      "firstIndexDate": "2022-05-25",
+      "fullTextReceivedDate": "2022-10-17",
+      "hasEvaluations": "N"
+    },
+    {
+      "id": "29402071",
+      "source": "MED",
+      "pmid": "29402071",
+      "pmcid": "PMC5836576",
+      "fullTextIdList": {
+        "fullTextId": [
+          "PMC5836576"
+        ]
+      },
+      "doi": "10.5853/jos.2017.02887",
+      "title": "Sleep Disturbances as a Risk Factor for Stroke.",
+      "authorString": "Koo DL, Nam H, Thomas RJ, Yun CH.",
+      "authorList": {
+        "author": [
+          {
+            "fullName": "Koo DL",
+            "lastName": "Koo",
+            "firstName": "Dae Lim",
+            "initials": "DL",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Neurology, Seoul Metropolitan Government Seoul National University Boramae Medical Center, Seoul National University College of Medicine, Seoul, Korea."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Nam H",
+            "lastName": "Nam",
+            "firstName": "Hyunwoo",
+            "initials": "H",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Neurology, Seoul Metropolitan Government Seoul National University Boramae Medical Center, Seoul National University College of Medicine, Seoul, Korea."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Thomas RJ",
+            "lastName": "Thomas",
+            "firstName": "Robert J",
+            "initials": "RJ",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Division of Pulmonary, Critical Care and Sleep Medicine, Department of Medicine, Beth Israel Deaconess Medical Center, Boston, MA, USA."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Yun CH",
+            "lastName": "Yun",
+            "firstName": "Chang-Ho",
+            "initials": "CH",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Neurology, Bundang Clinical Neuroscience Institute, Seoul National University Bundang Hospital, Seoul National University College of Medicine, Seongnam, Korea."
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "dataLinksTagsList": {
+        "dataLinkstag": [
+          "altmetrics",
+          "supporting_data"
+        ]
+      },
+      "journalInfo": {
+        "issue": "1",
+        "volume": "20",
+        "journalIssueId": 2647429,
+        "dateOfPublication": "2018 Jan",
+        "monthOfPublication": 1,
+        "yearOfPublication": 2018,
+        "journal": {
+          "medlineAbbreviation": "J Stroke",
+          "title": "Journal of stroke",
+          "essn": "2287-6405",
+          "issn": "2287-6391",
+          "nlmid": "101602023",
+          "isoabbreviation": "J Stroke"
+        },
+        "printPublicationDate": "2018-01-01"
+      },
+      "pubYear": "2018",
+      "pageInfo": "12-32",
+      "abstractText": "Sleep, a vital process of human being, is carefully orchestrated by the brain and consists of cyclic transitions between rapid eye movement (REM) and non-REM (NREM) sleep. Autonomic tranquility during NREM sleep is characterized by vagal dominance and stable breathing, providing an opportunity for the cardiovascular-neural axis to restore homeostasis, in response to use, distress or fatigue inflicted during wakefulness. Abrupt irregular swings in sympathovagal balance during REM sleep act as phasic loads on the resting cardiovascular system. Any causes of sleep curtailment or fragmentation such as sleep restriction, sleep apnea, insomnia, periodic limb movements during sleep, and shift work, not only impair cardiovascular restoration but also impose a stress on the cardiovascular system. Sleep disturbances have been reported to play a role in the development of stroke and other cardiovascular disorders. This review aims to provide updated information on the role of abnormal sleep in the development of stroke, to discuss the implications of recent research findings, and to help both stroke clinicians and researchers understand the importance of identification and management of sleep pathology for stroke prevention and care.",
+      "affiliation": "Department of Neurology, Seoul Metropolitan Government Seoul National University Boramae Medical Center, Seoul National University College of Medicine, Seoul, Korea.",
+      "publicationStatus": "ppublish",
+      "language": "eng",
+      "pubModel": "Print-Electronic",
+      "pubTypeList": {
+        "pubType": [
+          "review-article",
+          "Review",
+          "Journal Article"
+        ]
+      },
+      "keywordList": {
+        "keyword": [
+          "Sleep",
+          "Cardiovascular system",
+          "Stroke",
+          "Homeostasis",
+          "Sleep apnea syndromes",
+          "sleep initiation and maintenance disorders"
+        ]
+      },
+      "fullTextUrlList": {
+        "fullTextUrl": [
+          {
+            "availability": "Subscription required",
+            "availabilityCode": "S",
+            "documentStyle": "doi",
+            "site": "DOI",
+            "url": "https://doi.org/10.5853/jos.2017.02887"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "html",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC5836576"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "pdf",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC5836576?pdf=render"
+          }
+        ]
+      },
+      "isOpenAccess": "Y",
+      "inEPMC": "Y",
+      "inPMC": "Y",
+      "citedByCount": 89,
+      "hasReferences": "Y",
+      "hasTextMinedTerms": "Y",
+      "hasDbCrossReferences": "N",
+      "hasPDF": "Y",
+      "hasBook": "N",
+      "hasSuppl": "N",
+      "hasLabsLinks": "Y",
+      "hasData": "Y",
+      "license": "cc by-nc",
+      "authMan": "N",
+      "epmcAuthMan": "N",
+      "nihAuthMan": "N",
+      "hasTMAccessionNumbers": "Y",
+      "tmAccessionTypeList": {
+        "accessionType": [
+          "doi"
+        ]
+      },
+      "dateOfCreation": "2018-02-07",
+      "dateOfRevision": "2020-09-29",
+      "electronicPublicationDate": "2018-01-31",
+      "firstPublicationDate": "2018-01-31",
+      "firstIndexDate": "2018-02-06",
+      "fullTextReceivedDate": "2025-02-03",
+      "hasEvaluations": "N"
+    },
+    {
+      "id": "23963470",
+      "source": "MED",
+      "pmid": "23963470",
+      "pmcid": "PMC4057632",
+      "fullTextIdList": {
+        "fullTextId": [
+          "PMC4057632"
+        ]
+      },
+      "doi": "10.1007/s00415-013-7065-1",
+      "title": "The relationship among restless legs syndrome (Willis-Ekbom Disease), hypertension, cardiovascular disease, and cerebrovascular disease.",
+      "authorString": "Ferini-Strambi L, Walters AS, Sica D.",
+      "authorList": {
+        "author": [
+          {
+            "fullName": "Ferini-Strambi L",
+            "lastName": "Ferini-Strambi",
+            "firstName": "Luigi",
+            "initials": "L",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0003-2867-5424"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Sleep Disorders Center, Vita-Salute San Raffaele University, Milan, Italy, ferinistrambi.luigi@hsr.it."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Walters AS",
+            "lastName": "Walters",
+            "firstName": "Arthur S",
+            "initials": "AS"
+          },
+          {
+            "fullName": "Sica D",
+            "lastName": "Sica",
+            "firstName": "Domenic",
+            "initials": "D"
+          }
+        ]
+      },
+      "authorIdList": {
+        "authorId": [
+          {
+            "type": "ORCID",
+            "value": "0000-0003-2867-5424"
+          }
+        ]
+      },
+      "dataLinksTagsList": {
+        "dataLinkstag": [
+          "supporting_data"
+        ]
+      },
+      "journalInfo": {
+        "issue": "6",
+        "volume": "261",
+        "journalIssueId": 2170805,
+        "dateOfPublication": "2014 Jun",
+        "monthOfPublication": 6,
+        "yearOfPublication": 2014,
+        "journal": {
+          "medlineAbbreviation": "J Neurol",
+          "title": "Journal of neurology",
+          "essn": "1432-1459",
+          "issn": "0340-5354",
+          "nlmid": "0423161",
+          "isoabbreviation": "J Neurol"
+        },
+        "printPublicationDate": "2014-06-01"
+      },
+      "pubYear": "2014",
+      "pageInfo": "1051-1068",
+      "abstractText": "Untreated sleep disorders may contribute to secondary causes of uncontrolled hypertension, cardiovascular disease (CVD), and stroke. Restless legs syndrome, or Willis-Ekbom Disease (RLS/WED), is a common sensorimotor disorder with a circadian rhythmicity defined by an uncontrollable urge to move the legs that worsens during periods of inactivity or at rest in the evening, often resulting in sleep disruptions. Sleep disorders such as insomnia and obstructive sleep apnea (OSA) are established risk factors for increased risk of hypertension and vascular diseases. This literature review outlines the lessons learned from studies demonstrating insomnia and OSA as risk factors for hypertension and vascular diseases to support the epidemiologic and physiologic evidence suggesting a similar increase in hypertension and vascular disease risk due to RLS. Understanding the relationships between RLS and hypertension, CVD, and stroke has important implications for reducing the risks associated with these diseases.",
+      "affiliation": "Sleep Disorders Center, Vita-Salute San Raffaele University, Milan, Italy, ferinistrambi.luigi@hsr.it.",
+      "publicationStatus": "ppublish",
+      "language": "eng",
+      "pubModel": "Print-Electronic",
+      "pubTypeList": {
+        "pubType": [
+          "Research Support, Non-U.S. Gov't",
+          "review-article",
+          "Review",
+          "Journal Article"
+        ]
+      },
+      "meshHeadingList": {
+        "meshHeading": [
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Humans"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Cerebrovascular Disorders",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "Y",
+                  "abbreviation": "CO",
+                  "qualifierName": "complications"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Restless Legs Syndrome",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "Y",
+                  "abbreviation": "CO",
+                  "qualifierName": "complications"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Cardiovascular Diseases",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "Y",
+                  "abbreviation": "CO",
+                  "qualifierName": "complications"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Hypertension",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "Y",
+                  "abbreviation": "CO",
+                  "qualifierName": "complications"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "subsetList": {
+        "subset": [
+          {
+            "code": "IM",
+            "name": "Index Medicus"
+          }
+        ]
+      },
+      "fullTextUrlList": {
+        "fullTextUrl": [
+          {
+            "availability": "Subscription required",
+            "availabilityCode": "S",
+            "documentStyle": "doi",
+            "site": "DOI",
+            "url": "https://doi.org/10.1007/s00415-013-7065-1"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "html",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC4057632"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "pdf",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC4057632?pdf=render"
+          }
+        ]
+      },
+      "isOpenAccess": "Y",
+      "inEPMC": "Y",
+      "inPMC": "Y",
+      "citedByCount": 89,
+      "hasReferences": "Y",
+      "hasTextMinedTerms": "Y",
+      "hasDbCrossReferences": "N",
+      "hasPDF": "Y",
+      "hasBook": "N",
+      "hasSuppl": "N",
+      "hasLabsLinks": "N",
+      "hasData": "Y",
+      "license": "cc by",
+      "authMan": "N",
+      "epmcAuthMan": "N",
+      "nihAuthMan": "N",
+      "hasTMAccessionNumbers": "Y",
+      "tmAccessionTypeList": {
+        "accessionType": [
+          "doi"
+        ]
+      },
+      "dateOfCompletion": "2015-02-02",
+      "dateOfCreation": "2013-08-22",
+      "dateOfRevision": "2022-03-18",
+      "electronicPublicationDate": "2013-08-21",
+      "firstPublicationDate": "2013-08-21",
+      "firstIndexDate": "2013-08-22",
+      "fullTextReceivedDate": "2020-07-11",
+      "hasEvaluations": "N"
+    },
+    {
+      "id": "11737928",
+      "source": "MED",
+      "pmid": "11737928",
+      "pmcid": "PMC64798",
+      "fullTextIdList": {
+        "fullTextId": [
+          "PMC64798"
+        ]
+      },
+      "doi": "10.1186/rr79",
+      "title": "Obstructive sleep apnea and vascular disease.",
+      "authorString": "Lanfranchi P, Somers VK.",
+      "authorList": {
+        "author": [
+          {
+            "fullName": "Lanfranchi P",
+            "lastName": "Lanfranchi",
+            "firstName": "P",
+            "initials": "P",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Mayo Clinic, Rochester, Minnesota 55905, USA."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Somers VK",
+            "lastName": "Somers",
+            "firstName": "V K",
+            "initials": "VK"
+          }
+        ]
+      },
+      "journalInfo": {
+        "issue": "6",
+        "volume": "2",
+        "journalIssueId": 1035702,
+        "dateOfPublication": "2001 ",
+        "monthOfPublication": 0,
+        "yearOfPublication": 2001,
+        "journal": {
+          "medlineAbbreviation": "Respir Res",
+          "title": "Respiratory research",
+          "essn": "1465-993X",
+          "issn": "1465-9921",
+          "nlmid": "101090633",
+          "isoabbreviation": "Respir Res"
+        },
+        "printPublicationDate": "2001-01-01"
+      },
+      "pubYear": "2001",
+      "pageInfo": "315-319",
+      "abstractText": "There is emerging evidence linking obstructive sleep apnea (OSA) to vascular disease, including hypertension. This relationship may be independent of co-morbidity, such as obesity. Even apparently healthy OSA patients have evidence of subtle functional vascular abnormalities that are known to occur in patients with hypertension and atherosclerosis. Untreated OSA may possibly contribute to the initiation and/or progression of pathophysiologic mechanisms involved in hypertension, heart failure, cardiac ischemia and stroke. This brief commentary will examine the evidence and mechanisms linking OSA to vascular disease.",
+      "affiliation": "Mayo Clinic, Rochester, Minnesota 55905, USA.",
+      "publicationStatus": "ppublish",
+      "language": "eng",
+      "pubModel": "Print-Electronic",
+      "pubTypeList": {
+        "pubType": [
+          "Research Support, U.S. Gov't, P.H.S.",
+          "Research Support, Non-U.S. Gov't",
+          "research-article",
+          "Review",
+          "Journal Article"
+        ]
+      },
+      "grantsList": {
+        "grant": [
+          {
+            "agency": "NCRR NIH HHS",
+            "acronym": "RR",
+            "grantId": "M01-RR00585",
+            "orderIn": 0
+          },
+          {
+            "agency": "NHLBI NIH HHS",
+            "acronym": "HL",
+            "grantId": "R01 HL065176",
+            "orderIn": 0
+          },
+          {
+            "agency": "NCRR NIH HHS",
+            "acronym": "RR",
+            "grantId": "M01 RR000585",
+            "orderIn": 0
+          },
+          {
+            "agency": "NHLBI NIH HHS",
+            "acronym": "HL",
+            "grantId": "R01 HL061560",
+            "orderIn": 0
+          },
+          {
+            "agency": "NHLBI NIH HHS",
+            "acronym": "HL",
+            "grantId": "HL61580",
+            "orderIn": 0
+          },
+          {
+            "agency": "NHLBI NIH HHS",
+            "acronym": "HL",
+            "grantId": "HL65176",
+            "orderIn": 0
+          },
+          {
+            "agency": "FIC NIH HHS",
+            "acronym": "TW",
+            "grantId": "R03 TWO 1148",
+            "orderIn": 0
+          }
+        ]
+      },
+      "meshHeadingList": {
+        "meshHeading": [
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Animals"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Humans"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Sleep Apnea Syndromes",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "Y",
+                  "abbreviation": "CO",
+                  "qualifierName": "complications"
+                },
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "PP",
+                  "qualifierName": "physiopathology"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Vascular Diseases",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "Y",
+                  "abbreviation": "ET",
+                  "qualifierName": "etiology"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Hypertension",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "ET",
+                  "qualifierName": "etiology"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Circadian Rhythm"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Blood Pressure"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Stroke",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "ET",
+                  "qualifierName": "etiology"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "subsetList": {
+        "subset": [
+          {
+            "code": "IM",
+            "name": "Index Medicus"
+          }
+        ]
+      },
+      "fullTextUrlList": {
+        "fullTextUrl": [
+          {
+            "availability": "Subscription required",
+            "availabilityCode": "S",
+            "documentStyle": "doi",
+            "site": "DOI",
+            "url": "https://doi.org/10.1186/rr79"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "html",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC64798"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "pdf",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC64798?pdf=render"
+          }
+        ]
+      },
+      "isOpenAccess": "Y",
+      "inEPMC": "Y",
+      "inPMC": "Y",
+      "citedByCount": 83,
+      "hasReferences": "Y",
+      "hasTextMinedTerms": "Y",
+      "hasDbCrossReferences": "N",
+      "hasPDF": "Y",
+      "hasBook": "N",
+      "hasSuppl": "N",
+      "hasLabsLinks": "N",
+      "hasData": "N",
+      "authMan": "N",
+      "epmcAuthMan": "N",
+      "nihAuthMan": "N",
+      "hasTMAccessionNumbers": "N",
+      "dateOfCompletion": "2002-03-05",
+      "dateOfCreation": "2001-12-12",
+      "dateOfRevision": "2024-03-14",
+      "electronicPublicationDate": "2001-08-21",
+      "firstPublicationDate": "2001-08-21",
+      "firstIndexDate": "2009-12-23",
+      "fullTextReceivedDate": "2025-02-02",
+      "hasEvaluations": "N"
+    },
+    {
+      "id": "31726771",
+      "source": "MED",
+      "pmid": "31726771",
+      "pmcid": "PMC6891618",
+      "fullTextIdList": {
+        "fullTextId": [
+          "PMC6891618"
+        ]
+      },
+      "doi": "10.3390/s19224934",
+      "title": "A Systematic Review of Detecting Sleep Apnea Using Deep Learning.",
+      "authorString": "Mostafa SS, Mendon\u00e7a F, Ravelo-Garc\u00eda AG, Morgado-Dias F.",
+      "authorList": {
+        "author": [
+          {
+            "fullName": "Mostafa SS",
+            "lastName": "Mostafa",
+            "firstName": "Sheikh Shanawaz",
+            "initials": "SS",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0002-7677-0971"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Instituto Superior T\u00e9cnico, Universidade de Lisboa, 1049-001 Lisboa, Portugal."
+                },
+                {
+                  "affiliation": "Madeira Interactive Technologies Institute, 9020-105 Funchal, Portugal."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Mendon\u00e7a F",
+            "lastName": "Mendon\u00e7a",
+            "firstName": "F\u00e1bio",
+            "initials": "F",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0002-5107-3248"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Instituto Superior T\u00e9cnico, Universidade de Lisboa, 1049-001 Lisboa, Portugal."
+                },
+                {
+                  "affiliation": "Madeira Interactive Technologies Institute, 9020-105 Funchal, Portugal."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Ravelo-Garc\u00eda AG",
+            "lastName": "Ravelo-Garc\u00eda",
+            "firstName": "Antonio G",
+            "initials": "AG",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0002-8512-965X"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Institute for Technological Development and Innovation in Communications, Universidad de Las Palmas de Gran Canaria, 35001 Las Palmas, Spain."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Morgado-Dias F",
+            "lastName": "Morgado-Dias",
+            "firstName": "Fernando",
+            "initials": "F",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0001-7334-3993"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Faculdade de Ci\u00eancias Exatas e da Engenharia, Universidade da Madeira, 9000-082 Funchal, Portugal."
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "authorIdList": {
+        "authorId": [
+          {
+            "type": "ORCID",
+            "value": "0000-0001-7334-3993"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0002-5107-3248"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0002-7677-0971"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0002-8512-965X"
+          }
+        ]
+      },
+      "dataLinksTagsList": {
+        "dataLinkstag": [
+          "altmetrics",
+          "supporting_data"
+        ]
+      },
+      "journalInfo": {
+        "issue": "22",
+        "volume": "19",
+        "journalIssueId": 2879514,
+        "dateOfPublication": "2019 Nov",
+        "monthOfPublication": 11,
+        "yearOfPublication": 2019,
+        "journal": {
+          "medlineAbbreviation": "Sensors (Basel)",
+          "title": "Sensors (Basel, Switzerland)",
+          "essn": "1424-8220",
+          "issn": "1424-8220",
+          "nlmid": "101204366",
+          "isoabbreviation": "Sensors (Basel)"
+        },
+        "printPublicationDate": "2019-11-01"
+      },
+      "pubYear": "2019",
+      "pageInfo": "E4934",
+      "abstractText": "Sleep apnea is a sleep related disorder that significantly affects the population. Polysomnography, the gold standard, is expensive, inaccessible, uncomfortable and an expert technician is needed to score. Numerous researchers have proposed and implemented automatic scoring processes to address these issues, based on fewer sensors and automatic classification algorithms. Deep learning is gaining higher interest due to database availability, newly developed techniques, the possibility of producing machine created features and higher computing power that allows the algorithms to achieve better performance than the shallow classifiers. Therefore, the sleep apnea research has currently gained significant interest in deep learning. The goal of this work is to analyze the published research in the last decade, providing an answer to the research questions such as how to implement the different deep networks, what kind of pre-processing or feature extraction is needed, and the advantages and disadvantages of different kinds of networks. The employed signals, sensors, databases and implementation challenges were also considered. A systematic search was conducted on five indexing services from 2008-2018. A total of 255 papers were found and 21 were selected by considering the inclusion and exclusion criteria, using the preferred reporting items for systematic reviews and meta-analyses (PRISMA) approach.",
+      "affiliation": "Instituto Superior T\u00e9cnico, Universidade de Lisboa, 1049-001 Lisboa, Portugal.",
+      "publicationStatus": "epublish",
+      "language": "eng",
+      "pubModel": "Electronic",
+      "pubTypeList": {
+        "pubType": [
+          "Systematic Review",
+          "review-article",
+          "Journal Article"
+        ]
+      },
+      "grantsList": {
+        "grant": [
+          {
+            "agency": "MITIExcell - Excelencia Internacional de IDT&I NAS TIC provided by the Regional Government of Madeira",
+            "grantId": "Project Number M1420-01-01450FEDER0000002",
+            "orderIn": 0
+          },
+          {
+            "agency": "ARDITI - Ag\u00eancia Regional para o Desenvolvimento da Investiga\u00e7\u00e3o, Tecnologia e Inova\u00e7\u00e3o",
+            "grantId": "Project M1420-09-5369-FSE-000001-PhD Studentship",
+            "orderIn": 0
+          },
+          {
+            "agency": "MITIExcell - Excelencia Internacional de IDT&amp;amp;I NAS TIC  provided by the Regional Government of Madeira",
+            "grantId": "Project Number M1420-01-01450FEDER0000002",
+            "orderIn": 0
+          },
+          {
+            "agency": "Portuguese Foundation for Science and Technology",
+            "grantId": "Projeto Estrat\u00e9gico UID/EEA/50009/2019",
+            "orderIn": 0
+          }
+        ]
+      },
+      "meshHeadingList": {
+        "meshHeading": [
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Humans"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Sleep Apnea Syndromes",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "Y",
+                  "abbreviation": "DI",
+                  "qualifierName": "diagnosis"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "Y",
+            "descriptorName": "Deep Learning"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Neural Networks, Computer"
+          }
+        ]
+      },
+      "keywordList": {
+        "keyword": [
+          "Sleep Apnea",
+          "Rnn",
+          "Cnn",
+          "Deep Learning",
+          "Deep Neural Network",
+          "Sensors For Sleep Apnea"
+        ]
+      },
+      "subsetList": {
+        "subset": [
+          {
+            "code": "IM",
+            "name": "Index Medicus"
+          }
+        ]
+      },
+      "fullTextUrlList": {
+        "fullTextUrl": [
+          {
+            "availability": "Subscription required",
+            "availabilityCode": "S",
+            "documentStyle": "doi",
+            "site": "DOI",
+            "url": "https://doi.org/10.3390/s19224934"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "html",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC6891618"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "pdf",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC6891618?pdf=render"
+          }
+        ]
+      },
+      "isOpenAccess": "Y",
+      "inEPMC": "Y",
+      "inPMC": "Y",
+      "citedByCount": 80,
+      "hasReferences": "Y",
+      "hasTextMinedTerms": "Y",
+      "hasDbCrossReferences": "N",
+      "hasPDF": "Y",
+      "hasBook": "N",
+      "hasSuppl": "N",
+      "hasLabsLinks": "Y",
+      "hasData": "Y",
+      "license": "cc by",
+      "authMan": "N",
+      "epmcAuthMan": "N",
+      "nihAuthMan": "N",
+      "hasTMAccessionNumbers": "Y",
+      "tmAccessionTypeList": {
+        "accessionType": [
+          "doi"
+        ]
+      },
+      "dateOfCompletion": "2020-04-13",
+      "dateOfCreation": "2019-11-16",
+      "dateOfRevision": "2025-05-16",
+      "electronicPublicationDate": "2019-11-12",
+      "firstPublicationDate": "2019-11-12",
+      "firstIndexDate": "2019-11-15",
+      "fullTextReceivedDate": "2025-02-03",
+      "hasEvaluations": "N"
+    },
+    {
+      "id": "29147581",
+      "source": "MED",
+      "pmid": "29147581",
+      "pmcid": "PMC5632858",
+      "fullTextIdList": {
+        "fullTextId": [
+          "PMC5632858"
+        ]
+      },
+      "doi": "10.1155/2017/1848375",
+      "title": "Review of and Updates on Hypertension in Obstructive Sleep Apnea.",
+      "authorString": "Ahmad M, Makati D, Akbar S.",
+      "authorList": {
+        "author": [
+          {
+            "fullName": "Ahmad M",
+            "lastName": "Ahmad",
+            "firstName": "Masood",
+            "initials": "M",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Medicine, West Virginia University School of Medicine, Morgantown, WV, USA."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Makati D",
+            "lastName": "Makati",
+            "firstName": "Devan",
+            "initials": "D",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Medicine, West Virginia University School of Medicine, Morgantown, WV, USA."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Akbar S",
+            "lastName": "Akbar",
+            "firstName": "Sana",
+            "initials": "S",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0001-6614-9797"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Medicine, Division of Nephrology, West Virginia University School of Medicine, Morgantown, WV, USA."
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "authorIdList": {
+        "authorId": [
+          {
+            "type": "ORCID",
+            "value": "0000-0001-6614-9797"
+          }
+        ]
+      },
+      "dataLinksTagsList": {
+        "dataLinkstag": [
+          "altmetrics",
+          "supporting_data"
+        ]
+      },
+      "journalInfo": {
+        "volume": "2017",
+        "journalIssueId": 2518639,
+        "dateOfPublication": "2017 ",
+        "monthOfPublication": 0,
+        "yearOfPublication": 2017,
+        "journal": {
+          "medlineAbbreviation": "Int J Hypertens",
+          "title": "International journal of hypertension",
+          "essn": "2090-0392",
+          "issn": "2090-0384",
+          "nlmid": "101538881",
+          "isoabbreviation": "Int J Hypertens"
+        },
+        "printPublicationDate": "2017-01-01"
+      },
+      "pubYear": "2017",
+      "pageInfo": "1848375",
+      "abstractText": "Obstructive sleep apnea (OSA) is a prevalent sleep disorder as is hypertension (HTN) in the 21st century with the rising incidence of obesity. Numerous studies have shown a strong association of OSA with cardiovascular morbidity and mortality. There is overwhelming evidence supporting the relationship between OSA and hypertension (HTN). The pathophysiology of HTN in OSA is complex and dependent on various factors such as sympathetic tone, renin-angiotensin-aldosterone system, endothelial dysfunction, and altered baroreceptor reflexes. The treatment of OSA is multifactorial ranging from CPAP to oral appliances to lifestyle modifications to antihypertensive drugs. OSA and HTN both need prompt diagnosis and treatment to help address the growing cardiovascular morbidity and mortality due to these two entities.",
+      "affiliation": "Department of Medicine, West Virginia University School of Medicine, Morgantown, WV, USA.",
+      "publicationStatus": "ppublish",
+      "language": "eng",
+      "pubModel": "Print-Electronic",
+      "pubTypeList": {
+        "pubType": [
+          "review-article",
+          "Review",
+          "Journal Article"
+        ]
+      },
+      "fullTextUrlList": {
+        "fullTextUrl": [
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "pdf",
+            "site": "Unpaywall",
+            "url": "http://downloads.hindawi.com/journals/ijhy/2017/1848375.pdf"
+          },
+          {
+            "availability": "Subscription required",
+            "availabilityCode": "S",
+            "documentStyle": "doi",
+            "site": "DOI",
+            "url": "https://doi.org/10.1155/2017/1848375"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "html",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC5632858"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "pdf",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC5632858?pdf=render"
+          }
+        ]
+      },
+      "isOpenAccess": "Y",
+      "inEPMC": "Y",
+      "inPMC": "Y",
+      "citedByCount": 79,
+      "hasReferences": "Y",
+      "hasTextMinedTerms": "Y",
+      "hasDbCrossReferences": "N",
+      "hasPDF": "Y",
+      "hasBook": "N",
+      "hasSuppl": "N",
+      "hasLabsLinks": "Y",
+      "hasData": "Y",
+      "license": "cc by",
+      "authMan": "N",
+      "epmcAuthMan": "N",
+      "nihAuthMan": "N",
+      "hasTMAccessionNumbers": "Y",
+      "tmAccessionTypeList": {
+        "accessionType": [
+          "doi"
+        ]
+      },
+      "dateOfCreation": "2017-11-18",
+      "dateOfRevision": "2022-03-31",
+      "electronicPublicationDate": "2017-09-24",
+      "firstPublicationDate": "2017-09-24",
+      "firstIndexDate": "2017-11-18",
+      "fullTextReceivedDate": "2025-02-05",
+      "hasEvaluations": "N"
+    },
+    {
+      "id": "38355150",
+      "source": "MED",
+      "pmid": "38355150",
+      "pmcid": "PMC10865098",
+      "fullTextIdList": {
+        "fullTextId": [
+          "PMC10865098"
+        ]
+      },
+      "doi": "10.1183/16000617.0166-2023",
+      "title": "REM sleep obstructive sleep apnoea.",
+      "authorString": "Bonsignore MR, Mazzuca E, Baiamonte P, Bouckaert B, Verbeke W, Pevernagie DA.",
+      "authorList": {
+        "author": [
+          {
+            "fullName": "Bonsignore MR",
+            "lastName": "Bonsignore",
+            "firstName": "Maria R",
+            "initials": "MR",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0002-4875-7796"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "PROMISE Department, University of Palermo, Institute for Biomedical Research and Innovation (IRIB), National Research Council (CNR), Palermo, Italy mariarosaria.bonsignore@unipa.it."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Mazzuca E",
+            "lastName": "Mazzuca",
+            "firstName": "Emilia",
+            "initials": "E",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Respiratory Diseases, Cervello Hospital, AO Villa Sofia-Cervello, Palermo, Italy."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Baiamonte P",
+            "lastName": "Baiamonte",
+            "firstName": "Pierpaolo",
+            "initials": "P",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Respiratory Diseases, Cervello Hospital, AO Villa Sofia-Cervello, Palermo, Italy."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Bouckaert B",
+            "lastName": "Bouckaert",
+            "firstName": "Bernard",
+            "initials": "B",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0003-4363-1024"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Respiratory Diseases and Sleep Disorders Centre, AZ Delta, Rumbeke, Belgium."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Verbeke W",
+            "lastName": "Verbeke",
+            "firstName": "Wim",
+            "initials": "W",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Respiratory Diseases and Sleep Disorders Centre, AZ Delta, Rumbeke, Belgium."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Pevernagie DA",
+            "lastName": "Pevernagie",
+            "firstName": "Dirk A",
+            "initials": "DA",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0002-7372-8583"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Respiratory Diseases and Sleep Disorders Centre, AZ Delta, Rumbeke, Belgium."
+                },
+                {
+                  "affiliation": "Department Internal Medicine and Paediatrics, Faculty of Medicine and Health Sciences, Ghent University, Gent, Belgium."
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "authorIdList": {
+        "authorId": [
+          {
+            "type": "ORCID",
+            "value": "0000-0002-4875-7796"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0002-7372-8583"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0003-4363-1024"
+          }
+        ]
+      },
+      "dataLinksTagsList": {
+        "dataLinkstag": [
+          "altmetrics",
+          "supporting_data"
+        ]
+      },
+      "journalInfo": {
+        "issue": "171",
+        "volume": "33",
+        "journalIssueId": 3698975,
+        "dateOfPublication": "2024 Jan",
+        "monthOfPublication": 1,
+        "yearOfPublication": 2024,
+        "journal": {
+          "medlineAbbreviation": "Eur Respir Rev",
+          "title": "European respiratory review : an official journal of the European Respiratory Society",
+          "essn": "1600-0617",
+          "issn": "0905-9180",
+          "nlmid": "9111391",
+          "isoabbreviation": "Eur Respir Rev"
+        },
+        "printPublicationDate": "2024-01-01"
+      },
+      "pubYear": "2024",
+      "pageInfo": "230166",
+      "abstractText": "Obstructive sleep apnoea (OSA) can occur in both rapid eye movement (REM) and non-REM sleep or be limited to REM sleep, when the upper airway is most prone to collapse due to REM sleep atonia. Respiratory events are usually longer and more desaturating in REM than in NREM sleep. The prevalence of REM OSA is higher in women than in men and REM OSA usually occurs in the context of mild-moderate OSA based on the apnoea-hypopnoea index calculated for the entire sleep study. Studies have highlighted some detrimental consequences of REM OSA; for example, its frequent association with systemic hypertension and a degree of excessive daytime sleepiness similar to that found in nonsleep-stage-dependent OSA. Moreover, REM OSA could increase cardiometabolic risk. Continuous positive airway pressure (CPAP) treatment aimed at preventing REM OSA should be longer than the 4\u2005h usually considered as good compliance, since REM sleep occurs mostly during the second half of the night. Unfortunately, patients with REM OSA show poor adherence to CPAP. Alternative non-CPAP treatments might be a good choice for REM OSA, but data are lacking. This review summarises the available data on REM OSA and critically examines the weaknesses and strengths of existing literature.",
+      "affiliation": "PROMISE Department, University of Palermo, Institute for Biomedical Research and Innovation (IRIB), National Research Council (CNR), Palermo, Italy mariarosaria.bonsignore@unipa.it.",
+      "publicationStatus": "epublish",
+      "language": "eng",
+      "pubModel": "Electronic-Print",
+      "pubTypeList": {
+        "pubType": [
+          "research-article",
+          "Review",
+          "Journal Article"
+        ]
+      },
+      "meshHeadingList": {
+        "meshHeading": [
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Humans"
+          },
+          {
+            "majorTopic_YN": "Y",
+            "descriptorName": "Sleep Apnea, Obstructive",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "DI",
+                  "qualifierName": "diagnosis"
+                },
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "EP",
+                  "qualifierName": "epidemiology"
+                },
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "TH",
+                  "qualifierName": "therapy"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Polysomnography"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Continuous Positive Airway Pressure"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Patient Compliance"
+          },
+          {
+            "majorTopic_YN": "Y",
+            "descriptorName": "Sleep, REM"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Female"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Male"
+          }
+        ]
+      },
+      "subsetList": {
+        "subset": [
+          {
+            "code": "IM",
+            "name": "Index Medicus"
+          }
+        ]
+      },
+      "fullTextUrlList": {
+        "fullTextUrl": [
+          {
+            "availability": "Subscription required",
+            "availabilityCode": "S",
+            "documentStyle": "doi",
+            "site": "DOI",
+            "url": "https://doi.org/10.1183/16000617.0166-2023"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "html",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC10865098"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "pdf",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC10865098?pdf=render"
+          }
+        ]
+      },
+      "isOpenAccess": "Y",
+      "inEPMC": "Y",
+      "inPMC": "Y",
+      "citedByCount": 68,
+      "hasReferences": "Y",
+      "hasTextMinedTerms": "Y",
+      "hasDbCrossReferences": "N",
+      "hasPDF": "Y",
+      "hasBook": "N",
+      "hasSuppl": "N",
+      "hasLabsLinks": "Y",
+      "hasData": "Y",
+      "license": "cc by-nc",
+      "authMan": "N",
+      "epmcAuthMan": "N",
+      "nihAuthMan": "N",
+      "hasTMAccessionNumbers": "Y",
+      "tmAccessionTypeList": {
+        "accessionType": [
+          "doi"
+        ]
+      },
+      "dateOfCompletion": "2024-02-16",
+      "dateOfCreation": "2024-02-14",
+      "dateOfRevision": "2024-02-17",
+      "electronicPublicationDate": "2024-02-14",
+      "firstPublicationDate": "2024-01-01",
+      "firstIndexDate": "2024-02-15",
+      "fullTextReceivedDate": "2024-02-16",
+      "hasEvaluations": "N"
+    },
+    {
+      "id": "29997573",
+      "source": "MED",
+      "pmid": "29997573",
+      "pmcid": "PMC6030350",
+      "fullTextIdList": {
+        "fullTextId": [
+          "PMC6030350"
+        ]
+      },
+      "doi": "10.3389/fneur.2018.00505",
+      "title": "Obstructive Sleep Apnea With or Without Excessive Daytime Sleepiness: Clinical and Experimental Data-Driven Phenotyping.",
+      "authorString": "Garbarino S, Scoditti E, Lanteri P, Conte L, Magnavita N, Toraldo DM.",
+      "authorList": {
+        "author": [
+          {
+            "fullName": "Garbarino S",
+            "lastName": "Garbarino",
+            "firstName": "Sergio",
+            "initials": "S",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0002-8508-552X"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Neuroscience, Rehabilitation, Ophthalmology, Genetics and Maternal/Child Sciences, University of Genoa, Genoa, Italy."
+                },
+                {
+                  "affiliation": "Department of Health Sciences, University of Genoa, Genoa, Italy."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Scoditti E",
+            "lastName": "Scoditti",
+            "firstName": "Egeria",
+            "initials": "E",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0003-2753-8487"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Institute of Clinical Physiology, National Research Council (CNR), Lecce, Italy."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Lanteri P",
+            "lastName": "Lanteri",
+            "firstName": "Paola",
+            "initials": "P",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0001-7561-7724"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Neurological Science, G. Gaslini Institute, Genoa, Italy."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Conte L",
+            "lastName": "Conte",
+            "firstName": "Luana",
+            "initials": "L",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0002-8741-3478"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Interdisciplinary Laboratory of Applied Research in Medicine (DReAM), \"V Fazzi\" University Hospital, ASL Lecce, Lecce, Italy."
+                },
+                {
+                  "affiliation": "Department of Biological and Environmental Sciences and Technologies, University of Salento, Lecce, Italy."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Magnavita N",
+            "lastName": "Magnavita",
+            "firstName": "Nicola",
+            "initials": "N",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Institute of Public Health, Universit\u00e0 Cattolica del Sacro Cuore, Rome, Italy."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Toraldo DM",
+            "lastName": "Toraldo",
+            "firstName": "Domenico M",
+            "initials": "DM",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0003-0023-0212"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Rehabilitation Department, Cardio-Respiratory Care Unit, \"V Fazzi\" Hospital, ASL Lecce, Lecce, Italy."
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "authorIdList": {
+        "authorId": [
+          {
+            "type": "ORCID",
+            "value": "0000-0001-7561-7724"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0002-8508-552X"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0002-8741-3478"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0003-0023-0212"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0003-2753-8487"
+          }
+        ]
+      },
+      "dataLinksTagsList": {
+        "dataLinkstag": [
+          "altmetrics",
+          "supporting_data"
+        ]
+      },
+      "journalInfo": {
+        "volume": "9",
+        "journalIssueId": 2647770,
+        "dateOfPublication": "2018 ",
+        "monthOfPublication": 0,
+        "yearOfPublication": 2018,
+        "journal": {
+          "medlineAbbreviation": "Front Neurol",
+          "title": "Frontiers in neurology",
+          "essn": "1664-2295",
+          "issn": "1664-2295",
+          "nlmid": "101546899",
+          "isoabbreviation": "Front Neurol"
+        },
+        "printPublicationDate": "2018-01-01"
+      },
+      "pubYear": "2018",
+      "pageInfo": "505",
+      "abstractText": "<b>Introduction:</b> Obstructive sleep apnea (OSA) is a serious and prevalent medical condition with major consequences for health and safety. Excessive daytime sleepiness (EDS) is a common-but not universal-accompanying symptom. The purpose of this literature analysis is to understand whether the presence/absence of EDS is associated with different physiopathologic, prognostic, and therapeutic outcomes in OSA patients. <b>Methods:</b> Articles in English published in PubMed, Medline, and EMBASE between January 2000 and June 2017, focusing on no-EDS OSA patients, were critically reviewed. <b>Results:</b> A relevant percentage of OSA patients do not complain of EDS. EDS is a significant and independent predictor of incident cardiovascular disease (CVD) and is associated with all-cause mortality and an increased risk of metabolic syndrome and diabetes. Male gender, younger age, high body mass index, are predictors of EDS. The positive effects of nasal continuous positive airway pressure (CPAP) therapy on blood pressure, insulin resistance, fatal and non-fatal CVD, and endothelial dysfunction risk factors have been demonstrated in EDS-OSA patients, but results are inconsistent in no-EDS patients. The most sustainable cause of EDS is nocturnal hypoxemia and alterations of sleep architecture, including sleep fragmentation. These changes are less evident in no-EDS patients that seem less susceptible to the cortical effects of apneas. <b>Conclusions:</b> There is no consensus if we should consider OSA as a single disease with different phenotypes with or without EDS, or if there are different diseases with different genetic/epigenetic determinants, pathogenic mechanisms, prognosis, and treatment.The small number of studies focused on this issue indicates the need for further research in this area. Clinicians must carefully assess the presence or absence of EDS and decide accordingly the treatment. This approach could improve combination therapy targeted to a patient's specific pathology to enhance both efficacy and long-term adherence to OSA treatment and significantly reduce the social, economic, and health negative impact of OSA.",
+      "affiliation": "Department of Neuroscience, Rehabilitation, Ophthalmology, Genetics and Maternal/Child Sciences, University of Genoa, Genoa, Italy.",
+      "publicationStatus": "epublish",
+      "language": "eng",
+      "pubModel": "Electronic-eCollection",
+      "pubTypeList": {
+        "pubType": [
+          "research-article",
+          "Journal Article"
+        ]
+      },
+      "keywordList": {
+        "keyword": [
+          "Hypoxia",
+          "Sleep",
+          "Phenotype",
+          "obstructive sleep apnea",
+          "Continuous Positive Airway Pressure",
+          "Excessive Daytime Sleepiness"
+        ]
+      },
+      "fullTextUrlList": {
+        "fullTextUrl": [
+          {
+            "availability": "Subscription required",
+            "availabilityCode": "S",
+            "documentStyle": "doi",
+            "site": "DOI",
+            "url": "https://doi.org/10.3389/fneur.2018.00505"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "html",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC6030350"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "pdf",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC6030350?pdf=render"
+          }
+        ]
+      },
+      "isOpenAccess": "Y",
+      "inEPMC": "Y",
+      "inPMC": "Y",
+      "citedByCount": 68,
+      "hasReferences": "Y",
+      "hasTextMinedTerms": "Y",
+      "hasDbCrossReferences": "N",
+      "hasPDF": "Y",
+      "hasBook": "N",
+      "hasSuppl": "N",
+      "hasLabsLinks": "Y",
+      "hasData": "Y",
+      "license": "cc by",
+      "authMan": "N",
+      "epmcAuthMan": "N",
+      "nihAuthMan": "N",
+      "hasTMAccessionNumbers": "Y",
+      "tmAccessionTypeList": {
+        "accessionType": [
+          "doi"
+        ]
+      },
+      "dateOfCreation": "2018-07-13",
+      "dateOfRevision": "2020-10-01",
+      "electronicPublicationDate": "2018-06-27",
+      "firstPublicationDate": "2018-06-27",
+      "firstIndexDate": "2018-07-13",
+      "fullTextReceivedDate": "2025-02-03",
+      "hasEvaluations": "N"
+    },
+    {
+      "id": "27051291",
+      "source": "MED",
+      "pmid": "27051291",
+      "pmcid": "PMC4807890",
+      "fullTextIdList": {
+        "fullTextId": [
+          "PMC4807890"
+        ]
+      },
+      "doi": "10.2147/vhrm.s74703",
+      "title": "A clinical approach to obstructive sleep apnea as a risk factor for cardiovascular disease.",
+      "authorString": "Maeder MT, Schoch OD, Rickli H.",
+      "authorList": {
+        "author": [
+          {
+            "fullName": "Maeder MT",
+            "lastName": "Maeder",
+            "firstName": "Micha T",
+            "initials": "MT",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Cardiology, Kantonsspital St Gallen, St Gallen, Switzerland."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Schoch OD",
+            "lastName": "Schoch",
+            "firstName": "Otto D",
+            "initials": "OD",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0003-0492-7172"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Respiratory Medicine, Kantonsspital St Gallen, St Gallen, Switzerland."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Rickli H",
+            "lastName": "Rickli",
+            "firstName": "Hans",
+            "initials": "H",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Cardiology, Kantonsspital St Gallen, St Gallen, Switzerland."
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "authorIdList": {
+        "authorId": [
+          {
+            "type": "ORCID",
+            "value": "0000-0003-0492-7172"
+          }
+        ]
+      },
+      "dataLinksTagsList": {
+        "dataLinkstag": [
+          "altmetrics",
+          "supporting_data"
+        ]
+      },
+      "journalInfo": {
+        "volume": "12",
+        "journalIssueId": 2367372,
+        "dateOfPublication": "2016 ",
+        "monthOfPublication": 0,
+        "yearOfPublication": 2016,
+        "journal": {
+          "medlineAbbreviation": "Vasc Health Risk Manag",
+          "title": "Vascular health and risk management",
+          "essn": "1178-2048",
+          "issn": "1176-6344",
+          "nlmid": "101273479",
+          "isoabbreviation": "Vasc Health Risk Manag"
+        },
+        "printPublicationDate": "2016-01-01"
+      },
+      "pubYear": "2016",
+      "pageInfo": "85-103",
+      "abstractText": "Obstructive sleep apnea (OSA) is associated with cardiovascular risk factors, cardiovascular diseases, and increased mortality. Epidemiological studies have established these associations, and there are now numerous experimental and clinical studies which have provided information on the possible underlying mechanisms. Mechanistic proof-of-concept studies with surrogate endpoints have been performed to demonstrate that treatment of OSA by continuous positive airway pressure (CPAP) has the potential to reverse or at least to attenuate not only OSA but also the adverse cardiovascular effects associated with OSA. However, no randomized studies have been performed to demonstrate that treatment of OSA by CPAP improves clinical outcomes in patients with cardiovascular risk factors and/or established cardiovascular disease and concomitant OSA. In the present review, we summarize the current knowledge on the role of OSA as a potential cardiovascular risk factor, the impact of OSA on cardiac function, the role of OSA as a modifier of the course of cardiovascular diseases such as coronary artery disease, atrial fibrillation, and heart failure, and the insights from studies evaluating the impact of CPAP therapy on the cardiovascular features associated with OSA.",
+      "affiliation": "Department of Cardiology, Kantonsspital St Gallen, St Gallen, Switzerland.",
+      "publicationStatus": "epublish",
+      "language": "eng",
+      "pubModel": "Electronic-eCollection",
+      "pubTypeList": {
+        "pubType": [
+          "review-article",
+          "Review",
+          "Journal Article"
+        ]
+      },
+      "meshHeadingList": {
+        "meshHeading": [
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Humans"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Sleep Apnea, Obstructive",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "DI",
+                  "qualifierName": "diagnosis"
+                },
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "EP",
+                  "qualifierName": "epidemiology"
+                },
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "PP",
+                  "qualifierName": "physiopathology"
+                },
+                {
+                  "majorTopic_YN": "Y",
+                  "abbreviation": "TH",
+                  "qualifierName": "therapy"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Cardiovascular Diseases",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "DI",
+                  "qualifierName": "diagnosis"
+                },
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "EP",
+                  "qualifierName": "epidemiology"
+                },
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "PP",
+                  "qualifierName": "physiopathology"
+                },
+                {
+                  "majorTopic_YN": "Y",
+                  "abbreviation": "PC",
+                  "qualifierName": "prevention & control"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Treatment Outcome"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Continuous Positive Airway Pressure"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Prevalence"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Risk Assessment"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Risk Factors"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Ventricular Function"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Hemodynamics"
+          }
+        ]
+      },
+      "keywordList": {
+        "keyword": [
+          "Hypertension",
+          "Atrial fibrillation",
+          "Heart Failure",
+          "obstructive sleep apnea",
+          "risk",
+          "cardiovascular"
+        ]
+      },
+      "subsetList": {
+        "subset": [
+          {
+            "code": "IM",
+            "name": "Index Medicus"
+          }
+        ]
+      },
+      "fullTextUrlList": {
+        "fullTextUrl": [
+          {
+            "availability": "Subscription required",
+            "availabilityCode": "S",
+            "documentStyle": "doi",
+            "site": "DOI",
+            "url": "https://doi.org/10.2147/VHRM.S74703"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "html",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC4807890"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "pdf",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC4807890?pdf=render"
+          }
+        ]
+      },
+      "isOpenAccess": "Y",
+      "inEPMC": "Y",
+      "inPMC": "Y",
+      "citedByCount": 61,
+      "hasReferences": "Y",
+      "hasTextMinedTerms": "Y",
+      "hasDbCrossReferences": "N",
+      "hasPDF": "Y",
+      "hasBook": "N",
+      "hasSuppl": "N",
+      "hasLabsLinks": "Y",
+      "hasData": "Y",
+      "license": "cc by-nc",
+      "authMan": "N",
+      "epmcAuthMan": "N",
+      "nihAuthMan": "N",
+      "hasTMAccessionNumbers": "Y",
+      "tmAccessionTypeList": {
+        "accessionType": [
+          "doi"
+        ]
+      },
+      "dateOfCompletion": "2016-11-01",
+      "dateOfCreation": "2016-04-07",
+      "dateOfRevision": "2018-11-13",
+      "electronicPublicationDate": "2016-03-21",
+      "firstPublicationDate": "2016-03-21",
+      "firstIndexDate": "2016-04-07",
+      "fullTextReceivedDate": "2020-07-12",
+      "hasEvaluations": "N"
+    },
+    {
+      "id": "38892933",
+      "source": "MED",
+      "pmid": "38892933",
+      "pmcid": "PMC11172971",
+      "fullTextIdList": {
+        "fullTextId": [
+          "PMC11172971"
+        ]
+      },
+      "doi": "10.3390/jcm13113223",
+      "title": "The Effects of Obstructive Sleep Apnea on the Cardiovascular System: A Comprehensive Review.",
+      "authorString": "DiCaro MV, Lei K, Yee B, Tak T.",
+      "authorList": {
+        "author": [
+          {
+            "fullName": "DiCaro MV",
+            "lastName": "DiCaro",
+            "firstName": "Michael V",
+            "initials": "MV",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0003-3376-4608"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Medicine, Kirk Kerkorian School of Medicine at UNLV, Las Vegas, NV 89102, USA."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Lei K",
+            "lastName": "Lei",
+            "firstName": "KaChon",
+            "initials": "K",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0002-3696-195X"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Medicine, Kirk Kerkorian School of Medicine at UNLV, Las Vegas, NV 89102, USA."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Yee B",
+            "lastName": "Yee",
+            "firstName": "Brianna",
+            "initials": "B",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0009-0009-1948-5099"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Medicine, Kirk Kerkorian School of Medicine at UNLV, Las Vegas, NV 89102, USA."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Tak T",
+            "lastName": "Tak",
+            "firstName": "Tahir",
+            "initials": "T",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Medicine, Kirk Kerkorian School of Medicine at UNLV, Las Vegas, NV 89102, USA."
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "authorIdList": {
+        "authorId": [
+          {
+            "type": "ORCID",
+            "value": "0000-0002-3696-195X"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0003-3376-4608"
+          },
+          {
+            "type": "ORCID",
+            "value": "0009-0009-1948-5099"
+          }
+        ]
+      },
+      "dataLinksTagsList": {
+        "dataLinkstag": [
+          "altmetrics",
+          "supporting_data"
+        ]
+      },
+      "journalInfo": {
+        "issue": "11",
+        "volume": "13",
+        "journalIssueId": 3787944,
+        "dateOfPublication": "2024 May",
+        "monthOfPublication": 5,
+        "yearOfPublication": 2024,
+        "journal": {
+          "medlineAbbreviation": "J Clin Med",
+          "title": "Journal of clinical medicine",
+          "essn": "2077-0383",
+          "issn": "2077-0383",
+          "nlmid": "101606588",
+          "isoabbreviation": "J Clin Med"
+        },
+        "printPublicationDate": "2024-05-01"
+      },
+      "pubYear": "2024",
+      "pageInfo": "3223",
+      "abstractText": "Obstructive sleep apnea (OSA) is an increasingly relevant cause of cardiovascular morbidity worldwide. Although the association between OSA and the cardiovascular system is well-known, the extent of its effects is still a topic of interest, including pathophysiologic mechanisms, cardiovascular sequelae, and OSA therapies and their effects. Commonly described mechanisms of cardiovascular etiologies revolve around sympathetic activation, inflammation, and intermittent hypoxia resulting from OSA. Ultimately, these effects lead to manifestations in the cardiovascular system, such as arrhythmias, hypertension, and heart failure, among others. The resulting sequelae of OSA may also have differential effects based on gender and age; several studies suggest female gender to have more susceptibility to cardiovascular mortality, as well as an increase in age. Furthermore, several therapies for OSA, both established and emerging, show a reduction in cardiovascular morbidity and may even reduce cardiovascular burden. Namely, the establishment of CPAP has led to improvement in hypertension and cardiac function in patients with heart failure and even reduced the progression of early stages of atherosclerosis. Effective management of OSA decreases abnormal neural sympathetic activity, which results in better rhythm control and blood pressure control, both in waking and sleep cycles. With newer therapies for OSA, its effects on the cardiovascular system may be significantly reduced or even reversed after long-term management. The vast extent of OSA on the cardiovascular system, as well as current and future therapeutic strategies, will be described in detail in this review.",
+      "affiliation": "Department of Medicine, Kirk Kerkorian School of Medicine at UNLV, Las Vegas, NV 89102, USA.",
+      "publicationStatus": "epublish",
+      "language": "eng",
+      "pubModel": "Electronic",
+      "pubTypeList": {
+        "pubType": [
+          "review-article",
+          "Review",
+          "Journal Article"
+        ]
+      },
+      "keywordList": {
+        "keyword": [
+          "Hypertension",
+          "Atrial fibrillation",
+          "Stroke",
+          "Heart Failure",
+          "Sleep Apnea",
+          "Cpap Therapy"
+        ]
+      },
+      "fullTextUrlList": {
+        "fullTextUrl": [
+          {
+            "availability": "Subscription required",
+            "availabilityCode": "S",
+            "documentStyle": "doi",
+            "site": "DOI",
+            "url": "https://doi.org/10.3390/jcm13113223"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "html",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC11172971"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "pdf",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC11172971?pdf=render"
+          }
+        ]
+      },
+      "isOpenAccess": "Y",
+      "inEPMC": "Y",
+      "inPMC": "Y",
+      "citedByCount": 58,
+      "hasReferences": "Y",
+      "hasTextMinedTerms": "Y",
+      "hasDbCrossReferences": "N",
+      "hasPDF": "Y",
+      "hasBook": "N",
+      "hasSuppl": "N",
+      "hasLabsLinks": "Y",
+      "hasData": "Y",
+      "license": "cc by",
+      "authMan": "N",
+      "epmcAuthMan": "N",
+      "nihAuthMan": "N",
+      "hasTMAccessionNumbers": "Y",
+      "tmAccessionTypeList": {
+        "accessionType": [
+          "doi"
+        ]
+      },
+      "dateOfCreation": "2024-06-19",
+      "dateOfRevision": "2024-06-20",
+      "electronicPublicationDate": "2024-05-30",
+      "firstPublicationDate": "2024-05-30",
+      "firstIndexDate": "2024-06-19",
+      "fullTextReceivedDate": "2025-02-03",
+      "hasEvaluations": "N"
+    },
+    {
+      "id": "35262853",
+      "source": "MED",
+      "pmid": "35262853",
+      "pmcid": "PMC8904207",
+      "fullTextIdList": {
+        "fullTextId": [
+          "PMC8904207"
+        ]
+      },
+      "doi": "10.1007/s11325-022-02592-4",
+      "title": "Clinical applications of artificial intelligence in sleep medicine: a sleep clinician's perspective.",
+      "authorString": "Bandyopadhyay A, Goldstein C.",
+      "authorList": {
+        "author": [
+          {
+            "fullName": "Bandyopadhyay A",
+            "lastName": "Bandyopadhyay",
+            "firstName": "Anuja",
+            "initials": "A",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0001-9739-7355"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Pediatrics, Indiana University School of Medicine, Indianapolis, IN, USA. anubandy@iupui.edu."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Goldstein C",
+            "lastName": "Goldstein",
+            "firstName": "Cathy",
+            "initials": "C",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Neurology, University of Michigan, Ann Arbor, MI, USA."
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "authorIdList": {
+        "authorId": [
+          {
+            "type": "ORCID",
+            "value": "0000-0001-9739-7355"
+          }
+        ]
+      },
+      "dataLinksTagsList": {
+        "dataLinkstag": [
+          "altmetrics",
+          "supporting_data"
+        ]
+      },
+      "journalInfo": {
+        "issue": "1",
+        "volume": "27",
+        "journalIssueId": 3519963,
+        "dateOfPublication": "2023 Mar",
+        "monthOfPublication": 3,
+        "yearOfPublication": 2023,
+        "journal": {
+          "medlineAbbreviation": "Sleep Breath",
+          "title": "Sleep & breathing = Schlaf & Atmung",
+          "essn": "1522-1709",
+          "issn": "1520-9512",
+          "nlmid": "9804161",
+          "isoabbreviation": "Sleep Breath"
+        },
+        "printPublicationDate": "2023-03-01"
+      },
+      "pubYear": "2023",
+      "pageInfo": "39-55",
+      "abstractText": "<h4>Background</h4>The past few years have seen a rapid emergence of artificial intelligence (AI)-enabled technology in the field of sleep medicine. AI refers to the capability of computer systems to perform tasks conventionally considered to require human intelligence, such as speech recognition, decision-making, and visual recognition of patterns and objects. The practice of sleep tracking and measuring physiological signals in sleep is widely practiced. Therefore, sleep monitoring in both the laboratory and ambulatory environments results in the accrual of massive amounts of data that uniquely positions the field of sleep medicine to gain from AI.<h4>Method</h4>The purpose of this article is to provide a concise overview of relevant terminology, definitions, and use cases of AI in sleep medicine. This was supplemented by a thorough review of relevant published literature.<h4>Results</h4>Artificial intelligence has several applications in sleep medicine including sleep and respiratory event scoring in the sleep laboratory, diagnosing and managing sleep disorders, and population health. While still in its nascent stage, there are several challenges which preclude AI's generalizability and wide-reaching clinical applications. Overcoming these challenges will help integrate AI seamlessly within sleep medicine and augment clinical practice.<h4>Conclusion</h4>Artificial intelligence is a powerful tool in healthcare that may improve patient care, enhance diagnostic abilities, and augment the management of sleep disorders. However, there is a need to regulate and standardize existing machine learning algorithms prior to its inclusion in the sleep clinic.",
+      "affiliation": "Department of Pediatrics, Indiana University School of Medicine, Indianapolis, IN, USA. anubandy@iupui.edu.",
+      "publicationStatus": "ppublish",
+      "language": "eng",
+      "pubModel": "Print-Electronic",
+      "pubTypeList": {
+        "pubType": [
+          "review-article",
+          "Review",
+          "Journal Article"
+        ]
+      },
+      "meshHeadingList": {
+        "meshHeading": [
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Humans"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Sleep"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Algorithms"
+          },
+          {
+            "majorTopic_YN": "Y",
+            "descriptorName": "Artificial Intelligence"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Machine Learning"
+          },
+          {
+            "majorTopic_YN": "Y",
+            "descriptorName": "Sleep Wake Disorders"
+          }
+        ]
+      },
+      "keywordList": {
+        "keyword": [
+          "Artificial intelligence",
+          "Sleep Apnea",
+          "Machine Learning",
+          "disorders of excessive somnolence",
+          "Polysomnogram"
+        ]
+      },
+      "subsetList": {
+        "subset": [
+          {
+            "code": "IM",
+            "name": "Index Medicus"
+          }
+        ]
+      },
+      "fullTextUrlList": {
+        "fullTextUrl": [
+          {
+            "availability": "Subscription required",
+            "availabilityCode": "S",
+            "documentStyle": "doi",
+            "site": "DOI",
+            "url": "https://doi.org/10.1007/s11325-022-02592-4"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "html",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC8904207"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "pdf",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC8904207?pdf=render"
+          }
+        ]
+      },
+      "isOpenAccess": "Y",
+      "inEPMC": "Y",
+      "inPMC": "Y",
+      "citedByCount": 53,
+      "hasReferences": "Y",
+      "hasTextMinedTerms": "Y",
+      "hasDbCrossReferences": "N",
+      "hasPDF": "Y",
+      "hasBook": "N",
+      "hasSuppl": "N",
+      "hasLabsLinks": "Y",
+      "hasData": "Y",
+      "authMan": "N",
+      "epmcAuthMan": "N",
+      "nihAuthMan": "N",
+      "hasTMAccessionNumbers": "Y",
+      "tmAccessionTypeList": {
+        "accessionType": [
+          "doi"
+        ]
+      },
+      "dateOfCompletion": "2023-03-09",
+      "dateOfCreation": "2022-03-09",
+      "dateOfRevision": "2023-03-09",
+      "electronicPublicationDate": "2022-03-09",
+      "firstPublicationDate": "2022-03-09",
+      "firstIndexDate": "2022-03-10",
+      "fullTextReceivedDate": "2025-02-05",
+      "hasEvaluations": "N"
+    }
+  ]
+}

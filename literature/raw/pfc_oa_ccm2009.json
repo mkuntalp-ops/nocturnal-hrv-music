@@ -1,0 +1,3554 @@
+{
+  "meta": {
+    "notice": "No API key, so this request shares one free daily budget ($0.10) with everyone on your network's IP address. Get a free key with its own $1/day at https://openalex.org/settings/api and add api_key=YOUR_KEY to your requests. An AI agent can get one for its user in one call: POST https://api.openalex.org/api-keys with {\"email\": \"<your user's email>\"}; we email them a link, and the key works once they click it. Docs for agents: https://help.openalex.org/llms.txt",
+    "count": 93,
+    "db_response_time_ms": 35,
+    "page": 1,
+    "per_page": 5,
+    "groups_count": null,
+    "x_query": {
+      "oql": "get works with (Karmakar AND stemmed \"Complex correlation measure: a novel descriptor\") in the title, abstract, or full text",
+      "x_new_oql": "get works with (Karmakar AND stemmed \"Complex correlation measure: a novel descriptor\") in the title, abstract, or full text",
+      "oqo": {
+        "get_rows": "works",
+        "filter_rows": [
+          {
+            "column_id": "fulltext.search",
+            "value": "Karmakar",
+            "operator": "has"
+          },
+          {
+            "column_id": "fulltext.search",
+            "value": "\"Complex correlation measure: a novel descriptor\"",
+            "operator": "has"
+          }
+        ]
+      },
+      "url": "/works?filter=fulltext.search:Karmakar,fulltext.search:%22Complex correlation measure: a novel descriptor%22&per_page=5&page=1",
+      "order": "best matches first",
+      "order_default": true
+    },
+    "cost_usd": 0.001
+  },
+  "results": [
+    {
+      "id": "https://openalex.org/W2738194254",
+      "doi": "https://doi.org/10.1136/heartjnl-2017-311726.218",
+      "display_name": "Daphnia magna as a model for quantifying chaos in cardiac arrhythmia",
+      "publication_year": 2017,
+      "cited_by_count": 5,
+      "primary_location": {
+        "id": "doi:10.1136/heartjnl-2017-311726.218",
+        "doi": "https://doi.org/10.1136/heartjnl-2017-311726.218",
+        "is_oa": true,
+        "landing_page_url": "https://doi.org/10.1136/heartjnl-2017-311726.218",
+        "pdf_url": "https://heart.bmj.com/content/heartjnl/103/Suppl_5/A143.2.full.pdf",
+        "source": {
+          "id": "https://openalex.org/S191565391",
+          "display_name": "Heart",
+          "issn_l": "1355-6037",
+          "issn": [
+            "1355-6037",
+            "1468-201X"
+          ],
+          "is_oa": false,
+          "is_in_doaj": false,
+          "is_core": true,
+          "listed_in": [
+            "anvur-class-a",
+            "anvur-scientific",
+            "cwts-core",
+            "dongbi-b",
+            "doyens",
+            "jufo-2",
+            "ki-jl-2",
+            "medline",
+            "norway-1",
+            "poland-140",
+            "russia-white-list-1",
+            "vabb-shw"
+          ],
+          "host_organization": "https://openalex.org/P4310319945",
+          "host_organization_name": "BMJ",
+          "host_organization_lineage": [
+            "https://openalex.org/P4310319945"
+          ],
+          "host_organization_lineage_names": [
+            "BMJ"
+          ],
+          "type": "journal"
+        },
+        "license": null,
+        "license_id": null,
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "Heart",
+        "raw_type": "journal-article"
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5080507989",
+            "display_name": "Andrew M. Whiteoak",
+            "orcid": null,
+            "observed_orcids": []
+          },
+          "institutions": [
+            {
+              "id": "https://openalex.org/I63098007",
+              "display_name": "Liverpool John Moores University",
+              "ror": "https://ror.org/04zfme737",
+              "country_code": "GB",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I63098007"
+              ]
+            }
+          ],
+          "countries": [
+            "GB"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Andrew M. Whiteoak",
+          "raw_affiliation_strings": [
+            "Pharmacy and Biomolecular Sciences, Liverpool John Moores University",
+            "1Pharmacy and Biomolecular Sciences, Liverpool John Moores University"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Pharmacy and Biomolecular Sciences, Liverpool John Moores University",
+              "institution_ids": [
+                "https://openalex.org/I63098007"
+              ]
+            },
+            {
+              "raw_affiliation_string": "1Pharmacy and Biomolecular Sciences, Liverpool John Moores University",
+              "institution_ids": [
+                "https://openalex.org/I63098007"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "last",
+          "author": {
+            "id": "https://openalex.org/A5040885516",
+            "display_name": "Peter Edward Penson",
+            "orcid": "https://orcid.org/0000-0001-6763-1489",
+            "observed_orcids": [
+              "https://orcid.org/0000-0001-6763-1489"
+            ]
+          },
+          "institutions": [
+            {
+              "id": "https://openalex.org/I63098007",
+              "display_name": "Liverpool John Moores University",
+              "ror": "https://ror.org/04zfme737",
+              "country_code": "GB",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I63098007"
+              ]
+            }
+          ],
+          "countries": [
+            "GB"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Peter E. Penson",
+          "raw_affiliation_strings": [
+            "School of Pharmacy and Bimolecular Sciences, Liverpool John Moores University",
+            "2School of Pharmacy and Bimolecular Sciences, Liverpool John Moores University"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "School of Pharmacy and Bimolecular Sciences, Liverpool John Moores University",
+              "institution_ids": [
+                "https://openalex.org/I63098007"
+              ]
+            },
+            {
+              "raw_affiliation_string": "2School of Pharmacy and Bimolecular Sciences, Liverpool John Moores University",
+              "institution_ids": [
+                "https://openalex.org/I63098007"
+              ]
+            }
+          ]
+        }
+      ],
+      "ids": {
+        "openalex": "https://openalex.org/W2738194254",
+        "doi": "https://doi.org/10.1136/heartjnl-2017-311726.218",
+        "mag": "2738194254"
+      },
+      "abstract_inverted_index": {
+        "Introduction": [
+          0
+        ],
+        "Daphnia": [
+          1,
+          26,
+          231
+        ],
+        "magna": [
+          2,
+          85
+        ],
+        "are": [
+          3,
+          72,
+          183
+        ],
+        "an": [
+          4,
+          20,
+          235
+        ],
+        "established": [
+          5,
+          44
+        ],
+        "model": [
+          6,
+          22,
+          233
+        ],
+        "in": [
+          7,
+          14,
+          23,
+          73,
+          147,
+          160,
+          188,
+          241,
+          302,
+          348,
+          395
+        ],
+        "ecology": [
+          8
+        ],
+        "for": [
+          9,
+          93,
+          134,
+          254,
+          304,
+          325,
+          373
+        ],
+        "the": [
+          10,
+          37,
+          56,
+          120,
+          255,
+          279
+        ],
+        "investigation": [
+          11
+        ],
+        "of": [
+          12,
+          36,
+          43,
+          58,
+          95,
+          108,
+          156,
+          225,
+          247,
+          257,
+          265,
+          278,
+          344,
+          370,
+          392
+        ],
+        "toxins": [
+          13
+        ],
+        "freshwater": [
+          15
+        ],
+        "systems,": [
+          16
+        ],
+        "as": [
+          17,
+          19,
+          69
+        ],
+        "well": [
+          18
+        ],
+        "emerging": [
+          21
+        ],
+        "medical": [
+          24
+        ],
+        "science.": [
+          25
+        ],
+        "have": [
+          27
+        ],
+        "a": [
+          28,
+          41,
+          222,
+          322
+        ],
+        "myogenic": [
+          29
+        ],
+        "heart,": [
+          30
+        ],
+        "exhibiting": [
+          31
+        ],
+        "responses": [
+          32
+        ],
+        "comparable": [
+          33
+        ],
+        "to": [
+          34,
+          40,
+          52,
+          63,
+          79,
+          103,
+          185,
+          237
+        ],
+        "that": [
+          35,
+          179
+        ],
+        "human": [
+          38
+        ],
+        "heart": [
+          39,
+          99,
+          116,
+          135,
+          208,
+          239,
+          280
+        ],
+        "range": [
+          42
+        ],
+        "therapeutics,": [
+          45
+        ],
+        "and": [
+          46,
+          104,
+          137,
+          153,
+          159,
+          172,
+          196,
+          251,
+          273,
+          275,
+          299
+        ],
+        "displaying": [
+          47
+        ],
+        "varying": [
+          48
+        ],
+        "arrhythmias": [
+          49,
+          191
+        ],
+        "on": [
+          50,
+          90,
+          270
+        ],
+        "exposure": [
+          51
+        ],
+        "pro-arrhythmic": [
+          53
+        ],
+        "agents.": [
+          54
+        ],
+        "Given": [
+          55
+        ],
+        "multitude": [
+          57
+        ],
+        "mathematical": [
+          59
+        ],
+        "methods": [
+          60,
+          182,
+          187,
+          203
+        ],
+        "put": [
+          61
+        ],
+        "forward": [
+          62
+        ],
+        "predict": [
+          64
+        ],
+        "arrhythmia,": [
+          65
+        ],
+        "it": [
+          66
+        ],
+        "is": [
+          67
+        ],
+        "surprising": [
+          68
+        ],
+        "yet": [
+          70
+        ],
+        "none": [
+          71
+        ],
+        "clinical": [
+          74
+        ],
+        "use.": [
+          75
+        ],
+        "This": [
+          76
+        ],
+        "study": [
+          77
+        ],
+        "aims": [
+          78
+        ],
+        "rectify": [
+          80
+        ],
+        "this": [
+          81,
+          131
+        ],
+        "issue.": [
+          82
+        ],
+        "Methods": [
+          83,
+          285
+        ],
+        "D.": [
+          84
+        ],
+        "cardiac": [
+          86,
+          109,
+          138,
+          190,
+          227,
+          300,
+          351
+        ],
+        "action": [
+          87,
+          240
+        ],
+        "was": [
+          88
+        ],
+        "captured": [
+          89
+        ],
+        "HD": [
+          91
+        ],
+        "film": [
+          92
+        ],
+        "periods": [
+          94
+        ],
+        "24": [
+          96
+        ],
+        "s": [
+          97
+        ],
+        "(120+": [
+          98
+        ],
+        "contractions)": [
+          100
+        ],
+        "both": [
+          101,
+          193,
+          249
+        ],
+        "prior": [
+          102
+        ],
+        "following": [
+          105
+        ],
+        "chemical": [
+          106
+        ],
+        "induction": [
+          107
+        ],
+        "arrhythmia.": [
+          110,
+          228
+        ],
+        "A": [
+          111,
+          339
+        ],
+        "novel": [
+          112,
+          323
+        ],
+        "semi-automatic": [
+          113
+        ],
+        "process": [
+          114
+        ],
+        "gave": [
+          115,
+          132
+        ],
+        "area": [
+          117
+        ],
+        "values": [
+          118
+        ],
+        "over": [
+          119
+        ],
+        "full": [
+          121
+        ],
+        "1440": [
+          122
+        ],
+        "frames": [
+          123
+        ],
+        "per": [
+          124
+        ],
+        "film.": [
+          125
+        ],
+        "Along": [
+          126
+        ],
+        "with": [
+          127,
+          210
+        ],
+        "time": [
+          128,
+          174,
+          213
+        ],
+        "domain": [
+          129
+        ],
+        "data,": [
+          130
+        ],
+        "parameters": [
+          133
+        ],
+        "rate": [
+          136,
+          281,
+          297
+        ],
+        "output": [
+          139
+        ],
+        "after": [
+          140
+        ],
+        "parabolic": [
+          141
+        ],
+        "peak": [
+          142
+        ],
+        "interpolation.": [
+          143
+        ],
+        "Data": [
+          144
+        ],
+        "were": [
+          145
+        ],
+        "analysed": [
+          146
+        ],
+        "linear": [
+          148,
+          186
+        ],
+        "terms,": [
+          149
+        ],
+        "including": [
+          150,
+          163
+        ],
+        "ellipse": [
+          151
+        ],
+        "fitting1": [
+          152
+        ],
+        "standard": [
+          154
+        ],
+        "deviation": [
+          155
+        ],
+        "successive": [
+          157
+        ],
+        "differences;2": [
+          158
+        ],
+        "non-linear": [
+          161,
+          180,
+          271
+        ],
+        "terms": [
+          162
+        ],
+        "complex": [
+          164,
+          393
+        ],
+        "correlation,3": [
+          165
+        ],
+        "multi-scale": [
+          166,
+          340
+        ],
+        "ratio": [
+          167,
+          342
+        ],
+        "analysis,4": [
+          168
+        ],
+        "median": [
+          169
+        ],
+        "stepping": [
+          170
+        ],
+        "increment5": [
+          171
+        ],
+        "finite": [
+          173,
+          212
+        ],
+        "growth.6": [
+          175
+        ],
+        "Results": [
+          176,
+          177
+        ],
+        "demonstrate": [
+          178
+        ],
+        "analysis": [
+          181,
+          272,
+          343,
+          391
+        ],
+        "superior": [
+          184
+        ],
+        "differentiating": [
+          189
+        ],
+        "from": [
+          192,
+          197
+        ],
+        "one": [
+          194
+        ],
+        "another": [
+          195
+        ],
+        "normal": [
+          198
+        ],
+        "rhythm.": [
+          199
+        ],
+        "While": [
+          200
+        ],
+        "most": [
+          201
+        ],
+        "published": [
+          202
+        ],
+        "do": [
+          204
+        ],
+        "not": [
+          205
+        ],
+        "differentiate": [
+          206
+        ],
+        "arrhythmic": [
+          207
+        ],
+        "conditions": [
+          209
+        ],
+        "significance,": [
+          211
+        ],
+        "growth,": [
+          214
+        ],
+        "by": [
+          215
+        ],
+        "contrast,": [
+          216
+        ],
+        "may": [
+          217
+        ],
+        "offer": [
+          218
+        ],
+        "some": [
+          219
+        ],
+        "headway": [
+          220
+        ],
+        "toward": [
+          221
+        ],
+        "robust": [
+          223
+        ],
+        "method": [
+          224
+        ],
+        "quantifying": [
+          226
+        ],
+        "Implications": [
+          229
+        ],
+        "The": [
+          230
+        ],
+        "filmatographic": [
+          232
+        ],
+        "presents": [
+          234
+        ],
+        "opportunity": [
+          236
+        ],
+        "examine": [
+          238
+        ],
+        "vivo;": [
+          242
+        ],
+        "offering": [
+          243
+        ],
+        "highly": [
+          244
+        ],
+        "accessible": [
+          245
+        ],
+        "means": [
+          246
+        ],
+        "assessing": [
+          248
+        ],
+        "current": [
+          250
+        ],
+        "developing": [
+          252
+        ],
+        "models": [
+          253
+        ],
+        "prediction": [
+          256
+        ],
+        "arrhythmias.": [
+          258
+        ],
+        "References": [
+          259
+        ],
+        "Mohebbi": [
+          260
+        ],
+        "M,": [
+          261
+        ],
+        "Ghassemian": [
+          262
+        ],
+        "H.": [
+          263
+        ],
+        "Prediction": [
+          264
+        ],
+        "paroxysmal": [
+          266
+        ],
+        "atrial": [
+          267
+        ],
+        "fibrillation": [
+          268
+        ],
+        "based": [
+          269
+        ],
+        "spectrum": [
+          274
+        ],
+        "bispectrum": [
+          276
+        ],
+        "features": [
+          277
+        ],
+        "variability": [
+          282,
+          298
+        ],
+        "signal.": [
+          283
+        ],
+        "Comput": [
+          284
+        ],
+        "Programs": [
+          286
+        ],
+        "Biomed": [
+          287
+        ],
+        "2012;105(1):40\u20139.": [
+          288
+        ],
+        "Galland": [
+          289
+        ],
+        "BC,": [
+          290
+        ],
+        "Taylor": [
+          291
+        ],
+        "BJ,": [
+          292
+        ],
+        "B,": [
+          293
+        ],
+        "et": [
+          294,
+          317,
+          337,
+          362,
+          388
+        ],
+        "al.": [
+          295,
+          318,
+          338,
+          363,
+          389
+        ],
+        "Heart": [
+          296
+        ],
+        "reflexes": [
+          301
+        ],
+        "small": [
+          303
+        ],
+        "gestational": [
+          305
+        ],
+        "age": [
+          306
+        ],
+        "infants.": [
+          307
+        ],
+        "J": [
+          308
+        ],
+        "App": [
+          309
+        ],
+        "Physiology": [
+          310
+        ],
+        "2006;100(3):933\u20139.": [
+          311
+        ],
+        ".": [
+          312,
+          332,
+          357,
+          383
+        ],
+        "Karmakar": [
+          313
+        ],
+        "CK,": [
+          314
+        ],
+        "Khandoker": [
+          315
+        ],
+        "AH,": [
+          316
+        ],
+        "Complex": [
+          319
+        ],
+        "Correlation": [
+          320
+        ],
+        "Measure:": [
+          321
+        ],
+        "descriptor": [
+          324
+        ],
+        "Poincar\u00c3\u0192\u00c2\u00a9": [
+          326
+        ],
+        "plot.": [
+          327
+        ],
+        "BioMed": [
+          328,
+          379
+        ],
+        "Eng": [
+          329,
+          354
+        ],
+        "OnLine": [
+          330
+        ],
+        "2009;8(17).": [
+          331
+        ],
+        "Huo": [
+          333
+        ],
+        "C,": [
+          334
+        ],
+        "Huang": [
+          335
+        ],
+        "X,": [
+          336
+        ],
+        "feedback": [
+          341
+        ],
+        "heartbeat": [
+          345
+        ],
+        "interval": [
+          346
+        ],
+        "series": [
+          347
+        ],
+        "healthy": [
+          349
+        ],
+        "vs.": [
+          350
+        ],
+        "patients.": [
+          352
+        ],
+        "Med": [
+          353
+        ],
+        "Phys": [
+          355
+        ],
+        "2014;36(12):1693\u20131698.": [
+          356
+        ],
+        "Gong": [
+          358
+        ],
+        "Y,": [
+          359,
+          361
+        ],
+        "Lu": [
+          360
+        ],
+        "Predict": [
+          364
+        ],
+        "Defibrillation": [
+          365
+        ],
+        "Outcome": [
+          366
+        ],
+        "Using": [
+          367
+        ],
+        "Stepping": [
+          368
+        ],
+        "Increment": [
+          369
+        ],
+        "Poincare": [
+          371
+        ],
+        "Plot": [
+          372
+        ],
+        "Out-of-Hospital": [
+          374
+        ],
+        "Ventricular": [
+          375
+        ],
+        "Fibrillation": [
+          376
+        ],
+        "Cardiac": [
+          377
+        ],
+        "Arrest.": [
+          378
+        ],
+        "Res": [
+          380
+        ],
+        "Int": [
+          381
+        ],
+        "2015;(493472):7.": [
+          382
+        ],
+        "Wessel": [
+          384
+        ],
+        "N,": [
+          385
+        ],
+        "Voss": [
+          386
+        ],
+        "A,": [
+          387
+        ],
+        "Nonlinear": [
+          390
+        ],
+        "phenomena": [
+          394
+        ],
+        "cardiological": [
+          396
+        ],
+        "data.": [
+          397
+        ],
+        "Herzschr": [
+          398
+        ],
+        "Elektrophys": [
+          399
+        ],
+        "2000;11:159\u2013173": [
+          400
+        ]
+      }
+    },
+    {
+      "id": "https://openalex.org/W1964196496",
+      "doi": "https://doi.org/10.2478/slgr-2013-0031",
+      "display_name": "Poincar\u00e9 Plots in Analysis of Selected Biomedical Signals",
+      "publication_year": 2013,
+      "cited_by_count": 114,
+      "primary_location": {
+        "id": "doi:10.2478/slgr-2013-0031",
+        "doi": "https://doi.org/10.2478/slgr-2013-0031",
+        "is_oa": true,
+        "landing_page_url": "https://doi.org/10.2478/slgr-2013-0031",
+        "pdf_url": "https://sciendo.com/pdf/10.2478/slgr-2013-0031",
+        "source": {
+          "id": "https://openalex.org/S103908332",
+          "display_name": "Studies in Logic Grammar and Rhetoric",
+          "issn_l": "0860-150X",
+          "issn": [
+            "0860-150X",
+            "2199-6059",
+            "2450-6842"
+          ],
+          "is_oa": true,
+          "is_in_doaj": true,
+          "is_core": true,
+          "listed_in": [
+            "anvur-scientific",
+            "cwts-core",
+            "ddh",
+            "doaj",
+            "erih-plus",
+            "jufo-1",
+            "poland-100",
+            "vabb-shw"
+          ],
+          "host_organization": "https://openalex.org/P4310320322",
+          "host_organization_name": "De Gruyter Open",
+          "host_organization_lineage": [
+            "https://openalex.org/P4310320322",
+            "https://openalex.org/P4310313990"
+          ],
+          "host_organization_lineage_names": [
+            "De Gruyter Open",
+            "De Gruyter"
+          ],
+          "type": "journal"
+        },
+        "license": "cc-by-nc-nd",
+        "license_id": "https://openalex.org/licenses/cc-by-nc-nd",
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "Studies in Logic, Grammar and Rhetoric",
+        "raw_type": "journal-article"
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5043933337",
+            "display_name": "Agnieszka Kitlas Goli\u0144ska",
+            "orcid": "https://orcid.org/0000-0001-8737-765X",
+            "observed_orcids": [
+              "https://orcid.org/0000-0001-8737-765X"
+            ]
+          },
+          "institutions": [
+            {
+              "id": "https://openalex.org/I245364917",
+              "display_name": "University of Bia\u0142ystok",
+              "ror": "https://ror.org/01qaqcf60",
+              "country_code": "PL",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I245364917"
+              ]
+            }
+          ],
+          "countries": [
+            "PL"
+          ],
+          "is_corresponding": true,
+          "contributor_roles": [],
+          "raw_author_name": "Agnieszka Kitlas Goli\u0144ska",
+          "raw_affiliation_strings": [
+            "Department of Medical Informatics, University of Bialystok, Poland"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Department of Medical Informatics, University of Bialystok, Poland",
+              "institution_ids": [
+                "https://openalex.org/I245364917"
+              ]
+            }
+          ]
+        }
+      ],
+      "ids": {
+        "openalex": "https://openalex.org/W1964196496",
+        "doi": "https://doi.org/10.2478/slgr-2013-0031",
+        "mag": "1964196496"
+      },
+      "abstract_inverted_index": {
+        "Poincar\u00e9": [
+          0,
+          46
+        ],
+        "plot": [
+          1,
+          22
+        ],
+        "is": [
+          2
+        ],
+        "a": [
+          3
+        ],
+        "return": [
+          4
+        ],
+        "map": [
+          5
+        ],
+        "which": [
+          6
+        ],
+        "can": [
+          7,
+          15
+        ],
+        "help": [
+          8
+        ],
+        "perform": [
+          9
+        ],
+        "graphical": [
+          10
+        ],
+        "analysis": [
+          11,
+          49
+        ],
+        "of": [
+          12,
+          43,
+          45,
+          50,
+          53
+        ],
+        "data.": [
+          13
+        ],
+        "We": [
+          14
+        ],
+        "also": [
+          16
+        ],
+        "fit": [
+          17
+        ],
+        "an": [
+          18
+        ],
+        "ellipse": [
+          19
+        ],
+        "to": [
+          20,
+          32
+        ],
+        "the": [
+          21,
+          34
+        ],
+        "shape": [
+          23
+        ],
+        "by": [
+          24
+        ],
+        "determining": [
+          25
+        ],
+        "descriptors": [
+          26
+        ],
+        "SD1,": [
+          27
+        ],
+        "SD2": [
+          28
+        ],
+        "and": [
+          29,
+          61
+        ],
+        "SD1/SD2": [
+          30
+        ],
+        "ratio": [
+          31
+        ],
+        "study": [
+          33
+        ],
+        "data": [
+          35,
+          60
+        ],
+        "quantitatively.": [
+          36
+        ],
+        "In": [
+          37
+        ],
+        "this": [
+          38
+        ],
+        "paper": [
+          39
+        ],
+        "we": [
+          40
+        ],
+        "show": [
+          41
+        ],
+        "examples": [
+          42
+        ],
+        "application": [
+          44
+        ],
+        "plots": [
+          47
+        ],
+        "in": [
+          48
+        ],
+        "various": [
+          51
+        ],
+        "kinds": [
+          52
+        ],
+        "biomedical": [
+          54
+        ],
+        "signals:": [
+          55
+        ],
+        "RR": [
+          56
+        ],
+        "intervals,": [
+          57
+        ],
+        "EMG,": [
+          58
+        ],
+        "gait": [
+          59
+        ],
+        "EHG.": [
+          62
+        ]
+      }
+    },
+    {
+      "id": "https://openalex.org/W2147678422",
+      "doi": "https://doi.org/10.1186/1475-925x-10-17",
+      "display_name": "Sensitivity of temporal heart rate variability in Poincar\u00e9 plot to changes in parasympathetic nervous system activity",
+      "publication_year": 2011,
+      "cited_by_count": 87,
+      "primary_location": {
+        "id": "doi:10.1186/1475-925x-10-17",
+        "doi": "https://doi.org/10.1186/1475-925x-10-17",
+        "is_oa": true,
+        "landing_page_url": "https://doi.org/10.1186/1475-925x-10-17",
+        "pdf_url": "https://link.springer.com/content/pdf/10.1186/1475-925X-10-17.pdf",
+        "source": {
+          "id": "https://openalex.org/S162176842",
+          "display_name": "BioMedical Engineering OnLine",
+          "issn_l": "1475-925X",
+          "issn": [
+            "1475-925X"
+          ],
+          "is_oa": true,
+          "is_in_doaj": true,
+          "is_core": true,
+          "listed_in": [
+            "cwts-core",
+            "doaj",
+            "dongbi-d",
+            "jufo-1",
+            "ki-jl-1",
+            "medline",
+            "norway-1",
+            "oarl",
+            "poland-70",
+            "russia-white-list-2",
+            "vabb-shw"
+          ],
+          "host_organization": "https://openalex.org/P4310320256",
+          "host_organization_name": "BioMed Central",
+          "host_organization_lineage": [
+            "https://openalex.org/P4310320256",
+            "https://openalex.org/P4310319965"
+          ],
+          "host_organization_lineage_names": [
+            "BioMed Central",
+            "Springer Nature"
+          ],
+          "type": "journal"
+        },
+        "license": "cc-by",
+        "license_id": "https://openalex.org/licenses/cc-by",
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "BioMedical Engineering OnLine",
+        "raw_type": "journal-article"
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5001203013",
+            "display_name": "Chandan Kumar Karmakar",
+            "orcid": "https://orcid.org/0000-0003-1814-0856",
+            "observed_orcids": [
+              "https://orcid.org/0000-0003-1814-0856"
+            ]
+          },
+          "institutions": [
+            {
+              "id": "https://openalex.org/I165779595",
+              "display_name": "The University of Melbourne",
+              "ror": "https://ror.org/01ej9dk98",
+              "country_code": "AU",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I165779595"
+              ]
+            }
+          ],
+          "countries": [
+            "AU"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Chandan K Karmakar",
+          "raw_affiliation_strings": [
+            "Department of Electrical and Electronic Engineering, The University of Melbourne, Parkville, VIC 3010, Australia"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Department of Electrical and Electronic Engineering, The University of Melbourne, Parkville, VIC 3010, Australia",
+              "institution_ids": [
+                "https://openalex.org/I165779595"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5053525471",
+            "display_name": "Ahsan Habib Khandoker",
+            "orcid": "https://orcid.org/0000-0002-0636-1646",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-0636-1646"
+            ]
+          },
+          "institutions": [
+            {
+              "id": "https://openalex.org/I165779595",
+              "display_name": "The University of Melbourne",
+              "ror": "https://ror.org/01ej9dk98",
+              "country_code": "AU",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I165779595"
+              ]
+            }
+          ],
+          "countries": [
+            "AU"
+          ],
+          "is_corresponding": true,
+          "contributor_roles": [],
+          "raw_author_name": "Ahsan H Khandoker",
+          "raw_affiliation_strings": [
+            "Department of Electrical and Electronic Engineering, The University of Melbourne, Parkville, VIC, 3010, Australia"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Department of Electrical and Electronic Engineering, The University of Melbourne, Parkville, VIC, 3010, Australia",
+              "institution_ids": [
+                "https://openalex.org/I165779595"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5068155133",
+            "display_name": "Andreas Voss",
+            "orcid": "https://orcid.org/0000-0002-0236-0830",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-0236-0830"
+            ]
+          },
+          "institutions": [
+            {
+              "id": "https://openalex.org/I4210107832",
+              "display_name": "Ernst Abbe University of Applied Sciences Jena",
+              "ror": "https://ror.org/01rfnc002",
+              "country_code": "DE",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I4210107832"
+              ]
+            }
+          ],
+          "countries": [
+            "DE"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Andreas Voss",
+          "raw_affiliation_strings": [
+            "Department of Medical Engineering & Biotechnology, University of Applied Sciences Jena, Germany"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Department of Medical Engineering & Biotechnology, University of Applied Sciences Jena, Germany",
+              "institution_ids": [
+                "https://openalex.org/I4210107832"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "last",
+          "author": {
+            "id": "https://openalex.org/A5080554686",
+            "display_name": "Marimuthu Swami Palaniswami",
+            "orcid": "https://orcid.org/0000-0002-3635-4252",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-3635-4252"
+            ]
+          },
+          "institutions": [
+            {
+              "id": "https://openalex.org/I165779595",
+              "display_name": "The University of Melbourne",
+              "ror": "https://ror.org/01ej9dk98",
+              "country_code": "AU",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I165779595"
+              ]
+            }
+          ],
+          "countries": [
+            "AU"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Marimuthu Palaniswami",
+          "raw_affiliation_strings": [
+            "Department of Electrical and Electronic Engineering, The University of Melbourne, Parkville, VIC, 3010, Australia"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Department of Electrical and Electronic Engineering, The University of Melbourne, Parkville, VIC, 3010, Australia",
+              "institution_ids": [
+                "https://openalex.org/I165779595"
+              ]
+            }
+          ]
+        }
+      ],
+      "ids": {
+        "openalex": "https://openalex.org/W2147678422",
+        "doi": "https://doi.org/10.1186/1475-925x-10-17",
+        "mag": "2147678422",
+        "pmid": "https://pubmed.ncbi.nlm.nih.gov/21366929",
+        "pmcid": "https://www.ncbi.nlm.nih.gov/pmc/articles/3061954"
+      },
+      "abstract_inverted_index": {
+        "BACKGROUND:": [
+          0
+        ],
+        "A": [
+          1
+        ],
+        "novel": [
+          2
+        ],
+        "descriptor": [
+          3
+        ],
+        "(Complex": [
+          4
+        ],
+        "Correlation": [
+          5
+        ],
+        "Measure": [
+          6
+        ],
+        "(CCM))": [
+          7
+        ],
+        "for": [
+          8
+        ],
+        "measuring": [
+          9
+        ],
+        "the": [
+          10,
+          13,
+          39,
+          45,
+          65,
+          69,
+          76,
+          88,
+          100,
+          123,
+          128,
+          133,
+          178,
+          235,
+          244
+        ],
+        "variability": [
+          11,
+          107,
+          111,
+          114,
+          237
+        ],
+        "in": [
+          12,
+          41,
+          59,
+          90,
+          115,
+          148,
+          161,
+          174,
+          195,
+          215,
+          227,
+          251
+        ],
+        "temporal": [
+          14,
+          42,
+          116,
+          124,
+          149,
+          175,
+          236
+        ],
+        "structure": [
+          15,
+          43,
+          117,
+          125,
+          150,
+          176
+        ],
+        "of": [
+          16,
+          44,
+          68,
+          75,
+          82,
+          99,
+          104,
+          130,
+          132,
+          146,
+          157,
+          177,
+          189,
+          209,
+          238,
+          264
+        ],
+        "Poincar\u00e9": [
+          17,
+          27,
+          46,
+          77,
+          134,
+          179,
+          239
+        ],
+        "plot": [
+          18,
+          47,
+          180,
+          240
+        ],
+        "has": [
+          19
+        ],
+        "been": [
+          20
+        ],
+        "developed": [
+          21
+        ],
+        "to": [
+          22,
+          37,
+          140,
+          168,
+          172,
+          183,
+          262
+        ],
+        "characterize": [
+          23
+        ],
+        "or": [
+          24
+        ],
+        "distinguish": [
+          25
+        ],
+        "between": [
+          26
+        ],
+        "plots": [
+          28
+        ],
+        "with": [
+          29,
+          93,
+          159,
+          193,
+          213,
+          230,
+          249
+        ],
+        "similar": [
+          30
+        ],
+        "shapes.": [
+          31
+        ],
+        "METHODS:": [
+          32
+        ],
+        "This": [
+          33
+        ],
+        "study": [
+          34
+        ],
+        "was": [
+          35,
+          84,
+          138,
+          166
+        ],
+        "designed": [
+          36
+        ],
+        "assess": [
+          38
+        ],
+        "changes": [
+          40,
+          89,
+          147,
+          160,
+          173,
+          250,
+          263
+        ],
+        "using": [
+          48
+        ],
+        "CCM": [
+          49,
+          63,
+          83,
+          91,
+          142,
+          158,
+          165,
+          228,
+          252,
+          254
+        ],
+        "during": [
+          50,
+          96,
+          198,
+          218
+        ],
+        "atropine": [
+          51,
+          199
+        ],
+        "infusion,": [
+          52
+        ],
+        "70\u00b0": [
+          53,
+          202
+        ],
+        "head-up": [
+          54,
+          203
+        ],
+        "tilt": [
+          55,
+          204
+        ],
+        "and": [
+          56,
+          113,
+          155,
+          185,
+          201,
+          225,
+          260
+        ],
+        "scopolamine": [
+          57,
+          219
+        ],
+        "administration": [
+          58
+        ],
+        "healthy": [
+          60
+        ],
+        "human": [
+          61
+        ],
+        "subjects.": [
+          62
+        ],
+        "quantifies": [
+          64
+        ],
+        "point-to-point": [
+          66
+        ],
+        "variation": [
+          67
+        ],
+        "signal": [
+          70
+        ],
+        "rather": [
+          71,
+          151
+        ],
+        "than": [
+          72,
+          152,
+          258
+        ],
+        "gross": [
+          73
+        ],
+        "description": [
+          74
+        ],
+        "plot.": [
+          78,
+          135
+        ],
+        "The": [
+          79,
+          102,
+          187,
+          222
+        ],
+        "physiological": [
+          80
+        ],
+        "relevance": [
+          81
+        ],
+        "demonstrated": [
+          85
+        ],
+        "by": [
+          86,
+          121,
+          126,
+          243
+        ],
+        "comparing": [
+          87
+        ],
+        "values": [
+          92,
+          188,
+          208,
+          229
+        ],
+        "autonomic": [
+          94
+        ],
+        "perturbation": [
+          95
+        ],
+        "all": [
+          97,
+          190,
+          210
+        ],
+        "phases": [
+          98
+        ],
+        "experiment.": [
+          101
+        ],
+        "sensitivities": [
+          103
+        ],
+        "short": [
+          105
+        ],
+        "term": [
+          106,
+          110
+        ],
+        "(SD1),": [
+          108
+        ],
+        "long": [
+          109
+        ],
+        "(SD2)": [
+          112
+        ],
+        "(CCM)": [
+          118
+        ],
+        "were": [
+          119
+        ],
+        "analyzed": [
+          120
+        ],
+        "changing": [
+          122
+        ],
+        "shuffling": [
+          127
+        ],
+        "sequences": [
+          129
+        ],
+        "points": [
+          131
+        ],
+        "Surrogate": [
+          136
+        ],
+        "analysis": [
+          137
+        ],
+        "used": [
+          139
+        ],
+        "show": [
+          141
+        ],
+        "as": [
+          143,
+          181
+        ],
+        "a": [
+          144
+        ],
+        "measure": [
+          145
+        ],
+        "random": [
+          153
+        ],
+        "noise": [
+          154
+        ],
+        "sensitivity": [
+          156
+        ],
+        "parasympathetic": [
+          162,
+          196,
+          216,
+          231,
+          245,
+          265
+        ],
+        "activity.": [
+          163,
+          266
+        ],
+        "RESULTS:": [
+          164
+        ],
+        "found": [
+          167
+        ],
+        "be": [
+          169
+        ],
+        "most": [
+          170
+        ],
+        "sensitive": [
+          171,
+          257
+        ],
+        "compared": [
+          182
+        ],
+        "SD1": [
+          184,
+          259
+        ],
+        "SD2.": [
+          186
+        ],
+        "descriptors": [
+          191,
+          211
+        ],
+        "decreased": [
+          192
+        ],
+        "decrease": [
+          194
+        ],
+        "activity": [
+          197,
+          217,
+          232,
+          246
+        ],
+        "infusion": [
+          200
+        ],
+        "phase.": [
+          205
+        ],
+        "In": [
+          206
+        ],
+        "contrast,": [
+          207
+        ],
+        "increased": [
+          212
+        ],
+        "increase": [
+          214
+        ],
+        "administration.": [
+          220
+        ],
+        "CONCLUSIONS:": [
+          221
+        ],
+        "concordant": [
+          223
+        ],
+        "reduction": [
+          224
+        ],
+        "enhancement": [
+          226
+        ],
+        "indicates": [
+          233
+        ],
+        "that": [
+          234
+        ],
+        "is": [
+          241,
+          255
+        ],
+        "modulated": [
+          242
+        ],
+        "which": [
+          247
+        ],
+        "correlates": [
+          248
+        ],
+        "values.": [
+          253
+        ],
+        "more": [
+          256
+        ],
+        "SD2": [
+          261
+        ]
+      }
+    },
+    {
+      "id": "https://openalex.org/W2084146986",
+      "doi": "https://doi.org/10.3389/fbioe.2014.00034",
+      "display_name": "How to Calculate Renyi Entropy from Heart Rate Variability, and Why it Matters for Detecting Cardiac Autonomic Neuropathy",
+      "publication_year": 2014,
+      "cited_by_count": 57,
+      "primary_location": {
+        "id": "doi:10.3389/fbioe.2014.00034",
+        "doi": "https://doi.org/10.3389/fbioe.2014.00034",
+        "is_oa": true,
+        "landing_page_url": "https://doi.org/10.3389/fbioe.2014.00034",
+        "pdf_url": "https://www.frontiersin.org/articles/10.3389/fbioe.2014.00034/pdf",
+        "source": {
+          "id": "https://openalex.org/S2595131146",
+          "display_name": "Frontiers in Bioengineering and Biotechnology",
+          "issn_l": "2296-4185",
+          "issn": [
+            "2296-4185"
+          ],
+          "is_oa": true,
+          "is_in_doaj": true,
+          "is_core": true,
+          "listed_in": [
+            "cwts-core",
+            "doaj",
+            "jufo-1",
+            "poland-100",
+            "russia-white-list-1",
+            "vabb-shw"
+          ],
+          "host_organization": "https://openalex.org/P4310320527",
+          "host_organization_name": "Frontiers Media",
+          "host_organization_lineage": [
+            "https://openalex.org/P4310320527"
+          ],
+          "host_organization_lineage_names": [
+            "Frontiers Media"
+          ],
+          "type": "journal"
+        },
+        "license": "cc-by",
+        "license_id": "https://openalex.org/licenses/cc-by",
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "Frontiers in Bioengineering and Biotechnology",
+        "raw_type": "journal-article"
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5072557235",
+            "display_name": "David J. Cornforth",
+            "orcid": null,
+            "observed_orcids": []
+          },
+          "institutions": [
+            {
+              "id": "https://openalex.org/I78757542",
+              "display_name": "University of Newcastle Australia",
+              "ror": "https://ror.org/00eae9z71",
+              "country_code": "AU",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I78757542"
+              ]
+            }
+          ],
+          "countries": [
+            "AU"
+          ],
+          "is_corresponding": true,
+          "contributor_roles": [],
+          "raw_author_name": "David J. Cornforth",
+          "raw_affiliation_strings": [
+            "Applied Informatics Research Group, Faculty of Science and IT, The University of Newcastle, Callaghan, NSW, Australia"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Applied Informatics Research Group, Faculty of Science and IT, The University of Newcastle, Callaghan, NSW, Australia",
+              "institution_ids": [
+                "https://openalex.org/I78757542"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5035530541",
+            "display_name": "Mika P. Tarvainen",
+            "orcid": "https://orcid.org/0000-0001-8686-5395",
+            "observed_orcids": [
+              "https://orcid.org/0000-0001-8686-5395"
+            ]
+          },
+          "institutions": [
+            {
+              "id": "https://openalex.org/I175532246",
+              "display_name": "University of Eastern Finland",
+              "ror": "https://ror.org/00cyydd11",
+              "country_code": "FI",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I175532246"
+              ]
+            },
+            {
+              "id": "https://openalex.org/I4210092991",
+              "display_name": "Kuopio University Hospital",
+              "ror": "https://ror.org/00fqdfs68",
+              "country_code": "FI",
+              "type": "healthcare",
+              "lineage": [
+                "https://openalex.org/I4210092991",
+                "https://openalex.org/I4405278559"
+              ]
+            }
+          ],
+          "countries": [
+            "FI"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Mika P. \u2009Tarvainen",
+          "raw_affiliation_strings": [
+            "Kuopio University Hospital, Kuopio, Finland",
+            "University of Eastern Finland, Kuopio, Finland"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Kuopio University Hospital, Kuopio, Finland",
+              "institution_ids": [
+                "https://openalex.org/I4210092991"
+              ]
+            },
+            {
+              "raw_affiliation_string": "University of Eastern Finland, Kuopio, Finland",
+              "institution_ids": [
+                "https://openalex.org/I175532246"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "last",
+          "author": {
+            "id": "https://openalex.org/A5011347476",
+            "display_name": "Herbert Franz Jelinek",
+            "orcid": "https://orcid.org/0000-0001-5457-6193",
+            "observed_orcids": [
+              "https://orcid.org/0000-0001-5457-6193"
+            ]
+          },
+          "institutions": [
+            {
+              "id": "https://openalex.org/I153230381",
+              "display_name": "Charles Sturt University",
+              "ror": "https://ror.org/00wfvh315",
+              "country_code": "AU",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I153230381"
+              ]
+            },
+            {
+              "id": "https://openalex.org/I78757542",
+              "display_name": "University of Newcastle Australia",
+              "ror": "https://ror.org/00eae9z71",
+              "country_code": "AU",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I78757542"
+              ]
+            }
+          ],
+          "countries": [
+            "AU"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Herbert F. Jelinek",
+          "raw_affiliation_strings": [
+            "Applied Informatics Research Group, Faculty of Science and IT, The University of Newcastle , Callaghan, NSW , Australia ; Charles Sturt University , Albury, NSW , Australia",
+            "Applied Informatics Research Group, Faculty of Science and IT, The University of Newcastle, Callaghan, NSW, Australia",
+            "Charles Sturt University, Albury, NSW, Australia"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Applied Informatics Research Group, Faculty of Science and IT, The University of Newcastle , Callaghan, NSW , Australia ; Charles Sturt University , Albury, NSW , Australia",
+              "institution_ids": [
+                "https://openalex.org/I153230381",
+                "https://openalex.org/I78757542"
+              ]
+            },
+            {
+              "raw_affiliation_string": "Applied Informatics Research Group, Faculty of Science and IT, The University of Newcastle, Callaghan, NSW, Australia",
+              "institution_ids": [
+                "https://openalex.org/I78757542"
+              ]
+            },
+            {
+              "raw_affiliation_string": "Charles Sturt University, Albury, NSW, Australia",
+              "institution_ids": [
+                "https://openalex.org/I153230381"
+              ]
+            }
+          ]
+        }
+      ],
+      "ids": {
+        "openalex": "https://openalex.org/W2084146986",
+        "doi": "https://doi.org/10.3389/fbioe.2014.00034",
+        "mag": "2084146986",
+        "pmid": "https://pubmed.ncbi.nlm.nih.gov/25250311",
+        "pmcid": "https://www.ncbi.nlm.nih.gov/pmc/articles/4159033"
+      },
+      "abstract_inverted_index": {
+        "Cardiac": [
+          0
+        ],
+        "autonomic": [
+          1
+        ],
+        "neuropathy": [
+          2
+        ],
+        "(CAN)": [
+          3
+        ],
+        "is": [
+          4,
+          22,
+          28,
+          46,
+          178,
+          244
+        ],
+        "a": [
+          5,
+          53,
+          85,
+          108,
+          134,
+          209
+        ],
+        "disease": [
+          6
+        ],
+        "that": [
+          7,
+          88,
+          165,
+          177,
+          187,
+          192,
+          222,
+          245
+        ],
+        "involves": [
+          8
+        ],
+        "nerve": [
+          9
+        ],
+        "damage": [
+          10
+        ],
+        "leading": [
+          11
+        ],
+        "to": [
+          12,
+          23,
+          50,
+          92,
+          248,
+          263,
+          267,
+          277
+        ],
+        "an": [
+          13,
+          174,
+          219
+        ],
+        "abnormal": [
+          14
+        ],
+        "control": [
+          15
+        ],
+        "of": [
+          16,
+          59,
+          103,
+          110,
+          129,
+          140,
+          161,
+          181,
+          200,
+          215,
+          228,
+          241,
+          255,
+          281
+        ],
+        "heart": [
+          17,
+          31,
+          43
+        ],
+        "rate.": [
+          18
+        ],
+        "An": [
+          19
+        ],
+        "open": [
+          20
+        ],
+        "question": [
+          21
+        ],
+        "what": [
+          24
+        ],
+        "extent": [
+          25
+        ],
+        "this": [
+          26,
+          114,
+          120,
+          242
+        ],
+        "condition": [
+          27
+        ],
+        "detectable": [
+          29
+        ],
+        "from": [
+          30,
+          52,
+          64,
+          95,
+          184,
+          197,
+          235
+        ],
+        "rate": [
+          32
+        ],
+        "variability": [
+          33
+        ],
+        "(HRV),": [
+          34
+        ],
+        "which": [
+          35,
+          113
+        ],
+        "provides": [
+          36,
+          189,
+          223,
+          231
+        ],
+        "information": [
+          37,
+          191,
+          232
+        ],
+        "only": [
+          38
+        ],
+        "on": [
+          39,
+          138,
+          213
+        ],
+        "successive": [
+          40
+        ],
+        "intervals": [
+          41,
+          172,
+          217
+        ],
+        "between": [
+          42,
+          226
+        ],
+        "beats,": [
+          44
+        ],
+        "yet": [
+          45
+        ],
+        "non-invasive": [
+          47
+        ],
+        "and": [
+          48,
+          71,
+          105,
+          133,
+          152,
+          230,
+          274
+        ],
+        "easy": [
+          49
+        ],
+        "obtain": [
+          51
+        ],
+        "three-lead": [
+          54
+        ],
+        "ECG": [
+          55
+        ],
+        "recording.": [
+          56
+        ],
+        "A": [
+          57
+        ],
+        "variety": [
+          58
+        ],
+        "measures": [
+          60
+        ],
+        "may": [
+          61,
+          251
+        ],
+        "be": [
+          62,
+          90,
+          117,
+          195
+        ],
+        "extracted": [
+          63
+        ],
+        "HRV,": [
+          65
+        ],
+        "including": [
+          66
+        ],
+        "time": [
+          67
+        ],
+        "domain,": [
+          68,
+          70
+        ],
+        "frequency": [
+          69
+        ],
+        "more": [
+          72
+        ],
+        "complex": [
+          73
+        ],
+        "non-linear": [
+          74
+        ],
+        "measures.": [
+          75
+        ],
+        "Among": [
+          76
+        ],
+        "the": [
+          77,
+          130,
+          158,
+          166,
+          198,
+          201,
+          236,
+          253,
+          264,
+          269,
+          278
+        ],
+        "latter,": [
+          78
+        ],
+        "Renyi": [
+          79,
+          124,
+          147,
+          270
+        ],
+        "entropy": [
+          80,
+          99,
+          125,
+          148,
+          175,
+          220,
+          271
+        ],
+        "has": [
+          81
+        ],
+        "been": [
+          82
+        ],
+        "proposed": [
+          83
+        ],
+        "as": [
+          84
+        ],
+        "suitable": [
+          86
+        ],
+        "measure": [
+          87,
+          176,
+          221
+        ],
+        "can": [
+          89,
+          116
+        ],
+        "used": [
+          91,
+          266
+        ],
+        "discriminate": [
+          93
+        ],
+        "CAN": [
+          94,
+          183
+        ],
+        "controls.": [
+          96
+        ],
+        "However,": [
+          97
+        ],
+        "all": [
+          98
+        ],
+        "methods": [
+          100,
+          151,
+          265
+        ],
+        "require": [
+          101
+        ],
+        "estimation": [
+          102,
+          115
+        ],
+        "probabilities,": [
+          104
+        ],
+        "there": [
+          106
+        ],
+        "are": [
+          107
+        ],
+        "number": [
+          109
+        ],
+        "ways": [
+          111
+        ],
+        "in": [
+          112,
+          156,
+          272,
+          275
+        ],
+        "made.": [
+          118
+        ],
+        "In": [
+          119,
+          143,
+          204
+        ],
+        "work,": [
+          121
+        ],
+        "we": [
+          122,
+          145
+        ],
+        "calculate": [
+          123,
+          146,
+          268
+        ],
+        "using": [
+          126,
+          149,
+          169,
+          208
+        ],
+        "several": [
+          127
+        ],
+        "variations": [
+          128
+        ],
+        "histogram": [
+          131,
+          167
+        ],
+        "method": [
+          132,
+          136,
+          168,
+          211
+        ],
+        "density": [
+          135,
+          210
+        ],
+        "based": [
+          137,
+          212
+        ],
+        "sequences": [
+          139,
+          214
+        ],
+        "RR": [
+          141,
+          171,
+          202,
+          216
+        ],
+        "intervals.": [
+          142,
+          203
+        ],
+        "all,": [
+          144
+        ],
+        "nine": [
+          150
+        ],
+        "compare": [
+          153
+        ],
+        "their": [
+          154
+        ],
+        "effectiveness": [
+          155
+        ],
+        "separating": [
+          157
+        ],
+        "different": [
+          159,
+          246
+        ],
+        "classes": [
+          160
+        ],
+        "participants.": [
+          162
+        ],
+        "We": [
+          163
+        ],
+        "found": [
+          164
+        ],
+        "single": [
+          170
+        ],
+        "yields": [
+          173
+        ],
+        "either": [
+          179
+        ],
+        "incapable": [
+          180
+        ],
+        "discriminating": [
+          182
+        ],
+        "controls,": [
+          185
+        ],
+        "or": [
+          186
+        ],
+        "it": [
+          188
+        ],
+        "little": [
+          190
+        ],
+        "could": [
+          193
+        ],
+        "not": [
+          194,
+          233
+        ],
+        "gained": [
+          196
+        ],
+        "SD": [
+          199
+        ],
+        "contrast,": [
+          205
+        ],
+        "probabilities": [
+          206
+        ],
+        "calculated": [
+          207
+        ],
+        "yield": [
+          218
+        ],
+        "good": [
+          224
+        ],
+        "separation": [
+          225
+        ],
+        "groups": [
+          227
+        ],
+        "participants": [
+          229
+        ],
+        "available": [
+          234
+        ],
+        "SD.": [
+          237
+        ],
+        "The": [
+          238
+        ],
+        "main": [
+          239
+        ],
+        "contribution": [
+          240
+        ],
+        "work": [
+          243
+        ],
+        "approaches": [
+          247
+        ],
+        "calculating": [
+          249
+        ],
+        "probability": [
+          250
+        ],
+        "affect": [
+          252
+        ],
+        "success": [
+          254
+        ],
+        "detecting": [
+          256
+        ],
+        "disease.": [
+          257
+        ],
+        "Our": [
+          258
+        ],
+        "results": [
+          259
+        ],
+        "bring": [
+          260
+        ],
+        "new": [
+          261
+        ],
+        "clarity": [
+          262
+        ],
+        "general,": [
+          273
+        ],
+        "particular,": [
+          276
+        ],
+        "successful": [
+          279
+        ],
+        "detection": [
+          280
+        ],
+        "CAN.": [
+          282
+        ]
+      }
+    },
+    {
+      "id": "https://openalex.org/W2913442745",
+      "doi": "https://doi.org/10.22489/cinc.2018.330",
+      "display_name": "Age and Changes in Extracted Features of Lagged Poincare Plot",
+      "publication_year": 2018,
+      "cited_by_count": 1,
+      "primary_location": {
+        "id": "doi:10.22489/cinc.2018.330",
+        "doi": "https://doi.org/10.22489/cinc.2018.330",
+        "is_oa": true,
+        "landing_page_url": "https://doi.org/10.22489/cinc.2018.330",
+        "pdf_url": "https://doi.org/10.22489/cinc.2018.330",
+        "source": {
+          "id": "https://openalex.org/S4220650825",
+          "display_name": "Computing in cardiology",
+          "issn_l": "2325-887X",
+          "issn": [
+            "2325-887X",
+            "2325-8861"
+          ],
+          "is_oa": false,
+          "is_in_doaj": false,
+          "is_core": true,
+          "listed_in": [
+            "cwts-core",
+            "jufo-1",
+            "norway-1"
+          ],
+          "host_organization": "https://openalex.org/P4310320439",
+          "host_organization_name": "IEEE Computer Society",
+          "host_organization_lineage": [
+            "https://openalex.org/P4310320439",
+            "https://openalex.org/P4310319808"
+          ],
+          "host_organization_lineage_names": [
+            "IEEE Computer Society",
+            "Institute of Electrical and Electronics Engineers"
+          ],
+          "type": "conference"
+        },
+        "license": null,
+        "license_id": null,
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "Computing in Cardiology Conference (CinC)",
+        "raw_type": "proceedings-article"
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5113684961",
+            "display_name": "Shahab Rezaei",
+            "orcid": null,
+            "observed_orcids": []
+          },
+          "institutions": [
+            {
+              "id": "https://openalex.org/I41775361",
+              "display_name": "Islamic Azad University Central Tehran Branch",
+              "ror": "https://ror.org/03a11m818",
+              "country_code": "IR",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I110525433",
+                "https://openalex.org/I41775361"
+              ]
+            }
+          ],
+          "countries": [
+            "IR"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Shahab Rezaei",
+          "raw_affiliation_strings": [
+            "Islamic Azad University, Central Tehran Branch, Tehran, Iran"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Islamic Azad University, Central Tehran Branch, Tehran, Iran",
+              "institution_ids": [
+                "https://openalex.org/I41775361"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5043948794",
+            "display_name": "Sadaf Moharreri",
+            "orcid": "https://orcid.org/0000-0002-1781-476X",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-1781-476X"
+            ]
+          },
+          "institutions": [
+            {
+              "id": "https://openalex.org/I2799282979",
+              "display_name": "Islamic Azad University, Isfahan",
+              "ror": "https://ror.org/039zhhm92",
+              "country_code": "IR",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I110525433",
+                "https://openalex.org/I2799282979"
+              ]
+            },
+            {
+              "id": "https://openalex.org/I2799360687",
+              "display_name": "Islamic Azad University of Khomeynishahr",
+              "ror": "https://ror.org/01qskrs45",
+              "country_code": "IR",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I110525433",
+                "https://openalex.org/I2799360687"
+              ]
+            }
+          ],
+          "countries": [
+            "IR"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Sadaf Moharreri",
+          "raw_affiliation_strings": [
+            "Islamic Azad University, Khomeini Shahr Branch, Isfahan, Iran"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Islamic Azad University, Khomeini Shahr Branch, Isfahan, Iran",
+              "institution_ids": [
+                "https://openalex.org/I2799282979",
+                "https://openalex.org/I2799360687"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5039701676",
+            "display_name": "Nader Jafarnia Dabanloo",
+            "orcid": "https://orcid.org/0000-0001-5823-8263",
+            "observed_orcids": [
+              "https://orcid.org/0000-0001-5823-8263"
+            ]
+          },
+          "institutions": [
+            {
+              "id": "https://openalex.org/I155419210",
+              "display_name": "Islamic Azad University, Science and Research Branch",
+              "ror": "https://ror.org/03187yj51",
+              "country_code": "IR",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I110525433",
+                "https://openalex.org/I155419210"
+              ]
+            }
+          ],
+          "countries": [
+            "IR"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Nader Jafarnia Dabanloo",
+          "raw_affiliation_strings": [
+            "Islamic Azad University, Science and Research Branch, Tehran, Iran"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Islamic Azad University, Science and Research Branch, Tehran, Iran",
+              "institution_ids": [
+                "https://openalex.org/I155419210"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "last",
+          "author": {
+            "id": "https://openalex.org/A5011253727",
+            "display_name": "Saman Parvaneh",
+            "orcid": "https://orcid.org/0000-0002-3618-0125",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-3618-0125"
+            ]
+          },
+          "institutions": [],
+          "countries": [],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Saman Parvaneh",
+          "raw_affiliation_strings": [
+            "Philips Research North America, Cambridge, MA, USA"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Philips Research North America, Cambridge, MA, USA",
+              "institution_ids": []
+            }
+          ]
+        }
+      ],
+      "ids": {
+        "openalex": "https://openalex.org/W2913442745",
+        "doi": "https://doi.org/10.22489/cinc.2018.330",
+        "mag": "2913442745"
+      },
+      "abstract_inverted_index": {
+        "The": [
+          0
+        ],
+        "Poincare": [
+          1,
+          32,
+          93,
+          118
+        ],
+        "plot": [
+          2,
+          33,
+          94,
+          119
+        ],
+        "is": [
+          3,
+          45,
+          51
+        ],
+        "a": [
+          4,
+          18,
+          84
+        ],
+        "geometrical": [
+          5
+        ],
+        "representation": [
+          6
+        ],
+        "of": [
+          7,
+          26,
+          31,
+          34,
+          42,
+          57,
+          88,
+          133,
+          138,
+          141,
+          146
+        ],
+        "RR": [
+          8,
+          15,
+          35,
+          89,
+          104
+        ],
+        "time": [
+          9
+        ],
+        "series": [
+          10
+        ],
+        "constructed": [
+          11,
+          101
+        ],
+        "by": [
+          12
+        ],
+        "plotting": [
+          13
+        ],
+        "successive": [
+          14
+        ],
+        "intervals": [
+          16,
+          36,
+          90
+        ],
+        "on": [
+          17,
+          28
+        ],
+        "2D": [
+          19
+        ],
+        "phase": [
+          20
+        ],
+        "space.In": [
+          21
+        ],
+        "this": [
+          22,
+          43,
+          54
+        ],
+        "article,": [
+          23
+        ],
+        "the": [
+          24,
+          29,
+          144,
+          151
+        ],
+        "impact": [
+          25
+        ],
+        "age": [
+          27
+        ],
+        "shape": [
+          30
+        ],
+        "and": [
+          37,
+          70,
+          106,
+          135,
+          143
+        ],
+        "extracted": [
+          38,
+          111
+        ],
+        "features": [
+          39,
+          109,
+          115
+        ],
+        "for": [
+          40,
+          64,
+          102,
+          112
+        ],
+        "quantification": [
+          41
+        ],
+        "space": [
+          44
+        ],
+        "considered.Fantasia": [
+          46
+        ],
+        "database": [
+          47
+        ],
+        "from": [
+          48,
+          91,
+          116
+        ],
+        "Physionet": [
+          49
+        ],
+        "databank": [
+          50
+        ],
+        "used": [
+          52,
+          78,
+          121
+        ],
+        "in": [
+          53,
+          83,
+          150
+        ],
+        "paper.Two": [
+          55
+        ],
+        "hours": [
+          56
+        ],
+        "ECG": [
+          58
+        ],
+        "recording": [
+          59
+        ],
+        "(sampling": [
+          60
+        ],
+        "frequency:": [
+          61
+        ],
+        "250": [
+          62
+        ],
+        "Hz)": [
+          63
+        ],
+        "twenty": [
+          65,
+          71
+        ],
+        "young": [
+          66,
+          134
+        ],
+        "(21-34": [
+          67
+        ],
+        "years": [
+          68,
+          75
+        ],
+        "old)": [
+          69,
+          76
+        ],
+        "older": [
+          72,
+          136
+        ],
+        "adults": [
+          73
+        ],
+        "(68-85": [
+          74
+        ],
+        "were": [
+          77,
+          100,
+          110,
+          120
+        ],
+        "while": [
+          79
+        ],
+        "all": [
+          80
+        ],
+        "subjects": [
+          81
+        ],
+        "remained": [
+          82
+        ],
+        "resting": [
+          85
+        ],
+        "state.After": [
+          86
+        ],
+        "extraction": [
+          87
+        ],
+        "ECG,": [
+          92
+        ],
+        "with": [
+          95
+        ],
+        "10": [
+          96
+        ],
+        "different": [
+          97,
+          108
+        ],
+        "lags": [
+          98
+        ],
+        "(1-10)": [
+          99
+        ],
+        "each": [
+          103,
+          113
+        ],
+        "series,": [
+          105
+        ],
+        "eleven": [
+          107
+        ],
+        "lag.Extracted": [
+          114
+        ],
+        "lagged": [
+          117
+        ],
+        "as": [
+          122
+        ],
+        "input": [
+          123
+        ],
+        "to": [
+          124,
+          128
+        ],
+        "K-nearest": [
+          125
+        ],
+        "neighbor": [
+          126
+        ],
+        "classifier": [
+          127
+        ],
+        "discriminate": [
+          129
+        ],
+        "between": [
+          130
+        ],
+        "two": [
+          131
+        ],
+        "groups": [
+          132
+        ],
+        "adults.Sensitivity": [
+          137
+        ],
+        "86.5%,": [
+          139
+        ],
+        "specificity": [
+          140
+        ],
+        "95.1%,": [
+          142
+        ],
+        "accuracy": [
+          145
+        ],
+        "91.4%": [
+          147
+        ],
+        "was": [
+          148
+        ],
+        "achieved": [
+          149
+        ],
+        "classification.": [
+          152
+        ]
+      }
+    }
+  ],
+  "group_by": []
+}

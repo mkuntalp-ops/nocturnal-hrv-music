@@ -1,0 +1,56 @@
+file,class,max_abs_diff,note
+music_baseline_table1.csv,identical,0.0,
+music_cardiac_main.csv,schema superset (shared equal within 1e-12),0.0,extra regenerated columns: ['chosen_alphas']
+music_cardiac_s1.csv,schema superset (shared equal within 1e-12),0.0,extra regenerated columns: ['chosen_alphas']
+music_cardiac_s2.csv,schema superset (shared equal within 1e-12),0.0,extra regenerated columns: ['chosen_alphas']
+music_crosscheck.csv,identical,0.0,
+music_crosscheck.json,different,,value differs: run.script_sha256
+music_d1_death_or_tx.csv,schema superset (shared equal within 1e-12),0.0,extra regenerated columns: ['chosen_alphas']
+music_exploratory_pfd.csv,schema superset (shared equal within 1e-12),0.0,extra regenerated columns: ['chosen_alphas']
+music_exploratory_scd.csv,schema superset (shared equal within 1e-12),0.0,extra regenerated columns: ['chosen_alphas']
+music_flow.csv,identical,0.0,
+music_hr_log_pfc.csv,identical,0.0,
+music_index_correlations.csv,identical,0.0,
+music_index_synthetic_controls.csv,identical,0.0,
+music_index_window_reproducibility.csv,identical,0.0,
+music_lead_used.csv,identical,0.0,
+music_mi_pooled.csv,identical,0.0,
+music_otia_tie_audit.csv,identical,0.0,
+music_outcome_audit.csv,identical,0.0,
+music_outcome_audit_reconciliation.csv,identical,0.0,
+music_primary.csv,schema superset (shared equal within 1e-12),0.0,extra regenerated columns: ['chosen_alphas']
+music_primary_assessment.json,different,,value differs: run.script_sha256
+music_r1_c1_folds.csv,identical,0.0,
+music_r1_c1_summary.csv,identical,0.0,
+music_r1_c2_repeats.csv,identical,0.0,
+music_r1_c2_summary.csv,identical,0.0,
+music_r1_c3_replicates.csv,identical,0.0,
+music_r1_c3_summary.csv,identical,0.0,
+music_r1_c4_uno.csv,identical,0.0,
+music_r1_summary.json,different,,value differs: run.script_sha256
+music_r2_c3b_grouped_original.csv,identical,0.0,
+music_r2_c3b_replicate_descriptors.csv,identical,0.0,
+music_r2_c3b_replicates.csv,identical,0.0,
+music_r2_c3b_summary.csv,identical,0.0,
+music_r2_c3b_summary.json,different,,value differs: run.script_sha256
+music_r2_surrogate_by_length.csv,identical,0.0,
+music_r2_surrogate_floor.csv,identical,0.0,
+music_r2_tie_cohort.csv,identical,0.0,
+music_r3_c5_folds.csv,identical,0.0,
+music_r3_c5_original.csv,identical,0.0,
+music_r3_c5_replicates.csv,identical,0.0,
+music_r3_c5_summary.csv,identical,0.0,
+music_r3_c5_summary.json,different,,value differs: run.script_sha256
+music_r3_c6_regeneration_comparison.csv,missing (not regenerated),,
+music_r3_iaaft_contrast_by_matching.csv,identical,0.0,
+music_r3_iaaft_diagnostics.csv,identical,0.0,
+music_r3_missingness.csv,identical,0.0,
+music_sens_alpha_models.csv,identical,0.0,
+music_sens_alpha_summary.json,different,,value differs: run.script_sha256
+music_v3_cardiac_main.csv,schema superset (shared equal within 1e-12),0.0,extra regenerated columns: ['chosen_alphas']
+music_v3_d1_death_or_tx.csv,schema superset (shared equal within 1e-12),0.0,extra regenerated columns: ['chosen_alphas']
+music_v3_flow.csv,identical,0.0,
+music_v3_hr_log_otia.csv,identical,0.0,
+music_v3_mi_pooled.csv,identical,0.0,
+music_v3_primary.csv,schema superset (shared equal within 1e-12),0.0,extra regenerated columns: ['chosen_alphas']
+music_v3_primary_assessment.json,different,,value differs: run.script_sha256

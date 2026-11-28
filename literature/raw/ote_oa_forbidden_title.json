@@ -1,0 +1,1665 @@
+{
+  "meta": {
+    "notice": "No API key, so this request shares one free daily budget ($0.10) with everyone on your network's IP address. Get a free key with its own $1/day at https://openalex.org/settings/api and add api_key=YOUR_KEY to your requests. An AI agent can get one for its user in one call: POST https://api.openalex.org/api-keys with {\"email\": \"<your user's email>\"}; we email them a link, and the key works once they click it. Docs for agents: https://help.openalex.org/llms.txt",
+    "count": 146,
+    "db_response_time_ms": 14,
+    "page": 1,
+    "per_page": 5,
+    "groups_count": null,
+    "x_query": {
+      "oql": "get works with (forbidden patterns) in the title, most cited first",
+      "x_new_oql": "get works with (forbidden patterns) in the title, most cited first",
+      "oqo": {
+        "get_rows": "works",
+        "filter_rows": [
+          {
+            "column_id": "display_name.search",
+            "value": "forbidden patterns",
+            "operator": "has"
+          }
+        ],
+        "sort_by": [
+          {
+            "column_id": "cited_by_count",
+            "direction": "desc"
+          }
+        ]
+      },
+      "url": "/works?filter=display_name.search:forbidden patterns&sort=cited_by_count:desc&per_page=5&page=1",
+      "order": "most cited first",
+      "order_default": false
+    },
+    "cost_usd": 0.001
+  },
+  "results": [
+    {
+      "id": "https://openalex.org/W2018876117",
+      "doi": "https://doi.org/10.1016/j.physa.2009.03.042",
+      "display_name": "Forbidden patterns, permutation entropy and stock market inefficiency",
+      "publication_year": 2009,
+      "cited_by_count": 267,
+      "primary_location": {
+        "id": "doi:10.1016/j.physa.2009.03.042",
+        "doi": "https://doi.org/10.1016/j.physa.2009.03.042",
+        "is_oa": false,
+        "landing_page_url": "https://doi.org/10.1016/j.physa.2009.03.042",
+        "pdf_url": null,
+        "source": {
+          "id": "https://openalex.org/S24688465",
+          "display_name": "Physica A Statistical Mechanics and its Applications",
+          "issn_l": "0378-4371",
+          "issn": [
+            "0378-4371",
+            "1873-2119"
+          ],
+          "is_oa": false,
+          "is_in_doaj": false,
+          "is_core": true,
+          "listed_in": [
+            "anvur-class-a",
+            "anvur-scientific",
+            "cwts-core",
+            "dongbi-b",
+            "jufo-1",
+            "ki-jl-1",
+            "norway-1",
+            "poland-70",
+            "russia-white-list-1",
+            "vabb-shw"
+          ],
+          "host_organization": "https://openalex.org/P4310320990",
+          "host_organization_name": "Elsevier BV",
+          "host_organization_lineage": [
+            "https://openalex.org/P4310320990"
+          ],
+          "host_organization_lineage_names": [
+            "Elsevier BV"
+          ],
+          "type": "journal"
+        },
+        "license": null,
+        "license_id": null,
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "Physica A: Statistical Mechanics and its Applications",
+        "raw_type": "journal-article"
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5017091951",
+            "display_name": "Luciano Zunino",
+            "orcid": "https://orcid.org/0000-0002-2852-3263",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-2852-3263"
+            ]
+          },
+          "institutions": [
+            {
+              "id": "https://openalex.org/I151201029",
+              "display_name": "Consejo Nacional de Investigaciones Cient\u00edficas y T\u00e9cnicas",
+              "ror": "https://ror.org/03cqe8w59",
+              "country_code": "AR",
+              "type": "government",
+              "lineage": [
+                "https://openalex.org/I151201029",
+                "https://openalex.org/I4210123736",
+                "https://openalex.org/I4387155568"
+              ]
+            },
+            {
+              "id": "https://openalex.org/I874386039",
+              "display_name": "Universidad Nacional de La Plata",
+              "ror": "https://ror.org/01tjs6929",
+              "country_code": "AR",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I874386039"
+              ]
+            }
+          ],
+          "countries": [
+            "AR"
+          ],
+          "is_corresponding": true,
+          "contributor_roles": [],
+          "raw_author_name": "Luciano Zunino",
+          "raw_affiliation_strings": [
+            "Centro de Investigaciones \u00d3pticas, (CONICET La Plata - CIC), C.C. No. 3, 1897 Gonnet, La Plata, Argentina",
+            "Departamento de Ciencias B\u00e1sicas, Facultad de Ingenier\u00eda, Universidad Nacional de La Plata (UNLP), 1900 La Plata, Argentina",
+            "Departamento de F\u00edsica, Facultad de Ciencias Exactas, Universidad Nacional de La Plata, 1900 La Plata, Argentina"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Centro de Investigaciones \u00d3pticas, (CONICET La Plata - CIC), C.C. No. 3, 1897 Gonnet, La Plata, Argentina",
+              "institution_ids": [
+                "https://openalex.org/I151201029"
+              ]
+            },
+            {
+              "raw_affiliation_string": "Departamento de Ciencias B\u00e1sicas, Facultad de Ingenier\u00eda, Universidad Nacional de La Plata (UNLP), 1900 La Plata, Argentina",
+              "institution_ids": [
+                "https://openalex.org/I874386039"
+              ]
+            },
+            {
+              "raw_affiliation_string": "Departamento de F\u00edsica, Facultad de Ciencias Exactas, Universidad Nacional de La Plata, 1900 La Plata, Argentina",
+              "institution_ids": [
+                "https://openalex.org/I874386039"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5031146559",
+            "display_name": "Massimiliano Zanin",
+            "orcid": "https://orcid.org/0000-0002-5839-0393",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-5839-0393"
+            ]
+          },
+          "institutions": [
+            {
+              "id": "https://openalex.org/I63634437",
+              "display_name": "Universidad Aut\u00f3noma de Madrid",
+              "ror": "https://ror.org/01cby8j38",
+              "country_code": "ES",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I63634437"
+              ]
+            }
+          ],
+          "countries": [
+            "ES"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Massimiliano Zanin",
+          "raw_affiliation_strings": [
+            "Universidad Aut\u00f3noma de Madrid, 28049 Madrid, Spain"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Universidad Aut\u00f3noma de Madrid, 28049 Madrid, Spain",
+              "institution_ids": [
+                "https://openalex.org/I63634437"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5085738609",
+            "display_name": "Benjamin Miranda Tabak",
+            "orcid": "https://orcid.org/0000-0002-7935-3188",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-7935-3188"
+            ]
+          },
+          "institutions": [
+            {
+              "id": "https://openalex.org/I1342477950",
+              "display_name": "Central Bank of Brazil",
+              "ror": "https://ror.org/01h7jse56",
+              "country_code": "BR",
+              "type": "other",
+              "lineage": [
+                "https://openalex.org/I1342477950"
+              ]
+            },
+            {
+              "id": "https://openalex.org/I24871856",
+              "display_name": "Universidade Cat\u00f3lica de Bras\u00edlia",
+              "ror": "https://ror.org/0058wy590",
+              "country_code": "BR",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I24871856"
+              ]
+            }
+          ],
+          "countries": [
+            "BR"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Benjamin M. Tabak",
+          "raw_affiliation_strings": [
+            "Banco Central do Brasil, SBS Quadra 3, Bloco B, 13 andar, DF 70074-900, Brazil",
+            "Universidade Catolica de Brasilia, Brasilia, DF, Brazil"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Banco Central do Brasil, SBS Quadra 3, Bloco B, 13 andar, DF 70074-900, Brazil",
+              "institution_ids": [
+                "https://openalex.org/I1342477950"
+              ]
+            },
+            {
+              "raw_affiliation_string": "Universidade Catolica de Brasilia, Brasilia, DF, Brazil",
+              "institution_ids": [
+                "https://openalex.org/I24871856"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5072240542",
+            "display_name": "Dar\u00edo G. P\u00e9rez",
+            "orcid": "https://orcid.org/0000-0002-1382-5605",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-1382-5605"
+            ]
+          },
+          "institutions": [
+            {
+              "id": "https://openalex.org/I130474213",
+              "display_name": "Pontificia Universidad Cat\u00f3lica de Valpara\u00edso",
+              "ror": "https://ror.org/02cafbr77",
+              "country_code": "CL",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I130474213"
+              ]
+            }
+          ],
+          "countries": [
+            "CL"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Dar\u00edo G. P\u00e9rez",
+          "raw_affiliation_strings": [
+            "Instituto de F\u00edsica, Pontificia Universidad Cat\u00f3lica de Valpara\u00edso (PUCV). 23-40025 Valpara\u00edso, Chile"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Instituto de F\u00edsica, Pontificia Universidad Cat\u00f3lica de Valpara\u00edso (PUCV). 23-40025 Valpara\u00edso, Chile",
+              "institution_ids": [
+                "https://openalex.org/I130474213"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "last",
+          "author": {
+            "id": "https://openalex.org/A5086544256",
+            "display_name": "Osvaldo Anibal Rosso",
+            "orcid": "https://orcid.org/0000-0002-1288-2528",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-1288-2528"
+            ]
+          },
+          "institutions": [
+            {
+              "id": "https://openalex.org/I24354313",
+              "display_name": "Universidad de Buenos Aires",
+              "ror": "https://ror.org/0081fs513",
+              "country_code": "AR",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I24354313"
+              ]
+            },
+            {
+              "id": "https://openalex.org/I4210087646",
+              "display_name": "Hunter Medical Research Institute",
+              "ror": "https://ror.org/0020x6414",
+              "country_code": "AU",
+              "type": "facility",
+              "lineage": [
+                "https://openalex.org/I4210087646"
+              ]
+            },
+            {
+              "id": "https://openalex.org/I78757542",
+              "display_name": "University of Newcastle Australia",
+              "ror": "https://ror.org/00eae9z71",
+              "country_code": "AU",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I78757542"
+              ]
+            }
+          ],
+          "countries": [
+            "AR",
+            "AU"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Osvaldo A. Rosso",
+          "raw_affiliation_strings": [
+            "Centre for Bioinformatics, Biomarker Discovery and Information-Based Medicine, Hunter Medical Research Institute, School of Electrical Engineering and Computer Science, The University of Newcastle, University Drive, Callaghan NSW 2308, Australia",
+            "Chaos & Biology Group, Instituto de C\u00e1lculo, Facultad de Ciencias Exactas y Naturales, Universidad de Buenos Aires, Pabell\u00f3n II, Ciudad Universitaria. 1428 Ciudad de Buenos Aires, Argentina"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Centre for Bioinformatics, Biomarker Discovery and Information-Based Medicine, Hunter Medical Research Institute, School of Electrical Engineering and Computer Science, The University of Newcastle, University Drive, Callaghan NSW 2308, Australia",
+              "institution_ids": [
+                "https://openalex.org/I4210087646",
+                "https://openalex.org/I78757542"
+              ]
+            },
+            {
+              "raw_affiliation_string": "Chaos & Biology Group, Instituto de C\u00e1lculo, Facultad de Ciencias Exactas y Naturales, Universidad de Buenos Aires, Pabell\u00f3n II, Ciudad Universitaria. 1428 Ciudad de Buenos Aires, Argentina",
+              "institution_ids": [
+                "https://openalex.org/I24354313"
+              ]
+            }
+          ]
+        }
+      ],
+      "ids": {
+        "openalex": "https://openalex.org/W2018876117",
+        "doi": "https://doi.org/10.1016/j.physa.2009.03.042",
+        "mag": "2018876117"
+      },
+      "abstract_inverted_index": null
+    },
+    {
+      "id": "https://openalex.org/W2104198280",
+      "doi": "https://doi.org/10.1209/0295-5075/79/50001",
+      "display_name": "True and false forbidden patterns in deterministic and random dynamics",
+      "publication_year": 2007,
+      "cited_by_count": 192,
+      "primary_location": {
+        "id": "doi:10.1209/0295-5075/79/50001",
+        "doi": "https://doi.org/10.1209/0295-5075/79/50001",
+        "is_oa": false,
+        "landing_page_url": "https://doi.org/10.1209/0295-5075/79/50001",
+        "pdf_url": null,
+        "source": {
+          "id": "https://openalex.org/S161185981",
+          "display_name": "Europhysics Letters (EPL)",
+          "issn_l": "0295-5075",
+          "issn": [
+            "0295-5075",
+            "1286-4854"
+          ],
+          "is_oa": false,
+          "is_in_doaj": false,
+          "is_core": true,
+          "listed_in": [
+            "anvur-scientific",
+            "cwts-core",
+            "dongbi-c",
+            "jufo-1",
+            "norway-1",
+            "poland-70",
+            "russia-white-list-2"
+          ],
+          "host_organization": "https://openalex.org/P4310311669",
+          "host_organization_name": "Institute of Physics",
+          "host_organization_lineage": [
+            "https://openalex.org/P4310311669"
+          ],
+          "host_organization_lineage_names": [
+            "Institute of Physics"
+          ],
+          "type": "journal"
+        },
+        "license": null,
+        "license_id": null,
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "Europhysics Letters (EPL)",
+        "raw_type": "journal-article"
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5091274013",
+            "display_name": "Jos\u00e9 M. Amig\u00f3",
+            "orcid": "https://orcid.org/0000-0002-1642-1171",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-1642-1171"
+            ]
+          },
+          "institutions": [
+            {
+              "id": "https://openalex.org/I111262870",
+              "display_name": "Universitat de Miguel Hern\u00e1ndez d'Elx",
+              "ror": "https://ror.org/01azzms13",
+              "country_code": "ES",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I111262870"
+              ]
+            }
+          ],
+          "countries": [
+            "ES"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "J. M Amig\u00f3",
+          "raw_affiliation_strings": [
+            "Centro de Investigaci\u00f3n Operativa, Universidad Miguel Hern\u00e1ndez, Avda. de la Universidad, s/n, 03202-Elche, Spain"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Centro de Investigaci\u00f3n Operativa, Universidad Miguel Hern\u00e1ndez, Avda. de la Universidad, s/n, 03202-Elche, Spain",
+              "institution_ids": [
+                "https://openalex.org/I111262870"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5073695290",
+            "display_name": "Samuel Zambrano",
+            "orcid": "https://orcid.org/0000-0002-9384-2017",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-9384-2017"
+            ]
+          },
+          "institutions": [
+            {
+              "id": "https://openalex.org/I182083151",
+              "display_name": "Universidad Rey Juan Carlos",
+              "ror": "https://ror.org/01v5cv687",
+              "country_code": "ES",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I182083151"
+              ]
+            }
+          ],
+          "countries": [
+            "ES"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "S Zambrano",
+          "raw_affiliation_strings": [
+            "Departamento de F\u00e1sica, Universidad Rey Juan Carlos - Tulip\u00e1ns/n 28933 Madrid, Spain"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Departamento de F\u00e1sica, Universidad Rey Juan Carlos - Tulip\u00e1ns/n 28933 Madrid, Spain",
+              "institution_ids": [
+                "https://openalex.org/I182083151"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "last",
+          "author": {
+            "id": "https://openalex.org/A5055264305",
+            "display_name": "Miguel A. F. Sanju\u00e1n",
+            "orcid": "https://orcid.org/0000-0003-3515-0837",
+            "observed_orcids": [
+              "https://orcid.org/0000-0003-3515-0837"
+            ]
+          },
+          "institutions": [
+            {
+              "id": "https://openalex.org/I182083151",
+              "display_name": "Universidad Rey Juan Carlos",
+              "ror": "https://ror.org/01v5cv687",
+              "country_code": "ES",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I182083151"
+              ]
+            }
+          ],
+          "countries": [
+            "ES"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "M. A. F Sanju\u00e1n",
+          "raw_affiliation_strings": [
+            "Departamento de F\u00e1sica, Universidad Rey Juan Carlos - Tulip\u00e1ns/n 28933 Madrid, Spain"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Departamento de F\u00e1sica, Universidad Rey Juan Carlos - Tulip\u00e1ns/n 28933 Madrid, Spain",
+              "institution_ids": [
+                "https://openalex.org/I182083151"
+              ]
+            }
+          ]
+        }
+      ],
+      "ids": {
+        "openalex": "https://openalex.org/W2104198280",
+        "doi": "https://doi.org/10.1209/0295-5075/79/50001",
+        "mag": "2104198280"
+      },
+      "abstract_inverted_index": {
+        "In": [
+          0,
+          63
+        ],
+        "this": [
+          1,
+          64
+        ],
+        "letter": [
+          2
+        ],
+        "we": [
+          3
+        ],
+        "discuss": [
+          4
+        ],
+        "some": [
+          5
+        ],
+        "properties": [
+          6,
+          104
+        ],
+        "of": [
+          7,
+          23,
+          78,
+          122
+        ],
+        "order": [
+          8,
+          31,
+          45
+        ],
+        "patterns": [
+          9,
+          32,
+          59,
+          67,
+          87
+        ],
+        "both": [
+          10
+        ],
+        "in": [
+          11,
+          36,
+          42,
+          108
+        ],
+        "deterministic": [
+          12
+        ],
+        "and": [
+          13,
+          92
+        ],
+        "random": [
+          14,
+          39,
+          53,
+          76,
+          126
+        ],
+        "orbit": [
+          15
+        ],
+        "generation.": [
+          16
+        ],
+        "As": [
+          17
+        ],
+        "it": [
+          18
+        ],
+        "turns": [
+          19
+        ],
+        "out,": [
+          20
+        ],
+        "the": [
+          21,
+          70,
+          75,
+          79,
+          100
+        ],
+        "orbits": [
+          22
+        ],
+        "one-dimensional": [
+          24
+        ],
+        "maps": [
+          25
+        ],
+        "have": [
+          26
+        ],
+        "always": [
+          27
+        ],
+        "forbidden": [
+          28,
+          58,
+          66,
+          86
+        ],
+        "patterns,": [
+          29
+        ],
+        "i.e.,": [
+          30
+        ],
+        "that": [
+          33,
+          97
+        ],
+        "cannot": [
+          34
+        ],
+        "occur,": [
+          35
+        ],
+        "contrast": [
+          37
+        ],
+        "with": [
+          38,
+          48,
+          60,
+          69,
+          94,
+          118
+        ],
+        "time": [
+          40,
+          116
+        ],
+        "series,": [
+          41
+        ],
+        "which": [
+          43
+        ],
+        "any": [
+          44
+        ],
+        "pattern": [
+          46
+        ],
+        "appears": [
+          47
+        ],
+        "probability": [
+          49
+        ],
+        "one.": [
+          50
+        ],
+        "However,": [
+          51
+        ],
+        "finite": [
+          52,
+          115
+        ],
+        "sequences": [
+          54
+        ],
+        "may": [
+          55
+        ],
+        "exhibit": [
+          56
+        ],
+        "\u201cfalse\u201d": [
+          57
+        ],
+        "non-vanishing": [
+          61
+        ],
+        "probability.": [
+          62
+        ],
+        "case,": [
+          65
+        ],
+        "decay": [
+          68
+        ],
+        "sequence": [
+          71
+        ],
+        "length,": [
+          72
+        ],
+        "thus": [
+          73
+        ],
+        "unveiling": [
+          74
+        ],
+        "nature": [
+          77
+        ],
+        "sequence.": [
+          80
+        ],
+        "Last": [
+          81
+        ],
+        "but": [
+          82
+        ],
+        "not": [
+          83
+        ],
+        "least,": [
+          84
+        ],
+        "true": [
+          85
+        ],
+        "are": [
+          88
+        ],
+        "robust": [
+          89
+        ],
+        "against": [
+          90
+        ],
+        "noise": [
+          91,
+          101
+        ],
+        "disintegrate": [
+          93
+        ],
+        "a": [
+          95,
+          109
+        ],
+        "rate": [
+          96
+        ],
+        "depends": [
+          98
+        ],
+        "on": [
+          99
+        ],
+        "level.": [
+          102
+        ],
+        "These": [
+          103
+        ],
+        "can": [
+          105
+        ],
+        "be": [
+          106
+        ],
+        "embodied": [
+          107
+        ],
+        "simple": [
+          110
+        ],
+        "method": [
+          111
+        ],
+        "to": [
+          112
+        ],
+        "distinguish": [
+          113
+        ],
+        "deterministic,": [
+          114
+        ],
+        "series": [
+          117
+        ],
+        "very": [
+          119
+        ],
+        "high": [
+          120
+        ],
+        "levels": [
+          121
+        ],
+        "observational": [
+          123
+        ],
+        "noise,": [
+          124
+        ],
+        "from": [
+          125
+        ],
+        "ones.": [
+          127
+        ],
+        "We": [
+          128
+        ],
+        "present": [
+          129
+        ],
+        "numerical": [
+          130
+        ],
+        "evidence": [
+          131
+        ],
+        "for": [
+          132
+        ],
+        "white": [
+          133
+        ],
+        "noise.": [
+          134
+        ]
+      }
+    },
+    {
+      "id": "https://openalex.org/W2094024750",
+      "doi": "https://doi.org/10.1006/aama.1996.0016",
+      "display_name": "The Enumeration of Permutations with a Prescribed Number of \u201cForbidden\u201d Patterns",
+      "publication_year": 1996,
+      "cited_by_count": 91,
+      "primary_location": {
+        "id": "doi:10.1006/aama.1996.0016",
+        "doi": "https://doi.org/10.1006/aama.1996.0016",
+        "is_oa": true,
+        "landing_page_url": "https://doi.org/10.1006/aama.1996.0016",
+        "pdf_url": null,
+        "source": {
+          "id": "https://openalex.org/S164906323",
+          "display_name": "Advances in Applied Mathematics",
+          "issn_l": "0196-8858",
+          "issn": [
+            "0196-8858",
+            "1090-2074"
+          ],
+          "is_oa": false,
+          "is_in_doaj": false,
+          "is_core": true,
+          "listed_in": [
+            "anvur-scientific",
+            "cwts-core",
+            "dongbi-b",
+            "jufo-2",
+            "norway-1",
+            "poland-100",
+            "russia-white-list-3"
+          ],
+          "host_organization": "https://openalex.org/P4310320990",
+          "host_organization_name": "Elsevier BV",
+          "host_organization_lineage": [
+            "https://openalex.org/P4310320990"
+          ],
+          "host_organization_lineage_names": [
+            "Elsevier BV"
+          ],
+          "type": "journal"
+        },
+        "license": null,
+        "license_id": null,
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "Advances in Applied Mathematics",
+        "raw_type": "journal-article"
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": null,
+            "display_name": "John Noonan",
+            "orcid": null,
+            "observed_orcids": []
+          },
+          "institutions": [
+            {
+              "id": "https://openalex.org/I84392919",
+              "display_name": "Temple University",
+              "ror": "https://ror.org/00kx1jb78",
+              "country_code": "US",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I84392919"
+              ]
+            }
+          ],
+          "countries": [
+            "US"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "John Noonan",
+          "raw_affiliation_strings": [
+            "Department of Mathematics, Temple University, Philadelphia, Pennsylvania, 19122"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Department of Mathematics, Temple University, Philadelphia, Pennsylvania, 19122",
+              "institution_ids": [
+                "https://openalex.org/I84392919"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "last",
+          "author": {
+            "id": "https://openalex.org/A5058881306",
+            "display_name": "Doron Zeilberger",
+            "orcid": "https://orcid.org/0000-0002-7225-8997",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-7225-8997"
+            ]
+          },
+          "institutions": [
+            {
+              "id": "https://openalex.org/I84392919",
+              "display_name": "Temple University",
+              "ror": "https://ror.org/00kx1jb78",
+              "country_code": "US",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I84392919"
+              ]
+            }
+          ],
+          "countries": [
+            "US"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Doron Zeilberger",
+          "raw_affiliation_strings": [
+            "Department of Mathematics, Temple University, Philadelphia, Pennsylvania, 19122"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Department of Mathematics, Temple University, Philadelphia, Pennsylvania, 19122",
+              "institution_ids": [
+                "https://openalex.org/I84392919"
+              ]
+            }
+          ]
+        }
+      ],
+      "ids": {
+        "openalex": "https://openalex.org/W2094024750",
+        "doi": "https://doi.org/10.1006/aama.1996.0016",
+        "mag": "2094024750",
+        "arxiv": "https://arxiv.org/abs/math/9808080"
+      },
+      "abstract_inverted_index": null
+    },
+    {
+      "id": "https://openalex.org/W2059042317",
+      "doi": "https://doi.org/10.1063/1.2841197",
+      "display_name": "Forbidden patterns in financial time series",
+      "publication_year": 2008,
+      "cited_by_count": 87,
+      "primary_location": {
+        "id": "doi:10.1063/1.2841197",
+        "doi": "https://doi.org/10.1063/1.2841197",
+        "is_oa": false,
+        "landing_page_url": "https://doi.org/10.1063/1.2841197",
+        "pdf_url": null,
+        "source": {
+          "id": "https://openalex.org/S187806540",
+          "display_name": "Chaos An Interdisciplinary Journal of Nonlinear Science",
+          "issn_l": "1054-1500",
+          "issn": [
+            "1054-1500",
+            "1089-7682",
+            "1527-2443"
+          ],
+          "is_oa": false,
+          "is_in_doaj": false,
+          "is_core": true,
+          "listed_in": [
+            "anvur-class-a",
+            "anvur-scientific",
+            "cwts-core",
+            "dongbi-b",
+            "jufo-1",
+            "ki-jl-1",
+            "medline",
+            "norway-1",
+            "poland-140",
+            "russia-white-list-1",
+            "vabb-shw"
+          ],
+          "host_organization": "https://openalex.org/P4310320257",
+          "host_organization_name": "American Institute of Physics",
+          "host_organization_lineage": [
+            "https://openalex.org/P4310320257"
+          ],
+          "host_organization_lineage_names": [
+            "American Institute of Physics"
+          ],
+          "type": "journal"
+        },
+        "license": null,
+        "license_id": null,
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "Chaos: An Interdisciplinary Journal of Nonlinear Science",
+        "raw_type": "journal-article"
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5031146559",
+            "display_name": "Massimiliano Zanin",
+            "orcid": "https://orcid.org/0000-0002-5839-0393",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-5839-0393"
+            ]
+          },
+          "institutions": [
+            {
+              "id": "https://openalex.org/I63634437",
+              "display_name": "Universidad Aut\u00f3noma de Madrid",
+              "ror": "https://ror.org/01cby8j38",
+              "country_code": "ES",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I63634437"
+              ]
+            }
+          ],
+          "countries": [
+            "ES"
+          ],
+          "is_corresponding": true,
+          "contributor_roles": [],
+          "raw_author_name": "Massimiliano Zanin",
+          "raw_affiliation_strings": [
+            "Universidad Aut\u00f3noma de Madrid , 28049 Madrid, Spain"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Universidad Aut\u00f3noma de Madrid , 28049 Madrid, Spain",
+              "institution_ids": [
+                "https://openalex.org/I63634437"
+              ]
+            }
+          ]
+        }
+      ],
+      "ids": {
+        "openalex": "https://openalex.org/W2059042317",
+        "doi": "https://doi.org/10.1063/1.2841197",
+        "mag": "2059042317",
+        "pmid": "https://pubmed.ncbi.nlm.nih.gov/18377070",
+        "arxiv": "https://arxiv.org/abs/0711.0729"
+      },
+      "abstract_inverted_index": {
+        "The": [
+          0
+        ],
+        "existence": [
+          1
+        ],
+        "of": [
+          2,
+          19,
+          25,
+          41,
+          67,
+          87,
+          122,
+          131,
+          133
+        ],
+        "forbidden": [
+          3,
+          88,
+          135
+        ],
+        "patterns,": [
+          4
+        ],
+        "i.e.,": [
+          5
+        ],
+        "certain": [
+          6
+        ],
+        "missing": [
+          7
+        ],
+        "sequences": [
+          8
+        ],
+        "in": [
+          9,
+          22,
+          92,
+          125
+        ],
+        "a": [
+          10,
+          15
+        ],
+        "given": [
+          11
+        ],
+        "time": [
+          12,
+          26
+        ],
+        "series,": [
+          13
+        ],
+        "is": [
+          14,
+          75,
+          90,
+          137
+        ],
+        "recently": [
+          16
+        ],
+        "proposed": [
+          17
+        ],
+        "instrument": [
+          18
+        ],
+        "potential": [
+          20
+        ],
+        "application": [
+          21
+        ],
+        "the": [
+          23,
+          33,
+          38,
+          68,
+          85,
+          129,
+          134,
+          143
+        ],
+        "study": [
+          24
+        ],
+        "series.": [
+          27
+        ],
+        "Forbidden": [
+          28
+        ],
+        "patterns": [
+          29,
+          89,
+          136
+        ],
+        "are": [
+          30,
+          146
+        ],
+        "related": [
+          31
+        ],
+        "to": [
+          32,
+          54,
+          70,
+          119
+        ],
+        "permutation": [
+          34
+        ],
+        "entropy,": [
+          35,
+          51
+        ],
+        "which": [
+          36
+        ],
+        "has": [
+          37
+        ],
+        "basic": [
+          39
+        ],
+        "properties": [
+          40
+        ],
+        "classic": [
+          42
+        ],
+        "chaos": [
+          43
+        ],
+        "indicators,": [
+          44
+        ],
+        "such": [
+          45,
+          96
+        ],
+        "as": [
+          46,
+          97
+        ],
+        "Lyapunov": [
+          47
+        ],
+        "exponent": [
+          48
+        ],
+        "or": [
+          49
+        ],
+        "Kolmogorov": [
+          50
+        ],
+        "thus": [
+          52
+        ],
+        "allowing": [
+          53
+        ],
+        "separate": [
+          55
+        ],
+        "deterministic": [
+          56,
+          123
+        ],
+        "(usually": [
+          57
+        ],
+        "chaotic)": [
+          58
+        ],
+        "from": [
+          59
+        ],
+        "random": [
+          60
+        ],
+        "series;": [
+          61
+        ],
+        "however,": [
+          62
+        ],
+        "it": [
+          63,
+          74
+        ],
+        "requires": [
+          64
+        ],
+        "fewer": [
+          65
+        ],
+        "values": [
+          66
+        ],
+        "series": [
+          69
+        ],
+        "be": [
+          71
+        ],
+        "calculated,": [
+          72,
+          138
+        ],
+        "and": [
+          73,
+          104,
+          110,
+          112,
+          139
+        ],
+        "suitable": [
+          76
+        ],
+        "for": [
+          77
+        ],
+        "using": [
+          78
+        ],
+        "with": [
+          79
+        ],
+        "small": [
+          80
+        ],
+        "datasets.": [
+          81
+        ],
+        "In": [
+          82
+        ],
+        "this": [
+          83
+        ],
+        "paper,": [
+          84
+        ],
+        "appearance": [
+          86,
+          132
+        ],
+        "studied": [
+          91
+        ],
+        "different": [
+          93
+        ],
+        "economical": [
+          94
+        ],
+        "indicators": [
+          95
+        ],
+        "stock": [
+          98
+        ],
+        "indices": [
+          99
+        ],
+        "(Dow": [
+          100
+        ],
+        "Jones": [
+          101
+        ],
+        "Industrial": [
+          102
+        ],
+        "Average": [
+          103
+        ],
+        "Nasdaq": [
+          105
+        ],
+        "Composite),": [
+          106
+        ],
+        "NYSE": [
+          107
+        ],
+        "stocks": [
+          108
+        ],
+        "(IBM": [
+          109
+        ],
+        "Boeing),": [
+          111
+        ],
+        "others": [
+          113
+        ],
+        "(ten": [
+          114
+        ],
+        "year": [
+          115
+        ],
+        "Bond": [
+          116
+        ],
+        "interest": [
+          117
+        ],
+        "rate),": [
+          118
+        ],
+        "find": [
+          120
+        ],
+        "evidence": [
+          121
+        ],
+        "behavior": [
+          124
+        ],
+        "their": [
+          126
+        ],
+        "evolutions.": [
+          127
+        ],
+        "Moreover,": [
+          128
+        ],
+        "rate": [
+          130
+        ],
+        "some": [
+          140
+        ],
+        "considerations": [
+          141
+        ],
+        "about": [
+          142
+        ],
+        "underlying": [
+          144
+        ],
+        "dynamics": [
+          145
+        ],
+        "suggested.": [
+          147
+        ]
+      }
+    },
+    {
+      "id": "https://openalex.org/W1573901902",
+      "doi": null,
+      "display_name": "Enumeration of words with forbidden patterns",
+      "publication_year": 1998,
+      "cited_by_count": 80,
+      "primary_location": {
+        "id": "pmh:oai:repository.upenn.edu:dissertations-1502",
+        "doi": null,
+        "is_oa": false,
+        "landing_page_url": "https://repository.upenn.edu/dissertations/AAI9829868",
+        "pdf_url": null,
+        "source": {
+          "id": "https://openalex.org/S4377196331",
+          "display_name": "Scholarly Commons (University of Pennsylvania)",
+          "issn_l": null,
+          "issn": null,
+          "is_oa": false,
+          "is_in_doaj": false,
+          "is_core": false,
+          "listed_in": [],
+          "host_organization": "https://openalex.org/I79576946",
+          "host_organization_name": "University of Pennsylvania",
+          "host_organization_lineage": [
+            "https://openalex.org/I79576946"
+          ],
+          "host_organization_lineage_names": [],
+          "type": "repository"
+        },
+        "license": null,
+        "license_id": null,
+        "version": "submittedVersion",
+        "is_accepted": false,
+        "is_published": false,
+        "raw_source_name": "Dissertations available from ProQuest",
+        "raw_type": "text"
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5067148186",
+            "display_name": "Alexander Burstein",
+            "orcid": "https://orcid.org/0000-0001-9454-8066",
+            "observed_orcids": [
+              "https://orcid.org/0000-0001-9454-8066"
+            ]
+          },
+          "institutions": [],
+          "countries": [],
+          "is_corresponding": true,
+          "contributor_roles": [],
+          "raw_author_name": "Alexander Burstein",
+          "raw_affiliation_strings": [],
+          "raw_orcid": null,
+          "affiliations": []
+        }
+      ],
+      "ids": {
+        "openalex": "https://openalex.org/W1573901902",
+        "mag": "1573901902"
+      },
+      "abstract_inverted_index": {
+        "For": [
+          0
+        ],
+        "any": [
+          1
+        ],
+        "$j\\\\in{\\\\rm": [
+          2
+        ],
+        "I\\\\!N},$": [
+          3
+        ],
+        "define": [
+          4
+        ],
+        "$\\\\lbrack": [
+          5
+        ],
+        "j\\\\rbrack$": [
+          6
+        ],
+        "to": [
+          7
+        ],
+        "be": [
+          8
+        ],
+        "a": [
+          9,
+          23,
+          29
+        ],
+        "totally": [
+          10,
+          24
+        ],
+        "ordered": [
+          11,
+          25
+        ],
+        "set": [
+          12
+        ],
+        "$\\\\{1,2,\\\\...,j\\\\}.$": [
+          13
+        ],
+        "A": [
+          14
+        ],
+        "word": [
+          15,
+          21,
+          30
+        ],
+        "$\\\\sigma\\\\in\\\\lbrack": [
+          16
+        ],
+        "k\\\\rbrack\\\\sp{n}$": [
+          17
+        ],
+        "(i.e.": [
+          18
+        ],
+        "an": [
+          19
+        ],
+        "n-letter": [
+          20
+        ],
+        "over": [
+          22
+        ],
+        "k-letter": [
+          26
+        ],
+        "alphabet)": [
+          27
+        ],
+        "avoids": [
+          28
+        ],
+        "$\\\\tau\\\\in\\\\lbrack\\\\ell\\\\rbrack\\\\sp{m}$": [
+          31
+        ],
+        "iff": [
+          32
+        ],
+        "there": [
+          33
+        ],
+        "is": [
+          34
+        ],
+        "no": [
+          35
+        ],
+        "$1\\\\leq": [
+          36
+        ],
+        "i\\\\sb1<\\\\...": [
+          37
+        ]
+      }
+    }
+  ],
+  "group_by": []
+}

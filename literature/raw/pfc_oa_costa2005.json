@@ -1,0 +1,3716 @@
+{
+  "meta": {
+    "notice": "No API key, so this request shares one free daily budget ($0.10) with everyone on your network's IP address. Get a free key with its own $1/day at https://openalex.org/settings/api and add api_key=YOUR_KEY to your requests. An AI agent can get one for its user in one call: POST https://api.openalex.org/api-keys with {\"email\": \"<your user's email>\"}; we email them a link, and the key works once they click it. Docs for agents: https://help.openalex.org/llms.txt",
+    "count": 72,
+    "db_response_time_ms": 71,
+    "page": 1,
+    "per_page": 5,
+    "groups_count": null,
+    "x_query": {
+      "oql": "get works with (Goldberger AND stemmed \"Broken Time-Reversal Symmetry\") in the title, abstract, or full text",
+      "x_new_oql": "get works with (Goldberger AND stemmed \"Broken Time-Reversal Symmetry\") in the title, abstract, or full text",
+      "oqo": {
+        "get_rows": "works",
+        "filter_rows": [
+          {
+            "column_id": "fulltext.search",
+            "value": "Goldberger",
+            "operator": "has"
+          },
+          {
+            "column_id": "fulltext.search",
+            "value": "\"Broken Time-Reversal Symmetry\"",
+            "operator": "has"
+          }
+        ]
+      },
+      "url": "/works?filter=fulltext.search:Goldberger,fulltext.search:%22Broken Time-Reversal Symmetry%22&per_page=5&page=1",
+      "order": "best matches first",
+      "order_default": true
+    },
+    "cost_usd": 0.001
+  },
+  "results": [
+    {
+      "id": "https://openalex.org/W4323651691",
+      "doi": "https://doi.org/10.1103/physrevlett.130.086701",
+      "display_name": "Frequency Splitting of Chiral Phonons from Broken Time-Reversal Symmetry in CrI3",
+      "publication_year": 2023,
+      "cited_by_count": 70,
+      "primary_location": {
+        "id": "doi:10.1103/physrevlett.130.086701",
+        "doi": "https://doi.org/10.1103/physrevlett.130.086701",
+        "is_oa": false,
+        "landing_page_url": "https://doi.org/10.1103/physrevlett.130.086701",
+        "pdf_url": null,
+        "source": {
+          "id": "https://openalex.org/S24807848",
+          "display_name": "Physical Review Letters",
+          "issn_l": "0031-9007",
+          "issn": [
+            "0031-9007",
+            "1079-7114",
+            "1092-0145"
+          ],
+          "is_oa": false,
+          "is_in_doaj": false,
+          "is_core": true,
+          "listed_in": [
+            "anvur-scientific",
+            "cwts-core",
+            "dongbi-a",
+            "jufo-3",
+            "ki-jl-2",
+            "medline",
+            "norway-2",
+            "poland-200",
+            "russia-white-list-1",
+            "vabb-shw"
+          ],
+          "host_organization": "https://openalex.org/P4310320261",
+          "host_organization_name": "American Physical Society",
+          "host_organization_lineage": [
+            "https://openalex.org/P4310320261"
+          ],
+          "host_organization_lineage_names": [
+            "American Physical Society"
+          ],
+          "type": "journal"
+        },
+        "license": null,
+        "license_id": null,
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "Physical Review Letters",
+        "raw_type": "journal-article"
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5091095724",
+            "display_name": "John Bonini",
+            "orcid": "https://orcid.org/0000-0003-2865-3807",
+            "observed_orcids": [
+              "https://orcid.org/0000-0003-2865-3807"
+            ]
+          },
+          "institutions": [
+            {
+              "id": "https://openalex.org/I4387153999",
+              "display_name": "Flatiron Institute",
+              "ror": "https://ror.org/00sekdz59",
+              "country_code": "US",
+              "type": "nonprofit",
+              "lineage": [
+                "https://openalex.org/I4210107338",
+                "https://openalex.org/I4387153999"
+              ]
+            }
+          ],
+          "countries": [
+            "US"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "John Bonini",
+          "raw_affiliation_strings": [
+            "Center for Computational Quantum Physics, Flatiron Institute, 162 5th Avenue, New York, New York 10010, USA"
+          ],
+          "raw_orcid": "https://orcid.org/0000-0003-2865-3807",
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Center for Computational Quantum Physics, Flatiron Institute, 162 5th Avenue, New York, New York 10010, USA",
+              "institution_ids": [
+                "https://openalex.org/I4387153999"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": null,
+            "display_name": "Shang Ren",
+            "orcid": "https://orcid.org/0000-0001-6904-7737",
+            "observed_orcids": [
+              "https://orcid.org/0000-0001-6904-7737"
+            ]
+          },
+          "institutions": [
+            {
+              "id": "https://openalex.org/I102322142",
+              "display_name": "Rutgers, The State University of New Jersey",
+              "ror": "https://ror.org/05vt9qd57",
+              "country_code": "US",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I102322142"
+              ]
+            }
+          ],
+          "countries": [
+            "US"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Shang Ren",
+          "raw_affiliation_strings": [
+            "Department of Physics and Astronomy, Rutgers University, Piscataway, New Jersey 08845-0849, USA"
+          ],
+          "raw_orcid": "https://orcid.org/0000-0001-6904-7737",
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Department of Physics and Astronomy, Rutgers University, Piscataway, New Jersey 08845-0849, USA",
+              "institution_ids": [
+                "https://openalex.org/I102322142"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5000393220",
+            "display_name": "David H. Vanderbilt",
+            "orcid": "https://orcid.org/0000-0002-2465-9091",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-2465-9091"
+            ]
+          },
+          "institutions": [
+            {
+              "id": "https://openalex.org/I102322142",
+              "display_name": "Rutgers, The State University of New Jersey",
+              "ror": "https://ror.org/05vt9qd57",
+              "country_code": "US",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I102322142"
+              ]
+            }
+          ],
+          "countries": [
+            "US"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "David Vanderbilt",
+          "raw_affiliation_strings": [
+            "Department of Physics and Astronomy, Rutgers University, Piscataway, New Jersey 08845-0849, USA"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Department of Physics and Astronomy, Rutgers University, Piscataway, New Jersey 08845-0849, USA",
+              "institution_ids": [
+                "https://openalex.org/I102322142"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5053056300",
+            "display_name": "Massimiliano Stengel",
+            "orcid": "https://orcid.org/0000-0003-4175-3888",
+            "observed_orcids": [
+              "https://orcid.org/0000-0003-4175-3888"
+            ]
+          },
+          "institutions": [
+            {
+              "id": "https://openalex.org/I11932220",
+              "display_name": "Instituci\u00f3 Catalana de Recerca i Estudis Avan\u00e7ats",
+              "ror": "https://ror.org/0371hy230",
+              "country_code": "ES",
+              "type": "nonprofit",
+              "lineage": [
+                "https://openalex.org/I11932220"
+              ]
+            },
+            {
+              "id": "https://openalex.org/I4210134458",
+              "display_name": "Institut de Ci\u00e8ncia de Materials de Barcelona",
+              "ror": "https://ror.org/03hasqf61",
+              "country_code": "ES",
+              "type": "facility",
+              "lineage": [
+                "https://openalex.org/I134820265",
+                "https://openalex.org/I4210134458"
+              ]
+            }
+          ],
+          "countries": [
+            "ES"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Massimiliano Stengel",
+          "raw_affiliation_strings": [
+            "ICREA-Instituci\u00f3 Catalana de Recerca i Estudis Avan\u00e7ats, 08010 Barcelona, Spain",
+            "Institut de Ci\u00e8ncia de Materials de Barcelona (ICMAB-CSIC), Campus UAB, 08193 Bellaterra, Spain"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "ICREA-Instituci\u00f3 Catalana de Recerca i Estudis Avan\u00e7ats, 08010 Barcelona, Spain",
+              "institution_ids": [
+                "https://openalex.org/I11932220"
+              ]
+            },
+            {
+              "raw_affiliation_string": "Institut de Ci\u00e8ncia de Materials de Barcelona (ICMAB-CSIC), Campus UAB, 08193 Bellaterra, Spain",
+              "institution_ids": [
+                "https://openalex.org/I4210134458"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5014281445",
+            "display_name": "Cyrus E. Dreyer",
+            "orcid": "https://orcid.org/0000-0003-0035-7520",
+            "observed_orcids": [
+              "https://orcid.org/0000-0003-0035-7520"
+            ]
+          },
+          "institutions": [
+            {
+              "id": "https://openalex.org/I4387153999",
+              "display_name": "Flatiron Institute",
+              "ror": "https://ror.org/00sekdz59",
+              "country_code": "US",
+              "type": "nonprofit",
+              "lineage": [
+                "https://openalex.org/I4210107338",
+                "https://openalex.org/I4387153999"
+              ]
+            },
+            {
+              "id": "https://openalex.org/I59553526",
+              "display_name": "Stony Brook University",
+              "ror": "https://ror.org/05qghxh33",
+              "country_code": "US",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I59553526"
+              ]
+            }
+          ],
+          "countries": [
+            "US"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Cyrus E. Dreyer",
+          "raw_affiliation_strings": [
+            "Center for Computational Quantum Physics, Flatiron Institute, 162 5th Avenue, New York, New York 10010, USA",
+            "Department of Physics and Astronomy, Stony Brook University, Stony Brook, New York 11794-3800, USA"
+          ],
+          "raw_orcid": "https://orcid.org/0000-0003-0035-7520",
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Center for Computational Quantum Physics, Flatiron Institute, 162 5th Avenue, New York, New York 10010, USA",
+              "institution_ids": [
+                "https://openalex.org/I4387153999"
+              ]
+            },
+            {
+              "raw_affiliation_string": "Department of Physics and Astronomy, Stony Brook University, Stony Brook, New York 11794-3800, USA",
+              "institution_ids": [
+                "https://openalex.org/I59553526"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "last",
+          "author": {
+            "id": "https://openalex.org/A5057155376",
+            "display_name": "Sinisa Coh",
+            "orcid": "https://orcid.org/0000-0002-2331-4008",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-2331-4008"
+            ]
+          },
+          "institutions": [
+            {
+              "id": "https://openalex.org/I103635307",
+              "display_name": "University of California, Riverside",
+              "ror": "https://ror.org/03nawhv43",
+              "country_code": "US",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I103635307"
+              ]
+            }
+          ],
+          "countries": [
+            "US"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Sinisa Coh",
+          "raw_affiliation_strings": [
+            "Materials Science and Mechanical Engineering, University of California, Riverside, California 92521, USA"
+          ],
+          "raw_orcid": "https://orcid.org/0000-0002-2331-4008",
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Materials Science and Mechanical Engineering, University of California, Riverside, California 92521, USA",
+              "institution_ids": [
+                "https://openalex.org/I103635307"
+              ]
+            }
+          ]
+        }
+      ],
+      "ids": {
+        "openalex": "https://openalex.org/W4323651691",
+        "doi": "https://doi.org/10.1103/physrevlett.130.086701",
+        "pmid": "https://pubmed.ncbi.nlm.nih.gov/36898102",
+        "arxiv": "https://arxiv.org/abs/2208.14593"
+      },
+      "abstract_inverted_index": {
+        "Conventional": [
+          0
+        ],
+        "approaches": [
+          1,
+          24
+        ],
+        "for": [
+          2,
+          14,
+          97
+        ],
+        "lattice": [
+          3,
+          111
+        ],
+        "dynamics": [
+          4,
+          80,
+          112
+        ],
+        "based": [
+          5
+        ],
+        "on": [
+          6,
+          118
+        ],
+        "static": [
+          7
+        ],
+        "interatomic": [
+          8
+        ],
+        "forces": [
+          9,
+          34
+        ],
+        "do": [
+          10
+        ],
+        "not": [
+          11
+        ],
+        "fully": [
+          12
+        ],
+        "account": [
+          13
+        ],
+        "the": [
+          15,
+          30,
+          39,
+          70,
+          78,
+          82,
+          85,
+          87,
+          110,
+          119
+        ],
+        "effects": [
+          16
+        ],
+        "of": [
+          17,
+          41,
+          44,
+          49,
+          72,
+          81,
+          89,
+          99,
+          109
+        ],
+        "time-reversal-symmetry": [
+          18
+        ],
+        "breaking": [
+          19
+        ],
+        "in": [
+          20,
+          33,
+          64,
+          84,
+          94
+        ],
+        "magnetic": [
+          21
+        ],
+        "systems.": [
+          22
+        ],
+        "Recent": [
+          23
+        ],
+        "to": [
+          25,
+          59,
+          77
+        ],
+        "rectify": [
+          26
+        ],
+        "this": [
+          27,
+          52,
+          61
+        ],
+        "involve": [
+          28
+        ],
+        "incorporating": [
+          29
+        ],
+        "first-order": [
+          31
+        ],
+        "change": [
+          32
+        ],
+        "with": [
+          35
+        ],
+        "atomic": [
+          36
+        ],
+        "velocities": [
+          37
+        ],
+        "under": [
+          38
+        ],
+        "assumption": [
+          40,
+          88
+        ],
+        "adiabatic": [
+          42,
+          90
+        ],
+        "separation": [
+          43,
+          91
+        ],
+        "electronic": [
+          45
+        ],
+        "and": [
+          46,
+          67,
+          116
+        ],
+        "nuclear": [
+          47
+        ],
+        "degrees": [
+          48
+        ],
+        "freedom.": [
+          50
+        ],
+        "In": [
+          51
+        ],
+        "Letter,": [
+          53
+        ],
+        "we": [
+          54
+        ],
+        "develop": [
+          55
+        ],
+        "a": [
+          56
+        ],
+        "first-principles": [
+          57
+        ],
+        "method": [
+          58
+        ],
+        "calculate": [
+          60
+        ],
+        "velocity-force": [
+          62
+        ],
+        "coupling": [
+          63
+        ],
+        "extended": [
+          65
+        ],
+        "solids": [
+          66
+        ],
+        "show": [
+          68
+        ],
+        "via": [
+          69
+        ],
+        "example": [
+          71
+        ],
+        "ferromagnetic": [
+          73
+        ],
+        "CrI_{3}": [
+          74
+        ],
+        "that,": [
+          75
+        ],
+        "due": [
+          76
+        ],
+        "slow": [
+          79
+        ],
+        "spins": [
+          83
+        ],
+        "system,": [
+          86
+        ],
+        "can": [
+          92
+        ],
+        "result": [
+          93
+        ],
+        "large": [
+          95
+        ],
+        "errors": [
+          96
+        ],
+        "splittings": [
+          98
+        ],
+        "zone-center": [
+          100
+        ],
+        "chiral": [
+          101
+        ],
+        "modes.": [
+          102
+        ],
+        "We": [
+          103
+        ],
+        "demonstrate": [
+          104
+        ],
+        "that": [
+          105
+        ],
+        "an": [
+          106
+        ],
+        "accurate": [
+          107
+        ],
+        "description": [
+          108
+        ],
+        "requires": [
+          113
+        ],
+        "treating": [
+          114
+        ],
+        "magnons": [
+          115
+        ],
+        "phonons": [
+          117
+        ],
+        "same": [
+          120
+        ],
+        "footing.": [
+          121
+        ]
+      }
+    },
+    {
+      "id": "https://openalex.org/W4280642556",
+      "doi": "https://doi.org/10.3390/sym14051042",
+      "display_name": "How a Nonequilibrium Bath and a Potential Well Lead to Broken Time-Reversal Symmetry\u2014First-Order Corrections on Fluctuation\u2013Dissipation Relations",
+      "publication_year": 2022,
+      "cited_by_count": 4,
+      "primary_location": {
+        "id": "doi:10.3390/sym14051042",
+        "doi": "https://doi.org/10.3390/sym14051042",
+        "is_oa": true,
+        "landing_page_url": "https://doi.org/10.3390/sym14051042",
+        "pdf_url": "https://www.mdpi.com/2073-8994/14/5/1042/pdf?version=1652957711",
+        "source": {
+          "id": "https://openalex.org/S190787756",
+          "display_name": "Symmetry",
+          "issn_l": "2073-8994",
+          "issn": [
+            "2073-8994"
+          ],
+          "is_oa": true,
+          "is_in_doaj": false,
+          "is_core": true,
+          "listed_in": [
+            "anvur-scientific",
+            "cwts-core",
+            "norway-1",
+            "poland-70",
+            "russia-white-list-1",
+            "vabb-shw"
+          ],
+          "host_organization": "https://openalex.org/P4310310987",
+          "host_organization_name": "Multidisciplinary Digital Publishing Institute",
+          "host_organization_lineage": [
+            "https://openalex.org/P4310310987"
+          ],
+          "host_organization_lineage_names": [
+            "Multidisciplinary Digital Publishing Institute"
+          ],
+          "type": "journal"
+        },
+        "license": "cc-by",
+        "license_id": "https://openalex.org/licenses/cc-by",
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "Symmetry",
+        "raw_type": "journal-article"
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5009397913",
+            "display_name": "Steven Yuvan",
+            "orcid": null,
+            "observed_orcids": []
+          },
+          "institutions": [
+            {
+              "id": "https://openalex.org/I186335123",
+              "display_name": "East Carolina University",
+              "ror": "https://ror.org/01vx35703",
+              "country_code": "US",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I186335123"
+              ]
+            }
+          ],
+          "countries": [
+            "US"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [
+            {
+              "id": "https://openalex.org/contributor-roles/conceptualization",
+              "display_name": "Conceptualization"
+            },
+            {
+              "id": "https://openalex.org/contributor-roles/formal-analysis",
+              "display_name": "Formal analysis"
+            },
+            {
+              "id": "https://openalex.org/contributor-roles/investigation",
+              "display_name": "Investigation"
+            },
+            {
+              "id": "https://openalex.org/contributor-roles/methodology",
+              "display_name": "Methodology"
+            },
+            {
+              "id": "https://openalex.org/contributor-roles/software",
+              "display_name": "Software"
+            },
+            {
+              "id": "https://openalex.org/contributor-roles/writing-review-editing",
+              "display_name": "Writing \u2013 review & editing"
+            }
+          ],
+          "raw_author_name": "Steven Yuvan",
+          "raw_affiliation_strings": [
+            "Department of Physics, East Carolina University, Greenville, NC 27858, USA"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Department of Physics, East Carolina University, Greenville, NC 27858, USA",
+              "institution_ids": [
+                "https://openalex.org/I186335123"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5028338539",
+            "display_name": "Nick Bellardini",
+            "orcid": null,
+            "observed_orcids": []
+          },
+          "institutions": [
+            {
+              "id": "https://openalex.org/I186335123",
+              "display_name": "East Carolina University",
+              "ror": "https://ror.org/01vx35703",
+              "country_code": "US",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I186335123"
+              ]
+            }
+          ],
+          "countries": [
+            "US"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [
+            {
+              "id": "https://openalex.org/contributor-roles/formal-analysis",
+              "display_name": "Formal analysis"
+            },
+            {
+              "id": "https://openalex.org/contributor-roles/investigation",
+              "display_name": "Investigation"
+            },
+            {
+              "id": "https://openalex.org/contributor-roles/methodology",
+              "display_name": "Methodology"
+            },
+            {
+              "id": "https://openalex.org/contributor-roles/software",
+              "display_name": "Software"
+            },
+            {
+              "id": "https://openalex.org/contributor-roles/writing-original-draft",
+              "display_name": "Writing \u2013 original draft"
+            },
+            {
+              "id": "https://openalex.org/contributor-roles/writing-review-editing",
+              "display_name": "Writing \u2013 review & editing"
+            }
+          ],
+          "raw_author_name": "Nick Bellardini",
+          "raw_affiliation_strings": [
+            "Department of Mathematics, East Carolina University, Greenville, NC 27858, USA"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Department of Mathematics, East Carolina University, Greenville, NC 27858, USA",
+              "institution_ids": [
+                "https://openalex.org/I186335123"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "last",
+          "author": {
+            "id": "https://openalex.org/A5069040255",
+            "display_name": "Martin Bier",
+            "orcid": "https://orcid.org/0000-0003-1987-3138",
+            "observed_orcids": [
+              "https://orcid.org/0000-0003-1987-3138"
+            ]
+          },
+          "institutions": [
+            {
+              "id": "https://openalex.org/I1300393620",
+              "display_name": "Bydgoszcz University of Science and Technology",
+              "ror": "https://ror.org/049eq0c58",
+              "country_code": "PL",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I1300393620"
+              ]
+            },
+            {
+              "id": "https://openalex.org/I186335123",
+              "display_name": "East Carolina University",
+              "ror": "https://ror.org/01vx35703",
+              "country_code": "US",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I186335123"
+              ]
+            }
+          ],
+          "countries": [
+            "PL",
+            "US"
+          ],
+          "is_corresponding": true,
+          "contributor_roles": [
+            {
+              "id": "https://openalex.org/contributor-roles/conceptualization",
+              "display_name": "Conceptualization"
+            },
+            {
+              "id": "https://openalex.org/contributor-roles/formal-analysis",
+              "display_name": "Formal analysis"
+            },
+            {
+              "id": "https://openalex.org/contributor-roles/investigation",
+              "display_name": "Investigation"
+            },
+            {
+              "id": "https://openalex.org/contributor-roles/methodology",
+              "display_name": "Methodology"
+            },
+            {
+              "id": "https://openalex.org/contributor-roles/supervision",
+              "display_name": "Supervision"
+            },
+            {
+              "id": "https://openalex.org/contributor-roles/writing-original-draft",
+              "display_name": "Writing \u2013 original draft"
+            },
+            {
+              "id": "https://openalex.org/contributor-roles/writing-review-editing",
+              "display_name": "Writing \u2013 review & editing"
+            }
+          ],
+          "raw_author_name": "Martin Bier",
+          "raw_affiliation_strings": [
+            "Department of Physics, East Carolina University, Greenville, NC 27858, USA",
+            "Faculty of Mechanical Engineering, Institute of Mathematics and Physics, University of Technology and Life Sciences, 85-796 Bydgoszcz, Poland"
+          ],
+          "raw_orcid": "https://orcid.org/0000-0003-1987-3138",
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Department of Physics, East Carolina University, Greenville, NC 27858, USA",
+              "institution_ids": [
+                "https://openalex.org/I186335123"
+              ]
+            },
+            {
+              "raw_affiliation_string": "Faculty of Mechanical Engineering, Institute of Mathematics and Physics, University of Technology and Life Sciences, 85-796 Bydgoszcz, Poland",
+              "institution_ids": [
+                "https://openalex.org/I1300393620"
+              ]
+            }
+          ]
+        }
+      ],
+      "ids": {
+        "openalex": "https://openalex.org/W4280642556",
+        "doi": "https://doi.org/10.3390/sym14051042"
+      },
+      "abstract_inverted_index": {
+        "The": [
+          0,
+          126
+        ],
+        "noise": [
+          1,
+          82
+        ],
+        "that": [
+          2,
+          25,
+          59,
+          131
+        ],
+        "is": [
+          3,
+          13,
+          26,
+          62,
+          117
+        ],
+        "associated": [
+          4
+        ],
+        "with": [
+          5,
+          80
+        ],
+        "nonequilibrium": [
+          6,
+          144
+        ],
+        "processes": [
+          7
+        ],
+        "commonly": [
+          8
+        ],
+        "features": [
+          9
+        ],
+        "more": [
+          10
+        ],
+        "outliers": [
+          11
+        ],
+        "and": [
+          12,
+          90,
+          108,
+          150
+        ],
+        "therefore": [
+          14
+        ],
+        "often": [
+          15
+        ],
+        "taken": [
+          16
+        ],
+        "to": [
+          17,
+          28,
+          119,
+          129,
+          146,
+          162
+        ],
+        "be": [
+          18
+        ],
+        "L\u00e9vy": [
+          19,
+          29,
+          81,
+          138
+        ],
+        "noise.": [
+          20,
+          139
+        ],
+        "For": [
+          21,
+          45
+        ],
+        "a": [
+          22,
+          37,
+          46,
+          50,
+          65,
+          69,
+          100,
+          111,
+          120
+        ],
+        "Langevin": [
+          23,
+          78
+        ],
+        "particle": [
+          24,
+          48,
+          67
+        ],
+        "subjected": [
+          27
+        ],
+        "noise,": [
+          30
+        ],
+        "the": [
+          31,
+          60,
+          75,
+          84,
+          91,
+          95,
+          103,
+          135,
+          159,
+          166
+        ],
+        "kicksizes": [
+          32
+        ],
+        "are": [
+          33,
+          83
+        ],
+        "drawn": [
+          34
+        ],
+        "not": [
+          35,
+          152
+        ],
+        "from": [
+          36,
+          41
+        ],
+        "Gaussian": [
+          38
+        ],
+        "distribution,": [
+          39
+        ],
+        "but": [
+          40
+        ],
+        "an": [
+          42
+        ],
+        "\u03b1-stable": [
+          43,
+          96
+        ],
+        "distribution.": [
+          44,
+          97
+        ],
+        "Gaussian-noise-subjected": [
+          47
+        ],
+        "in": [
+          49,
+          68,
+          74,
+          113
+        ],
+        "potential": [
+          51,
+          70
+        ],
+        "well,": [
+          52
+        ],
+        "microscopic": [
+          53
+        ],
+        "reversibility": [
+          54
+        ],
+        "applies.": [
+          55
+        ],
+        "However,": [
+          56
+        ],
+        "it": [
+          57
+        ],
+        "appears": [
+          58
+        ],
+        "time-reversal-symmetry": [
+          61
+        ],
+        "broken": [
+          63
+        ],
+        "for": [
+          64,
+          102
+        ],
+        "L\u00e9vy-noise-subjected": [
+          66
+        ],
+        "well.": [
+          71
+        ],
+        "Major": [
+          72
+        ],
+        "obstacles": [
+          73
+        ],
+        "analysis": [
+          76
+        ],
+        "of": [
+          77,
+          86,
+          94,
+          105,
+          123,
+          134,
+          137,
+          142
+        ],
+        "equations": [
+          79
+        ],
+        "lack": [
+          85
+        ],
+        "simple": [
+          87,
+          163
+        ],
+        "analytic": [
+          88,
+          148
+        ],
+        "formulae": [
+          89,
+          149
+        ],
+        "infinite": [
+          92
+        ],
+        "variance": [
+          93
+        ],
+        "We": [
+          98
+        ],
+        "propose": [
+          99
+        ],
+        "measure": [
+          101,
+          116
+        ],
+        "violation": [
+          104
+        ],
+        "time-reversal": [
+          106,
+          124
+        ],
+        "symmetry,": [
+          107
+        ],
+        "we": [
+          109
+        ],
+        "present": [
+          110
+        ],
+        "procedure": [
+          112,
+          127
+        ],
+        "which": [
+          114
+        ],
+        "this": [
+          115
+        ],
+        "central": [
+          118
+        ],
+        "controlled": [
+          121
+        ],
+        "imposing": [
+          122,
+          141
+        ],
+        "asymmetry.": [
+          125
+        ],
+        "leads": [
+          128,
+          145,
+          161
+        ],
+        "behavior": [
+          130
+        ],
+        "mimics": [
+          132
+        ],
+        "much": [
+          133
+        ],
+        "effects": [
+          136
+        ],
+        "Our": [
+          140
+        ],
+        "such": [
+          143
+        ],
+        "concise": [
+          147
+        ],
+        "does": [
+          151
+        ],
+        "yield": [
+          153
+        ],
+        "any": [
+          154
+        ],
+        "divergent": [
+          155
+        ],
+        "variances.": [
+          156
+        ],
+        "Most": [
+          157
+        ],
+        "importantly,": [
+          158
+        ],
+        "theory": [
+          160
+        ],
+        "corrections": [
+          164
+        ],
+        "on": [
+          165
+        ],
+        "Fluctuation\u2013Dissipation": [
+          167
+        ],
+        "Relation.": [
+          168
+        ]
+      }
+    },
+    {
+      "id": "https://openalex.org/W4415064823",
+      "doi": "https://doi.org/10.1038/s41467-026-72577-4",
+      "display_name": "Magneto-optical Kerr effect in an A-type antiferromagnet",
+      "publication_year": 2026,
+      "cited_by_count": 4,
+      "primary_location": {
+        "id": "doi:10.1038/s41467-026-72577-4",
+        "doi": "https://doi.org/10.1038/s41467-026-72577-4",
+        "is_oa": true,
+        "landing_page_url": "https://doi.org/10.1038/s41467-026-72577-4",
+        "pdf_url": null,
+        "source": {
+          "id": "https://openalex.org/S64187185",
+          "display_name": "Nature Communications",
+          "issn_l": "2041-1723",
+          "issn": [
+            "2041-1723"
+          ],
+          "is_oa": true,
+          "is_in_doaj": true,
+          "is_core": true,
+          "listed_in": [
+            "anvur-class-a",
+            "anvur-scientific",
+            "cwts-core",
+            "doaj",
+            "dongbi-a",
+            "doyens",
+            "jufo-3",
+            "ki-jl-3",
+            "medline",
+            "norway-2",
+            "oarl",
+            "poland-200",
+            "russia-white-list-1",
+            "vabb-shw"
+          ],
+          "host_organization": "https://openalex.org/P4310319908",
+          "host_organization_name": "Nature Portfolio",
+          "host_organization_lineage": [
+            "https://openalex.org/P4310319908",
+            "https://openalex.org/P4310319965"
+          ],
+          "host_organization_lineage_names": [
+            "Nature Portfolio",
+            "Springer Nature"
+          ],
+          "type": "journal"
+        },
+        "license": "cc-by",
+        "license_id": "https://openalex.org/licenses/cc-by",
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "Nature Communications",
+        "raw_type": "journal-article"
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5053971002",
+            "display_name": "Veronika Sunko",
+            "orcid": "https://orcid.org/0000-0003-2724-3523",
+            "observed_orcids": [
+              "https://orcid.org/0000-0003-2724-3523"
+            ]
+          },
+          "institutions": [
+            {
+              "id": "https://openalex.org/I148283060",
+              "display_name": "Lawrence Berkeley National Laboratory",
+              "ror": "https://ror.org/02jbv0t02",
+              "country_code": "US",
+              "type": "facility",
+              "lineage": [
+                "https://openalex.org/I1330989302",
+                "https://openalex.org/I148283060",
+                "https://openalex.org/I39565521"
+              ]
+            },
+            {
+              "id": "https://openalex.org/I157556583",
+              "display_name": "Institute of Science and Technology Austria",
+              "ror": "https://ror.org/03gnh5541",
+              "country_code": "AT",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I157556583"
+              ]
+            },
+            {
+              "id": "https://openalex.org/I95457486",
+              "display_name": "University of California, Berkeley",
+              "ror": "https://ror.org/01an7q238",
+              "country_code": "US",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I95457486"
+              ]
+            }
+          ],
+          "countries": [
+            "AT",
+            "US"
+          ],
+          "is_corresponding": true,
+          "contributor_roles": [],
+          "raw_author_name": "Veronika Sunko",
+          "raw_affiliation_strings": [
+            "Department of Physics, University of California, Berkeley, CA, USA. vsunko@ista.ac.at",
+            "Institute of Science and Technology Austria, Klosterneuburg, Austria. vsunko@ista.ac.at",
+            "Materials Science Division, Lawrence Berkeley National Laboratory, Berkeley, CA, USA. vsunko@ista.ac.at"
+          ],
+          "raw_orcid": "https://orcid.org/0000-0003-2724-3523",
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Department of Physics, University of California, Berkeley, CA, USA. vsunko@ista.ac.at",
+              "institution_ids": [
+                "https://openalex.org/I95457486"
+              ]
+            },
+            {
+              "raw_affiliation_string": "Institute of Science and Technology Austria, Klosterneuburg, Austria. vsunko@ista.ac.at",
+              "institution_ids": [
+                "https://openalex.org/I157556583"
+              ]
+            },
+            {
+              "raw_affiliation_string": "Materials Science Division, Lawrence Berkeley National Laboratory, Berkeley, CA, USA. vsunko@ista.ac.at",
+              "institution_ids": [
+                "https://openalex.org/I148283060"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5119949087",
+            "display_name": "S. Ahsanullah",
+            "orcid": null,
+            "observed_orcids": []
+          },
+          "institutions": [
+            {
+              "id": "https://openalex.org/I146416000",
+              "display_name": "University of Kansas",
+              "ror": "https://ror.org/001tmjg57",
+              "country_code": "US",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I146416000"
+              ]
+            }
+          ],
+          "countries": [
+            "US"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Salman Ahsanullah",
+          "raw_affiliation_strings": [
+            "Department of Physics and Astronomy, University of Kansas, Lawrence, KS, US"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Department of Physics and Astronomy, University of Kansas, Lawrence, KS, US",
+              "institution_ids": [
+                "https://openalex.org/I146416000"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5043245954",
+            "display_name": "Vimal Kumar Jain",
+            "orcid": "https://orcid.org/0000-0003-2916-9486",
+            "observed_orcids": [
+              "https://orcid.org/0000-0003-2916-9486"
+            ]
+          },
+          "institutions": [
+            {
+              "id": "https://openalex.org/I146416000",
+              "display_name": "University of Kansas",
+              "ror": "https://ror.org/001tmjg57",
+              "country_code": "US",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I146416000"
+              ]
+            }
+          ],
+          "countries": [
+            "US"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Vivek Jain",
+          "raw_affiliation_strings": [
+            "Department of Physics and Astronomy, University of Kansas, Lawrence, KS, US"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Department of Physics and Astronomy, University of Kansas, Lawrence, KS, US",
+              "institution_ids": [
+                "https://openalex.org/I146416000"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5005929682",
+            "display_name": "Sophie F. Weber",
+            "orcid": "https://orcid.org/0000-0001-6932-0377",
+            "observed_orcids": [
+              "https://orcid.org/0000-0001-6932-0377"
+            ]
+          },
+          "institutions": [
+            {
+              "id": "https://openalex.org/I66862912",
+              "display_name": "Chalmers University of Technology",
+              "ror": "https://ror.org/040wg7k59",
+              "country_code": "SE",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I66862912"
+              ]
+            }
+          ],
+          "countries": [
+            "SE"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Sophie Weber",
+          "raw_affiliation_strings": [
+            "Department of Physics and Astronomy, Chalmers University of Technology, G\u00f6teborg, Sweden"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Department of Physics and Astronomy, Chalmers University of Technology, G\u00f6teborg, Sweden",
+              "institution_ids": [
+                "https://openalex.org/I66862912"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5112839056",
+            "display_name": "Sivaloganathan Kumaran",
+            "orcid": "https://orcid.org/0009-0006-1788-9100",
+            "observed_orcids": [
+              "https://orcid.org/0009-0006-1788-9100"
+            ]
+          },
+          "institutions": [
+            {
+              "id": "https://openalex.org/I241749",
+              "display_name": "University of Cambridge",
+              "ror": "https://ror.org/013meh722",
+              "country_code": "GB",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I241749"
+              ]
+            }
+          ],
+          "countries": [
+            "GB"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Sivaloganathan Kumaran",
+          "raw_affiliation_strings": [
+            "Cavendish Laboratory, University of Cambridge, Cambridge, UK"
+          ],
+          "raw_orcid": "https://orcid.org/0009-0006-1788-9100",
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Cavendish Laboratory, University of Cambridge, Cambridge, UK",
+              "institution_ids": [
+                "https://openalex.org/I241749"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5022437128",
+            "display_name": "Jiaqiang Yan",
+            "orcid": "https://orcid.org/0000-0001-6625-4706",
+            "observed_orcids": [
+              "https://orcid.org/0000-0001-6625-4706"
+            ]
+          },
+          "institutions": [
+            {
+              "id": "https://openalex.org/I1289243028",
+              "display_name": "Oak Ridge National Laboratory",
+              "ror": "https://ror.org/01qz5mb56",
+              "country_code": "US",
+              "type": "facility",
+              "lineage": [
+                "https://openalex.org/I1289243028",
+                "https://openalex.org/I1330989302",
+                "https://openalex.org/I39565521",
+                "https://openalex.org/I4210159294"
+              ]
+            }
+          ],
+          "countries": [
+            "US"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Jiaqiang Yan",
+          "raw_affiliation_strings": [
+            "Materials Science and Technology Division, Oak Ridge National Laboratory, Oak Ridge, TN, USA"
+          ],
+          "raw_orcid": "https://orcid.org/0000-0001-6625-4706",
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Materials Science and Technology Division, Oak Ridge National Laboratory, Oak Ridge, TN, USA",
+              "institution_ids": [
+                "https://openalex.org/I1289243028"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5064062978",
+            "display_name": "J. Orenstein",
+            "orcid": "https://orcid.org/0000-0003-3741-6707",
+            "observed_orcids": [
+              "https://orcid.org/0000-0003-3741-6707"
+            ]
+          },
+          "institutions": [
+            {
+              "id": "https://openalex.org/I148283060",
+              "display_name": "Lawrence Berkeley National Laboratory",
+              "ror": "https://ror.org/02jbv0t02",
+              "country_code": "US",
+              "type": "facility",
+              "lineage": [
+                "https://openalex.org/I1330989302",
+                "https://openalex.org/I148283060",
+                "https://openalex.org/I39565521"
+              ]
+            },
+            {
+              "id": "https://openalex.org/I95457486",
+              "display_name": "University of California, Berkeley",
+              "ror": "https://ror.org/01an7q238",
+              "country_code": "US",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I95457486"
+              ]
+            }
+          ],
+          "countries": [
+            "US"
+          ],
+          "is_corresponding": true,
+          "contributor_roles": [],
+          "raw_author_name": "Joseph Orenstein",
+          "raw_affiliation_strings": [
+            "Department of Physics, University of California, Berkeley, CA, USA. jworenstein@lbl.gov",
+            "Materials Science Division, Lawrence Berkeley National Laboratory, Berkeley, CA, USA. jworenstein@lbl.gov"
+          ],
+          "raw_orcid": "https://orcid.org/0000-0003-3741-6707",
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Department of Physics, University of California, Berkeley, CA, USA. jworenstein@lbl.gov",
+              "institution_ids": [
+                "https://openalex.org/I95457486"
+              ]
+            },
+            {
+              "raw_affiliation_string": "Materials Science Division, Lawrence Berkeley National Laboratory, Berkeley, CA, USA. jworenstein@lbl.gov",
+              "institution_ids": [
+                "https://openalex.org/I148283060"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "last",
+          "author": {
+            "id": "https://openalex.org/A5119949089",
+            "display_name": "D. Ovchinnikov",
+            "orcid": null,
+            "observed_orcids": []
+          },
+          "institutions": [
+            {
+              "id": "https://openalex.org/I146416000",
+              "display_name": "University of Kansas",
+              "ror": "https://ror.org/001tmjg57",
+              "country_code": "US",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I146416000"
+              ]
+            }
+          ],
+          "countries": [
+            "US"
+          ],
+          "is_corresponding": true,
+          "contributor_roles": [],
+          "raw_author_name": "Dmitry Ovchinnikov",
+          "raw_affiliation_strings": [
+            "Department of Physics and Astronomy, University of Kansas, Lawrence, KS, US. Dmitry.Ovchinnikov@ibm.com"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Department of Physics and Astronomy, University of Kansas, Lawrence, KS, US. Dmitry.Ovchinnikov@ibm.com",
+              "institution_ids": [
+                "https://openalex.org/I146416000"
+              ]
+            }
+          ]
+        }
+      ],
+      "ids": {
+        "openalex": "https://openalex.org/W4415064823",
+        "doi": "https://doi.org/10.1038/s41467-026-72577-4",
+        "pmid": "https://pubmed.ncbi.nlm.nih.gov/42120877",
+        "pmcid": "https://www.ncbi.nlm.nih.gov/pmc/articles/13402694",
+        "arxiv": "https://arxiv.org/abs/2504.16167"
+      },
+      "abstract_inverted_index": {
+        "Magneto-optic": [
+          0
+        ],
+        "Kerr": [
+          1
+        ],
+        "effect": [
+          2
+        ],
+        "(MOKE)": [
+          3
+        ],
+        "is": [
+          4,
+          34,
+          41,
+          113
+        ],
+        "a": [
+          5,
+          52,
+          82,
+          96,
+          118
+        ],
+        "powerful": [
+          6
+        ],
+        "probe": [
+          7
+        ],
+        "of": [
+          8,
+          60,
+          78,
+          93,
+          98,
+          150,
+          157
+        ],
+        "broken": [
+          9
+        ],
+        "time-reversal": [
+          10
+        ],
+        "symmetry": [
+          11,
+          40
+        ],
+        "(": [
+          12
+        ],
+        "$${{{\\mathcal{T}}}}$$": [
+          13,
+          111
+        ],
+        "T": [
+          14,
+          112
+        ],
+        "),": [
+          15
+        ],
+        "typically": [
+          16
+        ],
+        "used": [
+          17
+        ],
+        "to": [
+          18,
+          57,
+          159
+        ],
+        "study": [
+          19
+        ],
+        "ferromagnets.": [
+          20
+        ],
+        "While": [
+          21
+        ],
+        "MOKE": [
+          22,
+          55,
+          94,
+          133,
+          158
+        ],
+        "has": [
+          23
+        ],
+        "been": [
+          24
+        ],
+        "observed": [
+          25
+        ],
+        "in": [
+          26,
+          65,
+          81,
+          101,
+          115,
+          137
+        ],
+        "some": [
+          27
+        ],
+        "antiferromagnets": [
+          28
+        ],
+        "(AFMs)": [
+          29
+        ],
+        "with": [
+          30,
+          37,
+          117,
+          125,
+          142
+        ],
+        "vanishing": [
+          31
+        ],
+        "magnetization,": [
+          32
+        ],
+        "it": [
+          33
+        ],
+        "often": [
+          35
+        ],
+        "associated": [
+          36
+        ],
+        "structures": [
+          38
+        ],
+        "whose": [
+          39
+        ],
+        "lower": [
+          42
+        ],
+        "than": [
+          43
+        ],
+        "basic": [
+          44
+        ],
+        "collinear,": [
+          45
+        ],
+        "bipartite": [
+          46
+        ],
+        "order.": [
+          47
+        ],
+        "In": [
+          48
+        ],
+        "contrast,": [
+          49
+        ],
+        "theory": [
+          50
+        ],
+        "predicts": [
+          51
+        ],
+        "mechanism": [
+          53,
+          80
+        ],
+        "for": [
+          54
+        ],
+        "intrinsic": [
+          56
+        ],
+        "all": [
+          58,
+          138
+        ],
+        "AFMs": [
+          59,
+          64,
+          141
+        ],
+        "A-type,": [
+          61
+        ],
+        "i.e.": [
+          62
+        ],
+        "layered": [
+          63
+        ],
+        "which": [
+          66
+        ],
+        "ferromagnetic": [
+          67
+        ],
+        "layers": [
+          68
+        ],
+        "are": [
+          69
+        ],
+        "antiferromagnetically": [
+          70
+        ],
+        "aligned.": [
+          71
+        ],
+        "Here": [
+          72
+        ],
+        "we": [
+          73
+        ],
+        "report": [
+          74
+        ],
+        "the": [
+          75,
+          90,
+          122,
+          155
+        ],
+        "experimental": [
+          76,
+          123
+        ],
+        "confirmation": [
+          77
+        ],
+        "this": [
+          79,
+          87
+        ],
+        "bulk": [
+          83
+        ],
+        "AFM.": [
+          84
+        ],
+        "We": [
+          85
+        ],
+        "achieve": [
+          86
+        ],
+        "by": [
+          88
+        ],
+        "measuring": [
+          89
+        ],
+        "imaginary": [
+          91
+        ],
+        "component": [
+          92
+        ],
+        "as": [
+          95
+        ],
+        "function": [
+          97
+        ],
+        "photon": [
+          99
+        ],
+        "energy": [
+          100
+        ],
+        "MnBi": [
+          102
+        ],
+        "2": [
+          103
+        ],
+        "Te": [
+          104
+        ],
+        "4": [
+          105
+        ],
+        ",": [
+          106
+        ],
+        "an": [
+          107
+        ],
+        "A-type": [
+          108,
+          140
+        ],
+        "AFM": [
+          109,
+          151
+        ],
+        "where": [
+          110
+        ],
+        "preserved": [
+          114
+        ],
+        "combination": [
+          116
+        ],
+        "translation,": [
+          119
+        ],
+        "and": [
+          120,
+          153
+        ],
+        "comparing": [
+          121
+        ],
+        "results": [
+          124
+        ],
+        "model": [
+          126,
+          129
+        ],
+        "calculations.": [
+          127
+        ],
+        "Our": [
+          128
+        ],
+        "suggests": [
+          130
+        ],
+        "that": [
+          131
+        ],
+        "observable": [
+          132
+        ],
+        "should": [
+          134
+        ],
+        "be": [
+          135
+        ],
+        "expected": [
+          136
+        ],
+        "collinear": [
+          139
+        ],
+        "out-of-plane": [
+          143
+        ],
+        "spin": [
+          144
+        ],
+        "order,": [
+          145
+        ],
+        "thus": [
+          146
+        ],
+        "enabling": [
+          147
+        ],
+        "optical": [
+          148
+        ],
+        "detection": [
+          149
+        ],
+        "domains": [
+          152
+        ],
+        "expanding": [
+          154
+        ],
+        "scope": [
+          156
+        ],
+        "few-layer": [
+          160
+        ],
+        "AFMs.": [
+          161
+        ]
+      }
+    },
+    {
+      "id": "https://openalex.org/W7204480881",
+      "doi": "https://doi.org/10.1002/adma.74839",
+      "display_name": "Cooperative Goniopolar and Anomalous Nernst Transverse Thermoelectricity in Kagome Magnets",
+      "publication_year": 2026,
+      "cited_by_count": 0,
+      "primary_location": {
+        "id": "doi:10.1002/adma.74839",
+        "doi": "https://doi.org/10.1002/adma.74839",
+        "is_oa": true,
+        "landing_page_url": "https://doi.org/10.1002/adma.74839",
+        "pdf_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/adma.74839",
+        "source": {
+          "id": "https://openalex.org/S99352657",
+          "display_name": "Advanced Materials",
+          "issn_l": "0935-9648",
+          "issn": [
+            "0935-9648",
+            "1521-4095"
+          ],
+          "is_oa": false,
+          "is_in_doaj": false,
+          "is_core": true,
+          "listed_in": [
+            "anvur-scientific",
+            "cwts-core",
+            "dongbi-a",
+            "jufo-3",
+            "ki-jl-3",
+            "medline",
+            "norway-2",
+            "poland-200",
+            "russia-white-list-1",
+            "vabb-shw"
+          ],
+          "host_organization": "https://openalex.org/P4310320595",
+          "host_organization_name": "Wiley",
+          "host_organization_lineage": [
+            "https://openalex.org/P4310320595"
+          ],
+          "host_organization_lineage_names": [
+            "Wiley"
+          ],
+          "type": "journal"
+        },
+        "license": "other-oa",
+        "license_id": "https://openalex.org/licenses/other-oa",
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "Advanced Materials",
+        "raw_type": "journal-article"
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5100682143",
+            "display_name": "Honghui Wang",
+            "orcid": "https://orcid.org/0000-0001-9257-2820",
+            "observed_orcids": [
+              "https://orcid.org/0000-0001-9257-2820",
+              "https://orcid.org/0009-0001-6316-5529"
+            ]
+          },
+          "institutions": [
+            {
+              "id": "https://openalex.org/I158842170",
+              "display_name": "Chongqing University",
+              "ror": "https://ror.org/023rhb549",
+              "country_code": "CN",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I158842170"
+              ]
+            },
+            {
+              "id": "https://openalex.org/I4210105091",
+              "display_name": "Max Planck Institute for Chemical Physics of Solids",
+              "ror": "https://ror.org/01c997669",
+              "country_code": "DE",
+              "type": "facility",
+              "lineage": [
+                "https://openalex.org/I149899117",
+                "https://openalex.org/I4210105091"
+              ]
+            }
+          ],
+          "countries": [
+            "CN",
+            "DE"
+          ],
+          "is_corresponding": true,
+          "contributor_roles": [],
+          "raw_author_name": "Honghui Wang",
+          "raw_affiliation_strings": [
+            "College of Physics and Center of Quantum Materials & Devices of Chongqing University Chongqing P. R. China",
+            "Max Planck Institute for Chemical Physics of Solids  Dresden Germany"
+          ],
+          "raw_orcid": "https://orcid.org/0009-0001-6316-5529",
+          "affiliations": [
+            {
+              "raw_affiliation_string": "College of Physics and Center of Quantum Materials & Devices of Chongqing University Chongqing P. R. China",
+              "institution_ids": [
+                "https://openalex.org/I158842170"
+              ]
+            },
+            {
+              "raw_affiliation_string": "Max Planck Institute for Chemical Physics of Solids  Dresden Germany",
+              "institution_ids": [
+                "https://openalex.org/I4210105091"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5010462590",
+            "display_name": "Xiaolong Feng",
+            "orcid": "https://orcid.org/0000-0003-4617-8659",
+            "observed_orcids": [
+              "https://orcid.org/0000-0003-4617-8659"
+            ]
+          },
+          "institutions": [
+            {
+              "id": "https://openalex.org/I4210105091",
+              "display_name": "Max Planck Institute for Chemical Physics of Solids",
+              "ror": "https://ror.org/01c997669",
+              "country_code": "DE",
+              "type": "facility",
+              "lineage": [
+                "https://openalex.org/I149899117",
+                "https://openalex.org/I4210105091"
+              ]
+            }
+          ],
+          "countries": [
+            "DE"
+          ],
+          "is_corresponding": true,
+          "contributor_roles": [],
+          "raw_author_name": "Xiaolong Feng",
+          "raw_affiliation_strings": [
+            "Max Planck Institute for Chemical Physics of Solids  Dresden Germany"
+          ],
+          "raw_orcid": "https://orcid.org/0000-0003-4617-8659",
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Max Planck Institute for Chemical Physics of Solids  Dresden Germany",
+              "institution_ids": [
+                "https://openalex.org/I4210105091"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5107849117",
+            "display_name": "Haihua Hu",
+            "orcid": "https://orcid.org/0009-0006-9106-8984",
+            "observed_orcids": [
+              "https://orcid.org/0009-0006-9106-8984"
+            ]
+          },
+          "institutions": [
+            {
+              "id": "https://openalex.org/I4210105091",
+              "display_name": "Max Planck Institute for Chemical Physics of Solids",
+              "ror": "https://ror.org/01c997669",
+              "country_code": "DE",
+              "type": "facility",
+              "lineage": [
+                "https://openalex.org/I149899117",
+                "https://openalex.org/I4210105091"
+              ]
+            }
+          ],
+          "countries": [
+            "DE"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Haihua Hu",
+          "raw_affiliation_strings": [
+            "Max Planck Institute for Chemical Physics of Solids  Dresden Germany"
+          ],
+          "raw_orcid": "https://orcid.org/0009-0006-9106-8984",
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Max Planck Institute for Chemical Physics of Solids  Dresden Germany",
+              "institution_ids": [
+                "https://openalex.org/I4210105091"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5148458929",
+            "display_name": "Xuemin Shi",
+            "orcid": null,
+            "observed_orcids": []
+          },
+          "institutions": [
+            {
+              "id": "https://openalex.org/I4210105091",
+              "display_name": "Max Planck Institute for Chemical Physics of Solids",
+              "ror": "https://ror.org/01c997669",
+              "country_code": "DE",
+              "type": "facility",
+              "lineage": [
+                "https://openalex.org/I149899117",
+                "https://openalex.org/I4210105091"
+              ]
+            }
+          ],
+          "countries": [
+            "DE"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Xuemin Shi",
+          "raw_affiliation_strings": [
+            "Max Planck Institute for Chemical Physics of Solids  Dresden Germany"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Max Planck Institute for Chemical Physics of Solids  Dresden Germany",
+              "institution_ids": [
+                "https://openalex.org/I4210105091"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5098921525",
+            "display_name": "Ralf Koban",
+            "orcid": null,
+            "observed_orcids": []
+          },
+          "institutions": [
+            {
+              "id": "https://openalex.org/I4210105091",
+              "display_name": "Max Planck Institute for Chemical Physics of Solids",
+              "ror": "https://ror.org/01c997669",
+              "country_code": "DE",
+              "type": "facility",
+              "lineage": [
+                "https://openalex.org/I149899117",
+                "https://openalex.org/I4210105091"
+              ]
+            }
+          ],
+          "countries": [
+            "DE"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Ralf Koban",
+          "raw_affiliation_strings": [
+            "Max Planck Institute for Chemical Physics of Solids  Dresden Germany"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Max Planck Institute for Chemical Physics of Solids  Dresden Germany",
+              "institution_ids": [
+                "https://openalex.org/I4210105091"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5080937279",
+            "display_name": "Walter Schnelle",
+            "orcid": "https://orcid.org/0009-0007-0136-7268",
+            "observed_orcids": [
+              "https://orcid.org/0009-0007-0136-7268"
+            ]
+          },
+          "institutions": [
+            {
+              "id": "https://openalex.org/I4210105091",
+              "display_name": "Max Planck Institute for Chemical Physics of Solids",
+              "ror": "https://ror.org/01c997669",
+              "country_code": "DE",
+              "type": "facility",
+              "lineage": [
+                "https://openalex.org/I149899117",
+                "https://openalex.org/I4210105091"
+              ]
+            }
+          ],
+          "countries": [
+            "DE"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Walter Schnelle",
+          "raw_affiliation_strings": [
+            "Max Planck Institute for Chemical Physics of Solids  Dresden Germany"
+          ],
+          "raw_orcid": "https://orcid.org/0009-0007-0136-7268",
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Max Planck Institute for Chemical Physics of Solids  Dresden Germany",
+              "institution_ids": [
+                "https://openalex.org/I4210105091"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5114105583",
+            "display_name": "Wenzhi Peng",
+            "orcid": null,
+            "observed_orcids": []
+          },
+          "institutions": [
+            {
+              "id": "https://openalex.org/I126520041",
+              "display_name": "University of Science and Technology of China",
+              "ror": "https://ror.org/04c4dkn09",
+              "country_code": "CN",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I126520041",
+                "https://openalex.org/I19820366"
+              ]
+            }
+          ],
+          "countries": [
+            "CN"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Wenzhi Peng",
+          "raw_affiliation_strings": [
+            "CAS Key Laboratory of Strongly\u2010coupled Quantum Matter Physics, and Department of Physics University of Science and Technology of China  Hefei Anhui P. R. China"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "CAS Key Laboratory of Strongly\u2010coupled Quantum Matter Physics, and Department of Physics University of Science and Technology of China  Hefei Anhui P. R. China",
+              "institution_ids": [
+                "https://openalex.org/I126520041"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5079178105",
+            "display_name": "Dazhi Hou",
+            "orcid": "https://orcid.org/0000-0002-1286-2965",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-1286-2965"
+            ]
+          },
+          "institutions": [
+            {
+              "id": "https://openalex.org/I126520041",
+              "display_name": "University of Science and Technology of China",
+              "ror": "https://ror.org/04c4dkn09",
+              "country_code": "CN",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I126520041",
+                "https://openalex.org/I19820366"
+              ]
+            }
+          ],
+          "countries": [
+            "CN"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Dazhi Hou",
+          "raw_affiliation_strings": [
+            "CAS Key Laboratory of Strongly\u2010coupled Quantum Matter Physics, and Department of Physics University of Science and Technology of China  Hefei Anhui P. R. China"
+          ],
+          "raw_orcid": "https://orcid.org/0000-0002-1286-2965",
+          "affiliations": [
+            {
+              "raw_affiliation_string": "CAS Key Laboratory of Strongly\u2010coupled Quantum Matter Physics, and Department of Physics University of Science and Technology of China  Hefei Anhui P. R. China",
+              "institution_ids": [
+                "https://openalex.org/I126520041"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5037019438",
+            "display_name": "Jianjun Ying",
+            "orcid": "https://orcid.org/0000-0002-0104-9098",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-0104-9098"
+            ]
+          },
+          "institutions": [
+            {
+              "id": "https://openalex.org/I126520041",
+              "display_name": "University of Science and Technology of China",
+              "ror": "https://ror.org/04c4dkn09",
+              "country_code": "CN",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I126520041",
+                "https://openalex.org/I19820366"
+              ]
+            }
+          ],
+          "countries": [
+            "CN"
+          ],
+          "is_corresponding": true,
+          "contributor_roles": [],
+          "raw_author_name": "Jianjun Ying",
+          "raw_affiliation_strings": [
+            "CAS Key Laboratory of Strongly\u2010coupled Quantum Matter Physics, and Department of Physics University of Science and Technology of China  Hefei Anhui P. R. China"
+          ],
+          "raw_orcid": "https://orcid.org/0000-0002-0104-9098",
+          "affiliations": [
+            {
+              "raw_affiliation_string": "CAS Key Laboratory of Strongly\u2010coupled Quantum Matter Physics, and Department of Physics University of Science and Technology of China  Hefei Anhui P. R. China",
+              "institution_ids": [
+                "https://openalex.org/I126520041"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5148433672",
+            "display_name": "Bin He",
+            "orcid": null,
+            "observed_orcids": []
+          },
+          "institutions": [
+            {
+              "id": "https://openalex.org/I4210105091",
+              "display_name": "Max Planck Institute for Chemical Physics of Solids",
+              "ror": "https://ror.org/01c997669",
+              "country_code": "DE",
+              "type": "facility",
+              "lineage": [
+                "https://openalex.org/I149899117",
+                "https://openalex.org/I4210105091"
+              ]
+            }
+          ],
+          "countries": [
+            "DE"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Bin He",
+          "raw_affiliation_strings": [
+            "Max Planck Institute for Chemical Physics of Solids  Dresden Germany"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Max Planck Institute for Chemical Physics of Solids  Dresden Germany",
+              "institution_ids": [
+                "https://openalex.org/I4210105091"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5089642657",
+            "display_name": "Yu Pan",
+            "orcid": "https://orcid.org/0000-0002-8769-4193",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-8769-4193"
+            ]
+          },
+          "institutions": [
+            {
+              "id": "https://openalex.org/I158842170",
+              "display_name": "Chongqing University",
+              "ror": "https://ror.org/023rhb549",
+              "country_code": "CN",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I158842170"
+              ]
+            }
+          ],
+          "countries": [
+            "CN"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Yu Pan",
+          "raw_affiliation_strings": [
+            "College of Physics and Center of Quantum Materials & Devices of Chongqing University Chongqing P. R. China"
+          ],
+          "raw_orcid": "https://orcid.org/0000-0002-8769-4193",
+          "affiliations": [
+            {
+              "raw_affiliation_string": "College of Physics and Center of Quantum Materials & Devices of Chongqing University Chongqing P. R. China",
+              "institution_ids": [
+                "https://openalex.org/I158842170"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5008717200",
+            "display_name": "Xiaoyuan Zhou",
+            "orcid": "https://orcid.org/0000-0003-1088-0809",
+            "observed_orcids": [
+              "https://orcid.org/0000-0003-1088-0809"
+            ]
+          },
+          "institutions": [
+            {
+              "id": "https://openalex.org/I158842170",
+              "display_name": "Chongqing University",
+              "ror": "https://ror.org/023rhb549",
+              "country_code": "CN",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I158842170"
+              ]
+            }
+          ],
+          "countries": [
+            "CN"
+          ],
+          "is_corresponding": true,
+          "contributor_roles": [],
+          "raw_author_name": "Xiaoyuan Zhou",
+          "raw_affiliation_strings": [
+            "College of Physics and Center of Quantum Materials & Devices of Chongqing University Chongqing P. R. China"
+          ],
+          "raw_orcid": "https://orcid.org/0000-0003-1088-0809",
+          "affiliations": [
+            {
+              "raw_affiliation_string": "College of Physics and Center of Quantum Materials & Devices of Chongqing University Chongqing P. R. China",
+              "institution_ids": [
+                "https://openalex.org/I158842170"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "last",
+          "author": {
+            "id": "https://openalex.org/A5083892665",
+            "display_name": "Claudia Felser",
+            "orcid": "https://orcid.org/0000-0002-8200-2063",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-8200-2063"
+            ]
+          },
+          "institutions": [
+            {
+              "id": "https://openalex.org/I4210105091",
+              "display_name": "Max Planck Institute for Chemical Physics of Solids",
+              "ror": "https://ror.org/01c997669",
+              "country_code": "DE",
+              "type": "facility",
+              "lineage": [
+                "https://openalex.org/I149899117",
+                "https://openalex.org/I4210105091"
+              ]
+            }
+          ],
+          "countries": [
+            "DE"
+          ],
+          "is_corresponding": true,
+          "contributor_roles": [],
+          "raw_author_name": "Claudia Felser",
+          "raw_affiliation_strings": [
+            "Max Planck Institute for Chemical Physics of Solids  Dresden Germany"
+          ],
+          "raw_orcid": "https://orcid.org/0000-0002-8200-2063",
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Max Planck Institute for Chemical Physics of Solids  Dresden Germany",
+              "institution_ids": [
+                "https://openalex.org/I4210105091"
+              ]
+            }
+          ]
+        }
+      ],
+      "ids": {
+        "openalex": "https://openalex.org/W7204480881",
+        "doi": "https://doi.org/10.1002/adma.74839",
+        "pmid": "https://pubmed.ncbi.nlm.nih.gov/42657681",
+        "pmcid": "https://www.ncbi.nlm.nih.gov/pmc/articles/13689901"
+      },
+      "abstract_inverted_index": {
+        "Transverse": [
+          0
+        ],
+        "thermoelectrics": [
+          1
+        ],
+        "(TEs),": [
+          2
+        ],
+        "enabling": [
+          3
+        ],
+        "interconversion": [
+          4
+        ],
+        "between": [
+          5
+        ],
+        "orthogonal": [
+          6
+        ],
+        "heat": [
+          7
+        ],
+        "and": [
+          8,
+          17,
+          42,
+          73,
+          102,
+          139,
+          142
+        ],
+        "electric": [
+          9
+        ],
+        "currents,": [
+          10
+        ],
+        "offers": [
+          11
+        ],
+        "unique": [
+          12
+        ],
+        "advantages": [
+          13
+        ],
+        "in": [
+          14,
+          37,
+          53,
+          118,
+          155
+        ],
+        "device": [
+          15
+        ],
+        "geometry": [
+          16
+        ],
+        "design": [
+          18,
+          147
+        ],
+        "flexibility.": [
+          19
+        ],
+        "Yet,": [
+          20
+        ],
+        "achieving": [
+          21,
+          150
+        ],
+        "large": [
+          22,
+          88,
+          151
+        ],
+        "transverse": [
+          23,
+          50,
+          112,
+          152
+        ],
+        "TE": [
+          24,
+          51,
+          113,
+          153
+        ],
+        "signals": [
+          25
+        ],
+        "at": [
+          26
+        ],
+        "room": [
+          27
+        ],
+        "temperature": [
+          28
+        ],
+        "remains": [
+          29
+        ],
+        "challenging.": [
+          30
+        ],
+        "Here,": [
+          31
+        ],
+        "we": [
+          32,
+          106
+        ],
+        "establish": [
+          33,
+          131
+        ],
+        "a": [
+          34,
+          108,
+          132,
+          144
+        ],
+        "cooperative": [
+          35,
+          111,
+          133
+        ],
+        "framework": [
+          36,
+          134
+        ],
+        "which": [
+          38
+        ],
+        "the": [
+          39,
+          43,
+          49,
+          93,
+          119,
+          136
+        ],
+        "goniopolar": [
+          40,
+          140
+        ],
+        "effect": [
+          41,
+          46
+        ],
+        "anomalous": [
+          44,
+          137
+        ],
+        "Nernst": [
+          45,
+          138
+        ],
+        "jointly": [
+          47
+        ],
+        "enhance": [
+          48
+        ],
+        "response": [
+          52,
+          154
+        ],
+        "kagome": [
+          54,
+          59,
+          120,
+          156
+        ],
+        "magnets.": [
+          55,
+          157
+        ],
+        "We": [
+          56
+        ],
+        "demonstrate": [
+          57,
+          107
+        ],
+        "that": [
+          58,
+          86
+        ],
+        "lattice\u2010derived": [
+          60
+        ],
+        "electronic": [
+          61
+        ],
+        "structures": [
+          62
+        ],
+        "intrinsically": [
+          63
+        ],
+        "yield": [
+          64
+        ],
+        "axis\u2010dependent": [
+          65
+        ],
+        "polar": [
+          66
+        ],
+        "Seebeck": [
+          67
+        ],
+        "coefficients": [
+          68
+        ],
+        "arising": [
+          69
+        ],
+        "from": [
+          70
+        ],
+        "flat": [
+          71
+        ],
+        "bands": [
+          72
+        ],
+        "van": [
+          74
+        ],
+        "Hove": [
+          75
+        ],
+        "singularities": [
+          76
+        ],
+        "(VHSs),": [
+          77
+        ],
+        "while": [
+          78
+        ],
+        "broken": [
+          79
+        ],
+        "time\u2010reversal": [
+          80
+        ],
+        "symmetry": [
+          81
+        ],
+        "induces": [
+          82
+        ],
+        "topological": [
+          83
+        ],
+        "band": [
+          84
+        ],
+        "splitting": [
+          85
+        ],
+        "generates": [
+          87
+        ],
+        "net": [
+          89
+        ],
+        "Berry": [
+          90
+        ],
+        "curvature": [
+          91
+        ],
+        "within": [
+          92
+        ],
+        "same": [
+          94
+        ],
+        "energy": [
+          95
+        ],
+        "window.": [
+          96
+        ],
+        "Combining": [
+          97
+        ],
+        "transport": [
+          98
+        ],
+        "measurements,": [
+          99
+        ],
+        "DFT": [
+          100
+        ],
+        "calculations": [
+          101
+        ],
+        "real\u2010space": [
+          103
+        ],
+        "thermal": [
+          104
+        ],
+        "imaging,": [
+          105
+        ],
+        "room\u2010temperature": [
+          109
+        ],
+        "record": [
+          110
+        ],
+        "signal": [
+          114
+        ],
+        "of": [
+          115
+        ],
+        "15.6": [
+          116
+        ],
+        "\u00b5V/K": [
+          117
+        ],
+        "ferromagnet": [
+          121
+        ],
+        "MgMn": [
+          122
+        ],
+        "6": [
+          123,
+          125
+        ],
+        "Sn": [
+          124
+        ],
+        "among": [
+          126
+        ],
+        "metallic": [
+          127
+        ],
+        "systems.": [
+          128
+        ],
+        "Our": [
+          129
+        ],
+        "findings": [
+          130
+        ],
+        "linking": [
+          135
+        ],
+        "effects": [
+          141
+        ],
+        "provide": [
+          143
+        ],
+        "widely": [
+          145
+        ],
+        "applicable": [
+          146
+        ],
+        "strategy": [
+          148
+        ],
+        "for": [
+          149
+        ]
+      }
+    },
+    {
+      "id": "https://openalex.org/W3012602550",
+      "doi": "https://doi.org/10.1103/physrevlett.124.166804",
+      "display_name": "Engineering Corner States from Two-Dimensional Topological Insulators",
+      "publication_year": 2020,
+      "cited_by_count": 201,
+      "primary_location": {
+        "id": "doi:10.1103/physrevlett.124.166804",
+        "doi": "https://doi.org/10.1103/physrevlett.124.166804",
+        "is_oa": false,
+        "landing_page_url": "https://doi.org/10.1103/physrevlett.124.166804",
+        "pdf_url": null,
+        "source": {
+          "id": "https://openalex.org/S24807848",
+          "display_name": "Physical Review Letters",
+          "issn_l": "0031-9007",
+          "issn": [
+            "0031-9007",
+            "1079-7114",
+            "1092-0145"
+          ],
+          "is_oa": false,
+          "is_in_doaj": false,
+          "is_core": true,
+          "listed_in": [
+            "anvur-scientific",
+            "cwts-core",
+            "dongbi-a",
+            "jufo-3",
+            "ki-jl-2",
+            "medline",
+            "norway-2",
+            "poland-200",
+            "russia-white-list-1",
+            "vabb-shw"
+          ],
+          "host_organization": "https://openalex.org/P4310320261",
+          "host_organization_name": "American Physical Society",
+          "host_organization_lineage": [
+            "https://openalex.org/P4310320261"
+          ],
+          "host_organization_lineage_names": [
+            "American Physical Society"
+          ],
+          "type": "journal"
+        },
+        "license": null,
+        "license_id": null,
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "Physical Review Letters",
+        "raw_type": "journal-article"
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5037101414",
+            "display_name": "Yafei Ren",
+            "orcid": "https://orcid.org/0000-0003-1441-8259",
+            "observed_orcids": [
+              "https://orcid.org/0000-0003-1441-8259"
+            ]
+          },
+          "institutions": [
+            {
+              "id": "https://openalex.org/I126520041",
+              "display_name": "University of Science and Technology of China",
+              "ror": "https://ror.org/04c4dkn09",
+              "country_code": "CN",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I126520041",
+                "https://openalex.org/I19820366"
+              ]
+            },
+            {
+              "id": "https://openalex.org/I86519309",
+              "display_name": "The University of Texas at Austin",
+              "ror": "https://ror.org/00hj54h04",
+              "country_code": "US",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I86519309"
+              ]
+            }
+          ],
+          "countries": [
+            "CN",
+            "US"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Yafei Ren",
+          "raw_affiliation_strings": [
+            "Department of Physics, The University of Texas at Austin, Austin, Texas 78712, USA",
+            "ICQD, Hefei National Laboratory for Physical Sciences at Microscale, CAS Key Laboratory of Strongly-Coupled Quantum Matter Physics, and Department of Physics, University of Science and Technology of China, Hefei, Anhui 230026, China"
+          ],
+          "raw_orcid": "https://orcid.org/0000-0003-1441-8259",
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Department of Physics, The University of Texas at Austin, Austin, Texas 78712, USA",
+              "institution_ids": [
+                "https://openalex.org/I86519309"
+              ]
+            },
+            {
+              "raw_affiliation_string": "ICQD, Hefei National Laboratory for Physical Sciences at Microscale, CAS Key Laboratory of Strongly-Coupled Quantum Matter Physics, and Department of Physics, University of Science and Technology of China, Hefei, Anhui 230026, China",
+              "institution_ids": [
+                "https://openalex.org/I126520041"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5104386250",
+            "display_name": "Zhenhua Qiao",
+            "orcid": "https://orcid.org/0000-0002-7195-8561",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-7195-8561",
+              "https://orcid.org/0000-0003-2792-5110"
+            ]
+          },
+          "institutions": [
+            {
+              "id": "https://openalex.org/I126520041",
+              "display_name": "University of Science and Technology of China",
+              "ror": "https://ror.org/04c4dkn09",
+              "country_code": "CN",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I126520041",
+                "https://openalex.org/I19820366"
+              ]
+            }
+          ],
+          "countries": [
+            "CN"
+          ],
+          "is_corresponding": true,
+          "contributor_roles": [],
+          "raw_author_name": "Zhenhua Qiao",
+          "raw_affiliation_strings": [
+            "ICQD, Hefei National Laboratory for Physical Sciences at Microscale, CAS Key Laboratory of Strongly-Coupled Quantum Matter Physics, and Department of Physics, University of Science and Technology of China, Hefei, Anhui 230026, China"
+          ],
+          "raw_orcid": "https://orcid.org/0000-0002-7195-8561",
+          "affiliations": [
+            {
+              "raw_affiliation_string": "ICQD, Hefei National Laboratory for Physical Sciences at Microscale, CAS Key Laboratory of Strongly-Coupled Quantum Matter Physics, and Department of Physics, University of Science and Technology of China, Hefei, Anhui 230026, China",
+              "institution_ids": [
+                "https://openalex.org/I126520041"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "last",
+          "author": {
+            "id": "https://openalex.org/A5104388013",
+            "display_name": "Qian Niu",
+            "orcid": "https://orcid.org/0009-0006-7181-8362",
+            "observed_orcids": [
+              "https://orcid.org/0009-0006-7181-8362"
+            ]
+          },
+          "institutions": [
+            {
+              "id": "https://openalex.org/I86519309",
+              "display_name": "The University of Texas at Austin",
+              "ror": "https://ror.org/00hj54h04",
+              "country_code": "US",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I86519309"
+              ]
+            }
+          ],
+          "countries": [
+            "US"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Qian Niu",
+          "raw_affiliation_strings": [
+            "Department of Physics, The University of Texas at Austin, Austin, Texas 78712, USA"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Department of Physics, The University of Texas at Austin, Austin, Texas 78712, USA",
+              "institution_ids": [
+                "https://openalex.org/I86519309"
+              ]
+            }
+          ]
+        }
+      ],
+      "ids": {
+        "openalex": "https://openalex.org/W3012602550",
+        "doi": "https://doi.org/10.1103/physrevlett.124.166804",
+        "mag": "3012602550",
+        "pmid": "https://pubmed.ncbi.nlm.nih.gov/32383951",
+        "arxiv": "https://arxiv.org/abs/2003.09936"
+      },
+      "abstract_inverted_index": {
+        "We": [
+          0,
+          99
+        ],
+        "theoretically": [
+          1
+        ],
+        "demonstrate": [
+          2
+        ],
+        "that": [
+          3,
+          65,
+          102
+        ],
+        "the": [
+          4,
+          30,
+          36,
+          50,
+          56,
+          76,
+          80,
+          85,
+          96,
+          103,
+          109,
+          120,
+          136
+        ],
+        "second-order": [
+          5
+        ],
+        "topological": [
+          6,
+          18,
+          38,
+          52
+        ],
+        "insulator": [
+          7
+        ],
+        "with": [
+          8
+        ],
+        "robust": [
+          9,
+          107
+        ],
+        "corner": [
+          10,
+          82,
+          104
+        ],
+        "states": [
+          11,
+          68,
+          105
+        ],
+        "can": [
+          12,
+          48,
+          131
+        ],
+        "be": [
+          13,
+          133
+        ],
+        "realized": [
+          14
+        ],
+        "in": [
+          15,
+          135
+        ],
+        "two-dimensional": [
+          16
+        ],
+        "Z_{2}": [
+          17,
+          37
+        ],
+        "insulators": [
+          19
+        ],
+        "by": [
+          20,
+          75
+        ],
+        "applying": [
+          21
+        ],
+        "an": [
+          22
+        ],
+        "in-plane": [
+          23
+        ],
+        "Zeeman": [
+          24,
+          27,
+          77,
+          111
+        ],
+        "field.": [
+          25
+        ],
+        "The": [
+          26
+        ],
+        "field": [
+          28,
+          78,
+          97
+        ],
+        "breaks": [
+          29
+        ],
+        "time-reversal": [
+          31
+        ],
+        "symmetry": [
+          32
+        ],
+        "and": [
+          33,
+          46,
+          119
+        ],
+        "thus": [
+          34,
+          47
+        ],
+        "destroys": [
+          35
+        ],
+        "phase.": [
+          39,
+          53
+        ],
+        "Nevertheless,": [
+          40
+        ],
+        "it": [
+          41
+        ],
+        "respects": [
+          42
+        ],
+        "some": [
+          43
+        ],
+        "crystalline": [
+          44
+        ],
+        "symmetries": [
+          45
+        ],
+        "protect": [
+          49
+        ],
+        "higher-order": [
+          51
+        ],
+        "By": [
+          54
+        ],
+        "taking": [
+          55
+        ],
+        "Kane-Mele": [
+          57
+        ],
+        "model": [
+          58
+        ],
+        "as": [
+          59
+        ],
+        "a": [
+          60
+        ],
+        "concrete": [
+          61
+        ],
+        "example,": [
+          62
+        ],
+        "we": [
+          63
+        ],
+        "find": [
+          64
+        ],
+        "spin-helical": [
+          66
+        ],
+        "edge": [
+          67
+        ],
+        "along": [
+          69
+        ],
+        "zigzag": [
+          70,
+          89
+        ],
+        "boundaries": [
+          71
+        ],
+        "are": [
+          72,
+          106
+        ],
+        "gapped": [
+          73
+        ],
+        "out": [
+          74
+        ],
+        "whereas": [
+          79
+        ],
+        "in-gap": [
+          81
+        ],
+        "state": [
+          83
+        ],
+        "at": [
+          84
+        ],
+        "intersection": [
+          86
+        ],
+        "between": [
+          87
+        ],
+        "two": [
+          88
+        ],
+        "edges": [
+          90
+        ],
+        "arises,": [
+          91
+        ],
+        "which": [
+          92
+        ],
+        "is": [
+          93
+        ],
+        "independent": [
+          94
+        ],
+        "of": [
+          95,
+          122
+        ],
+        "orientation.": [
+          98
+        ],
+        "further": [
+          100
+        ],
+        "show": [
+          101
+        ],
+        "against": [
+          108
+        ],
+        "out-of-plane": [
+          110
+        ],
+        "field,": [
+          112
+        ],
+        "staggered": [
+          113
+        ],
+        "sublattice": [
+          114
+        ],
+        "potentials,": [
+          115
+        ],
+        "Rashba": [
+          116
+        ],
+        "spin-orbit": [
+          117
+        ],
+        "coupling,": [
+          118
+        ],
+        "buckling": [
+          121
+        ],
+        "honeycomb": [
+          123
+        ],
+        "lattices,": [
+          124
+        ],
+        "making": [
+          125
+        ],
+        "them": [
+          126
+        ],
+        "experimentally": [
+          127
+        ],
+        "feasible.": [
+          128
+        ],
+        "Similar": [
+          129
+        ],
+        "behaviors": [
+          130
+        ],
+        "also": [
+          132
+        ],
+        "found": [
+          134
+        ],
+        "well-known": [
+          137
+        ],
+        "Bernevig-Hughes-Zhang": [
+          138
+        ],
+        "model.": [
+          139
+        ]
+      }
+    }
+  ],
+  "group_by": []
+}

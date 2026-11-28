@@ -1,0 +1,9 @@
+comparison,splitter,pooled_delta_c,within_fold_pw_delta_c
+M3_pfc vs M1,StratifiedGroupKFold (singleton groups),-0.003408890543267429,-0.004523107177974428
+M2_pfc vs M0,StratifiedGroupKFold (singleton groups),-0.00141057539721412,-0.002654867256637204
+M3_otia vs M1,StratifiedGroupKFold (singleton groups),0.0013126187724076255,-0.0006882989183874149
+M2_otia vs M0,StratifiedGroupKFold (singleton groups),0.0010579315479105622,0.0029498525073746013
+M3_pfc vs M1,"StratifiedKFold (primary, from C1)",-0.0019199498462080244,-0.00039358457148484154
+M2_pfc vs M0,"StratifiedKFold (primary, from C1)",-0.00160648864682722,-0.0008855652858408195
+M3_otia vs M1,"StratifiedKFold (primary, from C1)",0.0032913425934996132,0.003935845714847961
+M2_otia vs M0,"StratifiedKFold (primary, from C1)",-0.0015477146719433676,0.0004919807143559576

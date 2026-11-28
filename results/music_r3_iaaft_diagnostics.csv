@@ -1,0 +1,20 @@
+quantity,value
+windows,6126.0
+patients,563.0
+windows reproducing saved R2 surrogate values,6126.0
+"spectral mismatch, median",0.006239694802447861
+"spectral mismatch, 25th percentile",0.004692808107589521
+"spectral mismatch, 75th percentile",0.011102069792233823
+"spectral mismatch, 99th percentile",0.1085467461393107
+"spectral mismatch, maximum single surrogate",0.35711221925228814
+"iterations, median of window means",53.666666666666664
+share of windows with all surrogates converged before 100 iterations,0.7520404831864186
+share of windows with value distribution preserved exactly,1.0
+windows with any triplet tie (observed),872.0
+"adjacent-tie rate, observed, mean over windows",0.005705385476846876
+"adjacent-tie rate, surrogate, mean over windows",0.004547069440070727
+"triplet tie rate, observed, mean over windows",0.014380212329374475
+"triplet tie rate, surrogate, mean over windows",0.011855768573685024
+"triplet tie rate in windows with ties, observed, median",0.04680860481586402
+"triplet tie rate in windows with ties, surrogate, median",0.028117509733017444
+share of tied windows where surrogate tie rate < observed,0.7408256880733946

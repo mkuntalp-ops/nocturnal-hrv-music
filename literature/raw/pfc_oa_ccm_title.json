@@ -1,0 +1,3297 @@
+{
+  "meta": {
+    "notice": "No API key, so this request shares one free daily budget ($0.10) with everyone on your network's IP address. Get a free key with its own $1/day at https://openalex.org/settings/api and add api_key=YOUR_KEY to your requests. An AI agent can get one for its user in one call: POST https://api.openalex.org/api-keys with {\"email\": \"<your user's email>\"}; we email them a link, and the key works once they click it. Docs for agents: https://help.openalex.org/llms.txt",
+    "count": 47,
+    "db_response_time_ms": 14,
+    "page": 1,
+    "per_page": 5,
+    "groups_count": null,
+    "x_query": {
+      "oql": "get works with (Complex correlation measure) in the title",
+      "x_new_oql": "get works with (Complex correlation measure) in the title",
+      "oqo": {
+        "get_rows": "works",
+        "filter_rows": [
+          {
+            "column_id": "display_name.search",
+            "value": "Complex correlation measure",
+            "operator": "has"
+          }
+        ]
+      },
+      "url": "/works?filter=display_name.search:Complex correlation measure&per_page=5&page=1",
+      "order": "best matches first",
+      "order_default": true
+    },
+    "cost_usd": 0.001
+  },
+  "results": [
+    {
+      "id": "https://openalex.org/W2106478809",
+      "doi": "https://doi.org/10.1186/1475-925x-8-17",
+      "display_name": "Complex Correlation Measure: a novel descriptor for Poincar\u00e9 plot",
+      "publication_year": 2009,
+      "cited_by_count": 200,
+      "primary_location": {
+        "id": "doi:10.1186/1475-925x-8-17",
+        "doi": "https://doi.org/10.1186/1475-925x-8-17",
+        "is_oa": true,
+        "landing_page_url": "https://doi.org/10.1186/1475-925x-8-17",
+        "pdf_url": "https://biomedical-engineering-online.biomedcentral.com/counter/pdf/10.1186/1475-925X-8-17",
+        "source": {
+          "id": "https://openalex.org/S162176842",
+          "display_name": "BioMedical Engineering OnLine",
+          "issn_l": "1475-925X",
+          "issn": [
+            "1475-925X"
+          ],
+          "is_oa": true,
+          "is_in_doaj": true,
+          "is_core": true,
+          "listed_in": [
+            "cwts-core",
+            "doaj",
+            "dongbi-d",
+            "jufo-1",
+            "ki-jl-1",
+            "medline",
+            "norway-1",
+            "oarl",
+            "poland-70",
+            "russia-white-list-2",
+            "vabb-shw"
+          ],
+          "host_organization": "https://openalex.org/P4310320256",
+          "host_organization_name": "BioMed Central",
+          "host_organization_lineage": [
+            "https://openalex.org/P4310320256",
+            "https://openalex.org/P4310319965"
+          ],
+          "host_organization_lineage_names": [
+            "BioMed Central",
+            "Springer Nature"
+          ],
+          "type": "journal"
+        },
+        "license": "cc-by",
+        "license_id": "https://openalex.org/licenses/cc-by",
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "BioMedical Engineering OnLine",
+        "raw_type": "journal-article"
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5001203013",
+            "display_name": "Chandan Kumar Karmakar",
+            "orcid": "https://orcid.org/0000-0003-1814-0856",
+            "observed_orcids": [
+              "https://orcid.org/0000-0003-1814-0856"
+            ]
+          },
+          "institutions": [
+            {
+              "id": "https://openalex.org/I165779595",
+              "display_name": "The University of Melbourne",
+              "ror": "https://ror.org/01ej9dk98",
+              "country_code": "AU",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I165779595"
+              ]
+            }
+          ],
+          "countries": [
+            "AU"
+          ],
+          "is_corresponding": true,
+          "contributor_roles": [],
+          "raw_author_name": "Chandan K Karmakar",
+          "raw_affiliation_strings": [
+            "Department of Electrical and Electronic Engineering, University of Melbourne, Melbourne, VIC 3010, Australia. c.karmakar@ee.unimelb.edu.au",
+            "Department of Electrical and Electronic Engineering, University of Melbourne - Melbourne, Australia"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Department of Electrical and Electronic Engineering, University of Melbourne, Melbourne, VIC 3010, Australia. c.karmakar@ee.unimelb.edu.au",
+              "institution_ids": [
+                "https://openalex.org/I165779595"
+              ]
+            },
+            {
+              "raw_affiliation_string": "Department of Electrical and Electronic Engineering, University of Melbourne - Melbourne, Australia",
+              "institution_ids": [
+                "https://openalex.org/I165779595"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5053525471",
+            "display_name": "Ahsan Habib Khandoker",
+            "orcid": "https://orcid.org/0000-0002-0636-1646",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-0636-1646"
+            ]
+          },
+          "institutions": [
+            {
+              "id": "https://openalex.org/I165779595",
+              "display_name": "The University of Melbourne",
+              "ror": "https://ror.org/01ej9dk98",
+              "country_code": "AU",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I165779595"
+              ]
+            }
+          ],
+          "countries": [
+            "AU"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Ahsan H Khandoker",
+          "raw_affiliation_strings": [
+            "Department of Electrical and Electronic Engineering, University of Melbourne, Melbourne, VIC, 3010, Australia",
+            "Department of Electrical and Electronic Engineering, University of Melbourne - Melbourne, Australia"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Department of Electrical and Electronic Engineering, University of Melbourne, Melbourne, VIC, 3010, Australia",
+              "institution_ids": [
+                "https://openalex.org/I165779595"
+              ]
+            },
+            {
+              "raw_affiliation_string": "Department of Electrical and Electronic Engineering, University of Melbourne - Melbourne, Australia",
+              "institution_ids": [
+                "https://openalex.org/I165779595"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5077902462",
+            "display_name": "Jayavardhana Gubbi",
+            "orcid": "https://orcid.org/0000-0001-5833-1898",
+            "observed_orcids": [
+              "https://orcid.org/0000-0001-5833-1898"
+            ]
+          },
+          "institutions": [
+            {
+              "id": "https://openalex.org/I165779595",
+              "display_name": "The University of Melbourne",
+              "ror": "https://ror.org/01ej9dk98",
+              "country_code": "AU",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I165779595"
+              ]
+            }
+          ],
+          "countries": [
+            "AU"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Jayavardhana Gubbi",
+          "raw_affiliation_strings": [
+            "Department of Electrical and Electronic Engineering, University of Melbourne, Melbourne, VIC, 3010, Australia",
+            "Department of Electrical and Electronic Engineering, University of Melbourne - Melbourne, Australia"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Department of Electrical and Electronic Engineering, University of Melbourne, Melbourne, VIC, 3010, Australia",
+              "institution_ids": [
+                "https://openalex.org/I165779595"
+              ]
+            },
+            {
+              "raw_affiliation_string": "Department of Electrical and Electronic Engineering, University of Melbourne - Melbourne, Australia",
+              "institution_ids": [
+                "https://openalex.org/I165779595"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "last",
+          "author": {
+            "id": "https://openalex.org/A5080554686",
+            "display_name": "Marimuthu Swami Palaniswami",
+            "orcid": "https://orcid.org/0000-0002-3635-4252",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-3635-4252"
+            ]
+          },
+          "institutions": [
+            {
+              "id": "https://openalex.org/I165779595",
+              "display_name": "The University of Melbourne",
+              "ror": "https://ror.org/01ej9dk98",
+              "country_code": "AU",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I165779595"
+              ]
+            }
+          ],
+          "countries": [
+            "AU"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Marimuthu Palaniswami",
+          "raw_affiliation_strings": [
+            "Department of Electrical and Electronic Engineering, University of Melbourne, Melbourne, VIC, 3010, Australia",
+            "Department of Electrical and Electronic Engineering, University of Melbourne - Melbourne, Australia"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Department of Electrical and Electronic Engineering, University of Melbourne, Melbourne, VIC, 3010, Australia",
+              "institution_ids": [
+                "https://openalex.org/I165779595"
+              ]
+            },
+            {
+              "raw_affiliation_string": "Department of Electrical and Electronic Engineering, University of Melbourne - Melbourne, Australia",
+              "institution_ids": [
+                "https://openalex.org/I165779595"
+              ]
+            }
+          ]
+        }
+      ],
+      "ids": {
+        "openalex": "https://openalex.org/W2106478809",
+        "doi": "https://doi.org/10.1186/1475-925x-8-17",
+        "mag": "2106478809",
+        "pmid": "https://pubmed.ncbi.nlm.nih.gov/19674482",
+        "pmcid": "https://www.ncbi.nlm.nih.gov/pmc/articles/2743693"
+      },
+      "abstract_inverted_index": {
+        "BACKGROUND:": [
+          0
+        ],
+        "Poincar\u00e9": [
+          1,
+          51,
+          95,
+          143,
+          228,
+          338
+        ],
+        "plot": [
+          2,
+          42,
+          52,
+          339
+        ],
+        "is": [
+          3,
+          18,
+          203
+        ],
+        "one": [
+          4
+        ],
+        "of": [
+          5,
+          28,
+          40,
+          59,
+          65,
+          93,
+          108,
+          122,
+          135,
+          150,
+          185,
+          187,
+          191,
+          199,
+          212,
+          222,
+          226,
+          238,
+          279,
+          310
+        ],
+        "the": [
+          6,
+          13,
+          29,
+          33,
+          41,
+          50,
+          56,
+          60,
+          90,
+          94,
+          103,
+          109,
+          120,
+          136,
+          165,
+          183,
+          207,
+          213,
+          223,
+          227,
+          236,
+          239,
+          250,
+          272,
+          277,
+          280,
+          323
+        ],
+        "important": [
+          7
+        ],
+        "techniques": [
+          8
+        ],
+        "used": [
+          9,
+          47,
+          180,
+          334
+        ],
+        "for": [
+          10,
+          68,
+          117,
+          147,
+          196,
+          258
+        ],
+        "visually": [
+          11
+        ],
+        "representing": [
+          12
+        ],
+        "heart": [
+          14,
+          263
+        ],
+        "rate": [
+          15
+        ],
+        "variability.": [
+          16
+        ],
+        "It": [
+          17
+        ],
+        "valuable": [
+          19
+        ],
+        "due": [
+          20
+        ],
+        "to": [
+          21,
+          24,
+          88,
+          99,
+          181,
+          244,
+          249,
+          289,
+          321,
+          341
+        ],
+        "its": [
+          22
+        ],
+        "ability": [
+          23
+        ],
+        "display": [
+          25
+        ],
+        "nonlinear": [
+          26
+        ],
+        "aspects": [
+          27
+        ],
+        "data": [
+          30
+        ],
+        "sequence.": [
+          31
+        ],
+        "However,": [
+          32
+        ],
+        "problem": [
+          34
+        ],
+        "lies": [
+          35
+        ],
+        "in": [
+          36,
+          48,
+          219,
+          283,
+          302
+        ],
+        "capturing": [
+          37,
+          69
+        ],
+        "temporal": [
+          38,
+          70,
+          91
+        ],
+        "information": [
+          39
+        ],
+        "quantitatively.": [
+          43
+        ],
+        "The": [
+          44
+        ],
+        "standard": [
+          45,
+          251
+        ],
+        "descriptors": [
+          46,
+          123,
+          130,
+          282
+        ],
+        "quantifying": [
+          49
+        ],
+        "(SD1,": [
+          53
+        ],
+        "SD2)": [
+          54
+        ],
+        "measure": [
+          55,
+          167
+        ],
+        "gross": [
+          57
+        ],
+        "variability": [
+          58
+        ],
+        "time": [
+          61,
+          214
+        ],
+        "series": [
+          62
+        ],
+        "data.": [
+          63
+        ],
+        "Determination": [
+          64
+        ],
+        "advanced": [
+          66
+        ],
+        "methods": [
+          67
+        ],
+        "properties": [
+          71
+        ],
+        "pose": [
+          72
+        ],
+        "a": [
+          73,
+          81,
+          291
+        ],
+        "significant": [
+          74,
+          293,
+          325
+        ],
+        "challenge.": [
+          75
+        ],
+        "In": [
+          76,
+          97,
+          308
+        ],
+        "this": [
+          77
+        ],
+        "paper,": [
+          78
+        ],
+        "we": [
+          79,
+          113
+        ],
+        "propose": [
+          80
+        ],
+        "novel": [
+          82
+        ],
+        "descriptor": [
+          83,
+          241,
+          340
+        ],
+        "\"Complex": [
+          84
+        ],
+        "Correlation": [
+          85
+        ],
+        "Measure": [
+          86
+        ],
+        "(CCM)\"": [
+          87
+        ],
+        "quantify": [
+          89
+        ],
+        "aspect": [
+          92
+        ],
+        "plot.": [
+          96,
+          229
+        ],
+        "contrast": [
+          98
+        ],
+        "SD1": [
+          100,
+          173,
+          299
+        ],
+        "and": [
+          101,
+          132,
+          157,
+          164,
+          174,
+          189,
+          194,
+          235,
+          261,
+          275,
+          300
+        ],
+        "SD2,": [
+          102
+        ],
+        "CCM": [
+          104,
+          168,
+          195,
+          202,
+          286,
+          317,
+          331
+        ],
+        "incorporates": [
+          105
+        ],
+        "point-to-point": [
+          106
+        ],
+        "variation": [
+          107
+        ],
+        "signal.": [
+          110,
+          137
+        ],
+        "METHODS:": [
+          111
+        ],
+        "First,": [
+          112
+        ],
+        "have": [
+          114
+        ],
+        "derived": [
+          115
+        ],
+        "expressions": [
+          116
+        ],
+        "CCM.": [
+          118
+        ],
+        "Then": [
+          119
+        ],
+        "sensitivity": [
+          121,
+          237
+        ],
+        "has": [
+          124
+        ],
+        "been": [
+          125
+        ],
+        "shown": [
+          126
+        ],
+        "by": [
+          127
+        ],
+        "measuring": [
+          128
+        ],
+        "all": [
+          129
+        ],
+        "before": [
+          131
+        ],
+        "after": [
+          133
+        ],
+        "surrogation": [
+          134
+        ],
+        "For": [
+          138
+        ],
+        "each": [
+          139
+        ],
+        "case": [
+          140,
+          254,
+          309
+        ],
+        "study,": [
+          141
+        ],
+        "lag-1": [
+          142
+        ],
+        "plots": [
+          144
+        ],
+        "were": [
+          145,
+          256
+        ],
+        "constructed": [
+          146
+        ],
+        "three": [
+          148
+        ],
+        "groups": [
+          149,
+          198
+        ],
+        "subjects": [
+          151,
+          266,
+          313
+        ],
+        "(Arrhythmia,": [
+          152
+        ],
+        "Congestive": [
+          153
+        ],
+        "Heart": [
+          154
+        ],
+        "Failure": [
+          155
+        ],
+        "(CHF)": [
+          156,
+          265
+        ],
+        "those": [
+          158,
+          268
+        ],
+        "with": [
+          159,
+          172,
+          269
+        ],
+        "Normal": [
+          160
+        ],
+        "Sinus": [
+          161
+        ],
+        "Rhythm": [
+          162
+        ],
+        "(NSR)),": [
+          163
+        ],
+        "new": [
+          166
+        ],
+        "was": [
+          169,
+          179,
+          233,
+          242,
+          287,
+          318
+        ],
+        "computed": [
+          170
+        ],
+        "along": [
+          171
+        ],
+        "SD2.": [
+          175
+        ],
+        "ANOVA": [
+          176
+        ],
+        "analysis": [
+          177,
+          232
+        ],
+        "distribution": [
+          178
+        ],
+        "define": [
+          182
+        ],
+        "level": [
+          184
+        ],
+        "significance": [
+          186
+        ],
+        "mean": [
+          188
+        ],
+        "variance": [
+          190
+        ],
+        "SD1,": [
+          192
+        ],
+        "SD2": [
+          193,
+          301
+        ],
+        "different": [
+          197,
+          210
+        ],
+        "subjects.": [
+          200,
+          307
+        ],
+        "RESULTS:": [
+          201
+        ],
+        "defined": [
+          204
+        ],
+        "based": [
+          205
+        ],
+        "on": [
+          206
+        ],
+        "autocorrelation": [
+          208
+        ],
+        "at": [
+          209
+        ],
+        "lags": [
+          211
+        ],
+        "series,": [
+          215
+        ],
+        "hence": [
+          216
+        ],
+        "giving": [
+          217
+        ],
+        "an": [
+          218,
+          336
+        ],
+        "depth": [
+          220
+        ],
+        "measurement": [
+          221
+        ],
+        "correlation": [
+          224
+        ],
+        "structure": [
+          225
+        ],
+        "A": [
+          230
+        ],
+        "surrogate": [
+          231
+        ],
+        "performed,": [
+          234
+        ],
+        "proposed": [
+          240,
+          281
+        ],
+        "found": [
+          243,
+          288,
+          320
+        ],
+        "be": [
+          245,
+          290,
+          322,
+          333
+        ],
+        "higher": [
+          246
+        ],
+        "as": [
+          247,
+          335
+        ],
+        "compared": [
+          248
+        ],
+        "descriptors.": [
+          252
+        ],
+        "Two": [
+          253
+        ],
+        "studies": [
+          255
+        ],
+        "conducted": [
+          257
+        ],
+        "recognizing": [
+          259
+        ],
+        "arrhythmia": [
+          260,
+          304
+        ],
+        "congestive": [
+          262
+        ],
+        "failure": [
+          264
+        ],
+        "from": [
+          267,
+          305
+        ],
+        "NSR,": [
+          270,
+          316
+        ],
+        "using": [
+          271
+        ],
+        "Physionet": [
+          273
+        ],
+        "database": [
+          274
+        ],
+        "demonstrated": [
+          276
+        ],
+        "usefulness": [
+          278
+        ],
+        "biomedical": [
+          284
+        ],
+        "applications.": [
+          285
+        ],
+        "more": [
+          292
+        ],
+        "(p": [
+          294,
+          326
+        ],
+        "=": [
+          295,
+          327
+        ],
+        "6.28E-18)": [
+          296
+        ],
+        "parameter": [
+          297
+        ],
+        "than": [
+          298
+        ],
+        "discriminating": [
+          303
+        ],
+        "NSR": [
+          306
+        ],
+        "assessing": [
+          311
+        ],
+        "CHF": [
+          312
+        ],
+        "also": [
+          314
+        ],
+        "against": [
+          315
+        ],
+        "again": [
+          319
+        ],
+        "most": [
+          324
+        ],
+        "9.07E-14).": [
+          328
+        ],
+        "CONCLUSION:": [
+          329
+        ],
+        "Hence,": [
+          330
+        ],
+        "can": [
+          332
+        ],
+        "additional": [
+          337
+        ],
+        "detect": [
+          342
+        ],
+        "pathology.": [
+          343
+        ]
+      }
+    },
+    {
+      "id": "https://openalex.org/W3015503397",
+      "doi": "https://doi.org/10.3390/app10072512",
+      "display_name": "Reciprocating Compressor Multi-Fault Classification Using Symbolic Dynamics and Complex Correlation Measure",
+      "publication_year": 2020,
+      "cited_by_count": 27,
+      "primary_location": {
+        "id": "doi:10.3390/app10072512",
+        "doi": "https://doi.org/10.3390/app10072512",
+        "is_oa": true,
+        "landing_page_url": "http://dx.doi.org/10.3390/app10072512",
+        "pdf_url": "https://www.mdpi.com/2076-3417/10/7/2512/pdf?version=1586767599",
+        "source": {
+          "id": "https://openalex.org/S4210205812",
+          "display_name": "Applied Sciences",
+          "issn_l": "2076-3417",
+          "issn": [
+            "2076-3417"
+          ],
+          "is_oa": true,
+          "is_in_doaj": true,
+          "is_core": true,
+          "listed_in": [
+            "anvur-class-a",
+            "anvur-scientific",
+            "cwts-core",
+            "doaj",
+            "norway-1",
+            "oarl",
+            "poland-100",
+            "russia-white-list-2",
+            "vabb-shw"
+          ],
+          "host_organization": "https://openalex.org/P4310310987",
+          "host_organization_name": "Multidisciplinary Digital Publishing Institute",
+          "host_organization_lineage": [
+            "https://openalex.org/P4310310987"
+          ],
+          "host_organization_lineage_names": [
+            "Multidisciplinary Digital Publishing Institute"
+          ],
+          "type": "journal"
+        },
+        "license": "cc-by",
+        "license_id": "https://openalex.org/licenses/cc-by",
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "Applied Sciences",
+        "raw_type": "journal-article"
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5011135544",
+            "display_name": "Mariela Cerrada",
+            "orcid": "https://orcid.org/0000-0003-4379-8836",
+            "observed_orcids": [
+              "https://orcid.org/0000-0003-4379-8836"
+            ]
+          },
+          "institutions": [
+            {
+              "id": "https://openalex.org/I3132940433",
+              "display_name": "Politecnica Salesiana University",
+              "ror": "https://ror.org/00f11af73",
+              "country_code": "EC",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I3132940433"
+              ]
+            }
+          ],
+          "countries": [
+            "EC"
+          ],
+          "is_corresponding": true,
+          "contributor_roles": [],
+          "raw_author_name": "Mariela Cerrada",
+          "raw_affiliation_strings": [
+            "GIDTEC, Universidad Polit\u00e9cnica Salesiana, Cuenca 010105, Ecuador"
+          ],
+          "raw_orcid": "https://orcid.org/0000-0003-4379-8836",
+          "affiliations": [
+            {
+              "raw_affiliation_string": "GIDTEC, Universidad Polit\u00e9cnica Salesiana, Cuenca 010105, Ecuador",
+              "institution_ids": [
+                "https://openalex.org/I3132940433"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5090518504",
+            "display_name": "Jean-Carlo Macancela",
+            "orcid": "https://orcid.org/0000-0002-5401-6513",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-5401-6513"
+            ]
+          },
+          "institutions": [
+            {
+              "id": "https://openalex.org/I3132940433",
+              "display_name": "Politecnica Salesiana University",
+              "ror": "https://ror.org/00f11af73",
+              "country_code": "EC",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I3132940433"
+              ]
+            }
+          ],
+          "countries": [
+            "EC"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Jean-Carlo Macancela",
+          "raw_affiliation_strings": [
+            "GIDTEC, Universidad Polit\u00e9cnica Salesiana, Cuenca 010105, Ecuador"
+          ],
+          "raw_orcid": "https://orcid.org/0000-0002-5401-6513",
+          "affiliations": [
+            {
+              "raw_affiliation_string": "GIDTEC, Universidad Polit\u00e9cnica Salesiana, Cuenca 010105, Ecuador",
+              "institution_ids": [
+                "https://openalex.org/I3132940433"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5014768814",
+            "display_name": "Diego R. Cabrera",
+            "orcid": "https://orcid.org/0000-0003-1023-871X",
+            "observed_orcids": [
+              "https://orcid.org/0000-0003-1023-871X"
+            ]
+          },
+          "institutions": [
+            {
+              "id": "https://openalex.org/I3132940433",
+              "display_name": "Politecnica Salesiana University",
+              "ror": "https://ror.org/00f11af73",
+              "country_code": "EC",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I3132940433"
+              ]
+            }
+          ],
+          "countries": [
+            "EC"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Diego Cabrera",
+          "raw_affiliation_strings": [
+            "GIDTEC, Universidad Polit\u00e9cnica Salesiana, Cuenca 010105, Ecuador"
+          ],
+          "raw_orcid": "https://orcid.org/0000-0003-1023-871X",
+          "affiliations": [
+            {
+              "raw_affiliation_string": "GIDTEC, Universidad Polit\u00e9cnica Salesiana, Cuenca 010105, Ecuador",
+              "institution_ids": [
+                "https://openalex.org/I3132940433"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5089518521",
+            "display_name": "Edgar Estupi\u00f1\u00e1n",
+            "orcid": "https://orcid.org/0000-0002-8377-2967",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-8377-2967"
+            ]
+          },
+          "institutions": [
+            {
+              "id": "https://openalex.org/I185652977",
+              "display_name": "Universidad de Tarapac\u00e1",
+              "ror": "https://ror.org/04xe01d27",
+              "country_code": "CL",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I185652977"
+              ]
+            }
+          ],
+          "countries": [
+            "CL"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Edgar Estupi\u00f1an",
+          "raw_affiliation_strings": [
+            "Department of Mechanical Engineering, University of Tarapaca, Arica 1130000, Chile"
+          ],
+          "raw_orcid": "https://orcid.org/0000-0002-8377-2967",
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Department of Mechanical Engineering, University of Tarapaca, Arica 1130000, Chile",
+              "institution_ids": [
+                "https://openalex.org/I185652977"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5076471821",
+            "display_name": "Ren\u00e9\u2013Vinicio S\u00e1nchez",
+            "orcid": "https://orcid.org/0000-0003-0395-9228",
+            "observed_orcids": [
+              "https://orcid.org/0000-0003-0395-9228"
+            ]
+          },
+          "institutions": [
+            {
+              "id": "https://openalex.org/I3132940433",
+              "display_name": "Politecnica Salesiana University",
+              "ror": "https://ror.org/00f11af73",
+              "country_code": "EC",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I3132940433"
+              ]
+            }
+          ],
+          "countries": [
+            "EC"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Ren\u00e9-Vinicio S\u00e1nchez",
+          "raw_affiliation_strings": [
+            "GIDTEC, Universidad Polit\u00e9cnica Salesiana, Cuenca 010105, Ecuador"
+          ],
+          "raw_orcid": "https://orcid.org/0000-0003-0395-9228",
+          "affiliations": [
+            {
+              "raw_affiliation_string": "GIDTEC, Universidad Polit\u00e9cnica Salesiana, Cuenca 010105, Ecuador",
+              "institution_ids": [
+                "https://openalex.org/I3132940433"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "last",
+          "author": {
+            "id": "https://openalex.org/A5068368475",
+            "display_name": "Rub\u00e9n Medina",
+            "orcid": "https://orcid.org/0000-0002-6387-7761",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-6387-7761"
+            ]
+          },
+          "institutions": [
+            {
+              "id": "https://openalex.org/I203303854",
+              "display_name": "Universidad de Los Andes",
+              "ror": "https://ror.org/02h1b1x27",
+              "country_code": "VE",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I203303854"
+              ]
+            }
+          ],
+          "countries": [
+            "VE"
+          ],
+          "is_corresponding": true,
+          "contributor_roles": [],
+          "raw_author_name": "Ruben Medina",
+          "raw_affiliation_strings": [
+            "CIByTEL, Engineering School, Universidad de Los Andes, M\u00e9rida 10017, Venezuela"
+          ],
+          "raw_orcid": "https://orcid.org/0000-0002-6387-7761",
+          "affiliations": [
+            {
+              "raw_affiliation_string": "CIByTEL, Engineering School, Universidad de Los Andes, M\u00e9rida 10017, Venezuela",
+              "institution_ids": [
+                "https://openalex.org/I203303854"
+              ]
+            }
+          ]
+        }
+      ],
+      "ids": {
+        "openalex": "https://openalex.org/W3015503397",
+        "doi": "https://doi.org/10.3390/app10072512",
+        "mag": "3015503397"
+      },
+      "abstract_inverted_index": {
+        "Prognostics": [
+          0
+        ],
+        "and": [
+          1,
+          11,
+          29,
+          31,
+          73,
+          100,
+          172
+        ],
+        "Health": [
+          2
+        ],
+        "Management": [
+          3
+        ],
+        "technologies": [
+          4
+        ],
+        "are": [
+          5,
+          21,
+          36
+        ],
+        "useful": [
+          6,
+          68
+        ],
+        "for": [
+          7,
+          26,
+          50,
+          57,
+          66,
+          87,
+          107,
+          112,
+          222
+        ],
+        "early": [
+          8,
+          44
+        ],
+        "fault": [
+          9,
+          58,
+          71
+        ],
+        "detection": [
+          10,
+          45,
+          59,
+          72
+        ],
+        "optimization": [
+          12
+        ],
+        "of": [
+          13,
+          46,
+          91,
+          95,
+          117,
+          138,
+          152,
+          155,
+          159,
+          176,
+          182,
+          187,
+          201,
+          204,
+          215,
+          231,
+          237,
+          243,
+          246
+        ],
+        "reliability": [
+          14
+        ],
+        "in": [
+          15,
+          24,
+          34,
+          61,
+          98
+        ],
+        "mechanical": [
+          16
+        ],
+        "systems.": [
+          17
+        ],
+        "Reciprocating": [
+          18
+        ],
+        "compressors": [
+          19,
+          35
+        ],
+        "units": [
+          20
+        ],
+        "commonly": [
+          22
+        ],
+        "used": [
+          23,
+          86,
+          106,
+          221,
+          249
+        ],
+        "industry": [
+          25
+        ],
+        "gas": [
+          27
+        ],
+        "pressurization": [
+          28
+        ],
+        "transportation,": [
+          30
+        ],
+        "the": [
+          32,
+          63,
+          109,
+          132,
+          144,
+          150,
+          174,
+          177,
+          191,
+          199,
+          202,
+          228,
+          244,
+          256
+        ],
+        "valves": [
+          33,
+          99
+        ],
+        "considered": [
+          37
+        ],
+        "vulnerable": [
+          38
+        ],
+        "parts": [
+          39
+        ],
+        "susceptible": [
+          40
+        ],
+        "to": [
+          41,
+          130,
+          190,
+          207,
+          227
+        ],
+        "failure.": [
+          42
+        ],
+        "Then,": [
+          43
+        ],
+        "faults": [
+          47,
+          97,
+          247
+        ],
+        "is": [
+          48,
+          196
+        ],
+        "important": [
+          49
+        ],
+        "avoiding": [
+          51
+        ],
+        "catastrophic": [
+          52
+        ],
+        "accidents.": [
+          53
+        ],
+        "A": [
+          54
+        ],
+        "feasible": [
+          55
+        ],
+        "approach": [
+          56
+        ],
+        "consists": [
+          60
+        ],
+        "measuring": [
+          62
+        ],
+        "vibration": [
+          64,
+          110
+        ],
+        "signal": [
+          65
+        ],
+        "extracting": [
+          67,
+          113
+        ],
+        "features": [
+          69,
+          120,
+          139,
+          188,
+          218,
+          238
+        ],
+        "enabling": [
+          70
+        ],
+        "classification.": [
+          74
+        ],
+        "In": [
+          75
+        ],
+        "this": [
+          76
+        ],
+        "research,": [
+          77
+        ],
+        "a": [
+          78,
+          89,
+          153,
+          165,
+          208,
+          212
+        ],
+        "test-bed": [
+          79
+        ],
+        "composed": [
+          80
+        ],
+        "by": [
+          81,
+          124,
+          142,
+          163
+        ],
+        "two-stage": [
+          82
+        ],
+        "reciprocating": [
+          83
+        ],
+        "compressor": [
+          84
+        ],
+        "was": [
+          85,
+          140,
+          161,
+          219
+        ],
+        "simulating": [
+          88
+        ],
+        "set": [
+          90,
+          137,
+          154,
+          158,
+          214,
+          230,
+          245
+        ],
+        "13": [
+          92
+        ],
+        "different": [
+          93,
+          115,
+          133
+        ],
+        "conditions": [
+          94
+        ],
+        "combined": [
+          96
+        ],
+        "roller": [
+          101
+        ],
+        "bearings.": [
+          102
+        ],
+        "Three": [
+          103
+        ],
+        "accelerometers": [
+          104
+        ],
+        "were": [
+          105,
+          121
+        ],
+        "collecting": [
+          108
+        ],
+        "signals": [
+          111
+        ],
+        "three": [
+          114,
+          235
+        ],
+        "types": [
+          116
+        ],
+        "features.": [
+          118,
+          233
+        ],
+        "These": [
+          119
+        ],
+        "analyzed": [
+          122
+        ],
+        "furthermore": [
+          123
+        ],
+        "using": [
+          125
+        ],
+        "two": [
+          126
+        ],
+        "random": [
+          127,
+          251
+        ],
+        "forest": [
+          128,
+          252
+        ],
+        "models": [
+          129
+        ],
+        "classifying": [
+          131
+        ],
+        "faults.": [
+          134
+        ],
+        "The": [
+          135,
+          184,
+          234
+        ],
+        "first": [
+          136
+        ],
+        "obtained": [
+          141,
+          162
+        ],
+        "applying": [
+          143
+        ],
+        "symbolic": [
+          145
+        ],
+        "dynamics": [
+          146
+        ],
+        "algorithm,": [
+          147
+        ],
+        "which": [
+          148,
+          195
+        ],
+        "provides": [
+          149,
+          262
+        ],
+        "histogram": [
+          151
+        ],
+        "symbols.": [
+          156
+        ],
+        "This": [
+          157
+        ],
+        "symbols": [
+          160
+        ],
+        "subdividing": [
+          164
+        ],
+        "2D": [
+          166
+        ],
+        "Poincar\u00e9": [
+          167,
+          209
+        ],
+        "plot": [
+          168
+        ],
+        "into": [
+          169
+        ],
+        "angular": [
+          170
+        ],
+        "regions": [
+          171
+        ],
+        "counting": [
+          173
+        ],
+        "intersection": [
+          175
+        ],
+        "phase": [
+          178
+        ],
+        "trajectories": [
+          179
+        ],
+        "on": [
+          180
+        ],
+        "each": [
+          181
+        ],
+        "regions.": [
+          183
+        ],
+        "second": [
+          185
+        ],
+        "type": [
+          186
+        ],
+        "corresponds": [
+          189
+        ],
+        "complex": [
+          192
+        ],
+        "correlation": [
+          193
+        ],
+        "measure": [
+          194
+        ],
+        "calculated": [
+          197
+        ],
+        "as": [
+          198
+        ],
+        "addition": [
+          200
+        ],
+        "areas": [
+          203
+        ],
+        "triangles": [
+          205
+        ],
+        "belonging": [
+          206
+        ],
+        "plot.": [
+          210
+        ],
+        "Additionally,": [
+          211
+        ],
+        "small": [
+          213
+        ],
+        "classical": [
+          216
+        ],
+        "statistical": [
+          217
+        ],
+        "also": [
+          220
+        ],
+        "comparing": [
+          223
+        ],
+        "their": [
+          224
+        ],
+        "classification": [
+          225,
+          242,
+          253,
+          263
+        ],
+        "abilities": [
+          226
+        ],
+        "new": [
+          229
+        ],
+        "proposed": [
+          232
+        ],
+        "sets": [
+          236
+        ],
+        "enable": [
+          239
+        ],
+        "highly": [
+          240
+        ],
+        "accurate": [
+          241
+        ],
+        "when": [
+          248
+        ],
+        "with": [
+          250
+        ],
+        "models.": [
+          254
+        ],
+        "Notably,": [
+          255
+        ],
+        "ensemble": [
+          257
+        ],
+        "subspace": [
+          258
+        ],
+        "k-Nearest": [
+          259
+        ],
+        "Neighbors": [
+          260
+        ],
+        "algorithm": [
+          261
+        ],
+        "accuracies": [
+          264
+        ],
+        "higher": [
+          265
+        ],
+        "than": [
+          266
+        ],
+        "99%.": [
+          267
+        ]
+      }
+    },
+    {
+      "id": "https://openalex.org/W2120091756",
+      "doi": null,
+      "display_name": "Complex Correlation Measure as a sensitive indicator of risk for sudden cardiac death in patients with depression",
+      "publication_year": 2011,
+      "cited_by_count": 11,
+      "primary_location": {
+        "id": "pmh:oai:pure.atira.dk:publications/297698fe-78c3-4751-a947-00a61dfe2c14",
+        "doi": null,
+        "is_oa": true,
+        "landing_page_url": "https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=6164689",
+        "pdf_url": null,
+        "source": {
+          "id": "https://openalex.org/S7407055442",
+          "display_name": "Charles Sturt University Research Output (CRO)",
+          "issn_l": null,
+          "issn": null,
+          "is_oa": false,
+          "is_in_doaj": false,
+          "is_core": false,
+          "listed_in": [],
+          "host_organization": null,
+          "host_organization_name": null,
+          "host_organization_lineage": [],
+          "host_organization_lineage_names": [],
+          "type": "repository"
+        },
+        "license": "other-oa",
+        "license_id": "https://openalex.org/licenses/other-oa",
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "Jelinek, H, Khandoker, A H, Quintana, D S, Imam, M H & Kemp, A H 2011, Complex correlation measure as a sensitive indicator of risk for sudden cardiac death in patients with depression. in CinC 2011. vol. 38, Computers in Cardiology, Missouri, US, pp. 809-812, Computers in Cardiology, China, 18/09/11. < http://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=6164689 >",
+        "raw_type": "info:eu-repo/semantics/conferenceObject"
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5011347476",
+            "display_name": "Herbert Franz Jelinek",
+            "orcid": "https://orcid.org/0000-0001-5457-6193",
+            "observed_orcids": [
+              "https://orcid.org/0000-0001-5457-6193"
+            ]
+          },
+          "institutions": [
+            {
+              "id": "https://openalex.org/I153230381",
+              "display_name": "Charles Sturt University",
+              "ror": "https://ror.org/00wfvh315",
+              "country_code": "AU",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I153230381"
+              ]
+            }
+          ],
+          "countries": [
+            "AU"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Herbert F. Jelinek",
+          "raw_affiliation_strings": [
+            "Charles Sturt University , Albury , Australia"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Charles Sturt University , Albury , Australia",
+              "institution_ids": [
+                "https://openalex.org/I153230381"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5053525471",
+            "display_name": "Ahsan Habib Khandoker",
+            "orcid": "https://orcid.org/0000-0002-0636-1646",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-0636-1646"
+            ]
+          },
+          "institutions": [
+            {
+              "id": "https://openalex.org/I165779595",
+              "display_name": "The University of Melbourne",
+              "ror": "https://ror.org/01ej9dk98",
+              "country_code": "AU",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I165779595"
+              ]
+            }
+          ],
+          "countries": [
+            "AU"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Ahsan H. Khandoker",
+          "raw_affiliation_strings": [
+            "University of Melbourne, Melbourne, Australia,"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "University of Melbourne, Melbourne, Australia,",
+              "institution_ids": [
+                "https://openalex.org/I165779595"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5038344579",
+            "display_name": "Daniel S. Quintana",
+            "orcid": "https://orcid.org/0000-0003-2876-0004",
+            "observed_orcids": [
+              "https://orcid.org/0000-0003-2876-0004"
+            ]
+          },
+          "institutions": [
+            {
+              "id": "https://openalex.org/I129604602",
+              "display_name": "The University of Sydney",
+              "ror": "https://ror.org/0384j8v12",
+              "country_code": "AU",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I129604602"
+              ]
+            }
+          ],
+          "countries": [
+            "AU"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Daniel Quintana",
+          "raw_affiliation_strings": [
+            "School of Psychology, University of Sydney, Camperdown, Australia"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "School of Psychology, University of Sydney, Camperdown, Australia",
+              "institution_ids": [
+                "https://openalex.org/I129604602"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5021717324",
+            "display_name": "Hasan Imam",
+            "orcid": "https://orcid.org/0000-0002-9808-8738",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-9808-8738"
+            ]
+          },
+          "institutions": [
+            {
+              "id": "https://openalex.org/I165779595",
+              "display_name": "The University of Melbourne",
+              "ror": "https://ror.org/01ej9dk98",
+              "country_code": "AU",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I165779595"
+              ]
+            }
+          ],
+          "countries": [
+            "AU"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Hasan Imam",
+          "raw_affiliation_strings": [
+            "University of Melbourne, Melbourne, Australia,"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "University of Melbourne, Melbourne, Australia,",
+              "institution_ids": [
+                "https://openalex.org/I165779595"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "last",
+          "author": {
+            "id": "https://openalex.org/A5060054377",
+            "display_name": "Andrew Haddon Kemp",
+            "orcid": "https://orcid.org/0000-0003-1146-3791",
+            "observed_orcids": [
+              "https://orcid.org/0000-0003-1146-3791"
+            ]
+          },
+          "institutions": [
+            {
+              "id": "https://openalex.org/I129604602",
+              "display_name": "The University of Sydney",
+              "ror": "https://ror.org/0384j8v12",
+              "country_code": "AU",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I129604602"
+              ]
+            }
+          ],
+          "countries": [
+            "AU"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Andrew H. Kemp",
+          "raw_affiliation_strings": [
+            "School of Psychology, University of Sydney, Camperdown, Australia"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "School of Psychology, University of Sydney, Camperdown, Australia",
+              "institution_ids": [
+                "https://openalex.org/I129604602"
+              ]
+            }
+          ]
+        }
+      ],
+      "ids": {
+        "openalex": "https://openalex.org/W2120091756",
+        "mag": "2120091756"
+      },
+      "abstract_inverted_index": {
+        "Heart": [
+          0
+        ],
+        "rate": [
+          1
+        ],
+        "variability": [
+          2,
+          56
+        ],
+        "(HRV)": [
+          3
+        ],
+        "is": [
+          4,
+          118
+        ],
+        "reduced": [
+          5,
+          108
+        ],
+        "in": [
+          6,
+          27,
+          44,
+          54
+        ],
+        "patients": [
+          7,
+          28,
+          95
+        ],
+        "with": [
+          8,
+          29,
+          36,
+          58
+        ],
+        "Major": [
+          9
+        ],
+        "Depressive": [
+          10
+        ],
+        "Disorder": [
+          11
+        ],
+        "(MDD).": [
+          12
+        ],
+        "We": [
+          13
+        ],
+        "examined": [
+          14
+        ],
+        "the": [
+          15,
+          22,
+          138
+        ],
+        "sensitivity": [
+          16
+        ],
+        "of": [
+          17,
+          99,
+          107,
+          113,
+          123,
+          137
+        ],
+        "a": [
+          18,
+          52,
+          69,
+          97,
+          119
+        ],
+        "new": [
+          19
+        ],
+        "nonlinear": [
+          20
+        ],
+        "parameter,": [
+          21
+        ],
+        "Complex": [
+          23
+        ],
+        "Correlation": [
+          24
+        ],
+        "Measure": [
+          25
+        ],
+        "(CCM)": [
+          26
+        ],
+        "depression.": [
+          30
+        ],
+        "Two-minute": [
+          31
+        ],
+        "ECG": [
+          32
+        ],
+        "recordings": [
+          33
+        ],
+        "at": [
+          34
+        ],
+        "rest": [
+          35
+        ],
+        "eyes-closed": [
+          37
+        ],
+        "were": [
+          38
+        ],
+        "analysed.": [
+          39
+        ],
+        "CCM": [
+          40,
+          66,
+          117
+        ],
+        "was": [
+          41
+        ],
+        "higher": [
+          42
+        ],
+        "(0.36\u00b10.1)": [
+          43
+        ],
+        "control": [
+          45
+        ],
+        "participants": [
+          46
+        ],
+        "compared": [
+          47,
+          132
+        ],
+        "to": [
+          48,
+          133
+        ],
+        "MDD": [
+          49
+        ],
+        "(0.29\u00b10.1),": [
+          50
+        ],
+        "indicating": [
+          51
+        ],
+        "decrease": [
+          53
+        ],
+        "temporal": [
+          55
+        ],
+        "associated": [
+          57
+        ],
+        "decreased": [
+          59
+        ],
+        "parasympathetic": [
+          60,
+          102
+        ],
+        "function": [
+          61
+        ],
+        "(Cohen's": [
+          62,
+          75,
+          83
+        ],
+        "d": [
+          63,
+          76,
+          84
+        ],
+        "=": [
+          64,
+          77,
+          85,
+          88
+        ],
+        "0.7,p=0.0008).": [
+          65
+        ],
+        "also": [
+          67
+        ],
+        "demonstrated": [
+          68
+        ],
+        "larger": [
+          70
+        ],
+        "effect": [
+          71
+        ],
+        "size": [
+          72
+        ],
+        "than": [
+          73
+        ],
+        "SD1": [
+          74,
+          134
+        ],
+        "0.5,": [
+          78
+        ],
+        "p": [
+          79,
+          87
+        ],
+        "=0.0005)": [
+          80
+        ],
+        "and": [
+          81,
+          103,
+          110,
+          135
+        ],
+        "SD2": [
+          82,
+          136
+        ],
+        "0.2,": [
+          86
+        ],
+        "0.015).": [
+          89
+        ],
+        "These": [
+          90
+        ],
+        "results": [
+          91
+        ],
+        "highlight": [
+          92
+        ],
+        "that": [
+          93
+        ],
+        "depressed": [
+          94
+        ],
+        "display": [
+          96
+        ],
+        "dampening": [
+          98
+        ],
+        "oscillations": [
+          100
+        ],
+        "between": [
+          101
+        ],
+        "sympathetic": [
+          104
+        ],
+        "input": [
+          105
+        ],
+        "indicative": [
+          106
+        ],
+        "functionality": [
+          109
+        ],
+        "increased": [
+          111
+        ],
+        "risk": [
+          112
+        ],
+        "sudden": [
+          114
+        ],
+        "cardiac": [
+          115
+        ],
+        "death.": [
+          116
+        ],
+        "more": [
+          120
+        ],
+        "sensitive": [
+          121
+        ],
+        "measure": [
+          122
+        ],
+        "HRV,": [
+          124
+        ],
+        "which": [
+          125
+        ],
+        "provides": [
+          126
+        ],
+        "additional": [
+          127
+        ],
+        "information": [
+          128
+        ],
+        "on": [
+          129
+        ],
+        "HRV": [
+          130
+        ],
+        "dynamics": [
+          131
+        ],
+        "Poincar\u00e9": [
+          139
+        ],
+        "plot": [
+          140
+        ],
+        "distribution.": [
+          141
+        ]
+      }
+    },
+    {
+      "id": "https://openalex.org/W3148657501",
+      "doi": null,
+      "display_name": "Complex Correlation Measure as a sensitive indicator of risk for sudden cardiac death in patients with depression",
+      "publication_year": 2011,
+      "cited_by_count": 9,
+      "primary_location": {
+        "id": "mag:3148657501",
+        "doi": null,
+        "is_oa": false,
+        "landing_page_url": "http://yadda.icm.edu.pl/yadda/element/bwmeta1.element.ieee-000006164689",
+        "pdf_url": null,
+        "source": {
+          "id": "https://openalex.org/S4220650825",
+          "display_name": "Computing in cardiology",
+          "issn_l": "2325-887X",
+          "issn": [
+            "2325-887X",
+            "2325-8861"
+          ],
+          "is_oa": false,
+          "is_in_doaj": false,
+          "is_core": true,
+          "listed_in": [
+            "cwts-core",
+            "jufo-1",
+            "norway-1"
+          ],
+          "host_organization": "https://openalex.org/P4310320439",
+          "host_organization_name": "IEEE Computer Society",
+          "host_organization_lineage": [
+            "https://openalex.org/P4310320439",
+            "https://openalex.org/P4310319808"
+          ],
+          "host_organization_lineage_names": [
+            "IEEE Computer Society",
+            "Institute of Electrical and Electronics Engineers"
+          ],
+          "type": "conference"
+        },
+        "license": null,
+        "license_id": null,
+        "version": null,
+        "is_accepted": false,
+        "is_published": false,
+        "raw_source_name": "Computing in Cardiology",
+        "raw_type": null
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": null,
+            "display_name": "Jel\u00ednek",
+            "orcid": null,
+            "observed_orcids": []
+          },
+          "institutions": [],
+          "countries": [],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Jel\u00ednek",
+          "raw_affiliation_strings": [],
+          "raw_orcid": null,
+          "affiliations": []
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5017199958",
+            "display_name": "Khandoker",
+            "orcid": null,
+            "observed_orcids": []
+          },
+          "institutions": [],
+          "countries": [],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Khandoker",
+          "raw_affiliation_strings": [],
+          "raw_orcid": null,
+          "affiliations": []
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5113938948",
+            "display_name": "Quintana",
+            "orcid": null,
+            "observed_orcids": []
+          },
+          "institutions": [],
+          "countries": [],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Quintana",
+          "raw_affiliation_strings": [],
+          "raw_orcid": null,
+          "affiliations": []
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5020591273",
+            "display_name": "Imam",
+            "orcid": null,
+            "observed_orcids": []
+          },
+          "institutions": [],
+          "countries": [],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Imam",
+          "raw_affiliation_strings": [],
+          "raw_orcid": null,
+          "affiliations": []
+        },
+        {
+          "author_position": "last",
+          "author": {
+            "id": "https://openalex.org/A5110757240",
+            "display_name": "Kemp",
+            "orcid": null,
+            "observed_orcids": []
+          },
+          "institutions": [],
+          "countries": [],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Kemp",
+          "raw_affiliation_strings": [],
+          "raw_orcid": null,
+          "affiliations": []
+        }
+      ],
+      "ids": {
+        "openalex": "https://openalex.org/W3148657501",
+        "mag": "3148657501"
+      },
+      "abstract_inverted_index": null
+    },
+    {
+      "id": "https://openalex.org/W4306745291",
+      "doi": "https://doi.org/10.1134/s1054661822030233",
+      "display_name": "Recognition of Congestive Heart Failure Based on a Complex Correlation Measure of the Heart Rate Signal",
+      "publication_year": 2022,
+      "cited_by_count": 2,
+      "primary_location": {
+        "id": "doi:10.1134/s1054661822030233",
+        "doi": "https://doi.org/10.1134/s1054661822030233",
+        "is_oa": false,
+        "landing_page_url": "https://doi.org/10.1134/s1054661822030233",
+        "pdf_url": null,
+        "source": {
+          "id": "https://openalex.org/S13557859",
+          "display_name": "Pattern Recognition and Image Analysis",
+          "issn_l": "1054-6618",
+          "issn": [
+            "1054-6618",
+            "1555-6212"
+          ],
+          "is_oa": false,
+          "is_in_doaj": false,
+          "is_core": true,
+          "listed_in": [
+            "cwts-core",
+            "dongbi-c",
+            "poland-40",
+            "russia-white-list-1"
+          ],
+          "host_organization": "https://openalex.org/P4310320267",
+          "host_organization_name": "Pleiades Publishing",
+          "host_organization_lineage": [
+            "https://openalex.org/P4310320267",
+            "https://openalex.org/P4310319965"
+          ],
+          "host_organization_lineage_names": [
+            "Pleiades Publishing",
+            "Springer Nature"
+          ],
+          "type": "journal"
+        },
+        "license": null,
+        "license_id": null,
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "Pattern Recognition and Image Analysis",
+        "raw_type": "journal-article"
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5109491017",
+            "display_name": "\u041c\u0430\u043d\u0438\u043b\u043e \u041b\u044e\u0434\u043c\u0438\u043b\u0430 \u0410\u043b\u0435\u043a\u0441\u0435\u0435\u0432\u043d\u0430",
+            "orcid": "https://orcid.org/0000-0002-8796-5299",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-8796-5299"
+            ]
+          },
+          "institutions": [
+            {
+              "id": "https://openalex.org/I41518628",
+              "display_name": "Saint Petersburg State Electrotechnical University",
+              "ror": "https://ror.org/023bq8521",
+              "country_code": "RU",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I41518628"
+              ]
+            }
+          ],
+          "countries": [
+            "RU"
+          ],
+          "is_corresponding": true,
+          "contributor_roles": [],
+          "raw_author_name": "L. A. Manilo",
+          "raw_affiliation_strings": [
+            "St. Petersburg Electrotechnical University \u201cLETI\u201d, 197376, St. Petersburg, Russia"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "St. Petersburg Electrotechnical University \u201cLETI\u201d, 197376, St. Petersburg, Russia",
+              "institution_ids": [
+                "https://openalex.org/I41518628"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "last",
+          "author": {
+            "id": "https://openalex.org/A5038738898",
+            "display_name": "D. U. Kholmatov",
+            "orcid": null,
+            "observed_orcids": []
+          },
+          "institutions": [
+            {
+              "id": "https://openalex.org/I41518628",
+              "display_name": "Saint Petersburg State Electrotechnical University",
+              "ror": "https://ror.org/023bq8521",
+              "country_code": "RU",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I41518628"
+              ]
+            }
+          ],
+          "countries": [
+            "RU"
+          ],
+          "is_corresponding": true,
+          "contributor_roles": [],
+          "raw_author_name": "D. U. Kholmatov",
+          "raw_affiliation_strings": [
+            "St. Petersburg Electrotechnical University \u201cLETI\u201d, 197376, St. Petersburg, Russia"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "St. Petersburg Electrotechnical University \u201cLETI\u201d, 197376, St. Petersburg, Russia",
+              "institution_ids": [
+                "https://openalex.org/I41518628"
+              ]
+            }
+          ]
+        }
+      ],
+      "ids": {
+        "openalex": "https://openalex.org/W4306745291",
+        "doi": "https://doi.org/10.1134/s1054661822030233"
+      },
+      "abstract_inverted_index": {
+        "The": [
+          0,
+          72,
+          147
+        ],
+        "article": [
+          1
+        ],
+        "examines": [
+          2
+        ],
+        "the": [
+          3,
+          12,
+          28,
+          31,
+          35,
+          51,
+          55,
+          63,
+          69,
+          79,
+          85,
+          88,
+          91,
+          97,
+          104,
+          107,
+          110,
+          125,
+          128,
+          141,
+          158,
+          169,
+          172,
+          178,
+          187,
+          190,
+          207,
+          243
+        ],
+        "indicator": [
+          4
+        ],
+        "of": [
+          5,
+          14,
+          30,
+          37,
+          54,
+          66,
+          87,
+          90,
+          99,
+          106,
+          109,
+          124,
+          130,
+          140,
+          154,
+          157,
+          160,
+          171,
+          177,
+          186,
+          192,
+          215,
+          237,
+          245
+        ],
+        "a": [
+          6,
+          20,
+          120,
+          183,
+          212,
+          232,
+          234,
+          246
+        ],
+        "complex": [
+          7,
+          80,
+          217
+        ],
+        "correlation": [
+          8,
+          75,
+          81,
+          218
+        ],
+        "measure": [
+          9,
+          219
+        ],
+        "applied": [
+          10
+        ],
+        "to": [
+          11
+        ],
+        "task": [
+          13
+        ],
+        "recognizing": [
+          15,
+          206
+        ],
+        "congestive": [
+          16,
+          208
+        ],
+        "heart": [
+          17,
+          21,
+          92,
+          162,
+          165,
+          209,
+          248
+        ],
+        "failure": [
+          18,
+          210
+        ],
+        "by": [
+          19,
+          43,
+          47
+        ],
+        "rate": [
+          22,
+          163,
+          166
+        ],
+        "signal.": [
+          23
+        ],
+        "It": [
+          24,
+          102,
+          226
+        ],
+        "is": [
+          25,
+          103,
+          198,
+          203,
+          227
+        ],
+        "shown": [
+          26,
+          228
+        ],
+        "that": [
+          27,
+          113,
+          229
+        ],
+        "features": [
+          29,
+          86
+        ],
+        "Poincar\u00e9": [
+          32
+        ],
+        "plot": [
+          33
+        ],
+        "for": [
+          34,
+          189,
+          205,
+          222,
+          230
+        ],
+        "sequence": [
+          36
+        ],
+        "cardiointervals": [
+          38
+        ],
+        "can": [
+          39,
+          114,
+          239
+        ],
+        "be": [
+          40,
+          240
+        ],
+        "evaluated": [
+          41
+        ],
+        "both": [
+          42
+        ],
+        "statistical": [
+          44,
+          184
+        ],
+        "descriptors": [
+          45,
+          143
+        ],
+        "and": [
+          46,
+          132,
+          137,
+          164
+        ],
+        "special": [
+          48
+        ],
+        "functions": [
+          49,
+          180
+        ],
+        "reflecting": [
+          50
+        ],
+        "temporal": [
+          52
+        ],
+        "organization": [
+          53
+        ],
+        "analyzed": [
+          56,
+          179
+        ],
+        "time": [
+          57,
+          111,
+          224
+        ],
+        "series.": [
+          58
+        ],
+        "Statistical": [
+          59,
+          175
+        ],
+        "parameters": [
+          60
+        ],
+        "describe": [
+          61
+        ],
+        "only": [
+          62
+        ],
+        "spatial": [
+          64
+        ],
+        "distribution": [
+          65
+        ],
+        "points": [
+          67
+        ],
+        "in": [
+          68,
+          94,
+          195,
+          211
+        ],
+        "scattering": [
+          70
+        ],
+        "region.": [
+          71
+        ],
+        "multiple": [
+          73
+        ],
+        "delay": [
+          74
+        ],
+        "function,": [
+          76
+        ],
+        "which": [
+          77
+        ],
+        "includes": [
+          78
+        ],
+        "measure,": [
+          82
+        ],
+        "allows": [
+          83
+        ],
+        "identifying": [
+          84
+        ],
+        "dynamics": [
+          89
+        ],
+        "rhythm": [
+          93
+        ],
+        "pathology,": [
+          95
+        ],
+        "including": [
+          96
+        ],
+        "presence": [
+          98,
+          191
+        ],
+        "nonlinear": [
+          100
+        ],
+        "components.": [
+          101
+        ],
+        "analysis": [
+          105,
+          139
+        ],
+        "structure": [
+          108
+        ],
+        "series": [
+          112
+        ],
+        "provide": [
+          115
+        ],
+        "additional": [
+          116
+        ],
+        "information,": [
+          117
+        ],
+        "thereby": [
+          118
+        ],
+        "providing": [
+          119
+        ],
+        "more": [
+          121
+        ],
+        "complete": [
+          122
+        ],
+        "description": [
+          123,
+          233
+        ],
+        "differences": [
+          126,
+          194
+        ],
+        "between": [
+          127
+        ],
+        "classes": [
+          129,
+          159,
+          197
+        ],
+        "norm": [
+          131
+        ],
+        "pathology.": [
+          133
+        ],
+        "A": [
+          134,
+          201
+        ],
+        "comparative": [
+          135
+        ],
+        "theoretical": [
+          136
+        ],
+        "experimental": [
+          138,
+          155
+        ],
+        "studied": [
+          142
+        ],
+        "was": [
+          144
+        ],
+        "carried": [
+          145,
+          150,
+          199
+        ],
+        "out.": [
+          146,
+          200
+        ],
+        "experiments": [
+          148
+        ],
+        "were": [
+          149
+        ],
+        "out": [
+          151
+        ],
+        "on": [
+          152
+        ],
+        "samples": [
+          153
+        ],
+        "data": [
+          156
+        ],
+        "normal": [
+          161,
+          247
+        ],
+        "obtained": [
+          167,
+          221
+        ],
+        "from": [
+          168
+        ],
+        "databases": [
+          170
+        ],
+        "PhysioNet": [
+          173
+        ],
+        "portal.": [
+          174
+        ],
+        "indicators": [
+          176
+        ],
+        "are": [
+          181
+        ],
+        "investigated,": [
+          182
+        ],
+        "T-test": [
+          185
+        ],
+        "Student": [
+          188
+        ],
+        "significant": [
+          193
+        ],
+        "these": [
+          196
+        ],
+        "method": [
+          202
+        ],
+        "proposed": [
+          204
+        ],
+        "multidimensional": [
+          213
+        ],
+        "space": [
+          214
+        ],
+        "consecutive": [
+          216
+        ],
+        "values": [
+          220
+        ],
+        "different": [
+          223
+        ],
+        "delays.": [
+          225
+        ],
+        "such": [
+          231
+        ],
+        "reliable": [
+          235
+        ],
+        "classification": [
+          236
+        ],
+        "pathology": [
+          238
+        ],
+        "achieved": [
+          241
+        ],
+        "against": [
+          242
+        ],
+        "background": [
+          244
+        ],
+        "rhythm.": [
+          249
+        ]
+      }
+    }
+  ],
+  "group_by": []
+}

@@ -1,0 +1,33 @@
+{
+  "note": "second calculation by the same author; not an independent review",
+  "n": 508,
+  "n_events": 116,
+  "analyses": {
+    "v2_pfc": {
+      "reproduction_max_abs_diff": 0.0,
+      "oof_file": "data/derived/music/oof/oof_v2_pfc.csv",
+      "oof_sha256": "3d09b9700626141165b476b420337ca6c482eb9a1c1a4549f0545459ac9bd39d"
+    },
+    "v3_otia": {
+      "reproduction_max_abs_diff": 0.0,
+      "oof_file": "data/derived/music/oof/oof_v3_otia.csv",
+      "oof_sha256": "685f7c492d06dcb8e019ecb9c2041cbd5a07d94b2ceff13180a7663dbd4bf621"
+    }
+  },
+  "max_abs_diff_c_and_delta": 0.0,
+  "run": {
+    "finished_utc": "2026-11-25T16:35:36Z",
+    "wall_sec": 13.6,
+    "input_sha256": {
+      "manifest.csv": "94deabacdfbf070e0edd96234fb974edd63515ec525969836878606faa635e6b",
+      "windows.csv": "a5d6765e73a1ca0487093f4c2eaca7f6a0c6521a552ba05d80c380a5169237a2",
+      "subjects.csv": "938bb67e65407214662a85aa785f68732365923caa128fcb8d9430f89f9e7f8d",
+      "qc.csv": "7a8658398f0e5a746be6aa26f502ce7067ae6b71151b3fe966ee1a87aa24c853"
+    },
+    "crosscheck_seed": 20261125,
+    "crosscheck_boot": 1000,
+    "bootstrap": "unstratified subject resampling (saved analysis: event-stratified)",
+    "script_sha256": "d25d7ac9bc7425ffb41bbeceda66831d20b01e1ae603c17d90140a19795ee016",
+    "python": "3.12.13"
+  }
+}

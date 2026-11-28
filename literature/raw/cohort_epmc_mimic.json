@@ -1,0 +1,4271 @@
+{
+  "hitCount": 172,
+  "nextCursorMark": "AoJUASg1MTUxMDc2OA==",
+  "results": [
+    {
+      "id": "31934647",
+      "source": "MED",
+      "pmid": "31934647",
+      "pmcid": "PMC6954115",
+      "fullTextIdList": {
+        "fullTextId": [
+          "PMC6954115"
+        ]
+      },
+      "doi": "10.1038/s41746-019-0207-9",
+      "title": "Photoplethysmography based atrial fibrillation detection: a review.",
+      "authorString": "Pereira T, Tran N, Gadhoumi K, Pelter MM, Do DH, Lee RJ, Colorado R, Meisel K, Hu X.",
+      "authorList": {
+        "author": [
+          {
+            "fullName": "Pereira T",
+            "lastName": "Pereira",
+            "firstName": "Tania",
+            "initials": "T",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0003-1681-2436"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "1Department of Physiological Nursing, University of California, San Francisco, CA USA."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Tran N",
+            "lastName": "Tran",
+            "firstName": "Nate",
+            "initials": "N",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "1Department of Physiological Nursing, University of California, San Francisco, CA USA."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Gadhoumi K",
+            "lastName": "Gadhoumi",
+            "firstName": "Kais",
+            "initials": "K",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "1Department of Physiological Nursing, University of California, San Francisco, CA USA."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Pelter MM",
+            "lastName": "Pelter",
+            "firstName": "Michele M",
+            "initials": "MM",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "1Department of Physiological Nursing, University of California, San Francisco, CA USA."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Do DH",
+            "lastName": "Do",
+            "firstName": "Duc H",
+            "initials": "DH",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "2David Geffen School of Medicine, University of California, Los Angeles, CA USA."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Lee RJ",
+            "lastName": "Lee",
+            "firstName": "Randall J",
+            "initials": "RJ",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "3Cardiovascular Research Institute, Department of Medicine, Institute for Regeneration Medicine, University of California, San Francisco, CA USA."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Colorado R",
+            "lastName": "Colorado",
+            "firstName": "Rene",
+            "initials": "R",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "4Department of Neurology, School of Medicine, University of California, San Francisco, CA USA."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Meisel K",
+            "lastName": "Meisel",
+            "firstName": "Karl",
+            "initials": "K",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "4Department of Neurology, School of Medicine, University of California, San Francisco, CA USA."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Hu X",
+            "lastName": "Hu",
+            "firstName": "Xiao",
+            "initials": "X",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0001-9478-5571"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "1Department of Physiological Nursing, University of California, San Francisco, CA USA."
+                },
+                {
+                  "affiliation": "5Department of Neurosurgery, School of Medicine, University of California, Los Angeles, CA USA."
+                },
+                {
+                  "affiliation": "6Department of Neurological Surgery, University of California, San Francisco, CA USA."
+                },
+                {
+                  "affiliation": "7Institute of Computational Health Sciences, University of California, San Francisco, CA USA."
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "authorIdList": {
+        "authorId": [
+          {
+            "type": "ORCID",
+            "value": "0000-0001-9478-5571"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0003-1681-2436"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0003-4148-6118"
+          }
+        ]
+      },
+      "dataLinksTagsList": {
+        "dataLinkstag": [
+          "altmetrics",
+          "supporting_data"
+        ]
+      },
+      "journalInfo": {
+        "volume": "3",
+        "journalIssueId": 2901940,
+        "dateOfPublication": "2020 ",
+        "monthOfPublication": 0,
+        "yearOfPublication": 2020,
+        "journal": {
+          "medlineAbbreviation": "NPJ Digit Med",
+          "title": "NPJ digital medicine",
+          "essn": "2398-6352",
+          "issn": "2398-6352",
+          "nlmid": "101731738",
+          "isoabbreviation": "NPJ Digit Med"
+        },
+        "printPublicationDate": "2020-01-01"
+      },
+      "pubYear": "2020",
+      "pageInfo": "3",
+      "abstractText": "Atrial fibrillation (AF) is a cardiac rhythm disorder associated with increased morbidity and mortality. It is the leading risk factor for cardioembolic stroke and its early detection is crucial in both primary and secondary stroke prevention. Continuous monitoring of cardiac rhythm is today possible thanks to consumer-grade wearable devices, enabling transformative diagnostic and patient management tools. Such monitoring is possible using low-cost easy-to-implement optical sensors that today equip the majority of wearables. These sensors record blood volume variations-a technology known as photoplethysmography (PPG)-from which the heart rate and other physiological parameters can be extracted to inform about user activity, fitness, sleep, and health. Recently, new wearable devices were introduced as being capable of AF detection, evidenced by large prospective trials in some cases. Such devices would allow for early screening of AF and initiation of therapy to prevent stroke. This review is a summary of a body of work on AF detection using PPG. A thorough account of the signal processing, machine learning, and deep learning approaches used in these studies is presented, followed by a discussion of their limitations and challenges towards clinical applications.",
+      "affiliation": "1Department of Physiological Nursing, University of California, San Francisco, CA USA.",
+      "publicationStatus": "epublish",
+      "language": "eng",
+      "pubModel": "Electronic-eCollection",
+      "pubTypeList": {
+        "pubType": [
+          "review-article",
+          "Review",
+          "Journal Article"
+        ]
+      },
+      "grantsList": {
+        "grant": [
+          {
+            "agency": "NHLBI NIH HHS",
+            "acronym": "HL",
+            "grantId": "R01 HL128679",
+            "orderIn": 0
+          }
+        ]
+      },
+      "keywordList": {
+        "keyword": [
+          "Diagnosis",
+          "risk factors"
+        ]
+      },
+      "fullTextUrlList": {
+        "fullTextUrl": [
+          {
+            "availability": "Subscription required",
+            "availabilityCode": "S",
+            "documentStyle": "doi",
+            "site": "DOI",
+            "url": "https://doi.org/10.1038/s41746-019-0207-9"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "html",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC6954115"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "pdf",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC6954115?pdf=render"
+          }
+        ]
+      },
+      "isOpenAccess": "Y",
+      "inEPMC": "Y",
+      "inPMC": "Y",
+      "citedByCount": 164,
+      "hasReferences": "Y",
+      "hasTextMinedTerms": "Y",
+      "hasDbCrossReferences": "N",
+      "hasPDF": "Y",
+      "hasBook": "N",
+      "hasSuppl": "N",
+      "hasLabsLinks": "Y",
+      "hasData": "Y",
+      "license": "cc by",
+      "authMan": "N",
+      "epmcAuthMan": "N",
+      "nihAuthMan": "N",
+      "hasTMAccessionNumbers": "Y",
+      "tmAccessionTypeList": {
+        "accessionType": [
+          "doi"
+        ]
+      },
+      "dateOfCreation": "2020-01-15",
+      "dateOfRevision": "2024-07-24",
+      "electronicPublicationDate": "2020-01-10",
+      "firstPublicationDate": "2020-01-10",
+      "firstIndexDate": "2020-01-17",
+      "fullTextReceivedDate": "2025-02-04",
+      "hasEvaluations": "N"
+    },
+    {
+      "id": "35480146",
+      "source": "MED",
+      "pmid": "35480146",
+      "pmcid": "PMC9038375",
+      "fullTextIdList": {
+        "fullTextId": [
+          "PMC9038375"
+        ]
+      },
+      "doi": "10.1155/2022/4653923",
+      "title": "Machine Learning for Healthcare Wearable Devices: The Big Picture.",
+      "authorString": "Sabry F, Eltaras T, Labda W, Alzoubi K, Malluhi Q.",
+      "authorList": {
+        "author": [
+          {
+            "fullName": "Sabry F",
+            "lastName": "Sabry",
+            "firstName": "Farida",
+            "initials": "F",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0001-5639-983X"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Computer Science and Engineering Department, Faculty of Engineering, Qatar University, Doha, Qatar."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Eltaras T",
+            "lastName": "Eltaras",
+            "firstName": "Tamer",
+            "initials": "T",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0002-8664-9091"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Computer Science and Engineering Department, Faculty of Engineering, Qatar University, Doha, Qatar."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Labda W",
+            "lastName": "Labda",
+            "firstName": "Wadha",
+            "initials": "W",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0001-6097-2395"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Computer Science and Engineering Department, Faculty of Engineering, Qatar University, Doha, Qatar."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Alzoubi K",
+            "lastName": "Alzoubi",
+            "firstName": "Khawla",
+            "initials": "K",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0002-2797-2673"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Engineering Technology Department, Community College of Qatar, Doha, Qatar."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Malluhi Q",
+            "lastName": "Malluhi",
+            "firstName": "Qutaibah",
+            "initials": "Q",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0003-2849-0569"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Computer Science and Engineering Department, Faculty of Engineering, Qatar University, Doha, Qatar."
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "authorIdList": {
+        "authorId": [
+          {
+            "type": "ORCID",
+            "value": "0000-0001-5639-983X"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0001-6097-2395"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0002-2797-2673"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0002-8664-9091"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0003-2849-0569"
+          }
+        ]
+      },
+      "dataLinksTagsList": {
+        "dataLinkstag": [
+          "supporting_data"
+        ]
+      },
+      "journalInfo": {
+        "volume": "2022",
+        "journalIssueId": 3292158,
+        "dateOfPublication": "2022 ",
+        "monthOfPublication": 0,
+        "yearOfPublication": 2022,
+        "journal": {
+          "medlineAbbreviation": "J Healthc Eng",
+          "title": "Journal of healthcare engineering",
+          "essn": "2040-2309",
+          "issn": "2040-2295",
+          "nlmid": "101528166",
+          "isoabbreviation": "J Healthc Eng"
+        },
+        "printPublicationDate": "2022-01-01"
+      },
+      "pubYear": "2022",
+      "pageInfo": "4653923",
+      "abstractText": "Using artificial intelligence and machine learning techniques in healthcare applications has been actively researched over the last few years. It holds promising opportunities as it is used to track human activities and vital signs using wearable devices and assist in diseases' diagnosis, and it can play a great role in elderly care and patient's health monitoring and diagnostics. With the great technological advances in medical sensors and miniaturization of electronic chips in the recent five years, more applications are being researched and developed for wearable devices. Despite the remarkable growth of using smart watches and other wearable devices, a few of these massive research efforts for machine learning applications have found their way to market. In this study, a review of the different areas of the recent machine learning research for healthcare wearable devices is presented. Different challenges facing machine learning applications on wearable devices are discussed. Potential solutions from the literature are presented, and areas open for improvement and further research are highlighted.",
+      "affiliation": "Computer Science and Engineering Department, Faculty of Engineering, Qatar University, Doha, Qatar.",
+      "publicationStatus": "epublish",
+      "language": "eng",
+      "pubModel": "Electronic-eCollection",
+      "pubTypeList": {
+        "pubType": [
+          "Research Support, Non-U.S. Gov't",
+          "review-article",
+          "Review",
+          "Journal Article"
+        ]
+      },
+      "grantsList": {
+        "grant": [
+          {
+            "agency": "Qatar National Research Fund",
+            "grantId": "ECRA 01-006-1-001",
+            "orderIn": 0
+          }
+        ]
+      },
+      "meshHeadingList": {
+        "meshHeading": [
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Humans"
+          },
+          {
+            "majorTopic_YN": "Y",
+            "descriptorName": "Artificial Intelligence"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Aged"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Health Facilities"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Delivery of Health Care"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Machine Learning"
+          },
+          {
+            "majorTopic_YN": "Y",
+            "descriptorName": "Wearable Electronic Devices"
+          }
+        ]
+      },
+      "subsetList": {
+        "subset": [
+          {
+            "code": "IM",
+            "name": "Index Medicus"
+          }
+        ]
+      },
+      "fullTextUrlList": {
+        "fullTextUrl": [
+          {
+            "availability": "Subscription required",
+            "availabilityCode": "S",
+            "documentStyle": "doi",
+            "site": "DOI",
+            "url": "https://doi.org/10.1155/2022/4653923"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "html",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC9038375"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "pdf",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC9038375?pdf=render"
+          }
+        ]
+      },
+      "isOpenAccess": "Y",
+      "inEPMC": "Y",
+      "inPMC": "Y",
+      "citedByCount": 110,
+      "hasReferences": "Y",
+      "hasTextMinedTerms": "Y",
+      "hasDbCrossReferences": "N",
+      "hasPDF": "Y",
+      "hasBook": "N",
+      "hasSuppl": "N",
+      "hasLabsLinks": "N",
+      "hasData": "Y",
+      "license": "cc by",
+      "authMan": "N",
+      "epmcAuthMan": "N",
+      "nihAuthMan": "N",
+      "hasTMAccessionNumbers": "Y",
+      "tmAccessionTypeList": {
+        "accessionType": [
+          "doi"
+        ]
+      },
+      "dateOfCompletion": "2022-04-29",
+      "dateOfCreation": "2022-04-28",
+      "dateOfRevision": "2022-07-16",
+      "electronicPublicationDate": "2022-04-18",
+      "firstPublicationDate": "2022-04-18",
+      "firstIndexDate": "2022-04-29",
+      "fullTextReceivedDate": "2025-02-04",
+      "hasEvaluations": "N"
+    },
+    {
+      "id": "28366166",
+      "source": "MED",
+      "pmid": "28366166",
+      "pmcid": "PMC5376689",
+      "fullTextIdList": {
+        "fullTextId": [
+          "PMC5376689"
+        ]
+      },
+      "doi": "10.1186/s13054-017-1653-x",
+      "title": "A path to precision in the ICU.",
+      "authorString": "Maslove DM, Lamontagne F, Marshall JC, Heyland DK.",
+      "authorList": {
+        "author": [
+          {
+            "fullName": "Maslove DM",
+            "lastName": "Maslove",
+            "firstName": "David M",
+            "initials": "DM",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0002-0765-7158"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Critical Care Medicine, Queen's University, Kingston, ON, Canada. david.maslove@queensu.ca."
+                },
+                {
+                  "affiliation": "Department of Medicine, Queen's University, Kingston, ON, Canada. david.maslove@queensu.ca."
+                },
+                {
+                  "affiliation": "Department of Critical Care Medicine, Kingston General Hospital, Davies 2, 76 Stuart St., Kingston, Ontario, K7L 2V7, Canada. david.maslove@queensu.ca."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Lamontagne F",
+            "lastName": "Lamontagne",
+            "firstName": "Francois",
+            "initials": "F",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0002-0360-3427"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Medicine, Universit\u00e9 de Sherbrooke, Sherbrooke, QC, Canada."
+                },
+                {
+                  "affiliation": "Centre de Recherche du CHU de Sherbrooke, Sherbrooke, QC, Canada."
+                },
+                {
+                  "affiliation": "Centre Hospitalier Universitaire de Sherbrooke, Sherbrooke, QC, Canada."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Marshall JC",
+            "lastName": "Marshall",
+            "firstName": "John C",
+            "initials": "JC",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Surgery, University of Toronto, Toronto, ON, Canada."
+                },
+                {
+                  "affiliation": "Interdepartmental Division of Critical Care, University of Toronto, Toronto, ON, Canada."
+                },
+                {
+                  "affiliation": "St. Michael's Hospital, Toronto, ON, Canada."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Heyland DK",
+            "lastName": "Heyland",
+            "firstName": "Daren K",
+            "initials": "DK",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Critical Care Medicine, Queen's University, Kingston, ON, Canada."
+                },
+                {
+                  "affiliation": "Clinical Evaluation Research Unit, Kingston General Hospital, Kingston, ON, Canada."
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "authorIdList": {
+        "authorId": [
+          {
+            "type": "ORCID",
+            "value": "0000-0002-0360-3427"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0002-0765-7158"
+          }
+        ]
+      },
+      "dataLinksTagsList": {
+        "dataLinkstag": [
+          "altmetrics",
+          "supporting_data"
+        ]
+      },
+      "journalInfo": {
+        "issue": "1",
+        "volume": "21",
+        "journalIssueId": 2542367,
+        "dateOfPublication": "2017 Apr",
+        "monthOfPublication": 4,
+        "yearOfPublication": 2017,
+        "journal": {
+          "medlineAbbreviation": "Crit Care",
+          "title": "Critical care (London, England)",
+          "essn": "1466-609X",
+          "issn": "1364-8535",
+          "nlmid": "9801902",
+          "isoabbreviation": "Crit Care"
+        },
+        "printPublicationDate": "2017-04-01"
+      },
+      "pubYear": "2017",
+      "pageInfo": "79",
+      "abstractText": "Precision medicine is increasingly touted as a groundbreaking new paradigm in biomedicine. In the ICU, the complexity and ambiguity of critical illness syndromes have been identified as fundamental justifications for the adoption of a precision approach to research and practice. Inherently protean diseases states such as sepsis and acute respiratory distress syndrome have manifestations that are physiologically and anatomically diffuse, and that fluctuate over short periods of time. This leads to considerable heterogeneity among patients, and conditions in which a \"one size fits all\" approach to therapy can lead to widely divergent results. Current ICU therapy can thus be seen as imprecise, with the potential to realize substantial gains from the adoption of precision medicine approaches. A number of challenges still face the development and adoption of precision critical care, a transition that may occur incrementally rather than wholesale. This article describes a few concrete approaches to addressing these challenges.First, novel clinical trial designs, including registry randomized controlled trials and platform trials, suggest ways in which conventional trials can be adapted to better accommodate the physiologic heterogeneity of critical illness. Second, beyond the \"omics\" technologies already synonymous with precision medicine, the data-rich environment of the ICU can generate complex physiologic signatures that could fuel precision-minded research and practice. Third, the role of computing infrastructure and modern informatics methods will be central to the pursuit of precision medicine in the ICU, necessitating close collaboration with data scientists. As work toward precision critical care continues, small proof-of-concept studies may prove useful in highlighting the potential of this approach.",
+      "affiliation": "Department of Critical Care Medicine, Queen's University, Kingston, ON, Canada. david.maslove@queensu.ca.",
+      "publicationStatus": "epublish",
+      "language": "eng",
+      "pubModel": "Electronic",
+      "pubTypeList": {
+        "pubType": [
+          "Research Support, Non-U.S. Gov't",
+          "review-article",
+          "Review",
+          "Journal Article"
+        ]
+      },
+      "meshHeadingList": {
+        "meshHeading": [
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Humans"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Sepsis",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "TH",
+                  "qualifierName": "therapy"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Critical Care",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "Y",
+                  "abbreviation": "MT",
+                  "qualifierName": "methods"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Intensive Care Units",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "OG",
+                  "qualifierName": "organization & administration"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Precision Medicine",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "Y",
+                  "abbreviation": "MT",
+                  "qualifierName": "methods"
+                },
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "ST",
+                  "qualifierName": "standards"
+                },
+                {
+                  "majorTopic_YN": "Y",
+                  "abbreviation": "TD",
+                  "qualifierName": "trends"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Respiratory Distress Syndrome",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "TH",
+                  "qualifierName": "therapy"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "keywordList": {
+        "keyword": [
+          "Genomics",
+          "intensive care unit",
+          "Clinical Trials",
+          "Critical Care",
+          "Personalized Medicine",
+          "Biomedical Informatics",
+          "Precision Medicine",
+          "Precision Health"
+        ]
+      },
+      "subsetList": {
+        "subset": [
+          {
+            "code": "IM",
+            "name": "Index Medicus"
+          }
+        ]
+      },
+      "fullTextUrlList": {
+        "fullTextUrl": [
+          {
+            "availability": "Subscription required",
+            "availabilityCode": "S",
+            "documentStyle": "doi",
+            "site": "DOI",
+            "url": "https://doi.org/10.1186/s13054-017-1653-x"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "html",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC5376689"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "pdf",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC5376689?pdf=render"
+          }
+        ]
+      },
+      "commentCorrectionList": {
+        "commentCorrection": [
+          {
+            "source": "MED",
+            "id": "28623930",
+            "reference": "Crit Care. 2017 Jun 16;21(1):143. doi: 10.1186/s13054-017-1720-3",
+            "type": "Comment in",
+            "orderIn": 1
+          }
+        ]
+      },
+      "isOpenAccess": "Y",
+      "inEPMC": "Y",
+      "inPMC": "Y",
+      "citedByCount": 79,
+      "hasReferences": "Y",
+      "hasTextMinedTerms": "Y",
+      "hasDbCrossReferences": "N",
+      "hasPDF": "Y",
+      "hasBook": "N",
+      "hasSuppl": "N",
+      "hasLabsLinks": "Y",
+      "hasData": "Y",
+      "license": "cc by",
+      "authMan": "N",
+      "epmcAuthMan": "N",
+      "nihAuthMan": "N",
+      "hasTMAccessionNumbers": "Y",
+      "tmAccessionTypeList": {
+        "accessionType": [
+          "nct",
+          "doi"
+        ]
+      },
+      "dateOfCompletion": "2018-04-30",
+      "dateOfCreation": "2017-04-04",
+      "dateOfRevision": "2020-12-09",
+      "electronicPublicationDate": "2017-04-03",
+      "firstPublicationDate": "2017-04-03",
+      "firstIndexDate": "2017-04-03",
+      "fullTextReceivedDate": "2025-02-03",
+      "hasEvaluations": "N"
+    },
+    {
+      "id": "36320613",
+      "source": "MED",
+      "pmid": "36320613",
+      "pmcid": "PMC9607788",
+      "fullTextIdList": {
+        "fullTextId": [
+          "PMC9607788"
+        ]
+      },
+      "doi": "10.1007/s10462-022-10304-3",
+      "title": "Explainable AI for clinical and remote health applications: a survey on tabular and time series data.",
+      "authorString": "Di Martino F, Delmastro F.",
+      "authorList": {
+        "author": [
+          {
+            "fullName": "Di Martino F",
+            "lastName": "Di Martino",
+            "firstName": "Flavio",
+            "initials": "F",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Institute for Informatics and Telematics (IIT), National Research Council of Italy (CNR), Via Moruzzi 1, Pisa, 56100 Italy."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Delmastro F",
+            "lastName": "Delmastro",
+            "firstName": "Franca",
+            "initials": "F",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0001-9233-2712"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Institute for Informatics and Telematics (IIT), National Research Council of Italy (CNR), Via Moruzzi 1, Pisa, 56100 Italy."
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "authorIdList": {
+        "authorId": [
+          {
+            "type": "ORCID",
+            "value": "0000-0001-9233-2712"
+          }
+        ]
+      },
+      "dataLinksTagsList": {
+        "dataLinkstag": [
+          "altmetrics",
+          "supporting_data"
+        ]
+      },
+      "journalInfo": {
+        "issue": "6",
+        "volume": "56",
+        "journalIssueId": 3552947,
+        "dateOfPublication": "2023 ",
+        "monthOfPublication": 0,
+        "yearOfPublication": 2023,
+        "journal": {
+          "medlineAbbreviation": "Artif Intell Rev",
+          "title": "Artificial intelligence review",
+          "essn": "1573-7462",
+          "issn": "0269-2821",
+          "nlmid": "9883087",
+          "isoabbreviation": "Artif Intell Rev"
+        },
+        "printPublicationDate": "2023-01-01"
+      },
+      "pubYear": "2023",
+      "pageInfo": "5261-5315",
+      "abstractText": "Nowadays Artificial Intelligence (AI) has become a fundamental component of healthcare applications, both clinical and remote, but the best performing AI systems are often too complex to be self-explaining. Explainable AI (XAI) techniques are defined to unveil the reasoning behind the system's predictions and decisions, and they become even more critical when dealing with sensitive and personal health data. It is worth noting that XAI has not gathered the same attention across different research areas and data types, especially in healthcare. In particular, many clinical and remote health applications are based on tabular and time series data, respectively, and XAI is not commonly analysed on these data types, while computer vision and Natural Language Processing (NLP) are the reference applications. To provide an overview of XAI methods that are most suitable for tabular and time series data in the healthcare domain, this paper provides a review of the literature in the last 5 years, illustrating the type of generated explanations and the efforts provided to evaluate their relevance and quality. Specifically, we identify clinical validation, consistency assessment, objective and standardised quality evaluation, and human-centered quality assessment as key features to ensure effective explanations for the end users. Finally, we highlight the main research challenges in the field as well as the limitations of existing XAI methods.",
+      "affiliation": "Institute for Informatics and Telematics (IIT), National Research Council of Italy (CNR), Via Moruzzi 1, Pisa, 56100 Italy.",
+      "publicationStatus": "ppublish",
+      "language": "eng",
+      "pubModel": "Print-Electronic",
+      "pubTypeList": {
+        "pubType": [
+          "research-article",
+          "Journal Article"
+        ]
+      },
+      "grantsList": {
+        "grant": [
+          {
+            "agency": "Horizon 2020 Framework Programme",
+            "grantId": "871042",
+            "orderIn": 0
+          }
+        ]
+      },
+      "keywordList": {
+        "keyword": [
+          "Health",
+          "time series",
+          "Ehr",
+          "Remote Patient Monitoring",
+          "Clinical Dss",
+          "Explainable Ai"
+        ]
+      },
+      "fullTextUrlList": {
+        "fullTextUrl": [
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "pdf",
+            "site": "Unpaywall",
+            "url": "https://link.springer.com/content/pdf/10.1007/s10462-022-10304-3.pdf"
+          },
+          {
+            "availability": "Subscription required",
+            "availabilityCode": "S",
+            "documentStyle": "doi",
+            "site": "DOI",
+            "url": "https://doi.org/10.1007/s10462-022-10304-3"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "html",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC9607788"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "pdf",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC9607788?pdf=render"
+          }
+        ]
+      },
+      "isOpenAccess": "Y",
+      "inEPMC": "Y",
+      "inPMC": "Y",
+      "citedByCount": 74,
+      "hasReferences": "Y",
+      "hasTextMinedTerms": "Y",
+      "hasDbCrossReferences": "N",
+      "hasPDF": "Y",
+      "hasBook": "N",
+      "hasSuppl": "N",
+      "hasLabsLinks": "Y",
+      "hasData": "Y",
+      "license": "cc by",
+      "authMan": "N",
+      "epmcAuthMan": "N",
+      "nihAuthMan": "N",
+      "hasTMAccessionNumbers": "Y",
+      "tmAccessionTypeList": {
+        "accessionType": [
+          "doi"
+        ]
+      },
+      "dateOfCreation": "2022-11-02",
+      "dateOfRevision": "2026-09-29",
+      "electronicPublicationDate": "2022-10-26",
+      "firstPublicationDate": "2022-10-26",
+      "firstIndexDate": "2022-11-03",
+      "fullTextReceivedDate": "2026-10-12",
+      "hasEvaluations": "N"
+    },
+    {
+      "id": "33982064",
+      "source": "MED",
+      "pmid": "33982064",
+      "pmcid": "PMC8477792",
+      "fullTextIdList": {
+        "fullTextId": [
+          "PMC8477792"
+        ]
+      },
+      "doi": "10.1093/cvr/cvab169",
+      "title": "How machine learning is impacting research in atrial fibrillation: implications for risk prediction and future management.",
+      "authorString": "Olier I, Ortega-Martorell S, Pieroni M, Lip GYH.",
+      "authorList": {
+        "author": [
+          {
+            "fullName": "Olier I",
+            "lastName": "Olier",
+            "firstName": "Ivan",
+            "initials": "I",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0002-5679-7501"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "School of Computer Science and Mathematics, Liverpool John Moores University, 3 Byrom Street, Liverpool L3 3AF, UK."
+                },
+                {
+                  "affiliation": "Liverpool Centre for Cardiovascular Science, Liverpool John Moores University, Liverpool, UK."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Ortega-Martorell S",
+            "lastName": "Ortega-Martorell",
+            "firstName": "Sandra",
+            "initials": "S",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0001-9927-3209"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "School of Computer Science and Mathematics, Liverpool John Moores University, 3 Byrom Street, Liverpool L3 3AF, UK."
+                },
+                {
+                  "affiliation": "Liverpool Centre for Cardiovascular Science, Liverpool John Moores University, Liverpool, UK."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Pieroni M",
+            "lastName": "Pieroni",
+            "firstName": "Mark",
+            "initials": "M",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "School of Computer Science and Mathematics, Liverpool John Moores University, 3 Byrom Street, Liverpool L3 3AF, UK."
+                },
+                {
+                  "affiliation": "Liverpool Centre for Cardiovascular Science, Liverpool John Moores University, Liverpool, UK."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Lip GYH",
+            "lastName": "Lip",
+            "firstName": "Gregory Y H",
+            "initials": "GYH",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0002-7566-1626"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Liverpool Centre for Cardiovascular Science, Liverpool John Moores University, Liverpool, UK."
+                },
+                {
+                  "affiliation": "Liverpool Heart and Chest Hospital, Liverpool, UK."
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "authorIdList": {
+        "authorId": [
+          {
+            "type": "ORCID",
+            "value": "0000-0001-9927-3209"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0002-5679-7501"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0002-7566-1626"
+          }
+        ]
+      },
+      "dataLinksTagsList": {
+        "dataLinkstag": [
+          "altmetrics",
+          "supporting_data"
+        ]
+      },
+      "journalInfo": {
+        "issue": "7",
+        "volume": "117",
+        "journalIssueId": 3188602,
+        "dateOfPublication": "2021 Jun",
+        "monthOfPublication": 6,
+        "yearOfPublication": 2021,
+        "journal": {
+          "medlineAbbreviation": "Cardiovasc Res",
+          "title": "Cardiovascular research",
+          "essn": "1755-3245",
+          "issn": "0008-6363",
+          "nlmid": "0077427",
+          "isoabbreviation": "Cardiovasc Res"
+        },
+        "printPublicationDate": "2021-06-01"
+      },
+      "pubYear": "2021",
+      "pageInfo": "1700-1717",
+      "abstractText": "There has been an exponential growth of artificial intelligence (AI) and machine learning (ML) publications aimed at advancing our understanding of atrial fibrillation (AF), which has been mainly driven by the confluence of two factors: the advances in deep neural networks (DeepNNs) and the availability of large, open access databases. It is observed that most of the attention has centred on applying ML for dvsetecting AF, particularly using electrocardiograms (ECGs) as the main data modality. Nearly a third of them used DeepNNs to minimize or eliminate the need for transforming the ECGs to extract features prior to ML modelling; however, we did not observe a significant advantage in following this approach. We also found a fraction of studies using other data modalities, and others centred in aims, such as risk prediction, AF management, and others. From the clinical perspective, AI/ML can help expand the utility of AF detection and risk prediction, especially for patients with additional comorbidities. The use of AI/ML for detection and risk prediction into applications and smart mobile health (mHealth) technology would enable 'real time' dynamic assessments. AI/ML could also adapt to treatment changes over time, as well as incident risk factors. Incorporation of a dynamic AI/ML model into mHealth technology would facilitate 'real time' assessment of stroke risk, facilitating mitigation of modifiable risk factors (e.g. blood pressure control). Overall, this would lead to an improvement in clinical care for patients with AF.",
+      "affiliation": "School of Computer Science and Mathematics, Liverpool John Moores University, 3 Byrom Street, Liverpool L3 3AF, UK.",
+      "publicationStatus": "ppublish",
+      "language": "eng",
+      "pubModel": "Print",
+      "pubTypeList": {
+        "pubType": [
+          "Research Support, Non-U.S. Gov't",
+          "review-article",
+          "Review",
+          "Journal Article"
+        ]
+      },
+      "grantsList": {
+        "grant": [
+          {
+            "agency": "LJMU FET Scholarship 2019",
+            "orderIn": 0
+          },
+          {
+            "agency": "National Institute for Health Research (NIHR)",
+            "grantId": "NF-SI-0616-10010",
+            "orderIn": 0
+          },
+          {
+            "agency": "National Institute for Health Research (NIHR)",
+            "grantId": "NIHR201320",
+            "orderIn": 0
+          }
+        ]
+      },
+      "meshHeadingList": {
+        "meshHeading": [
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Animals"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Humans"
+          },
+          {
+            "majorTopic_YN": "Y",
+            "descriptorName": "Atrial Fibrillation",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "DI",
+                  "qualifierName": "diagnosis"
+                },
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "PP",
+                  "qualifierName": "physiopathology"
+                },
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "TH",
+                  "qualifierName": "therapy"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Diagnosis, Computer-Assisted"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Electrocardiography"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Prognosis"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Therapy, Computer-Assisted"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Risk Assessment"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Risk Factors"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Predictive Value of Tests"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Decision Support Techniques"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Databases, Factual"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Data Mining"
+          },
+          {
+            "majorTopic_YN": "Y",
+            "descriptorName": "Machine Learning"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Clinical Decision-Making"
+          },
+          {
+            "majorTopic_YN": "Y",
+            "descriptorName": "Translational Research, Biomedical"
+          }
+        ]
+      },
+      "keywordList": {
+        "keyword": [
+          "Artificial intelligence",
+          "Risk analysis",
+          "Machine Learning",
+          "Wearables",
+          "\u2003Atrial Fibrillation"
+        ]
+      },
+      "subsetList": {
+        "subset": [
+          {
+            "code": "IM",
+            "name": "Index Medicus"
+          }
+        ]
+      },
+      "fullTextUrlList": {
+        "fullTextUrl": [
+          {
+            "availability": "Subscription required",
+            "availabilityCode": "S",
+            "documentStyle": "doi",
+            "site": "DOI",
+            "url": "https://doi.org/10.1093/cvr/cvab169"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "html",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC8477792"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "pdf",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC8477792?pdf=render"
+          }
+        ]
+      },
+      "isOpenAccess": "Y",
+      "inEPMC": "Y",
+      "inPMC": "Y",
+      "citedByCount": 60,
+      "hasReferences": "Y",
+      "hasTextMinedTerms": "Y",
+      "hasDbCrossReferences": "N",
+      "hasPDF": "Y",
+      "hasBook": "N",
+      "hasSuppl": "N",
+      "hasLabsLinks": "Y",
+      "hasData": "Y",
+      "license": "cc by",
+      "authMan": "N",
+      "epmcAuthMan": "N",
+      "nihAuthMan": "N",
+      "hasTMAccessionNumbers": "Y",
+      "tmAccessionTypeList": {
+        "accessionType": [
+          "doi"
+        ]
+      },
+      "dateOfCompletion": "2022-02-07",
+      "dateOfCreation": "2021-05-13",
+      "dateOfRevision": "2022-02-19",
+      "firstPublicationDate": "2021-06-01",
+      "firstIndexDate": "2021-05-14",
+      "fullTextReceivedDate": "2025-02-04",
+      "hasEvaluations": "N"
+    },
+    {
+      "id": "30274376",
+      "source": "MED",
+      "pmid": "30274376",
+      "pmcid": "PMC6209968",
+      "fullTextIdList": {
+        "fullTextId": [
+          "PMC6209968"
+        ]
+      },
+      "doi": "10.3390/jcm7100316",
+      "title": "Can Photoplethysmography Replace Arterial Blood Pressure in the Assessment of Blood Pressure?",
+      "authorString": "Mart\u00ednez G, Howard N, Abbott D, Lim K, Ward R, Elgendi M.",
+      "authorList": {
+        "author": [
+          {
+            "fullName": "Mart\u00ednez G",
+            "lastName": "Mart\u00ednez",
+            "firstName": "Gloria",
+            "initials": "G",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "School of Electrical and Computer Engineering, University of British Columbia, Vancouver, BC V6T 1Z4, Canada. ketherelohim@gmail.com."
+                },
+                {
+                  "affiliation": "Center for Research and Advanced Studies (Cinvestav), Monterrey's Unit, Apodaca N. L. 66600, M\u00e9xico. ketherelohim@gmail.com."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Howard N",
+            "lastName": "Howard",
+            "firstName": "Newton",
+            "initials": "N",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0002-8503-3973"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Nuffield Department of Surgical Sciences, University of Oxford, Oxford 450456, UK. newton.howard@nds.ox.ac.uk."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Abbott D",
+            "lastName": "Abbott",
+            "firstName": "Derek",
+            "initials": "D",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0002-0945-2674"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "School of Electrical and Electronic Engineering, The University of Adelaide, Adelaide, SA 5005, Australia. derek.abbott@adelaide.edu.au."
+                },
+                {
+                  "affiliation": "Centre for Biomedical Engineering, The University of Adelaide, Adelaide, SA 5005, Australia. derek.abbott@adelaide.edu.au."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Lim K",
+            "lastName": "Lim",
+            "firstName": "Kenneth",
+            "initials": "K",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0002-0812-4513"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Faculty of Medicine, University of British Columbia, Vancouver, BC V1Y 1T3, Canada. klim@cw.bc.ca."
+                },
+                {
+                  "affiliation": "BC Children's & Women's Hospital, Vancouver, BC V6H 3N1, Canada. klim@cw.bc.ca."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Ward R",
+            "lastName": "Ward",
+            "firstName": "Rabab",
+            "initials": "R",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "School of Electrical and Computer Engineering, University of British Columbia, Vancouver, BC V6T 1Z4, Canada. rababw@ece.ubc.ca."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Elgendi M",
+            "lastName": "Elgendi",
+            "firstName": "Mohamed",
+            "initials": "M",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0003-1831-0202"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "School of Electrical and Computer Engineering, University of British Columbia, Vancouver, BC V6T 1Z4, Canada. moe.elgendi@gmail.com."
+                },
+                {
+                  "affiliation": "Faculty of Medicine, University of British Columbia, Vancouver, BC V1Y 1T3, Canada. moe.elgendi@gmail.com."
+                },
+                {
+                  "affiliation": "BC Children's & Women's Hospital, Vancouver, BC V6H 3N1, Canada. moe.elgendi@gmail.com."
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "authorIdList": {
+        "authorId": [
+          {
+            "type": "ORCID",
+            "value": "0000-0002-0812-4513"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0002-0945-2674"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0002-8503-3973"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0003-1831-0202"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0003-3834-4880"
+          }
+        ]
+      },
+      "dataLinksTagsList": {
+        "dataLinkstag": [
+          "altmetrics"
+        ]
+      },
+      "journalInfo": {
+        "issue": "10",
+        "volume": "7",
+        "journalIssueId": 2730061,
+        "dateOfPublication": "2018 Sep",
+        "monthOfPublication": 9,
+        "yearOfPublication": 2018,
+        "journal": {
+          "medlineAbbreviation": "J Clin Med",
+          "title": "Journal of clinical medicine",
+          "essn": "2077-0383",
+          "issn": "2077-0383",
+          "nlmid": "101606588",
+          "isoabbreviation": "J Clin Med"
+        },
+        "printPublicationDate": "2018-09-01"
+      },
+      "pubYear": "2018",
+      "pageInfo": "E316",
+      "abstractText": "Arterial Blood Pressure (ABP) and photoplethysmography (PPG) are both useful techniques to monitor cardiovascular status. Though ABP monitoring is more widely employed, this procedure of signal acquisition whether done invasively or non-invasively may cause inconvenience and discomfort to the patients. PPG, however, is simple, noninvasive, and can be used for continuous measurement. This paper focuses on analyzing the similarities in time and frequency domains between ABP and PPG signals for normotensive, prehypertensive and hypertensive subjects and the feasibility of the classification of subjects considering the results of the analysis performed. From a database with 120 records of ABP and PPG, each 120 s in length, the records where separated into epochs taking into account 10 heartbeats, and the following statistical measures were performed: Correlation (<i>r</i>), Coherence (COH), Partial Coherence (pCOH), Partial Directed Coherence (PDC), Directed Transfer Function (DTF), Full Frequency Directed Transfer Function (ffDTF) and Direct Directed Transfer Function (dDTF). The correlation coefficient was r > 0.9 on average for all groups, indicating a strong morphology similarity. For COH and pCOH, coherence (linear correlation in frequency domain) was found with significance (<i>p</i> < 0.01) in differentiating between normotensive and hypertensive subjects using PPG signals. For the dataset at hand, only two synchrony measures are able to convincingly distinguish hypertensive subjects from normotensive control subjects, i.e., ffDTF and dDTF. From PDC, DTF, ffDTF, and dDTF, a consistent, a strong significant causality from ABP\u2192PPG was found. When all synchrony measures were combined, an 87.5 % accuracy was achieved to detect hypertension using a Neural Network classifier, suggesting that PPG holds most informative features that exist in ABP.",
+      "affiliation": "School of Electrical and Computer Engineering, University of British Columbia, Vancouver, BC V6T 1Z4, Canada. ketherelohim@gmail.com.",
+      "publicationStatus": "epublish",
+      "language": "eng",
+      "pubModel": "Electronic",
+      "pubTypeList": {
+        "pubType": [
+          "research-article",
+          "Journal Article"
+        ]
+      },
+      "grantsList": {
+        "grant": [
+          {
+            "agency": "BC Children's Hospital Research Institute",
+            "grantId": "00",
+            "orderIn": 0
+          },
+          {
+            "agency": "BC Children&apos;s Hospital Research Institute",
+            "grantId": "00",
+            "orderIn": 0
+          }
+        ]
+      },
+      "keywordList": {
+        "keyword": [
+          "Blood pressure monitoring",
+          "Global Health",
+          "Pulse Oximeter",
+          "Wearable Devices",
+          "Pulse Morphology",
+          "Digital Medicine",
+          "Pulse Arrival Time"
+        ]
+      },
+      "fullTextUrlList": {
+        "fullTextUrl": [
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "pdf",
+            "site": "Unpaywall",
+            "url": "https://www.mdpi.com/2077-0383/7/10/316/pdf?version=1538299354"
+          },
+          {
+            "availability": "Subscription required",
+            "availabilityCode": "S",
+            "documentStyle": "doi",
+            "site": "DOI",
+            "url": "https://doi.org/10.3390/jcm7100316"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "html",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC6209968"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "pdf",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC6209968?pdf=render"
+          }
+        ]
+      },
+      "isOpenAccess": "Y",
+      "inEPMC": "Y",
+      "inPMC": "Y",
+      "citedByCount": 57,
+      "hasReferences": "Y",
+      "hasTextMinedTerms": "Y",
+      "hasDbCrossReferences": "N",
+      "hasPDF": "Y",
+      "hasBook": "N",
+      "hasSuppl": "N",
+      "hasLabsLinks": "Y",
+      "hasData": "N",
+      "license": "cc by",
+      "authMan": "N",
+      "epmcAuthMan": "N",
+      "nihAuthMan": "N",
+      "hasTMAccessionNumbers": "N",
+      "dateOfCreation": "2018-10-03",
+      "dateOfRevision": "2024-04-03",
+      "electronicPublicationDate": "2018-09-30",
+      "firstPublicationDate": "2018-09-30",
+      "firstIndexDate": "2018-10-03",
+      "fullTextReceivedDate": "2025-02-03",
+      "hasEvaluations": "N"
+    },
+    {
+      "id": "36681755",
+      "source": "MED",
+      "pmid": "36681755",
+      "pmcid": "PMC9867692",
+      "fullTextIdList": {
+        "fullTextId": [
+          "PMC9867692"
+        ]
+      },
+      "doi": "10.1038/s41598-023-27418-5",
+      "title": "Dynamic predictions of postoperative complications from explainable, uncertainty-aware, and multi-task deep neural networks.",
+      "authorString": "Shickel B, Loftus TJ, Ruppert M, Upchurch GR, Ozrazgat-Baslanti T, Rashidi P, Bihorac A.",
+      "authorList": {
+        "author": [
+          {
+            "fullName": "Shickel B",
+            "lastName": "Shickel",
+            "firstName": "Benjamin",
+            "initials": "B",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0002-5304-7027"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Medicine, University of Florida, Gainesville, FL, 32611, USA."
+                },
+                {
+                  "affiliation": "Intelligent Critical Care Center (IC3), University of Florida, Gainesville, FL, 32611, USA."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Loftus TJ",
+            "lastName": "Loftus",
+            "firstName": "Tyler J",
+            "initials": "TJ",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0001-5354-443X"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Surgery, University of Florida, Gainesville, FL, 32611, USA."
+                },
+                {
+                  "affiliation": "Intelligent Critical Care Center (IC3), University of Florida, Gainesville, FL, 32611, USA."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Ruppert M",
+            "lastName": "Ruppert",
+            "firstName": "Matthew",
+            "initials": "M",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Medicine, University of Florida, Gainesville, FL, 32611, USA."
+                },
+                {
+                  "affiliation": "Precision and Intelligent Systems in Medicine (PRISMAp), University of Florida, Gainesville, FL, 32611, USA."
+                },
+                {
+                  "affiliation": "Intelligent Critical Care Center (IC3), University of Florida, Gainesville, FL, 32611, USA."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Upchurch GR Jr",
+            "lastName": "Upchurch",
+            "firstName": "Gilbert R",
+            "initials": "GR",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0002-4679-8623"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Surgery, University of Florida, Gainesville, FL, 32611, USA."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Ozrazgat-Baslanti T",
+            "lastName": "Ozrazgat-Baslanti",
+            "firstName": "Tezcan",
+            "initials": "T",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Medicine, University of Florida, Gainesville, FL, 32611, USA."
+                },
+                {
+                  "affiliation": "Precision and Intelligent Systems in Medicine (PRISMAp), University of Florida, Gainesville, FL, 32611, USA."
+                },
+                {
+                  "affiliation": "Intelligent Critical Care Center (IC3), University of Florida, Gainesville, FL, 32611, USA."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Rashidi P",
+            "lastName": "Rashidi",
+            "firstName": "Parisa",
+            "initials": "P",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0003-4530-2048"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Medicine, University of Florida, Gainesville, FL, 32611, USA."
+                },
+                {
+                  "affiliation": "Department of Biomedical Engineering, University of Florida, Gainesville, FL, 32611, USA."
+                },
+                {
+                  "affiliation": "Intelligent Health Lab (i-Heal), University of Florida, Gainesville, FL, 32611, USA."
+                },
+                {
+                  "affiliation": "Intelligent Critical Care Center (IC3), University of Florida, Gainesville, FL, 32611, USA."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Bihorac A",
+            "lastName": "Bihorac",
+            "firstName": "Azra",
+            "initials": "A",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0002-5745-2863"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Medicine, University of Florida, Gainesville, FL, 32611, USA. abihorac@ufl.edu."
+                },
+                {
+                  "affiliation": "Precision and Intelligent Systems in Medicine (PRISMAp), University of Florida, Gainesville, FL, 32611, USA. abihorac@ufl.edu."
+                },
+                {
+                  "affiliation": "Intelligent Critical Care Center (IC3), University of Florida, Gainesville, FL, 32611, USA. abihorac@ufl.edu."
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "authorIdList": {
+        "authorId": [
+          {
+            "type": "ORCID",
+            "value": "0000-0001-5354-443X"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0002-4679-8623"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0002-5304-7027"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0002-5745-2863"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0003-4530-2048"
+          }
+        ]
+      },
+      "dataLinksTagsList": {
+        "dataLinkstag": [
+          "altmetrics",
+          "supporting_data"
+        ]
+      },
+      "journalInfo": {
+        "issue": "1",
+        "volume": "13",
+        "journalIssueId": 3482084,
+        "dateOfPublication": "2023 Jan",
+        "monthOfPublication": 1,
+        "yearOfPublication": 2023,
+        "journal": {
+          "medlineAbbreviation": "Sci Rep",
+          "title": "Scientific reports",
+          "essn": "2045-2322",
+          "issn": "2045-2322",
+          "nlmid": "101563288",
+          "isoabbreviation": "Sci Rep"
+        },
+        "printPublicationDate": "2023-01-01"
+      },
+      "pubYear": "2023",
+      "pageInfo": "1224",
+      "abstractText": "Accurate prediction of postoperative complications can inform shared decisions regarding prognosis, preoperative risk-reduction, and postoperative resource use. We hypothesized that multi-task deep learning models would outperform conventional machine learning models in predicting postoperative complications, and that integrating high-resolution intraoperative physiological time series would result in more granular and personalized health representations that would improve prognostication compared to preoperative predictions. In a longitudinal cohort study of 56,242 patients undergoing 67,481 inpatient surgical procedures at a university medical center, we compared deep learning models with random forests and XGBoost for predicting nine common postoperative complications using preoperative, intraoperative, and perioperative patient data. Our study indicated several significant results across experimental settings that suggest the utility of deep learning for capturing more precise representations of patient health for augmented surgical decision support. Multi-task learning improved efficiency by reducing computational resources without compromising predictive performance. Integrated gradients interpretability mechanisms identified potentially modifiable risk factors for each complication. Monte Carlo dropout methods provided a quantitative measure of prediction uncertainty that has the potential to enhance clinical trust. Multi-task learning, interpretability mechanisms, and uncertainty metrics demonstrated potential to facilitate effective clinical implementation.",
+      "affiliation": "Department of Medicine, University of Florida, Gainesville, FL, 32611, USA.",
+      "publicationStatus": "epublish",
+      "language": "eng",
+      "pubModel": "Electronic",
+      "pubTypeList": {
+        "pubType": [
+          "research-article",
+          "Research Support, U.S. Gov't, Non-P.H.S.",
+          "Journal Article",
+          "Research Support, N.I.H., Extramural"
+        ]
+      },
+      "grantsList": {
+        "grant": [
+          {
+            "agency": "NIDDK NIH HHS",
+            "acronym": "DK",
+            "grantId": "K01 DK120784",
+            "orderIn": 0
+          },
+          {
+            "agency": "NIBIB NIH HHS",
+            "acronym": "EB",
+            "grantId": "R01 EB029699",
+            "orderIn": 0
+          },
+          {
+            "agency": "NIGMS NIH HHS",
+            "acronym": "GM",
+            "grantId": "R01 GM110240",
+            "orderIn": 0
+          },
+          {
+            "agency": "NIGMS NIH HHS",
+            "acronym": "GM",
+            "grantId": "K23 GM140268",
+            "orderIn": 0
+          }
+        ]
+      },
+      "meshHeadingList": {
+        "meshHeading": [
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Humans"
+          },
+          {
+            "majorTopic_YN": "Y",
+            "descriptorName": "Postoperative Complications",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "ET",
+                  "qualifierName": "etiology"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Uncertainty"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Longitudinal Studies"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Machine Learning"
+          },
+          {
+            "majorTopic_YN": "Y",
+            "descriptorName": "Neural Networks, Computer"
+          }
+        ]
+      },
+      "subsetList": {
+        "subset": [
+          {
+            "code": "IM",
+            "name": "Index Medicus"
+          }
+        ]
+      },
+      "fullTextUrlList": {
+        "fullTextUrl": [
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "pdf",
+            "site": "Unpaywall",
+            "url": "https://www.nature.com/articles/s41598-023-27418-5.pdf"
+          },
+          {
+            "availability": "Subscription required",
+            "availabilityCode": "S",
+            "documentStyle": "doi",
+            "site": "DOI",
+            "url": "https://doi.org/10.1038/s41598-023-27418-5"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "html",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC9867692"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "pdf",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC9867692?pdf=render"
+          }
+        ]
+      },
+      "isOpenAccess": "Y",
+      "inEPMC": "Y",
+      "inPMC": "Y",
+      "citedByCount": 46,
+      "hasReferences": "Y",
+      "hasTextMinedTerms": "Y",
+      "hasDbCrossReferences": "N",
+      "hasPDF": "Y",
+      "hasBook": "N",
+      "hasSuppl": "Y",
+      "hasLabsLinks": "Y",
+      "hasData": "Y",
+      "license": "cc by",
+      "authMan": "N",
+      "epmcAuthMan": "N",
+      "nihAuthMan": "N",
+      "hasTMAccessionNumbers": "N",
+      "dateOfCompletion": "2023-01-24",
+      "dateOfCreation": "2023-01-21",
+      "dateOfRevision": "2026-10-02",
+      "electronicPublicationDate": "2023-01-21",
+      "firstPublicationDate": "2023-01-21",
+      "firstIndexDate": "2023-01-23",
+      "fullTextReceivedDate": "2025-02-04",
+      "hasEvaluations": "N"
+    },
+    {
+      "id": "33784625",
+      "source": "MED",
+      "pmid": "33784625",
+      "pmcid": "PMC8905615",
+      "fullTextIdList": {
+        "fullTextId": [
+          "PMC8905615"
+        ]
+      },
+      "doi": "10.1109/rbme.2021.3069815",
+      "title": "A Wearable Tele-Health System towards Monitoring COVID-19 and Chronic Diseases.",
+      "authorString": "Jiang W, Majumder S, Kumar S, Subramaniam S, Li X, Khedri R, Mondal T, Abolghasemian M, Satia I, Deen MJ.",
+      "authorList": {
+        "author": [
+          {
+            "fullName": "Jiang W",
+            "lastName": "Jiang",
+            "firstName": "Wei",
+            "initials": "W",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0002-3949-3581"
+            }
+          },
+          {
+            "fullName": "Majumder S",
+            "lastName": "Majumder",
+            "firstName": "Sumit",
+            "initials": "S",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0003-0517-6008"
+            }
+          },
+          {
+            "fullName": "Kumar S",
+            "lastName": "Kumar",
+            "firstName": "Samarth",
+            "initials": "S"
+          },
+          {
+            "fullName": "Subramaniam S",
+            "lastName": "Subramaniam",
+            "firstName": "Sophini",
+            "initials": "S",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0001-7872-607X"
+            }
+          },
+          {
+            "fullName": "Li X",
+            "lastName": "Li",
+            "firstName": "Xiaohe",
+            "initials": "X"
+          },
+          {
+            "fullName": "Khedri R",
+            "lastName": "Khedri",
+            "firstName": "Ridha",
+            "initials": "R",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0003-2499-1040"
+            }
+          },
+          {
+            "fullName": "Mondal T",
+            "lastName": "Mondal",
+            "firstName": "Tapas",
+            "initials": "T",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0003-2077-1710"
+            }
+          },
+          {
+            "fullName": "Abolghasemian M",
+            "lastName": "Abolghasemian",
+            "firstName": "Mansour",
+            "initials": "M"
+          },
+          {
+            "fullName": "Satia I",
+            "lastName": "Satia",
+            "firstName": "Imran",
+            "initials": "I",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0003-4206-6000"
+            }
+          },
+          {
+            "fullName": "Deen MJ",
+            "lastName": "Deen",
+            "firstName": "M Jamal",
+            "initials": "MJ",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0002-6390-0933"
+            }
+          }
+        ]
+      },
+      "authorIdList": {
+        "authorId": [
+          {
+            "type": "ORCID",
+            "value": "0000-0001-7872-607X"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0002-3949-3581"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0002-6390-0933"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0003-0517-6008"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0003-2077-1710"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0003-2499-1040"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0003-4206-6000"
+          }
+        ]
+      },
+      "dataLinksTagsList": {
+        "dataLinkstag": [
+          "altmetrics",
+          "supporting_data"
+        ]
+      },
+      "journalInfo": {
+        "volume": "15",
+        "journalIssueId": 3297375,
+        "dateOfPublication": "2022 ",
+        "monthOfPublication": 0,
+        "yearOfPublication": 2022,
+        "journal": {
+          "medlineAbbreviation": "IEEE Rev Biomed Eng",
+          "title": "IEEE reviews in biomedical engineering",
+          "essn": "1941-1189",
+          "issn": "1937-3333",
+          "nlmid": "101493803",
+          "isoabbreviation": "IEEE Rev Biomed Eng"
+        },
+        "printPublicationDate": "2022-01-01"
+      },
+      "pubYear": "2022",
+      "pageInfo": "61-84",
+      "abstractText": "Severe acute respiratory syndrome coronavirus 2 (SARS-CoV-2) has caused a pandemic since early 2020. The coronavirus disease 2019 (COVID-19) has already caused more than three million deaths worldwide and affected people's physical and mental health. COVID-19 patients with mild symptoms are generally required to self-isolate and monitor for symptoms at least for 14 days in the case the disease turns towards severe complications. In this work, we overviewed the impact of COVID-19 on the patients' general health with a focus on their cardiovascular, respiratory and mental health, and investigated several existing patient monitoring systems. We addressed the limitations of these systems and proposed a wearable telehealth solution for monitoring a set of physiological parameters that are critical for COVID-19 patients such as body temperature, heart rate, heart rate variability, blood oxygen saturation, respiratory rate, blood pressure, and cough. This physiological information can be further combined to potentially estimate the lung function using artificial intelligence (AI) and sensor fusion techniques. The prototype, which includes the hardware and a smartphone app, showed promising results with performance comparable to or better than similar commercial devices, thus potentially making the proposed system an ideal wearable solution for long-term monitoring of COVID-19 patients and other chronic diseases.",
+      "publicationStatus": "ppublish",
+      "language": "eng",
+      "pubModel": "Print-Electronic",
+      "pubTypeList": {
+        "pubType": [
+          "review-article",
+          "Review",
+          "Journal Article"
+        ]
+      },
+      "grantsList": {
+        "grant": [
+          {
+            "agency": "Canada Research Chair program",
+            "orderIn": 0
+          },
+          {
+            "agency": "CFI",
+            "orderIn": 0
+          },
+          {
+            "agency": "NSERC of Canada",
+            "orderIn": 0
+          }
+        ]
+      },
+      "meshHeadingList": {
+        "meshHeading": [
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Humans"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Chronic Disease"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Artificial Intelligence"
+          },
+          {
+            "majorTopic_YN": "Y",
+            "descriptorName": "Wearable Electronic Devices"
+          },
+          {
+            "majorTopic_YN": "Y",
+            "descriptorName": "COVID-19"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "SARS-CoV-2"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Oxygen Saturation"
+          }
+        ]
+      },
+      "subsetList": {
+        "subset": [
+          {
+            "code": "IM",
+            "name": "Index Medicus"
+          }
+        ]
+      },
+      "fullTextUrlList": {
+        "fullTextUrl": [
+          {
+            "availability": "Free",
+            "availabilityCode": "F",
+            "documentStyle": "html",
+            "site": "Unpaywall",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/8905615"
+          },
+          {
+            "availability": "Subscription required",
+            "availabilityCode": "S",
+            "documentStyle": "doi",
+            "site": "DOI",
+            "url": "https://doi.org/10.1109/RBME.2021.3069815"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "html",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC8905615"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "pdf",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC8905615?pdf=render"
+          }
+        ]
+      },
+      "isOpenAccess": "Y",
+      "inEPMC": "Y",
+      "inPMC": "Y",
+      "citedByCount": 45,
+      "hasReferences": "Y",
+      "hasTextMinedTerms": "Y",
+      "hasDbCrossReferences": "N",
+      "hasPDF": "Y",
+      "hasBook": "N",
+      "hasSuppl": "N",
+      "hasLabsLinks": "Y",
+      "hasData": "Y",
+      "authMan": "N",
+      "epmcAuthMan": "N",
+      "nihAuthMan": "N",
+      "hasTMAccessionNumbers": "Y",
+      "tmAccessionTypeList": {
+        "accessionType": [
+          "doi"
+        ]
+      },
+      "dateOfCompletion": "2022-01-28",
+      "dateOfCreation": "2021-03-30",
+      "dateOfRevision": "2024-08-29",
+      "electronicPublicationDate": "2022-01-20",
+      "firstPublicationDate": "2022-01-20",
+      "firstIndexDate": "2021-03-31",
+      "fullTextReceivedDate": "2022-05-16",
+      "hasEvaluations": "N"
+    },
+    {
+      "id": "37064042",
+      "source": "MED",
+      "pmid": "37064042",
+      "pmcid": "PMC10102653",
+      "fullTextIdList": {
+        "fullTextId": [
+          "PMC10102653"
+        ]
+      },
+      "doi": "10.3389/fmed.2023.1109411",
+      "title": "Artificial intelligence for clinical decision support for monitoring patients in cardiovascular ICUs: A systematic review.",
+      "authorString": "Moazemi S, Vahdati S, Li J, Kalkhoff S, Castano LJV, Dewitz B, Bibo R, Sabouniaghdam P, Tootooni MS, Bundschuh RA, Lichtenberg A, Aubin H, Schmid F.",
+      "authorList": {
+        "author": [
+          {
+            "fullName": "Moazemi S",
+            "lastName": "Moazemi",
+            "firstName": "Sobhan",
+            "initials": "S",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0003-3277-3596"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Digital Health Lab D\u00fcsseldorf, Department of Cardiovascular Surgery, Medical Faculty and University Hospital D\u00fcsseldorf, D\u00fcsseldorf, Germany."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Vahdati S",
+            "lastName": "Vahdati",
+            "firstName": "Sahar",
+            "initials": "S",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Institute for Applied Informatics (InfAI), Dresden, Germany."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Li J",
+            "lastName": "Li",
+            "firstName": "Jason",
+            "initials": "J",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Institute for Applied Informatics (InfAI), Dresden, Germany."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Kalkhoff S",
+            "lastName": "Kalkhoff",
+            "firstName": "Sebastian",
+            "initials": "S",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Digital Health Lab D\u00fcsseldorf, Department of Cardiovascular Surgery, Medical Faculty and University Hospital D\u00fcsseldorf, D\u00fcsseldorf, Germany."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Castano LJV",
+            "lastName": "Castano",
+            "firstName": "Luis J V",
+            "initials": "LJV",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Digital Health Lab D\u00fcsseldorf, Department of Cardiovascular Surgery, Medical Faculty and University Hospital D\u00fcsseldorf, D\u00fcsseldorf, Germany."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Dewitz B",
+            "lastName": "Dewitz",
+            "firstName": "Bastian",
+            "initials": "B",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Digital Health Lab D\u00fcsseldorf, Department of Cardiovascular Surgery, Medical Faculty and University Hospital D\u00fcsseldorf, D\u00fcsseldorf, Germany."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Bibo R",
+            "lastName": "Bibo",
+            "firstName": "Roman",
+            "initials": "R",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Digital Health Lab D\u00fcsseldorf, Department of Cardiovascular Surgery, Medical Faculty and University Hospital D\u00fcsseldorf, D\u00fcsseldorf, Germany."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Sabouniaghdam P",
+            "lastName": "Sabouniaghdam",
+            "firstName": "Parisa",
+            "initials": "P",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Computer Science, Heinrich-Hertz-Europakolleg, Bonn, Germany."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Tootooni MS",
+            "lastName": "Tootooni",
+            "firstName": "Mohammad S",
+            "initials": "MS",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Health Informatics and Data Science, Loyola University Chicago, Chicago, IL, United States."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Bundschuh RA",
+            "lastName": "Bundschuh",
+            "firstName": "Ralph A",
+            "initials": "RA",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Nuclear Medicine, Medical Faculty, University Augsburg, Augsburg, Germany."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Lichtenberg A",
+            "lastName": "Lichtenberg",
+            "firstName": "Artur",
+            "initials": "A",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Digital Health Lab D\u00fcsseldorf, Department of Cardiovascular Surgery, Medical Faculty and University Hospital D\u00fcsseldorf, D\u00fcsseldorf, Germany."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Aubin H",
+            "lastName": "Aubin",
+            "firstName": "Hug",
+            "initials": "H",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Digital Health Lab D\u00fcsseldorf, Department of Cardiovascular Surgery, Medical Faculty and University Hospital D\u00fcsseldorf, D\u00fcsseldorf, Germany."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Schmid F",
+            "lastName": "Schmid",
+            "firstName": "Falko",
+            "initials": "F",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Digital Health Lab D\u00fcsseldorf, Department of Cardiovascular Surgery, Medical Faculty and University Hospital D\u00fcsseldorf, D\u00fcsseldorf, Germany."
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "authorIdList": {
+        "authorId": [
+          {
+            "type": "ORCID",
+            "value": "0000-0003-3277-3596"
+          },
+          {
+            "type": "ORCID",
+            "value": "0009-0003-5536-7600"
+          }
+        ]
+      },
+      "dataLinksTagsList": {
+        "dataLinkstag": [
+          "altmetrics",
+          "supporting_data"
+        ]
+      },
+      "journalInfo": {
+        "volume": "10",
+        "journalIssueId": 3497195,
+        "dateOfPublication": "2023 ",
+        "monthOfPublication": 0,
+        "yearOfPublication": 2023,
+        "journal": {
+          "medlineAbbreviation": "Front Med (Lausanne)",
+          "title": "Frontiers in medicine",
+          "essn": "2296-858X",
+          "issn": "2296-858X",
+          "nlmid": "101648047",
+          "isoabbreviation": "Front Med (Lausanne)"
+        },
+        "printPublicationDate": "2023-01-01"
+      },
+      "pubYear": "2023",
+      "pageInfo": "1109411",
+      "abstractText": "<h4>Background</h4>Artificial intelligence (AI) and machine learning (ML) models continue to evolve the clinical decision support systems (CDSS). However, challenges arise when it comes to the integration of AI/ML into clinical scenarios. In this systematic review, we followed the Preferred Reporting Items for Systematic reviews and Meta-Analyses (PRISMA), the population, intervention, comparator, outcome, and study design (PICOS), and the medical AI life cycle guidelines to investigate studies and tools which address AI/ML-based approaches towards clinical decision support (CDS) for monitoring cardiovascular patients in intensive care units (ICUs). We further discuss recent advances, pitfalls, and future perspectives towards effective integration of AI into routine practices as were identified and elaborated over an extensive selection process for state-of-the-art manuscripts.<h4>Methods</h4>Studies with available English full text from PubMed and Google Scholar in the period from January 2018 to August 2022 were considered. The manuscripts were fetched through a combination of the search keywords including AI, ML, reinforcement learning (RL), deep learning, clinical decision support, and cardiovascular critical care and patients monitoring. The manuscripts were analyzed and filtered based on qualitative and quantitative criteria such as target population, proper study design, cross-validation, and risk of bias.<h4>Results</h4>More than 100 queries over two medical search engines and subjective literature research were developed which identified 89 studies. After extensive assessments of the studies both technically and medically, 21 studies were selected for the final qualitative assessment.<h4>Discussion</h4>Clinical time series and electronic health records (EHR) data were the most common input modalities, while methods such as gradient boosting, recurrent neural networks (RNNs) and RL were mostly used for the analysis. Seventy-five percent of the selected papers lacked validation against external datasets highlighting the generalizability issue. Also, interpretability of the AI decisions was identified as a central issue towards effective integration of AI in healthcare.",
+      "affiliation": "Digital Health Lab D\u00fcsseldorf, Department of Cardiovascular Surgery, Medical Faculty and University Hospital D\u00fcsseldorf, D\u00fcsseldorf, Germany.",
+      "publicationStatus": "epublish",
+      "language": "eng",
+      "pubModel": "Electronic-eCollection",
+      "pubTypeList": {
+        "pubType": [
+          "research-article",
+          "Journal Article"
+        ]
+      },
+      "keywordList": {
+        "keyword": [
+          "Patient Monitoring",
+          "cardiovascular",
+          "Intensive Care Unit (Icu)",
+          "Machine Learning (Ml)",
+          "Clinical Decision Support (Cds)",
+          "Artificial Intelligence (Ai)",
+          "Explainable Ai (Xai)"
+        ]
+      },
+      "fullTextUrlList": {
+        "fullTextUrl": [
+          {
+            "availability": "Subscription required",
+            "availabilityCode": "S",
+            "documentStyle": "doi",
+            "site": "DOI",
+            "url": "https://doi.org/10.3389/fmed.2023.1109411"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "html",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC10102653"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "pdf",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC10102653?pdf=render"
+          }
+        ]
+      },
+      "isOpenAccess": "Y",
+      "inEPMC": "Y",
+      "inPMC": "Y",
+      "citedByCount": 42,
+      "hasReferences": "Y",
+      "hasTextMinedTerms": "Y",
+      "hasDbCrossReferences": "N",
+      "hasPDF": "Y",
+      "hasBook": "N",
+      "hasSuppl": "N",
+      "hasLabsLinks": "Y",
+      "hasData": "Y",
+      "license": "cc by",
+      "authMan": "N",
+      "epmcAuthMan": "N",
+      "nihAuthMan": "N",
+      "hasTMAccessionNumbers": "Y",
+      "tmAccessionTypeList": {
+        "accessionType": [
+          "doi"
+        ]
+      },
+      "dateOfCreation": "2023-04-17",
+      "dateOfRevision": "2024-09-16",
+      "electronicPublicationDate": "2023-03-31",
+      "firstPublicationDate": "2023-03-31",
+      "firstIndexDate": "2023-04-18",
+      "fullTextReceivedDate": "2025-02-04",
+      "hasEvaluations": "N"
+    },
+    {
+      "id": "39835096",
+      "source": "MED",
+      "pmid": "39835096",
+      "pmcid": "PMC11743359",
+      "fullTextIdList": {
+        "fullTextId": [
+          "PMC11743359"
+        ]
+      },
+      "doi": "10.3389/fmed.2024.1510792",
+      "title": "Harnessing artificial intelligence in sepsis care: advances in early detection, personalized treatment, and real-time monitoring.",
+      "authorString": "Li F, Wang S, Gao Z, Qing M, Pan S, Liu Y, Hu C.",
+      "authorList": {
+        "author": [
+          {
+            "fullName": "Li F",
+            "lastName": "Li",
+            "firstName": "Fang",
+            "initials": "F",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of General Surgery, Chongqing General Hospital, Chongqing, China."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Wang S",
+            "lastName": "Wang",
+            "firstName": "Shengguo",
+            "initials": "S",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Stomatology, The Second Affiliated Hospital of Chongqing Medical University, Chongqing, China."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Gao Z",
+            "lastName": "Gao",
+            "firstName": "Zhi",
+            "initials": "Z",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Stomatology, The Second Affiliated Hospital of Chongqing Medical University, Chongqing, China."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Qing M",
+            "lastName": "Qing",
+            "firstName": "Maofeng",
+            "initials": "M",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Stomatology, The Second Affiliated Hospital of Chongqing Medical University, Chongqing, China."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Pan S",
+            "lastName": "Pan",
+            "firstName": "Shan",
+            "initials": "S",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Stomatology, The Second Affiliated Hospital of Chongqing Medical University, Chongqing, China."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Liu Y",
+            "lastName": "Liu",
+            "firstName": "Yingying",
+            "initials": "Y",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Stomatology, The Second Affiliated Hospital of Chongqing Medical University, Chongqing, China."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Hu C",
+            "lastName": "Hu",
+            "firstName": "Chengchen",
+            "initials": "C",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Stomatology, The Second Affiliated Hospital of Chongqing Medical University, Chongqing, China."
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "dataLinksTagsList": {
+        "dataLinkstag": [
+          "altmetrics",
+          "supporting_data"
+        ]
+      },
+      "journalInfo": {
+        "volume": "11",
+        "journalIssueId": 3703812,
+        "dateOfPublication": "2024 ",
+        "monthOfPublication": 0,
+        "yearOfPublication": 2024,
+        "journal": {
+          "medlineAbbreviation": "Front Med (Lausanne)",
+          "title": "Frontiers in medicine",
+          "essn": "2296-858X",
+          "issn": "2296-858X",
+          "nlmid": "101648047",
+          "isoabbreviation": "Front Med (Lausanne)"
+        },
+        "printPublicationDate": "2024-01-01"
+      },
+      "pubYear": "2024",
+      "pageInfo": "1510792",
+      "abstractText": "Sepsis remains a leading cause of morbidity and mortality worldwide due to its rapid progression and heterogeneous nature. This review explores the potential of Artificial Intelligence (AI) to transform sepsis management, from early detection to personalized treatment and real-time monitoring. AI, particularly through machine learning (ML) techniques such as random forest models and deep learning algorithms, has shown promise in analyzing electronic health record (EHR) data to identify patterns that enable early sepsis detection. For instance, random forest models have demonstrated high accuracy in predicting sepsis onset in intensive care unit (ICU) patients, while deep learning approaches have been applied to recognize complications such as sepsis-associated acute respiratory distress syndrome (ARDS). Personalized treatment plans developed through AI algorithms predict patient-specific responses to therapies, optimizing therapeutic efficacy and minimizing adverse effects. AI-driven continuous monitoring systems, including wearable devices, provide real-time predictions of sepsis-related complications, enabling timely interventions. Beyond these advancements, AI enhances diagnostic accuracy, predicts long-term outcomes, and supports dynamic risk assessment in clinical settings. However, ethical challenges, including data privacy concerns and algorithmic biases, must be addressed to ensure fair and effective implementation. The significance of this review lies in addressing the current limitations in sepsis management and highlighting how AI can overcome these hurdles. By leveraging AI, healthcare providers can significantly enhance diagnostic accuracy, optimize treatment protocols, and improve overall patient outcomes. Future research should focus on refining AI algorithms with diverse datasets, integrating emerging technologies, and fostering interdisciplinary collaboration to address these challenges and realize AI's transformative potential in sepsis care.",
+      "affiliation": "Department of General Surgery, Chongqing General Hospital, Chongqing, China.",
+      "publicationStatus": "epublish",
+      "language": "eng",
+      "pubModel": "Electronic-eCollection",
+      "pubTypeList": {
+        "pubType": [
+          "review-article",
+          "Review",
+          "Journal Article"
+        ]
+      },
+      "keywordList": {
+        "keyword": [
+          "Artificial intelligence",
+          "Real-time monitoring",
+          "Early Detection",
+          "Personalized Treatment",
+          "Sepsis Management"
+        ]
+      },
+      "fullTextUrlList": {
+        "fullTextUrl": [
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "pdf",
+            "site": "Unpaywall",
+            "url": "https://www.frontiersin.org/journals/medicine/articles/10.3389/fmed.2024.1510792/pdf"
+          },
+          {
+            "availability": "Subscription required",
+            "availabilityCode": "S",
+            "documentStyle": "doi",
+            "site": "DOI",
+            "url": "https://doi.org/10.3389/fmed.2024.1510792"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "html",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC11743359"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "pdf",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC11743359?pdf=render"
+          }
+        ]
+      },
+      "isOpenAccess": "Y",
+      "inEPMC": "Y",
+      "inPMC": "Y",
+      "citedByCount": 40,
+      "hasReferences": "Y",
+      "hasTextMinedTerms": "Y",
+      "hasDbCrossReferences": "N",
+      "hasPDF": "Y",
+      "hasBook": "N",
+      "hasSuppl": "N",
+      "hasLabsLinks": "Y",
+      "hasData": "Y",
+      "license": "cc by",
+      "authMan": "N",
+      "epmcAuthMan": "N",
+      "nihAuthMan": "N",
+      "hasTMAccessionNumbers": "Y",
+      "tmAccessionTypeList": {
+        "accessionType": [
+          "doi"
+        ]
+      },
+      "dateOfCreation": "2025-01-21",
+      "dateOfRevision": "2025-01-22",
+      "electronicPublicationDate": "2025-01-06",
+      "firstPublicationDate": "2025-01-06",
+      "firstIndexDate": "2025-01-22",
+      "fullTextReceivedDate": "2025-12-03",
+      "hasEvaluations": "N"
+    },
+    {
+      "id": "31885832",
+      "source": "MED",
+      "pmid": "31885832",
+      "pmcid": "PMC6925691",
+      "fullTextIdList": {
+        "fullTextId": [
+          "PMC6925691"
+        ]
+      },
+      "doi": "10.1155/2019/5930379",
+      "title": "Machine Learning Models for Analysis of Vital Signs Dynamics: A Case for Sepsis Onset Prediction.",
+      "authorString": "Bloch E, Rotem T, Cohen J, Singer P, Aperstein Y.",
+      "authorList": {
+        "author": [
+          {
+            "fullName": "Bloch E",
+            "lastName": "Bloch",
+            "firstName": "Eli",
+            "initials": "E",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0002-9180-9934"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Industrial Engineering and Management, Afeka Academic College of Engineering, Tel Aviv, Israel."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Rotem T",
+            "lastName": "Rotem",
+            "firstName": "Tammy",
+            "initials": "T",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0003-3490-9215"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Industrial Engineering and Management, Afeka Academic College of Engineering, Tel Aviv, Israel."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Cohen J",
+            "lastName": "Cohen",
+            "firstName": "Jonathan",
+            "initials": "J",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0002-4379-8767"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of General Intensive Care and Institute for Nutrition Research, Rabin Medical Center, Beilinson Hospital, Petah Tikva, Israel."
+                },
+                {
+                  "affiliation": "Sackler School of Medicine, Tel Aviv University, Tel Aviv, Israel."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Singer P",
+            "lastName": "Singer",
+            "firstName": "Pierre",
+            "initials": "P",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of General Intensive Care and Institute for Nutrition Research, Rabin Medical Center, Beilinson Hospital, Petah Tikva, Israel."
+                },
+                {
+                  "affiliation": "Sackler School of Medicine, Tel Aviv University, Tel Aviv, Israel."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Aperstein Y",
+            "lastName": "Aperstein",
+            "firstName": "Yehudit",
+            "initials": "Y",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0001-6390-9463"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Software Engineering, Afeka Academic College of Engineering, Tel Aviv, Israel."
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "authorIdList": {
+        "authorId": [
+          {
+            "type": "ORCID",
+            "value": "0000-0001-6390-9463"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0002-4379-8767"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0002-9180-9934"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0003-3490-9215"
+          }
+        ]
+      },
+      "journalInfo": {
+        "volume": "2019",
+        "journalIssueId": 2778694,
+        "dateOfPublication": "2019 ",
+        "monthOfPublication": 0,
+        "yearOfPublication": 2019,
+        "journal": {
+          "medlineAbbreviation": "J Healthc Eng",
+          "title": "Journal of healthcare engineering",
+          "essn": "2040-2309",
+          "issn": "2040-2295",
+          "nlmid": "101528166",
+          "isoabbreviation": "J Healthc Eng"
+        },
+        "printPublicationDate": "2019-01-01"
+      },
+      "pubYear": "2019",
+      "pageInfo": "5930379",
+      "abstractText": "<h4>Objective</h4>Achieving accurate prediction of sepsis detection moment based on bedside monitor data in the intensive care unit (ICU). A good clinical outcome is more probable when onset is suspected and treated on time, thus early insight of sepsis onset may save lives and reduce costs.<h4>Methodology</h4>We present a novel approach for feature extraction, which focuses on the hypothesis that unstable patients are more prone to develop sepsis during ICU stay. These features are used in machine learning algorithms to provide a prediction of a patient's likelihood to develop sepsis during ICU stay, hours before it is diagnosed.<h4>Results</h4>Five machine learning algorithms were implemented using R software packages. The algorithms were trained and tested with a set of 4 features which represent the variability in vital signs. These algorithms aimed to calculate a patient's probability to become septic within the next 4 hours, based on recordings from the last 8 hours. The best area under the curve (AUC) was achieved with Support Vector Machine (SVM) with radial basis function, which was 88.38%.<h4>Conclusions</h4>The high level of predictive accuracy along with the simplicity and availability of input variables present great potential if applied in ICUs. Variability of a patient's vital signs proves to be a good indicator of one's chance to become septic during ICU stay.",
+      "affiliation": "Department of Industrial Engineering and Management, Afeka Academic College of Engineering, Tel Aviv, Israel.",
+      "publicationStatus": "epublish",
+      "language": "eng",
+      "pubModel": "Electronic-eCollection",
+      "pubTypeList": {
+        "pubType": [
+          "research-article",
+          "Journal Article"
+        ]
+      },
+      "meshHeadingList": {
+        "meshHeading": [
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Humans"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Sepsis",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "Y",
+                  "abbreviation": "DI",
+                  "qualifierName": "diagnosis"
+                },
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "PP",
+                  "qualifierName": "physiopathology"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Diagnosis, Computer-Assisted"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Early Diagnosis"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Analysis of Variance"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Area Under Curve"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Case-Control Studies"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Algorithms"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Models, Biological"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Software"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Adolescent"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Adult"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Aged"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Aged, 80 and over"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Middle Aged"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Intensive Care Units"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Female"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Male"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Young Adult"
+          },
+          {
+            "majorTopic_YN": "Y",
+            "descriptorName": "Vital Signs",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "PH",
+                  "qualifierName": "physiology"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "Y",
+            "descriptorName": "Machine Learning"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Support Vector Machine"
+          }
+        ]
+      },
+      "subsetList": {
+        "subset": [
+          {
+            "code": "IM",
+            "name": "Index Medicus"
+          }
+        ]
+      },
+      "fullTextUrlList": {
+        "fullTextUrl": [
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "pdf",
+            "site": "Unpaywall",
+            "url": "https://downloads.hindawi.com/journals/jhe/2019/5930379.pdf"
+          },
+          {
+            "availability": "Subscription required",
+            "availabilityCode": "S",
+            "documentStyle": "doi",
+            "site": "DOI",
+            "url": "https://doi.org/10.1155/2019/5930379"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "html",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC6925691"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "pdf",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC6925691?pdf=render"
+          }
+        ]
+      },
+      "isOpenAccess": "Y",
+      "inEPMC": "Y",
+      "inPMC": "Y",
+      "citedByCount": 37,
+      "hasReferences": "Y",
+      "hasTextMinedTerms": "Y",
+      "hasDbCrossReferences": "N",
+      "hasPDF": "Y",
+      "hasBook": "N",
+      "hasSuppl": "Y",
+      "hasLabsLinks": "N",
+      "hasData": "Y",
+      "license": "cc by",
+      "authMan": "N",
+      "epmcAuthMan": "N",
+      "nihAuthMan": "N",
+      "hasTMAccessionNumbers": "N",
+      "dateOfCompletion": "2020-08-17",
+      "dateOfCreation": "2019-12-31",
+      "dateOfRevision": "2020-08-17",
+      "electronicPublicationDate": "2019-11-03",
+      "firstPublicationDate": "2019-11-03",
+      "firstIndexDate": "2020-01-03",
+      "fullTextReceivedDate": "2025-02-03",
+      "hasEvaluations": "N"
+    },
+    {
+      "id": "40176089",
+      "source": "MED",
+      "pmid": "40176089",
+      "pmcid": "PMC11966863",
+      "fullTextIdList": {
+        "fullTextId": [
+          "PMC11966863"
+        ]
+      },
+      "doi": "10.1186/s12933-025-02709-5",
+      "title": "Joint association of the triglyceride-glucose index and stress hyperglycemia ratio with incidence and mortality risks of new-onset atrial fibrillation during sepsis: a retrospective cohort study.",
+      "authorString": "Zuo Z, Zhou Z, Liu Q, Shi R, Wu T.",
+      "authorList": {
+        "author": [
+          {
+            "fullName": "Zuo Z",
+            "lastName": "Zuo",
+            "firstName": "Zhihong",
+            "initials": "Z",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Critical Care Medicine, National Clinical Research Center for Geriatric Disorders, Xiangya Hospital, Central South University, Changsha, 410008, Hunan, China."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Zhou Z",
+            "lastName": "Zhou",
+            "firstName": "Zijing",
+            "initials": "Z",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Cardiovascular Medicine, Xiangya Hospital, Central South University, #87 Xiangya Road, Kaifu District, Changsha, 410008, Hunan, China."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Liu Q",
+            "lastName": "Liu",
+            "firstName": "Qiang",
+            "initials": "Q",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Gastroenterology and Endoscopy, Eastern Hepatobiliary Surgery Hospital, Naval Military Medical University, Shanghai, China."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Shi R",
+            "lastName": "Shi",
+            "firstName": "Ruizheng",
+            "initials": "R",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Cardiovascular Medicine, Xiangya Hospital, Central South University, #87 Xiangya Road, Kaifu District, Changsha, 410008, Hunan, China."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Wu T",
+            "lastName": "Wu",
+            "firstName": "Ting",
+            "initials": "T",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Cardiovascular Medicine, Xiangya Hospital, Central South University, #87 Xiangya Road, Kaifu District, Changsha, 410008, Hunan, China. wuting@csu.edu.cn."
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "journalInfo": {
+        "issue": "1",
+        "volume": "24",
+        "journalIssueId": 3923357,
+        "dateOfPublication": "2025 Apr",
+        "monthOfPublication": 4,
+        "yearOfPublication": 2025,
+        "journal": {
+          "medlineAbbreviation": "Cardiovasc Diabetol",
+          "title": "Cardiovascular diabetology",
+          "essn": "1475-2840",
+          "issn": "1475-2840",
+          "nlmid": "101147637",
+          "isoabbreviation": "Cardiovasc Diabetol"
+        },
+        "printPublicationDate": "2025-04-01"
+      },
+      "pubYear": "2025",
+      "pageInfo": "149",
+      "abstractText": "<h4>Background</h4>The triglyceride-glucose (TyG) index and stress hyperglycemia ratio (SHR) have been linked to the cardiovascular risks in critical ill patients. However, little is known about the predictive power of the TyG index, SHR and their combination on the incidence and mortality risks of new-onset atrial fibrillation (NOAF) in patients with sepsis.<h4>Method</h4>This retrospective study included patients from the Medical Information Mart for Intensive Care (MIMIC)-IV database. Primary outcomes were defined as the incidence and 360-day mortality of in-hospital NOAF among patients with sepsis. Logistic model, Cox proportional hazard model, Kaplan-Meier analysis and receiver-operating characteristic (ROC) were performed to explore the association between the indices and clinical outcomes. Machine learning approach also was constructed to evaluate and compare the indices in predicting mortality risks.<h4>Results</h4>4276 patients meeting the inclusion criteria were enrolled and 764 individuals developed NOAF during hospitalization. The multivariable adjusted odds ratios (95%, CI) of incidence of NOAF in patients with sepsis in the highest group versus the lowest group were 1.36 (1.10-1.69), 1.35 (1.09-1.67) and 1.58 (1.23-2.02), respectively, for the TyG index, SHR and the TyG index-SHR combination. However, the predictive powers of these indices were relatively low. Among septic patients who developed in-hospital NOAF, those in the highest TyG index group and the highest SHR group exhibited an increased risk of 360-day mortality compared with those with the lowest TyG index and the lowest SHR (the TyG index: hazard ratio [HR] 1.59, 95% CI 1.00-2.62; SHR: HR 1.67, 95% CI 1.03-2.70). Patients with both the highest the TyG index and the highest SHR demonstrated the highest risk of 360-day mortality (HR 1.72, 95% CI 1.08-2.72). The ROC also confirmed the TyG index-SHR combination had more robust predictive power for 360-day mortality among septic patients with NOAF than the TyG index and SHR itself (p\u2009<\u20090.05). The random forest model validated that the predictive capability was significantly enhanced with the integration of the TyG index and SHR.<h4>Conclusion</h4>The TyG index and SHR were associated with the incidence of in-hospital NOAF during sepsis, although their predictive powers were limited. In septic patients with in-hospital NOAF, high levels of the TyG index and SHR were significantly associated with increased 360-day mortality risks, with their combination demonstrating superior predictive power. Joint assessments of the TyG index and SHR could help identify individuals at high risks of mortality post-discharge, enabling clinicians to prioritize follow-up care and improve patient management.",
+      "affiliation": "Department of Critical Care Medicine, National Clinical Research Center for Geriatric Disorders, Xiangya Hospital, Central South University, Changsha, 410008, Hunan, China.",
+      "publicationStatus": "epublish",
+      "language": "eng",
+      "pubModel": "Electronic",
+      "pubTypeList": {
+        "pubType": [
+          "Research Support, Non-U.S. Gov't",
+          "research-article",
+          "Journal Article"
+        ]
+      },
+      "grantsList": {
+        "grant": [
+          {
+            "agency": "Youth Science Foundation of Xiangya Hospital",
+            "grantId": "2022Q01",
+            "orderIn": 0
+          },
+          {
+            "agency": "Natural Science Foundation of Hunan Province",
+            "grantId": "2023JJ40996, 2024JJ0308, 2024JJ4092",
+            "orderIn": 0
+          },
+          {
+            "agency": "Natural Science Foundation of Changsha",
+            "grantId": "kq2403030",
+            "orderIn": 0
+          },
+          {
+            "agency": "National Nature Science Foundation of China",
+            "grantId": "82300490",
+            "orderIn": 0
+          },
+          {
+            "agency": "China Postdoctoral Science Foundation",
+            "grantId": "2023M733963",
+            "orderIn": 0
+          }
+        ]
+      },
+      "meshHeadingList": {
+        "meshHeading": [
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Humans"
+          },
+          {
+            "majorTopic_YN": "Y",
+            "descriptorName": "Sepsis",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "BL",
+                  "qualifierName": "blood"
+                },
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "DI",
+                  "qualifierName": "diagnosis"
+                },
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "MO",
+                  "qualifierName": "mortality"
+                },
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "EP",
+                  "qualifierName": "epidemiology"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "Y",
+            "descriptorName": "Atrial Fibrillation",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "BL",
+                  "qualifierName": "blood"
+                },
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "DI",
+                  "qualifierName": "diagnosis"
+                },
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "MO",
+                  "qualifierName": "mortality"
+                },
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "EP",
+                  "qualifierName": "epidemiology"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "Y",
+            "descriptorName": "Hyperglycemia",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "BL",
+                  "qualifierName": "blood"
+                },
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "DI",
+                  "qualifierName": "diagnosis"
+                },
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "MO",
+                  "qualifierName": "mortality"
+                },
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "EP",
+                  "qualifierName": "epidemiology"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "Y",
+            "descriptorName": "Blood Glucose",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "ME",
+                  "qualifierName": "metabolism"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "Y",
+            "descriptorName": "Triglycerides",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "BL",
+                  "qualifierName": "blood"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Prognosis"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Incidence"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Hospital Mortality"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Risk Assessment"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Risk Factors"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Retrospective Studies"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Predictive Value of Tests"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Time Factors"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Databases, Factual"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Aged"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Aged, 80 and over"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Middle Aged"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Female"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Male"
+          },
+          {
+            "majorTopic_YN": "Y",
+            "descriptorName": "Stress, Physiological"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Biomarkers",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "BL",
+                  "qualifierName": "blood"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "keywordList": {
+        "keyword": [
+          "Sepsis",
+          "Mortality Risk",
+          "New-onset Atrial Fibrillation",
+          "Stress Hyperglycemia Ratio",
+          "Triglyceride\u2013glucose Index"
+        ]
+      },
+      "chemicalList": {
+        "chemical": [
+          {
+            "name": "Triglycerides",
+            "registryNumber": "0"
+          },
+          {
+            "name": "Blood Glucose",
+            "registryNumber": "0"
+          },
+          {
+            "name": "Biomarkers",
+            "registryNumber": "0"
+          }
+        ]
+      },
+      "subsetList": {
+        "subset": [
+          {
+            "code": "IM",
+            "name": "Index Medicus"
+          }
+        ]
+      },
+      "fullTextUrlList": {
+        "fullTextUrl": [
+          {
+            "availability": "Free",
+            "availabilityCode": "F",
+            "documentStyle": "doi",
+            "site": "Unpaywall",
+            "url": "https://doi.org/10.1186/s12933-025-02709-5"
+          },
+          {
+            "availability": "Subscription required",
+            "availabilityCode": "S",
+            "documentStyle": "doi",
+            "site": "DOI",
+            "url": "https://doi.org/10.1186/s12933-025-02709-5"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "html",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC11966863"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "pdf",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC11966863?pdf=render"
+          }
+        ]
+      },
+      "isOpenAccess": "Y",
+      "inEPMC": "Y",
+      "inPMC": "Y",
+      "citedByCount": 31,
+      "hasReferences": "Y",
+      "hasTextMinedTerms": "Y",
+      "hasDbCrossReferences": "N",
+      "hasPDF": "Y",
+      "hasBook": "N",
+      "hasSuppl": "Y",
+      "hasLabsLinks": "N",
+      "hasData": "Y",
+      "license": "cc by-nc-nd",
+      "authMan": "N",
+      "epmcAuthMan": "N",
+      "nihAuthMan": "N",
+      "hasTMAccessionNumbers": "N",
+      "dateOfCompletion": "2025-05-15",
+      "dateOfCreation": "2025-04-02",
+      "dateOfRevision": "2026-07-23",
+      "electronicPublicationDate": "2025-04-02",
+      "firstPublicationDate": "2025-04-02",
+      "firstIndexDate": "2025-04-03",
+      "fullTextReceivedDate": "2025-11-29",
+      "hasEvaluations": "N"
+    },
+    {
+      "id": "38592696",
+      "source": "MED",
+      "pmid": "38592696",
+      "pmcid": "PMC10934889",
+      "fullTextIdList": {
+        "fullTextId": [
+          "PMC10934889"
+        ]
+      },
+      "doi": "10.3390/jcm13051505",
+      "title": "Using Artificial Intelligence to Predict Mechanical Ventilation Weaning Success in Patients with Respiratory Failure, Including Those with Acute Respiratory Distress Syndrome.",
+      "authorString": "Stivi T, Padawer D, Dirini N, Nachshon A, Batzofin BM, Ledot S.",
+      "authorList": {
+        "author": [
+          {
+            "fullName": "Stivi T",
+            "lastName": "Stivi",
+            "firstName": "Tamar",
+            "initials": "T",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Anesthesia, Critical Care and Pain Medicine, Hadassah Medical Center, Ein Kerem, POB 12000, Jerusalem 9112001, Israel."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Padawer D",
+            "lastName": "Padawer",
+            "firstName": "Dan",
+            "initials": "D",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0003-2023-929X"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Pulmonary Medicine, Hadassah Medical Center, Ein Kerem, POB 12000, Jerusalem 9112001, Israel."
+                },
+                {
+                  "affiliation": "Faculty of Medicine, Hebrew University of Jerusalem, Campus Ein Kerem, Jerusalem 9112102, Israel."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Dirini N",
+            "lastName": "Dirini",
+            "firstName": "Noor",
+            "initials": "N",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Anesthesia, Critical Care and Pain Medicine, Hadassah Medical Center, Ein Kerem, POB 12000, Jerusalem 9112001, Israel."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Nachshon A",
+            "lastName": "Nachshon",
+            "firstName": "Akiva",
+            "initials": "A",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Anesthesia, Critical Care and Pain Medicine, Hadassah Medical Center, Ein Kerem, POB 12000, Jerusalem 9112001, Israel."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Batzofin BM",
+            "lastName": "Batzofin",
+            "firstName": "Baruch M",
+            "initials": "BM",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Anesthesia, Critical Care and Pain Medicine, Hadassah Medical Center, Ein Kerem, POB 12000, Jerusalem 9112001, Israel."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Ledot S",
+            "lastName": "Ledot",
+            "firstName": "Stephane",
+            "initials": "S",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Anesthesia, Critical Care and Pain Medicine, Hadassah Medical Center, Ein Kerem, POB 12000, Jerusalem 9112001, Israel."
+                },
+                {
+                  "affiliation": "Faculty of Medicine, Hebrew University of Jerusalem, Campus Ein Kerem, Jerusalem 9112102, Israel."
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "authorIdList": {
+        "authorId": [
+          {
+            "type": "ORCID",
+            "value": "0000-0003-2023-929X"
+          }
+        ]
+      },
+      "journalInfo": {
+        "issue": "5",
+        "volume": "13",
+        "journalIssueId": 3740386,
+        "dateOfPublication": "2024 Mar",
+        "monthOfPublication": 3,
+        "yearOfPublication": 2024,
+        "journal": {
+          "medlineAbbreviation": "J Clin Med",
+          "title": "Journal of clinical medicine",
+          "essn": "2077-0383",
+          "issn": "2077-0383",
+          "nlmid": "101606588",
+          "isoabbreviation": "J Clin Med"
+        },
+        "printPublicationDate": "2024-03-01"
+      },
+      "pubYear": "2024",
+      "pageInfo": "1505",
+      "abstractText": "The management of mechanical ventilation (MV) remains a challenge in intensive care units (ICUs). The digitalization of healthcare and the implementation of artificial intelligence (AI) and machine learning (ML) has significantly influenced medical decision-making capabilities, potentially enhancing patient outcomes. Acute respiratory distress syndrome, an overwhelming inflammatory lung disease, is common in ICUs. Most patients require MV. Prolonged MV is associated with an increased length of stay, morbidity, and mortality. Shortening the MV duration has both clinical and economic benefits and emphasizes the need for better MV weaning management. AI and ML models can assist the physician in weaning patients from MV by providing predictive tools based on big data. Many ML models have been developed in recent years, dealing with this unmet need. Such models provide an important prediction regarding the success of the individual patient's MV weaning. Some AI models have shown a notable impact on clinical outcomes. However, there are challenges in integrating AI models into clinical practice due to the unfamiliar nature of AI for many physicians and the complexity of some AI models. Our review explores the evolution of weaning methods up to and including AI and ML as weaning aids.",
+      "affiliation": "Department of Anesthesia, Critical Care and Pain Medicine, Hadassah Medical Center, Ein Kerem, POB 12000, Jerusalem 9112001, Israel.",
+      "publicationStatus": "epublish",
+      "language": "eng",
+      "pubModel": "Electronic",
+      "pubTypeList": {
+        "pubType": [
+          "review-article",
+          "Review",
+          "Journal Article"
+        ]
+      },
+      "keywordList": {
+        "keyword": [
+          "Artificial intelligence",
+          "Acute respiratory distress syndrome",
+          "Machine Learning",
+          "Prediction Models",
+          "Mechanical Ventilation Weaning"
+        ]
+      },
+      "fullTextUrlList": {
+        "fullTextUrl": [
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "pdf",
+            "site": "Unpaywall",
+            "url": "https://www.mdpi.com/2077-0383/13/5/1505/pdf?version=1709648962"
+          },
+          {
+            "availability": "Subscription required",
+            "availabilityCode": "S",
+            "documentStyle": "doi",
+            "site": "DOI",
+            "url": "https://doi.org/10.3390/jcm13051505"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "html",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC10934889"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "pdf",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC10934889?pdf=render"
+          }
+        ]
+      },
+      "isOpenAccess": "Y",
+      "inEPMC": "Y",
+      "inPMC": "Y",
+      "citedByCount": 31,
+      "hasReferences": "Y",
+      "hasTextMinedTerms": "Y",
+      "hasDbCrossReferences": "N",
+      "hasPDF": "Y",
+      "hasBook": "N",
+      "hasSuppl": "N",
+      "hasLabsLinks": "N",
+      "hasData": "N",
+      "license": "cc by",
+      "authMan": "N",
+      "epmcAuthMan": "N",
+      "nihAuthMan": "N",
+      "hasTMAccessionNumbers": "N",
+      "dateOfCreation": "2024-04-09",
+      "dateOfRevision": "2024-11-01",
+      "electronicPublicationDate": "2024-03-05",
+      "firstPublicationDate": "2024-03-05",
+      "firstIndexDate": "2024-04-10",
+      "fullTextReceivedDate": "2025-02-05",
+      "hasEvaluations": "N"
+    },
+    {
+      "id": "34095022",
+      "source": "MED",
+      "pmid": "34095022",
+      "pmcid": "PMC8171663",
+      "fullTextIdList": {
+        "fullTextId": [
+          "PMC8171663"
+        ]
+      },
+      "doi": "10.3389/fped.2021.634092",
+      "title": "Precision Medicine in Neonates: A Tailored Approach to Neonatal Brain Injury.",
+      "authorString": "Tataranno ML, Vijlbrief DC, Dudink J, Benders MJNL.",
+      "authorList": {
+        "author": [
+          {
+            "fullName": "Tataranno ML",
+            "lastName": "Tataranno",
+            "firstName": "Maria Luisa",
+            "initials": "ML",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Neonatology, Wilhelmina Children's Hospital/University Medical Center Utrecht, Utrecht University, Utrecht, Netherlands."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Vijlbrief DC",
+            "lastName": "Vijlbrief",
+            "firstName": "Daniel C",
+            "initials": "DC",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0002-2682-7386"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Neonatology, Wilhelmina Children's Hospital/University Medical Center Utrecht, Utrecht University, Utrecht, Netherlands."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Dudink J",
+            "lastName": "Dudink",
+            "firstName": "Jeroen",
+            "initials": "J",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Neonatology, Wilhelmina Children's Hospital/University Medical Center Utrecht, Utrecht University, Utrecht, Netherlands."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Benders MJNL",
+            "lastName": "Benders",
+            "firstName": "Manon J N L",
+            "initials": "MJNL",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Neonatology, Wilhelmina Children's Hospital/University Medical Center Utrecht, Utrecht University, Utrecht, Netherlands."
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "authorIdList": {
+        "authorId": [
+          {
+            "type": "ORCID",
+            "value": "0000-0002-2682-7386"
+          }
+        ]
+      },
+      "dataLinksTagsList": {
+        "dataLinkstag": [
+          "altmetrics"
+        ]
+      },
+      "journalInfo": {
+        "volume": "9",
+        "journalIssueId": 3111662,
+        "dateOfPublication": "2021 ",
+        "monthOfPublication": 0,
+        "yearOfPublication": 2021,
+        "journal": {
+          "medlineAbbreviation": "Front Pediatr",
+          "title": "Frontiers in pediatrics",
+          "essn": "2296-2360",
+          "issn": "2296-2360",
+          "nlmid": "101615492",
+          "isoabbreviation": "Front Pediatr"
+        },
+        "printPublicationDate": "2021-01-01"
+      },
+      "pubYear": "2021",
+      "pageInfo": "634092",
+      "abstractText": "Despite advances in neonatal care to prevent neonatal brain injury and neurodevelopmental impairment, predicting long-term outcome in neonates at risk for brain injury remains difficult. Early prognosis is currently based on cranial ultrasound (CUS), MRI, EEG, NIRS, and/or general movements assessed at specific ages, and predicting outcome in an individual (precision medicine) is not yet possible. New algorithms based on large databases and machine learning applied to clinical, neuromonitoring, and neuroimaging data and genetic analysis and assays measuring multiple biomarkers (omics) can fulfill the needs of modern neonatology. A synergy of all these techniques and the use of automatic quantitative analysis might give clinicians the possibility to provide patient-targeted decision-making for individualized diagnosis, therapy, and outcome prediction. This review will first focus on common neonatal neurological diseases, associated risk factors, and most common treatments. After that, we will discuss how precision medicine and machine learning (ML) approaches could change the future of prediction and prognosis in this field.",
+      "affiliation": "Department of Neonatology, Wilhelmina Children's Hospital/University Medical Center Utrecht, Utrecht University, Utrecht, Netherlands.",
+      "publicationStatus": "epublish",
+      "language": "eng",
+      "pubModel": "Electronic-eCollection",
+      "pubTypeList": {
+        "pubType": [
+          "review-article",
+          "Review",
+          "Journal Article"
+        ]
+      },
+      "keywordList": {
+        "keyword": [
+          "Artificial intelligence",
+          "Brain injury",
+          "Newborn",
+          "Stroke",
+          "Preterm",
+          "Personalized Medicine",
+          "Intraventricular Hemorrhage",
+          "Precision Medicine"
+        ]
+      },
+      "fullTextUrlList": {
+        "fullTextUrl": [
+          {
+            "availability": "Subscription required",
+            "availabilityCode": "S",
+            "documentStyle": "doi",
+            "site": "DOI",
+            "url": "https://doi.org/10.3389/fped.2021.634092"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "html",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC8171663"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "pdf",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC8171663?pdf=render"
+          }
+        ]
+      },
+      "isOpenAccess": "Y",
+      "inEPMC": "Y",
+      "inPMC": "Y",
+      "citedByCount": 24,
+      "hasReferences": "Y",
+      "hasTextMinedTerms": "Y",
+      "hasDbCrossReferences": "N",
+      "hasPDF": "Y",
+      "hasBook": "N",
+      "hasSuppl": "N",
+      "hasLabsLinks": "Y",
+      "hasData": "N",
+      "license": "cc by",
+      "authMan": "N",
+      "epmcAuthMan": "N",
+      "nihAuthMan": "N",
+      "hasTMAccessionNumbers": "N",
+      "dateOfCreation": "2021-06-07",
+      "dateOfRevision": "2023-09-20",
+      "electronicPublicationDate": "2021-05-19",
+      "firstPublicationDate": "2021-05-19",
+      "firstIndexDate": "2021-06-08",
+      "fullTextReceivedDate": "2025-02-04",
+      "hasEvaluations": "N"
+    },
+    {
+      "id": "39251962",
+      "source": "MED",
+      "pmid": "39251962",
+      "pmcid": "PMC11382400",
+      "fullTextIdList": {
+        "fullTextId": [
+          "PMC11382400"
+        ]
+      },
+      "doi": "10.1186/s12911-024-02655-4",
+      "title": "Machine learning-based prognostic model for 30-day mortality prediction in Sepsis-3.",
+      "authorString": "Rahman MS, Islam KR, Prithula J, Kumar J, Mahmud M, Alam MF, Reaz MBI, Alqahtani A, Chowdhury MEH.",
+      "authorList": {
+        "author": [
+          {
+            "fullName": "Rahman MS",
+            "lastName": "Rahman",
+            "firstName": "Md Sohanur",
+            "initials": "MS",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Electrical and Electronics Engineering, University of Dhaka, Dhaka, 1000, Bangladesh."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Islam KR",
+            "lastName": "Islam",
+            "firstName": "Khandaker Reajul",
+            "initials": "KR",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Physiology, Faculty of Medicine, University Kebangsaan Malaysia, 56000, Kuala Lumpur, Malaysia."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Prithula J",
+            "lastName": "Prithula",
+            "firstName": "Johayra",
+            "initials": "J",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Electrical and Electronics Engineering, University of Dhaka, Dhaka, 1000, Bangladesh."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Kumar J",
+            "lastName": "Kumar",
+            "firstName": "Jaya",
+            "initials": "J",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Physiology, Faculty of Medicine, University Kebangsaan Malaysia, 56000, Kuala Lumpur, Malaysia. jayakumar@ukm.edu.my."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Mahmud M",
+            "lastName": "Mahmud",
+            "firstName": "Mufti",
+            "initials": "M",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0002-2037-8348"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Computer Science, Nottingham Trent University, Clifton Lane, Nottingham, NG11 8NS, UK."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Alam MF",
+            "lastName": "Alam",
+            "firstName": "Mohammed Fasihul",
+            "initials": "MF",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Public Health, College of Health Sciences, QU Health, Qatar University, Doha, 2713, Qatar."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Reaz MBI",
+            "lastName": "Reaz",
+            "firstName": "Mamun Bin Ibne",
+            "initials": "MBI",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Electrical Engineering, Independent University, Bangladesh, Dhaka, Bangladesh."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Alqahtani A",
+            "lastName": "Alqahtani",
+            "firstName": "Abdulrahman",
+            "initials": "A",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Biomedical Technology, College of Applied Medical Sciences in Al-Kharj, Prince Sattam Bin Abdulaziz University, Al-Kharj, 11942, Saudi Arabia."
+                },
+                {
+                  "affiliation": "Department of Medical Equipment Technology, College of Applied, Medical Science, Majmaah University, Majmaah City, 11952, Saudi Arabia."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Chowdhury MEH",
+            "lastName": "Chowdhury",
+            "firstName": "Muhammad E H",
+            "initials": "MEH",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Electrical Engineering, Qatar University, Doha, 2713, Qatar. mchowdhury@qu.edu.qa."
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "authorIdList": {
+        "authorId": [
+          {
+            "type": "ORCID",
+            "value": "0000-0002-2037-8348"
+          }
+        ]
+      },
+      "dataLinksTagsList": {
+        "dataLinkstag": [
+          "supporting_data"
+        ]
+      },
+      "journalInfo": {
+        "issue": "1",
+        "volume": "24",
+        "journalIssueId": 3822083,
+        "dateOfPublication": "2024 Sep",
+        "monthOfPublication": 9,
+        "yearOfPublication": 2024,
+        "journal": {
+          "medlineAbbreviation": "BMC Med Inform Decis Mak",
+          "title": "BMC medical informatics and decision making",
+          "essn": "1472-6947",
+          "issn": "1472-6947",
+          "nlmid": "101088682",
+          "isoabbreviation": "BMC Med Inform Decis Mak"
+        },
+        "printPublicationDate": "2024-09-01"
+      },
+      "pubYear": "2024",
+      "pageInfo": "249",
+      "abstractText": "<h4>Background</h4>Sepsis poses a critical threat to hospitalized patients, particularly those in the Intensive Care Unit (ICU). Rapid identification of Sepsis is crucial for improving survival rates. Machine learning techniques offer advantages over traditional methods for predicting outcomes. This study aimed to develop a prognostic model using a Stacking-based Meta-Classifier to predict 30-day mortality risks in Sepsis-3 patients from the MIMIC-III database.<h4>Methods</h4>A cohort of 4,240 Sepsis-3 patients was analyzed, with 783 experiencing 30-day mortality and 3,457 surviving. Fifteen biomarkers were selected using feature ranking methods, including Extreme Gradient Boosting (XGBoost), Random Forest, and Extra Tree, and the Logistic Regression (LR) model was used to assess their individual predictability with a fivefold cross-validation approach for the validation of the prediction. The dataset was balanced using the SMOTE-TOMEK LINK technique, and a stacking-based meta-classifier was used for 30-day mortality prediction. The SHapley Additive explanations analysis was performed to explain the model's prediction.<h4>Results</h4>Using the LR classifier, the model achieved an area under the curve or AUC score of 0.99. A nomogram provided clinical insights into the biomarkers' significance. The stacked meta-learner, LR classifier exhibited the best performance with 95.52% accuracy, 95.79% precision, 95.52% recall, 93.65% specificity, and a 95.60% F1-score.<h4>Conclusions</h4>In conjunction with the nomogram, the proposed stacking classifier model effectively predicted 30-day mortality in Sepsis patients. This approach holds promise for early intervention and improved outcomes in treating Sepsis cases.",
+      "affiliation": "Department of Electrical and Electronics Engineering, University of Dhaka, Dhaka, 1000, Bangladesh.",
+      "publicationStatus": "epublish",
+      "language": "eng",
+      "pubModel": "Electronic",
+      "pubTypeList": {
+        "pubType": [
+          "Research Support, Non-U.S. Gov't",
+          "research-article",
+          "Journal Article"
+        ]
+      },
+      "meshHeadingList": {
+        "meshHeading": [
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Humans"
+          },
+          {
+            "majorTopic_YN": "Y",
+            "descriptorName": "Sepsis",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "MO",
+                  "qualifierName": "mortality"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Prognosis"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Nomograms"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Aged"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Middle Aged"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Intensive Care Units"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Female"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Male"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Biomarkers"
+          },
+          {
+            "majorTopic_YN": "Y",
+            "descriptorName": "Machine Learning"
+          }
+        ]
+      },
+      "keywordList": {
+        "keyword": [
+          "Sepsis",
+          "Machine Learning",
+          "Prognostic Model",
+          "30-Day Mortality Prediction",
+          "Stacking-based Meta-classifier"
+        ]
+      },
+      "chemicalList": {
+        "chemical": [
+          {
+            "name": "Biomarkers",
+            "registryNumber": "0"
+          }
+        ]
+      },
+      "subsetList": {
+        "subset": [
+          {
+            "code": "IM",
+            "name": "Index Medicus"
+          }
+        ]
+      },
+      "fullTextUrlList": {
+        "fullTextUrl": [
+          {
+            "availability": "Subscription required",
+            "availabilityCode": "S",
+            "documentStyle": "doi",
+            "site": "DOI",
+            "url": "https://doi.org/10.1186/s12911-024-02655-4"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "html",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC11382400"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "pdf",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC11382400?pdf=render"
+          }
+        ]
+      },
+      "commentCorrectionList": {
+        "commentCorrection": [
+          {
+            "source": "MED",
+            "id": "39334134",
+            "reference": "BMC Med Inform Decis Mak. 2024 Sep 27;24(1):264. doi: 10.1186/s12911-024-02685-y.",
+            "type": "Erratum in",
+            "orderIn": 1
+          }
+        ]
+      },
+      "isOpenAccess": "Y",
+      "inEPMC": "Y",
+      "inPMC": "Y",
+      "citedByCount": 20,
+      "hasReferences": "Y",
+      "hasTextMinedTerms": "Y",
+      "hasDbCrossReferences": "N",
+      "hasPDF": "Y",
+      "hasBook": "N",
+      "hasSuppl": "N",
+      "hasLabsLinks": "N",
+      "hasData": "Y",
+      "license": "cc by-nc-nd",
+      "authMan": "N",
+      "epmcAuthMan": "N",
+      "nihAuthMan": "N",
+      "hasTMAccessionNumbers": "Y",
+      "tmAccessionTypeList": {
+        "accessionType": [
+          "doi"
+        ]
+      },
+      "dateOfCompletion": "2024-09-10",
+      "dateOfCreation": "2024-09-09",
+      "dateOfRevision": "2026-11-11",
+      "electronicPublicationDate": "2024-09-09",
+      "firstPublicationDate": "2024-09-09",
+      "firstIndexDate": "2024-09-10",
+      "fullTextReceivedDate": "2025-02-05",
+      "hasEvaluations": "N"
+    }
+  ]
+}

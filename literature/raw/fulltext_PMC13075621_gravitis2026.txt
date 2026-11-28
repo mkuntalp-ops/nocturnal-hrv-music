@@ -1,0 +1,333 @@
+# Cardiorespiratory cross‐frequency coupling biomarker for sudden unexpected death in epilepsy
+
+## Abstract
+
+AbstractObjectiveSudden unexpected death in epilepsy (SUDEP) often follows generalized tonic–clonic seizures during sleep, likely resulting from impaired brainstem cardiorespiratory function. We used ictal electrocardiogram (ECG)‐based cross‐frequency phase–amplitude coupling (PAC) to detect cardiorespiratory disruptions, comparing SUDEP to non‐SUDEP cohorts. Leveraging respiratory modulation of ECG signals can provide a robust indirect proxy of respiratory monitoring despite high‐amplitude noise.MethodsWe analyzed ictal ECG and electroencephalographic recordings in 21 SUDEP cases and 21 non‐SUDEP epilepsy controls. Ictal ECG segments from 76 seizures (38 SUDEP, 38 non‐SUDEP) were processed using continuous wavelet transformation to compute PAC between respiratory (.1–.55 Hz, 6–33 breaths per minute) and cardiac (.7–3.7 Hz, 42–222 beats per minute) frequencies. Relative PAC coupling strength was evaluated for respiratory frequencies > .25 Hz (15 breaths per minute) and cardiac frequencies > 1.7 Hz (102 beats per minute). Furthermore, a 3 × 3 grid of PAC ranges was derived for each 20‐s window, yielding 18 features (mean and SD) as inputs to a logistic regression model.ResultsElevated ictal PAC at higher respiratory (>.25 Hz, p < .0001) and cardiac (>1.7 Hz, p < .0142) frequencies in SUDEP patients suggests ictal respiration modulates ictal tachycardia, leading to cardiorespiratory dysfunction, probably brainstem‐mediated. The logistic model accurately distinguished 38 seizures in SUDEP cases from 38 seizures in non‐SUDEP cases (receiver operating characteristic area under the curve = 91%). Seizures in SUDEP patients had higher propensity scores (p < .001) both per seizure and per patient. All six test seizures (three SUDEP, three non‐SUDEP) were correctly classified using the optimal threshold.SignificanceIctal ECG‐based PAC analysis is a potential noninvasive biomarker for SUDEP risk, capturing cardiorespiratory dysregulation during seizures. Its integration into wearable ECG devices could enable real‐time risk assessment, informing clinical interventions such as rescue medications, antiseizure medication adjustments, or surgical evaluations.
+
+Key points
+Risk assessment using ictal ECG‐based cross‐frequency PAC distinguishes SUDEP from non‐SUDEP seizures.PAC analysis of ictal ECG reveals cardiorespiratory disruptions in SUDEP, showing higher coupling between respiratory and cardiac frequencies.Elevated PAC in SUDEP reflects reduced brain network dynamism, linked to impaired cardiac and respiratory adaptability.Noninvasive PAC analysis of ECG could enable real‐time SUDEP risk assessment via wearables, guiding clinical interventions.
+
+
+## Key points
+
+
+Risk assessment using ictal ECG‐based cross‐frequency PAC distinguishes SUDEP from non‐SUDEP seizures.PAC analysis of ictal ECG reveals cardiorespiratory disruptions in SUDEP, showing higher coupling between respiratory and cardiac frequencies.Elevated PAC in SUDEP reflects reduced brain network dynamism, linked to impaired cardiac and respiratory adaptability.Noninvasive PAC analysis of ECG could enable real‐time SUDEP risk assessment via wearables, guiding clinical interventions.
+
+Risk assessment using ictal ECG‐based cross‐frequency PAC distinguishes SUDEP from non‐SUDEP seizures.
+
+PAC analysis of ictal ECG reveals cardiorespiratory disruptions in SUDEP, showing higher coupling between respiratory and cardiac frequencies.
+
+Elevated PAC in SUDEP reflects reduced brain network dynamism, linked to impaired cardiac and respiratory adaptability.
+
+Noninvasive PAC analysis of ECG could enable real‐time SUDEP risk assessment via wearables, guiding clinical interventions.
+
+
+## INTRODUCTION
+
+
+Sudden unexpected death in epilepsy (SUDEP) is hypothesized to result from seizure‐induced brainstem dysfunction that impairs respiratory and cardiac functions, potentially related to spreading depolarization
+1
+, 
+2
+ or spread of epileptiform activity
+3
+ to medullary autonomic centers. SUDEP typically occurs following a generalized tonic–clonic seizure (GTCS) in sleep.
+
+Cardiac SUDEP biomarkers offer accessibility and low cost but have proved elusive. Differences in heart rate variability and QT intervals could not distinguish SUDEP from non‐SUDEP cases, with a range of abnormalities linked to different seizure types.
+4
+ ECG studies in SUDEP
+5
+, 
+6
+, 
+7
+ have focused on interictal states where movement artifacts are minimal but provide no data on ictal cardiorespiratory functions. We reported a potential SUDEP biomarker using ictal electrocardiography (ECG), which identified a shift in cross‐frequency phase–phase coupling (PPC) to higher frequencies.
+8
+ The lowest frequency PPC feature in SUDEP cardiac rhythms averaged >1 Hz higher than in non‐SUDEP patients, exhibiting a shift in the nonlinear interactions between two cardiac rhythms. Earlier studies of cross‐frequency coupling in epilepsy were conducted on electroencephalographic (EEG) recordings, which were less affected by artifact, and employed phase–amplitude coupling (PAC) analysis, identifying seizure location,
+9
+ differences in postictal generalized EEG suppression,
+10
+, 
+11
+ and functional connectivity networks.
+12
+
+Two brainstem nuclei generate the respiratory rhythm: inspiratory pre‐Bötzinger complex and exhalatory retrotrapezoid nucleus.
+13
+ Disrupted respiration and postictal apneas characterize SUDEP,
+1
+, 
+3
+, 
+14
+, 
+15
+, 
+16
+ but quantitative measures of ictal respiratory functions are limited.
+
+We hypothesized that a cardiorespiratory cross‐frequency coupling analysis of ictal ECG may reveal differences between SUDEP compared to non‐SUDEP patients; cardiac and respiratory rhythm and activities would be more disrupted in the SUDEP cohort and reflect alterations in brainstem functions.
+
+
+## MATERIALS AND METHODS
+
+
+
+## Ictal ECG recordings
+
+
+Concurrent ECG and EEG recordings were obtained from 42 patients with epilepsy (21 SUDEP, 21 non‐SUDEP) from the Toronto Western Hospital (TWH; Toronto, Canada), Phramongkutklao Hospital (PH; Bangkok, Thailand), the North American SUDEP Registry (NASR; New York, NY, USA), and the University of Siena Scalp EEG Database
+17
+, 
+18
+ (SSED; Siena, Italy; Table 1). SUDEP mean age was 29.8 years (median = 26.0, SD = 10.1), and non‐SUDEP mean age was 36.7 years (median = 36, SD = 11.8), which were not significantly different (p = .06, two‐tailed Welch t‐test). The SUDEP population was 58% male/42% female, and non‐SUDEP 63% male/37% female. Ictal segments of ECG recordings were identified electrographically from concurrent EEG recordings by board‐certified neurologists/electroencephalographers. The patient populations included both focal and generalized epilepsy. Seizures categorized as GTCS included generalized as well as focal to bilateral secondary GTCS; non‐GTCS included seizures that did not generalize. Absence seizures were not included in the study. Both GTCS and non‐GTCS were analyzed (SUDEP: 20 GTCS, 21 non‐GTCS; non‐SUDEP: 19 GTCS, 24 non‐GTCS). Between one and five seizures per patient were analyzed, with a minimum ictal duration of 45 s. The mean duration of SUDEP seizures was 125 s (SD = 54), and mean duration of non‐SUDEP seizures was 100 s (SD = 83), with no significant difference between the populations (p = .13).
+
+List of patients.
+
+Note: Patients 39–42 were reserved as test subjects for the logistic model. Patients 41–42 died of SUDEP between 3 and 10 years from their last available recording, as distinct from our training population who died within 3 years.
+
+Abbreviations: F, female; GTCS, generalized tonic–clonic seizure; M, male; NASR, North American SUDEP Registry; PH, Phramongkutklao Hospital; SSED, University of Siena Scalp EEG Database; SUDEP, sudden unexpected death in epilepsy; TWH, Toronto Western Hospital.
+
+SUDEP patients were selected as those who had died within 3 years of their last available recording and classified as definite SUDEP
+19
+ from TWH, PH, or NASR, having no comorbidities that could have contributed to sudden death. SUDEP Patients 41 and 42 from TWH who died between 3 and 10 years of their recording were reserved as test cases. Patients from TWH who had not died within 10 years of their last available recording were classified as non‐SUDEP and augmented by patients from SSED who were presumed non‐SUDEP. Non‐SUDEP patients were selected to create a distribution of age and sex that was not significantly different from available SUDEP recordings. All subjects were admitted to epilepsy monitoring units (EMUs) for presurgical evaluation at the time of their concurrent ECG/EEG recordings, with antiseizure medications suspended for this duration.
+
+
+## Ethics approval
+
+
+The institutional review boards of the consortium formed by TWH, PH, and NASR approved the original collection of data used in this retrospective study. Consent for data use in research was obtained from patients undergoing monitoring in EMUs of respective consortium members. The ethical committee of the University of Siena approved collection and research use of SSED recordings in publicly available datasets.
+
+
+## Cross‐frequency PAC analysis
+
+
+We apply PAC analysis to characterize ictal cardiorespiratory activity. PAC was used for EEG analysis in epilepsy
+9
+, 
+10
+, 
+20
+ as well as in respiratory signal extraction from ECG.
+21
+ PAC analysis of neurological signals is typically performed on 15‐s and 30‐s windows; longer durations reduce artifact but are less effective on shifting targets.
+22
+ We calculated the continuous wavelet transform (CWT; Equation S3) for 20‐s windows of ECG signals (Figure 1A) using a complex Morlet wavelet for respiratory (.1–.55 Hz) and cardiac (.7–3.7 Hz) frequency ranges (Figure 1B,C). The Morlet wavelet had a central frequency of .8125 Hz and a bandwidth of 5 Hz.
+
+Phase–amplitude coupling analysis of seizure in sudden unexpected death in epilepsy (SUDEP) compared to non‐SUDEP patients. (A) Twenty‐second ictal electrocardiographic signal of a non‐SUDEP patient. (B) Continuous wavelet transform (CWT) of respiratory frequencies (.1–.55 Hz). (C) CWT of cardiac frequencies (.7–3.7 Hz). (D) Phase–amplitude cross‐frequency coupling comodulogram using respiratory frequencies in phase, and cardiac frequencies in amplitude. (E–H) Corresponding analysis applied to a SUDEP patient.
+
+Using the Tort algorithm,
+23
+ coupling between phases of the complex coefficients of the respiratory band CWT and magnitudes of the cardiac band CWT coefficients were calculated, resulting in PAC comodulograms (Figure 1D).
+
+To characterize frequency‐specific differences in coupling strength between comodulograms, we subdivided the comodulogram into nine frequency regions. The mean and SD of each region were computed and are represented in 3 × 3 images (Figure S2). We studied 20‐s windows, using a minimum of one following onset and one preceding termination (Figure 2A), with a minimum seizure length of 45 s. Up to four windows were selected per seizure, including a third window at 40 s and another 40 s preceding termination, duration permitting. The 3 × 3 PAC grid was calculated for each window (Figure 2B), and the mean and SD of their values were calculated for each seizure (Figure 2C).
+
+Application of phase–amplitude coupling (PAC) range analysis to windowed recording. (A) Ictal electrocardiographic (ECG) recording of a non‐sudden unexpected death in epilepsy (SUDEP) patient, showing selected 20‐s windows in red, skipping 20‐s intervals in the same seizure. Maximum Lyapunov exponent (λ
+max) is indicated for each window. (B) Resulting PAC range analysis for corresponding window. (C) Mean and SD for each PAC range across all selected windows in seizure. (D–F) Applied to a SUDEP patient. PAC strength is elevated at higher frequencies in the SUDEP patient, and maximum Lyapunov exponent of ECG windows confirmed associated decreased complexity in the more highly coupled SUDEP case.
+
+Figure 3 illustrates this approach for an example SUDEP patient compared to a non‐SUDEP patient. The SUDEP patient exhibited maximum coupling above .25 Hz in respiration (x‐axis), as well as above 1.70 Hz in cardiac rhythm (y‐axis; Figure 2F), compared to a non‐SUDEP seizure (Figure 2C), where maximum coupling remained below these frequencies. Elevated PAC strength has been associated with a decrease in brain network dynamism.
+12
+ In cardiac systems, loss of dynamism is linked to a reduction in complexity measures, such as the maximum Lyapunov exponent (λ
+max),
+24
+ compared to normal ECGs.
+25
+ Demonstrating the link between increased cross‐frequency coupling and decreased complexity measures, the SUDEP seizure had a mean of λ
+max = .098 (SD = .003) over three successive 20‐s windows (Figure 2D), which was significantly lower (p = .007, two‐tailed Welch t‐test) than that for the non‐SUDEP seizure (Figure 2A): λ
+max = .122 (SD = .001).
+
+Elevated cardiorespiratory phase–amplitude coupling (PAC) strength. Relative coupling was significantly elevated at higher cardiac and respiratory frequencies compared to typical physiological ranges for n
+
+sz
+ (number of seizures) = 38 sudden unexpected death in epilepsy (SUDEP; 18 generalized tonic–clonic seizure [GTCS], 20 non‐GTCS; orange) compared to n
+sz = 38 non‐SUDEP seizures (19 GTCS, 19 non‐GTCS; blue), including both generalized and nongeneralized seizures. Vertical axis represents the ratio of PAC coupling strengths. Boxplots extend from first to third quartiles, horizontal line indicates mean, and whiskers extend 1.5 × interquartile range from the box. Estimation statistics are presented to the right of boxplots. (A) Relative respiratory coupling above .25 Hz was exceptionally significant (p < .0001, Welch t‐test). (B) Relative cardiac coupling above 1.7 Hz was also significant but less prominent than respiration (p < .0142, Welch t‐test). (C–F) When separated by seizure type, GTCS only (C, D), and non‐GTCS only (E, F), these measures were significantly different in all cases except the cardiac ratio in GTCS (D).
+
+To assess relative PAC strength, we adapt the SumMI method proposed by Caiola et al.
+22
+ for evaluating the strength of PAC features at particular frequencies, taking the ratio of mean coupling within the region of interest against mean coupling outside that region (Equations S7 and S8).
+
+
+## Risk assessment model
+
+
+For direct clinical translation of the risks represented by elevated PAC strength at higher frequencies, we trained a logistic model to serve as a risk assessment tool.
+
+The nine features corresponding to mean PAC of windows and nine features corresponding to SD of PACs of windows (Figure 2C) served as the input vector to a logistic model trained on 76 seizures (38 non‐SUDEP, 38 SUDEP) from 38 patients (19 non‐SUDEP, 19 SUDEP).
+
+Each seizure was assigned a propensity score
+26
+ between 0 and 1 by the resulting model, with higher scores indicating SUDEP‐typical seizures. Estimation statistics were applied to the propensity scores to assess the significance of score difference between the populations. The mean of each patient's seizure propensity scores was taken as their overall propensity score.
+
+A receiver operating characteristic (ROC) curve was used to assess the model and identify an optimal threshold for classifying a seizure as at‐risk for SUDEP. The optimal threshold was calculated as the point that minimized the ROC distance to perfect accuracy.
+
+Six reserved seizures (three non‐SUDEP, three SUDEP) from four patients, two non‐SUDEP (Patients 39 and 40), two SUDEP (Patients 41 and 42), not included in the training set, were then scored by the model. The two reserved SUDEP patients were selected as they succumbed to SUDEP later than those in the training set; their recordings were within 10 years of death, whereas the training set recordings were within 3 years.
+
+
+## Statistical analysis
+
+
+Results are compared using estimation statistics
+27
+ in addition to null hypothesis significance testing. Reported p‐values are calculated by a two‐tailed Welch t‐test,
+28
+ with an alpha level of p < .05 considered significant.
+
+
+## RESULTS
+
+
+Analysis of cardiorespiratory PAC revealed significant differences between SUDEP and non‐SUDEP seizures. PAC strength was elevated in SUDEP when considering means of seizure windows, as well as elevated SD between windows in SUDEP in most ranges (Figure S3). Elevation of mean coupling strength appeared mostly above .25 Hz in respiratory frequencies (15 breaths per minute), and above 1.7 Hz (~100 bpm) in cardiac frequencies. We therefore evaluated coupling strength above these frequencies to quantify the degree to which cardiorespiratory coupling had moved away from resting‐state dynamics (Equations S7 and S8).
+
+Applying relative coupling strength to these ranges revealed markedly elevated coupling at higher respiratory (Figure 3A) and cardiac frequencies (Figure 3B) in 38 SUDEP seizures compared to 38 non‐SUDEP seizures, including both generalized and nongeneralized seizure types. Respiratory coupling above .25 Hz was highly significant (p < .0001; Figure 3A), whereas cardiac coupling above 1.7 Hz was modestly significant (p < .0142; Figure 3B).
+
+
+## Risk assessment model
+
+
+The individual seizure values underlying Figure S3 served as features for training a logistic model, producing propensity scores for each seizure, which further distinguished SUDEP from non‐SUDEP cases.
+
+Figure 4A illustrates the distribution of propensity scores for individual seizures. A comparison of all non‐SUDEP versus SUDEP seizure scores revealed highly significant differences (p < .0001; Figure 4B). When averaged by patient, these scores remained significantly distinct (p < .0001; Figure 4C), highlighting robust differentiation at seizure and patient levels.
+
+Seizure propensity scores from training set. (A) Result of applying methodology to logistic model for each seizure (blue dots indicate non‐sudden unexpected death in epilepsy (SUDEP), orange dots indicate SUDEP). Each seizure for a patient is plotted in a single column. Horizontal lines in the boxplot represent the mean of seizure scores for a given patient. Boxplots extend from first to third quartile seizures scores for a patient; whiskers extend 1.5 × interquartile range from the box. (B) Comparing all non‐SUDEP seizure scores and all SUDEP seizure scores. The scores of the populations were significantly different (p < .0001). n
+
+sz
+ denotes the number of seizures. (C) Comparison of average non‐SUDEP seizure scores by patient against average SUDEP seizure scores by patient (p < .0001). n
+
+pt
+ denotes the number of patients. (D–F) Trained and tested on generalized tonic–clonic seizures (GTCSs) only. (G–I) Trained and tested on non‐GTCSs only.
+
+The performance of the SUDEP risk assessment model was evaluated using ROC curves and seizure score analyses. For training set seizures, the model achieved an area under the curve (AUC) of 91% (Figure 5A) and remained robust under fivefold cross validation (Figure S5). Each of the six training seizures reserved for testing was correctly classified by the model (Figure 5C) using the optimal point from the ROC as the threshold for classification.
+
+Performance of sudden unexpected death in epilepsy (SUDEP) risk assessment. (A) Receiver operating characteristic (ROC) curve for training set seizures (n
+sz = 38 SUDEP, 38 non‐SUDEP seizures; area under the curve [AUC] = 91%). Optimal threshold is marked as a red dot. (B) Boxplots of SUDEP versus non‐SUDEP training set seizure scores (38 SUDEP, 38 non‐SUDEP seizures), extending from 1st to 3rd quartile, and whiskers extending 1.5 × interquartile range from the box, with the mean indicated as a horizontal line. (C) Seizure scores of patients not included in training (blue indicates non‐SUDEP; orange indicates SUDEP). Threshold for SUDEP classification is marked as a dashed red line. All seizures correctly were classified. (D) ROC curve for training set patients, using the mean of their respective seizure scores (AUC = 93%). (E) Boxplots of SUDEP compared to non‐SUDEP training set patient scores (19 SUDEP, 19 non‐SUDEP patients), extending from 1st to 3rd quartile, and whiskers extending 1.5 × interquartile range from the box, with the mean indicated as a horizontal line. In panels B and E, n
+pt denotes the number of patients, and n
+sz denotes the number of seizures. (F) Scores of patients (#39–42) not included in training (blue indicates non‐SUDEP; orange indicates SUDEP). All patients were correctly classified.
+
+Results improved when adding classification scores per patient, taking the mean of their seizure scores, achieving 93% AUC in the training set (Figure 5D) and classifying the test patients correctly.
+
+
+## DISCUSSION
+
+
+ECG PAC analysis of both GTCSs and non‐GTCSs successfully distinguished SUDEP from non‐SUDEP patients. Relative PAC at heightened respiratory frequencies as well as heightened cardiac frequencies significantly differentiated between these populations. A PAC‐based logistic model successfully predicted SUDEP risk from seizures of SUDEP and non‐SUDEP patients. When tested against six seizures from two patients not included in the training set, but who succumbed to SUDEP between 3 and 10 years from their recordings, all seizures were correctly classified. Ictal ECG‐based PAC analysis may be an inexpensive and accessible noninvasive biomarker of autonomic dysfunction and SUDEP risk.
+
+
+## Role of cardiorespiratory coupling
+
+
+SUDEP often follows a GTCS in sleep and results from seizure‐induced impairments of arousal and respiratory and cardiac functions. Brainstem centers mediate arousal and autonomic functions and are linked to SUDEP in animal models showing spreading depolarization
+1
+, 
+2
+ or spread of epileptiform activity
+3
+ to medullary autonomic centers, and in human EEG
+29
+ and neuroimaging
+30
+ studies.
+
+SUDEP cases reveal a progression of severe postictal impairment of arousal, followed by intermittent states of apnea, and ultimately cardiac failure.
+1
+, 
+3
+, 
+14
+, 
+15
+, 
+16
+ Ictal autonomic activity leading to SUDEP remains poorly characterized. Ictal autonomic markers of SUDEP risk would provide critical biomarkers to identify patients at increased SUDEP risk and potentially lead to life‐saving nocturnal monitoring and alarm of a caregiver or on‐demand stimulation of arousal during the postictal state.
+
+Postictal impaired arousal and respiratory distress in SUDEP
+31
+, 
+32
+, 
+33
+ is consistent with disruption of coupled inhalatory and exhalatory oscillators in the brainstem.
+13
+ We reported a PAC‐based technique for the extraction of respiratory signals from ECG,
+21
+ demonstrating that PAC‐derived respiration predicts the same respiratory frequencies as ECG envelope‐based extraction.
+34
+, 
+35
+ We applied a similar approach to directly compare cardiorespiratory neuromodulation and monitor disruptions of brainstem‐driven coupled oscillations, bypassing the task of isolating each rhythm.
+
+We found significantly increased ictal cardiorespiratory coupling strength in SUDEP cases. This atypical pattern of cardiorespiratory coupling is consistent with seizure activity interfering with normal brainstem rhythms,
+36
+ leading to a shift in cardiorespiratory dynamics to higher frequencies. Elevated PAC strength is suggestive of a decrease in brain network dynamism
+12
+ that may lead to impairment of the adaptability of the cardiac system to its environment. Clinically, sustained coupling in respiratory frequencies above .25 Hz is suggestive of elevated ictal respiratory rates.
+
+Other proposed biomarkers based on ictal ECG
+8
+ and EEG
+37
+ recordings were sensitive to seizure type and necessitated seizure type determination and isolated modeling for each. Although our results showed differences between PAC features for GTCS and non‐GTCS (Figure S2), both coupling strength ratios and the logistic classifier successfully distinguished SUDEP cases without explicit seizure type labeling.
+
+
+## Clinical translation
+
+
+A continuous monitoring and SUDEP risk assessment of seizures by a lightweight single‐lead ECG device could enable effective SUDEP prevention interventions. Equipping patients with real‐time, noninvasive detection of SUDEP‐typical cardiorespiratory patterns would inform clinicians of the need for immediate medical intervention. Current EEG approaches rely on larger, more cumbersome devices with arrays of electrodes that are impractical for continuous wear, require frequent calibration, and are resisted by patients.
+38
+, 
+39
+ Seizure prediction studies using commercial wearable devices such as smartwatches emphasize analysis of step counts and heart rate but fail to fully exploit increasingly available high‐resolution ECG signals.
+40
+
+Our approach relies on access to continuous nontemplated ECG signals, as contrasted with common wearable devices that monitor cardiovascular metrics by proxies such as variation in oxidation or electrodermal activity.
+41
+ Although smartwatches have gained this capability, most are constrained by a short recording window and require the subject to maintain contact between their finger and an electrode, making them unsuitable for ictal surveillance. A ring device (e.g., BIOPAC's research ring
+42
+) may allow for continuous ECG without sustained attention by the subject.
+
+Our findings offer a potentially low‐cost and accessible SUDEP risk assessment solution, evaluating each ECG‐monitored seizure against SUDEP‐typical PAC metrics, and identifying an optimal threshold for classifying the patient as having increased risk for SUDEP. In the context of other clinical information, including seizure frequency, rate of GTCSs, and occurrence of status seizures, clinicians would have sufficient support to recommend more aggressive intervention. These may include urgent changes to increase nocturnal monitoring as well as reducing seizure frequency and intensity with antiseizure medications and consideration of surgical options (e.g., resection
+43
+ vagus nerve stimulation,
+44
+ deep brain stimulation, responsive neurostimulation
+45
+, 
+46
+).
+
+
+## Limitations and future directions
+
+
+Although this study achieved patient age and sex group distributions that did not significantly differ between SUDEP and non‐SUDEP, and because the number of patients included is very limited, future work would benefit from an age/sex‐matched approach to eliminate the possibility of differences due to these variables. Validation of the methodology introduced in this retrospective study requires the capture of ictal events from a cohort of epilepsy patients equipped with wearable ECG systems to compare those who succumb to SUDEP against non‐SUDEP patients. This will benefit from using improved commercial wearables to include a continuous‐contact second electrode and integrating risk assessment analysis with existing seizure onset and termination detection algorithms. Integration of our proof‐of‐principle approach with developments in wearable technology promises to transform SUDEP risk management by enabling personalized, real‐time interventions while minimizing patient burden.
+
+
+## CONCLUSIONS
+
+
+Ictal ECG‐based PAC analysis is a promising noninvasive biomarker to identify SUDEP risk. Elevated PAC at higher respiratory and cardiac frequencies in SUDEP patients suggests seizure‐induced brainstem dysfunction, leading to impaired cardiorespiratory adaptability. Our logistic risk assessment model distinguished SUDEP from non‐SUDEP cases. Integrating this approach into wearable ECG devices could enable real‐time SUDEP risk assessment, facilitating timely clinical interventions such as enhanced nocturnal monitoring, medication adjustments, or surgical evaluations. Prospective studies using advanced wearable technology can potentially validate this biomarker and support its advancement into clinical practice, potentially preventing some SUDEPs through personalized risk management.
+
+
+## AUTHOR CONTRIBUTIONS
+
+
+Adam C. Gravitis conducted the analysis and prepared the draft manuscript. Richard Wennberg, Peter L. Carlen, and Orrin Devinsky contributed patient data and revised the manuscript. Yotin Chinvarun, Victor Lira, and Juliana Laze contributed to or assisted in processing patient data. Berj L. Bardakjian supervised the study and revised the manuscript.
+
+
+## CONFLICT OF INTEREST STATEMENT
+
+
+The authors report no competing interests. We confirm that we have read the Journal's position on issues involved in ethical publication and affirm that this report is consistent with those guidelines.
+
+
+## Supporting information
+
+
+Figure S1. Validation of respiratory range. Phase–amplitude couplings (PACs) were calculated for a standard dataset containing concurrent electrocardiogram and impedance pneumography (IP). The frequency of the PAC feature with strongest coupling was compared to the instantaneous frequency of the IP signal. Each marker represents one test subject (n = 28). This validated that respiratory rate was correlated with the phase frequency of maximum PAC coupling for subjects at rest.
+
+Figure S2. Subdivision of phase–amplitude coupling (PAC) comodulogram into nine features. (A) PAC comodulogram calculated using respiratory frequencies for phase (x‐axis), and cardiac frequencies for amplitude (y‐axis). (B) The means of each of the nine PAC subdivisions form a 3 × 3 grid for analysis of the window.
+
+Figure S3. Summary of cardiorespiratory coupling results. Average phase–amplitude coupling (PAC) mean and SD by seizure were calculated for all generalized seizures (19 non‐sudden unexpected death in epilepsy [SUDEP], 18 SUDEP; left) and nongeneralized seizures (19 non‐SUDEP, 20 SUDEP; right). SUDEP results reveal a pattern of elevated PAC means at higher frequencies, indicative of reduced dynamism and decreased system complexity.
+
+Figure S4. Relative phase–amplitude coupling strength. (A) Elevated coupling above .25 Hz was calculated by taking the ratio of sum of coupling strengths above this frequency (shown in pink) against the region below .25 Hz (in blue). (B) Elevated cardiac coupling above 1.7 Hz was calculated similarly.
+
+Figure S5. Cross‐validation of logistic regression. Fivefold cross‐validation of training seizures demonstrates the model remaining robust, with an average 84% area under the curve.

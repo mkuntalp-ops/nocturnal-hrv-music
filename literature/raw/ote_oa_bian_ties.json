@@ -1,0 +1,5374 @@
+{
+  "meta": {
+    "notice": "No API key, so this request shares one free daily budget ($0.10) with everyone on your network's IP address. Get a free key with its own $1/day at https://openalex.org/settings/api and add api_key=YOUR_KEY to your requests. An AI agent can get one for its user in one call: POST https://api.openalex.org/api-keys with {\"email\": \"<your user's email>\"}; we email them a link, and the key works once they click it. Docs for agents: https://help.openalex.org/llms.txt",
+    "count": 76,
+    "db_response_time_ms": 84,
+    "page": 1,
+    "per_page": 10,
+    "groups_count": null,
+    "x_query": {
+      "oql": "get works with (stemmed \"equal heartbeat intervals\" OR (stemmed \"heart rate variability\" AND stemmed \"modified permutation entropy\")) in the title, abstract, or full text, most cited first",
+      "x_new_oql": "get works with (stemmed \"equal heartbeat intervals\" OR (stemmed \"heart rate variability\" AND stemmed \"modified permutation entropy\")) in the title, abstract, or full text, most cited first",
+      "oqo": {
+        "get_rows": "works",
+        "filter_rows": [
+          {
+            "join": "or",
+            "filters": [
+              {
+                "column_id": "fulltext.search",
+                "value": "\"equal heartbeat intervals\"",
+                "operator": "has"
+              },
+              {
+                "join": "and",
+                "filters": [
+                  {
+                    "column_id": "fulltext.search",
+                    "value": "\"heart rate variability\"",
+                    "operator": "has"
+                  },
+                  {
+                    "column_id": "fulltext.search",
+                    "value": "\"modified permutation entropy\"",
+                    "operator": "has"
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "sort_by": [
+          {
+            "column_id": "cited_by_count",
+            "direction": "desc"
+          }
+        ]
+      },
+      "url": null,
+      "order": "most cited first",
+      "order_default": false
+    },
+    "cost_usd": 0.001
+  },
+  "results": [
+    {
+      "id": "https://openalex.org/W2157881370",
+      "doi": "https://doi.org/10.3390/e14081553",
+      "display_name": "Permutation Entropy and Its Main Biomedical and Econophysics Applications: A Review",
+      "publication_year": 2012,
+      "cited_by_count": 709,
+      "primary_location": {
+        "id": "doi:10.3390/e14081553",
+        "doi": "https://doi.org/10.3390/e14081553",
+        "is_oa": true,
+        "landing_page_url": "https://doi.org/10.3390/e14081553",
+        "pdf_url": "https://www.mdpi.com/1099-4300/14/8/1553/pdf?version=1424784879",
+        "source": {
+          "id": "https://openalex.org/S195231649",
+          "display_name": "Entropy",
+          "issn_l": "1099-4300",
+          "issn": [
+            "1099-4300"
+          ],
+          "is_oa": true,
+          "is_in_doaj": true,
+          "is_core": true,
+          "listed_in": [
+            "anvur-class-a",
+            "anvur-scientific",
+            "cwts-core",
+            "doaj",
+            "norway-1",
+            "poland-100",
+            "russia-white-list-2",
+            "vabb-shw"
+          ],
+          "host_organization": "https://openalex.org/P4310310987",
+          "host_organization_name": "Multidisciplinary Digital Publishing Institute",
+          "host_organization_lineage": [
+            "https://openalex.org/P4310310987"
+          ],
+          "host_organization_lineage_names": [
+            "Multidisciplinary Digital Publishing Institute"
+          ],
+          "type": "journal"
+        },
+        "license": "cc-by",
+        "license_id": "https://openalex.org/licenses/cc-by",
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "Entropy",
+        "raw_type": "journal-article"
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5031146559",
+            "display_name": "Massimiliano Zanin",
+            "orcid": "https://orcid.org/0000-0002-5839-0393",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-5839-0393"
+            ]
+          },
+          "institutions": [
+            {
+              "id": "https://openalex.org/I4210151540",
+              "display_name": "Innaxis Foundation & Research Institute",
+              "ror": "https://ror.org/05d088255",
+              "country_code": "ES",
+              "type": "nonprofit",
+              "lineage": [
+                "https://openalex.org/I4210151540"
+              ]
+            },
+            {
+              "id": "https://openalex.org/I83558840",
+              "display_name": "Universidade Nova de Lisboa",
+              "ror": "https://ror.org/02xankh89",
+              "country_code": "PT",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I83558840"
+              ]
+            },
+            {
+              "id": "https://openalex.org/I88060688",
+              "display_name": "Universidad Polit\u00e9cnica de Madrid",
+              "ror": "https://ror.org/03n6nwv02",
+              "country_code": "ES",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I88060688"
+              ]
+            }
+          ],
+          "countries": [
+            "ES",
+            "PT"
+          ],
+          "is_corresponding": true,
+          "contributor_roles": [],
+          "raw_author_name": "Massimiliano Zanin",
+          "raw_affiliation_strings": [
+            "Centre for Biomedical Technology, Polytechnic University of Madrid, Pozuelo de Alarc\u00f3n, 28223 Madrid, Spain",
+            "Faculdade de Ci\u00eancias e Tecnologia, Departamento de Engenharia Electrot\u00e9cnica, Universidade Nova de Lisboa, 2829-516 Caparica, Portugal",
+            "Innaxis Foundation & Research Institute Jos\u00e9 Ortega y Gasset 20, 28006 Madrid, Spain"
+          ],
+          "raw_orcid": "https://orcid.org/0000-0002-5839-0393",
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Centre for Biomedical Technology, Polytechnic University of Madrid, Pozuelo de Alarc\u00f3n, 28223 Madrid, Spain",
+              "institution_ids": [
+                "https://openalex.org/I88060688"
+              ]
+            },
+            {
+              "raw_affiliation_string": "Faculdade de Ci\u00eancias e Tecnologia, Departamento de Engenharia Electrot\u00e9cnica, Universidade Nova de Lisboa, 2829-516 Caparica, Portugal",
+              "institution_ids": [
+                "https://openalex.org/I83558840"
+              ]
+            },
+            {
+              "raw_affiliation_string": "Innaxis Foundation & Research Institute Jos\u00e9 Ortega y Gasset 20, 28006 Madrid, Spain",
+              "institution_ids": [
+                "https://openalex.org/I4210151540"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5017091951",
+            "display_name": "Luciano Zunino",
+            "orcid": "https://orcid.org/0000-0002-2852-3263",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-2852-3263"
+            ]
+          },
+          "institutions": [
+            {
+              "id": "https://openalex.org/I151201029",
+              "display_name": "Consejo Nacional de Investigaciones Cient\u00edficas y T\u00e9cnicas",
+              "ror": "https://ror.org/03cqe8w59",
+              "country_code": "AR",
+              "type": "government",
+              "lineage": [
+                "https://openalex.org/I151201029",
+                "https://openalex.org/I4210123736",
+                "https://openalex.org/I4387155568"
+              ]
+            },
+            {
+              "id": "https://openalex.org/I874386039",
+              "display_name": "Universidad Nacional de La Plata",
+              "ror": "https://ror.org/01tjs6929",
+              "country_code": "AR",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I874386039"
+              ]
+            }
+          ],
+          "countries": [
+            "AR"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Luciano Zunino",
+          "raw_affiliation_strings": [
+            "Centro de Investigaciones \u00d3pticas (CONICET La Plata - CIC) C.C. 3, 1897 Gonnet, Argentina",
+            "Departamento de Ciencias B\u00e1sicas, Facultad de Ingenier\u00eda, Universidad Nacional de La Plata (UNLP), 1900 La Plata, Argentina"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Centro de Investigaciones \u00d3pticas (CONICET La Plata - CIC) C.C. 3, 1897 Gonnet, Argentina",
+              "institution_ids": [
+                "https://openalex.org/I151201029"
+              ]
+            },
+            {
+              "raw_affiliation_string": "Departamento de Ciencias B\u00e1sicas, Facultad de Ingenier\u00eda, Universidad Nacional de La Plata (UNLP), 1900 La Plata, Argentina",
+              "institution_ids": [
+                "https://openalex.org/I874386039"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5086544256",
+            "display_name": "Osvaldo Anibal Rosso",
+            "orcid": "https://orcid.org/0000-0002-1288-2528",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-1288-2528"
+            ]
+          },
+          "institutions": [
+            {
+              "id": "https://openalex.org/I24354313",
+              "display_name": "Universidad de Buenos Aires",
+              "ror": "https://ror.org/0081fs513",
+              "country_code": "AR",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I24354313"
+              ]
+            },
+            {
+              "id": "https://openalex.org/I79889768",
+              "display_name": "Universidade Federal de Alagoas",
+              "ror": "https://ror.org/00dna7t83",
+              "country_code": "BR",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I79889768"
+              ]
+            }
+          ],
+          "countries": [
+            "AR",
+            "BR"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Osvaldo A. Rosso",
+          "raw_affiliation_strings": [
+            "LaCCAN/CPMAT - Instituto de Computa\u00e7\u00e3o, Universidade Federal de Alagoas, BR 104 Norte km 97, 57072-970 Macei\u00f3, Alagoas, Brazil",
+            "Laboratorio de Sistemas Complejos, Facultad de Ingenier\u00eda, Universidad de Buenos Aires, 1063 Av. Paseo Col\u00f3n 840, Ciudad Aut\u00f3noma de Buenos Aires, Argentina"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "LaCCAN/CPMAT - Instituto de Computa\u00e7\u00e3o, Universidade Federal de Alagoas, BR 104 Norte km 97, 57072-970 Macei\u00f3, Alagoas, Brazil",
+              "institution_ids": [
+                "https://openalex.org/I79889768"
+              ]
+            },
+            {
+              "raw_affiliation_string": "Laboratorio de Sistemas Complejos, Facultad de Ingenier\u00eda, Universidad de Buenos Aires, 1063 Av. Paseo Col\u00f3n 840, Ciudad Aut\u00f3noma de Buenos Aires, Argentina",
+              "institution_ids": [
+                "https://openalex.org/I24354313"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "last",
+          "author": {
+            "id": "https://openalex.org/A5072967282",
+            "display_name": "David Papo",
+            "orcid": "https://orcid.org/0000-0003-1889-2791",
+            "observed_orcids": [
+              "https://orcid.org/0000-0003-1889-2791"
+            ]
+          },
+          "institutions": [
+            {
+              "id": "https://openalex.org/I88060688",
+              "display_name": "Universidad Polit\u00e9cnica de Madrid",
+              "ror": "https://ror.org/03n6nwv02",
+              "country_code": "ES",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I88060688"
+              ]
+            }
+          ],
+          "countries": [
+            "ES"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "David Papo",
+          "raw_affiliation_strings": [
+            "Centre for Biomedical Technology, Polytechnic University of Madrid, Pozuelo de Alarc\u00f3n, 28223 Madrid, Spain"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Centre for Biomedical Technology, Polytechnic University of Madrid, Pozuelo de Alarc\u00f3n, 28223 Madrid, Spain",
+              "institution_ids": [
+                "https://openalex.org/I88060688"
+              ]
+            }
+          ]
+        }
+      ],
+      "ids": {
+        "openalex": "https://openalex.org/W2157881370",
+        "doi": "https://doi.org/10.3390/e14081553",
+        "mag": "2157881370"
+      },
+      "abstract_inverted_index": {
+        "Entropy": [
+          0
+        ],
+        "is": [
+          1,
+          46
+        ],
+        "a": [
+          2,
+          23,
+          72,
+          77
+        ],
+        "powerful": [
+          3
+        ],
+        "tool": [
+          4
+        ],
+        "for": [
+          5,
+          86,
+          98
+        ],
+        "the": [
+          6,
+          15,
+          19,
+          27,
+          40,
+          66,
+          82,
+          87,
+          99,
+          104,
+          110,
+          122,
+          126,
+          132,
+          136,
+          142,
+          147,
+          154
+        ],
+        "analysis": [
+          7,
+          148
+        ],
+        "of": [
+          8,
+          18,
+          22,
+          54,
+          71,
+          79,
+          89,
+          112,
+          125,
+          135,
+          149,
+          156
+        ],
+        "time": [
+          9,
+          73,
+          105
+        ],
+        "series,": [
+          10
+        ],
+        "as": [
+          11,
+          139,
+          141
+        ],
+        "it": [
+          12,
+          108
+        ],
+        "allows": [
+          13
+        ],
+        "describing": [
+          14
+        ],
+        "probability": [
+          16
+        ],
+        "distributions": [
+          17
+        ],
+        "possible": [
+          20
+        ],
+        "state": [
+          21
+        ],
+        "system,": [
+          24
+        ],
+        "and": [
+          25,
+          91,
+          115,
+          152
+        ],
+        "therefore": [
+          26
+        ],
+        "information": [
+          28,
+          34,
+          101
+        ],
+        "encoded": [
+          29
+        ],
+        "in": [
+          30,
+          39,
+          81,
+          103
+        ],
+        "it.": [
+          31
+        ],
+        "Nevertheless,": [
+          32
+        ],
+        "important": [
+          33
+        ],
+        "may": [
+          35
+        ],
+        "be": [
+          36
+        ],
+        "codified": [
+          37
+        ],
+        "also": [
+          38
+        ],
+        "temporal": [
+          41,
+          100
+        ],
+        "dynamics,": [
+          42
+        ],
+        "an": [
+          43
+        ],
+        "aspect": [
+          44
+        ],
+        "which": [
+          45
+        ],
+        "not": [
+          47
+        ],
+        "usually": [
+          48
+        ],
+        "taken": [
+          49
+        ],
+        "into": [
+          50
+        ],
+        "account.": [
+          51
+        ],
+        "The": [
+          52
+        ],
+        "idea": [
+          53
+        ],
+        "calculating": [
+          55
+        ],
+        "entropy": [
+          56,
+          95
+        ],
+        "based": [
+          57
+        ],
+        "on": [
+          58
+        ],
+        "permutation": [
+          59,
+          137
+        ],
+        "patterns": [
+          60
+        ],
+        "(that": [
+          61
+        ],
+        "is,": [
+          62
+        ],
+        "permutations": [
+          63
+        ],
+        "defined": [
+          64
+        ],
+        "by": [
+          65
+        ],
+        "order": [
+          67
+        ],
+        "relations": [
+          68
+        ],
+        "among": [
+          69
+        ],
+        "values": [
+          70
+        ],
+        "series)": [
+          74
+        ],
+        "has": [
+          75,
+          109
+        ],
+        "received": [
+          76
+        ],
+        "lot": [
+          78
+        ],
+        "attention": [
+          80
+        ],
+        "last": [
+          83
+        ],
+        "years,": [
+          84
+        ],
+        "especially": [
+          85
+        ],
+        "understanding": [
+          88,
+          155
+        ],
+        "complex": [
+          90
+        ],
+        "chaotic": [
+          92
+        ],
+        "systems.": [
+          93,
+          158
+        ],
+        "Permutation": [
+          94
+        ],
+        "directly": [
+          96
+        ],
+        "accounts": [
+          97
+        ],
+        "contained": [
+          102
+        ],
+        "series;": [
+          106
+        ],
+        "furthermore,": [
+          107
+        ],
+        "quality": [
+          111
+        ],
+        "simplicity,": [
+          113
+        ],
+        "robustness": [
+          114
+        ],
+        "very": [
+          116
+        ],
+        "low": [
+          117
+        ],
+        "computational": [
+          118
+        ],
+        "cost.": [
+          119
+        ],
+        "To": [
+          120
+        ],
+        "celebrate": [
+          121
+        ],
+        "tenth": [
+          123
+        ],
+        "anniversary": [
+          124
+        ],
+        "original": [
+          127
+        ],
+        "work,": [
+          128
+        ],
+        "here": [
+          129
+        ],
+        "we": [
+          130
+        ],
+        "analyze": [
+          131
+        ],
+        "theoretical": [
+          133
+        ],
+        "foundations": [
+          134
+        ],
+        "entropy,": [
+          138
+        ],
+        "well": [
+          140
+        ],
+        "main": [
+          143
+        ],
+        "recent": [
+          144
+        ],
+        "applications": [
+          145
+        ],
+        "to": [
+          146,
+          153
+        ],
+        "economical": [
+          150
+        ],
+        "markets": [
+          151
+        ],
+        "biomedical": [
+          157
+        ]
+      }
+    },
+    {
+      "id": "https://openalex.org/W2610099500",
+      "doi": "https://doi.org/10.1109/tbme.2017.2679136",
+      "display_name": "Refined Composite Multiscale Dispersion Entropy and its Application to Biomedical Signals",
+      "publication_year": 2017,
+      "cited_by_count": 345,
+      "primary_location": {
+        "id": "doi:10.1109/tbme.2017.2679136",
+        "doi": "https://doi.org/10.1109/tbme.2017.2679136",
+        "is_oa": false,
+        "landing_page_url": "https://doi.org/10.1109/tbme.2017.2679136",
+        "pdf_url": null,
+        "source": {
+          "id": "https://openalex.org/S5240358",
+          "display_name": "IEEE Transactions on Biomedical Engineering",
+          "issn_l": "0018-9294",
+          "issn": [
+            "0018-9294",
+            "1558-2531"
+          ],
+          "is_oa": false,
+          "is_in_doaj": false,
+          "is_core": true,
+          "listed_in": [
+            "anvur-scientific",
+            "cwts-core",
+            "dongbi-b",
+            "jufo-2",
+            "ki-jl-1",
+            "medline",
+            "norway-1",
+            "poland-200",
+            "russia-white-list-1",
+            "vabb-shw"
+          ],
+          "host_organization": "https://openalex.org/P4310319808",
+          "host_organization_name": "Institute of Electrical and Electronics Engineers",
+          "host_organization_lineage": [
+            "https://openalex.org/P4310319808"
+          ],
+          "host_organization_lineage_names": [
+            "Institute of Electrical and Electronics Engineers"
+          ],
+          "type": "journal"
+        },
+        "license": null,
+        "license_id": null,
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "IEEE Transactions on Biomedical Engineering",
+        "raw_type": "journal-article"
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5080730972",
+            "display_name": "Hamed Azami",
+            "orcid": "https://orcid.org/0000-0001-7612-0840",
+            "observed_orcids": [
+              "https://orcid.org/0000-0001-7612-0840"
+            ]
+          },
+          "institutions": [
+            {
+              "id": "https://openalex.org/I83123760",
+              "display_name": "Shahid Rajaee Teacher Training University",
+              "ror": "https://ror.org/02nkz4493",
+              "country_code": "IR",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I83123760"
+              ]
+            },
+            {
+              "id": "https://openalex.org/I98677209",
+              "display_name": "University of Edinburgh",
+              "ror": "https://ror.org/01nrxwf90",
+              "country_code": "GB",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I98677209"
+              ]
+            }
+          ],
+          "countries": [
+            "GB",
+            "IR"
+          ],
+          "is_corresponding": true,
+          "contributor_roles": [],
+          "raw_author_name": "Hamed Azami",
+          "raw_affiliation_strings": [
+            "Institute for Digital Communications, School of Engineering, The University of Edinburgh, Edinburgh, U.K",
+            "Department of Mechanical Engineering, Shahid Rajaee Teacher Training University, Tehran, Iran",
+            "Institute for Digital Commu-nications, School of Engineering, The University of Edinburgh, Edinburgh, King's Buildings, EH9 3FB, United Kingdom"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Institute for Digital Communications, School of Engineering, The University of Edinburgh, Edinburgh, U.K",
+              "institution_ids": [
+                "https://openalex.org/I98677209"
+              ]
+            },
+            {
+              "raw_affiliation_string": "Department of Mechanical Engineering, Shahid Rajaee Teacher Training University, Tehran, Iran",
+              "institution_ids": [
+                "https://openalex.org/I83123760"
+              ]
+            },
+            {
+              "raw_affiliation_string": "Institute for Digital Commu-nications, School of Engineering, The University of Edinburgh, Edinburgh, King's Buildings, EH9 3FB, United Kingdom",
+              "institution_ids": [
+                "https://openalex.org/I98677209"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5080249908",
+            "display_name": "Mostafa Rostaghi",
+            "orcid": "https://orcid.org/0000-0003-0653-2326",
+            "observed_orcids": [
+              "https://orcid.org/0000-0003-0653-2326"
+            ]
+          },
+          "institutions": [
+            {
+              "id": "https://openalex.org/I83123760",
+              "display_name": "Shahid Rajaee Teacher Training University",
+              "ror": "https://ror.org/02nkz4493",
+              "country_code": "IR",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I83123760"
+              ]
+            },
+            {
+              "id": "https://openalex.org/I98677209",
+              "display_name": "University of Edinburgh",
+              "ror": "https://ror.org/01nrxwf90",
+              "country_code": "GB",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I98677209"
+              ]
+            }
+          ],
+          "countries": [
+            "GB",
+            "IR"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Mostafa Rostaghi",
+          "raw_affiliation_strings": [
+            "Institute for Digital Communications, School of Engineering, The University of Edinburgh, Edinburgh, U.K",
+            "Department of Mechanical Engineering, Shahid Rajaee Teacher Training University, Tehran, Iran",
+            "Institute for Digital Commu-nications, School of Engineering, The University of Edinburgh, Edinburgh, King's Buildings, EH9 3FB, United Kingdom"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Institute for Digital Communications, School of Engineering, The University of Edinburgh, Edinburgh, U.K",
+              "institution_ids": [
+                "https://openalex.org/I98677209"
+              ]
+            },
+            {
+              "raw_affiliation_string": "Department of Mechanical Engineering, Shahid Rajaee Teacher Training University, Tehran, Iran",
+              "institution_ids": [
+                "https://openalex.org/I83123760"
+              ]
+            },
+            {
+              "raw_affiliation_string": "Institute for Digital Commu-nications, School of Engineering, The University of Edinburgh, Edinburgh, King's Buildings, EH9 3FB, United Kingdom",
+              "institution_ids": [
+                "https://openalex.org/I98677209"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5074026899",
+            "display_name": "Daniel Ab\u00e1solo",
+            "orcid": "https://orcid.org/0000-0002-4268-2885",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-4268-2885"
+            ]
+          },
+          "institutions": [
+            {
+              "id": "https://openalex.org/I28290843",
+              "display_name": "University of Surrey",
+              "ror": "https://ror.org/00ks66431",
+              "country_code": "GB",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I28290843"
+              ]
+            },
+            {
+              "id": "https://openalex.org/I98677209",
+              "display_name": "University of Edinburgh",
+              "ror": "https://ror.org/01nrxwf90",
+              "country_code": "GB",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I98677209"
+              ]
+            }
+          ],
+          "countries": [
+            "GB"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Daniel Ab\u00e1solo",
+          "raw_affiliation_strings": [
+            "Institute for Digital Communications, School of Engineering, The University of Edinburgh, Edinburgh, U.K",
+            "D. Ab\u00e1solo is with the Centre for Biomedical Engineering, Department of Mechanical Engineering Sciences, Faculty of Engineering and Physical Sciences, University of Surrey, Guildford, GU2 7XH, UK"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Institute for Digital Communications, School of Engineering, The University of Edinburgh, Edinburgh, U.K",
+              "institution_ids": [
+                "https://openalex.org/I98677209"
+              ]
+            },
+            {
+              "raw_affiliation_string": "D. Ab\u00e1solo is with the Centre for Biomedical Engineering, Department of Mechanical Engineering Sciences, Faculty of Engineering and Physical Sciences, University of Surrey, Guildford, GU2 7XH, UK",
+              "institution_ids": [
+                "https://openalex.org/I28290843"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "last",
+          "author": {
+            "id": "https://openalex.org/A5060254662",
+            "display_name": "Javier Escudero",
+            "orcid": "https://orcid.org/0000-0002-2105-8725",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-2105-8725"
+            ]
+          },
+          "institutions": [
+            {
+              "id": "https://openalex.org/I83123760",
+              "display_name": "Shahid Rajaee Teacher Training University",
+              "ror": "https://ror.org/02nkz4493",
+              "country_code": "IR",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I83123760"
+              ]
+            },
+            {
+              "id": "https://openalex.org/I98677209",
+              "display_name": "University of Edinburgh",
+              "ror": "https://ror.org/01nrxwf90",
+              "country_code": "GB",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I98677209"
+              ]
+            }
+          ],
+          "countries": [
+            "GB",
+            "IR"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Javier Escudero",
+          "raw_affiliation_strings": [
+            "Institute for Digital Communications, School of Engineering, The University of Edinburgh, Edinburgh, U.K",
+            "Department of Mechanical Engineering, Shahid Rajaee Teacher Training University, Tehran, Iran",
+            "Institute for Digital Commu-nications, School of Engineering, The University of Edinburgh, Edinburgh, King's Buildings, EH9 3FB, United Kingdom"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Institute for Digital Communications, School of Engineering, The University of Edinburgh, Edinburgh, U.K",
+              "institution_ids": [
+                "https://openalex.org/I98677209"
+              ]
+            },
+            {
+              "raw_affiliation_string": "Department of Mechanical Engineering, Shahid Rajaee Teacher Training University, Tehran, Iran",
+              "institution_ids": [
+                "https://openalex.org/I83123760"
+              ]
+            },
+            {
+              "raw_affiliation_string": "Institute for Digital Commu-nications, School of Engineering, The University of Edinburgh, Edinburgh, King's Buildings, EH9 3FB, United Kingdom",
+              "institution_ids": [
+                "https://openalex.org/I98677209"
+              ]
+            }
+          ]
+        }
+      ],
+      "ids": {
+        "openalex": "https://openalex.org/W2610099500",
+        "doi": "https://doi.org/10.1109/tbme.2017.2679136",
+        "mag": "2610099500",
+        "pmid": "https://pubmed.ncbi.nlm.nih.gov/28287954",
+        "arxiv": "https://arxiv.org/abs/1606.01379"
+      },
+      "abstract_inverted_index": {
+        "OBJECTIVE:": [
+          0
+        ],
+        "We": [
+          1,
+          43,
+          58
+        ],
+        "propose": [
+          2,
+          45
+        ],
+        "a": [
+          3
+        ],
+        "novel": [
+          4
+        ],
+        "complexity": [
+          5,
+          171
+        ],
+        "measure": [
+          6
+        ],
+        "to": [
+          7,
+          51,
+          91,
+          140,
+          161,
+          168,
+          182,
+          192,
+          195
+        ],
+        "overcome": [
+          8
+        ],
+        "the": [
+          9,
+          12,
+          46,
+          53,
+          84,
+          170,
+          173,
+          186
+        ],
+        "deficiencies": [
+          10
+        ],
+        "of": [
+          11,
+          55,
+          99,
+          172,
+          188,
+          199
+        ],
+        "widespread": [
+          13
+        ],
+        "and": [
+          14,
+          28,
+          62,
+          70,
+          77,
+          86,
+          95,
+          105,
+          111,
+          116,
+          124,
+          131,
+          135,
+          146,
+          153,
+          159,
+          178
+        ],
+        "powerful": [
+          15
+        ],
+        "multiscale": [
+          16
+        ],
+        "entropy": [
+          17,
+          39
+        ],
+        "(MSE),": [
+          18
+        ],
+        "including,": [
+          19
+        ],
+        "MSE": [
+          20,
+          29,
+          65,
+          104,
+          123,
+          134,
+          152
+        ],
+        "values": [
+          21
+        ],
+        "may": [
+          22
+        ],
+        "be": [
+          23,
+          183
+        ],
+        "undefined": [
+          24,
+          141
+        ],
+        "for": [
+          25,
+          32,
+          37,
+          156,
+          185
+        ],
+        "short": [
+          26,
+          110,
+          128
+        ],
+        "signals,": [
+          27,
+          129,
+          158
+        ],
+        "is": [
+          30
+        ],
+        "slow": [
+          31
+        ],
+        "real-time": [
+          33
+        ],
+        "applications.": [
+          34
+        ],
+        "METHODS:": [
+          35
+        ],
+        ")": [
+          36
+        ],
+        "sample": [
+          38
+        ],
+        "used": [
+          40,
+          204
+        ],
+        "in": [
+          41,
+          205
+        ],
+        "MSE.": [
+          42
+        ],
+        "also": [
+          44
+        ],
+        "refined": [
+          47,
+          63
+        ],
+        "composite": [
+          48,
+          64
+        ],
+        "MDE": [
+          49,
+          85,
+          115,
+          130,
+          145,
+          177
+        ],
+        "(RCMDE)": [
+          50
+        ],
+        "improve": [
+          52
+        ],
+        "stability": [
+          54
+        ],
+        "MDE.": [
+          56
+        ],
+        "RESULTS:": [
+          57
+        ],
+        "evaluate": [
+          59
+        ],
+        "MDE,": [
+          60,
+          75
+        ],
+        "RCMDE,": [
+          61,
+          76,
+          132
+        ],
+        "(RCMSE)": [
+          66
+        ],
+        "on": [
+          67
+        ],
+        "synthetic": [
+          68
+        ],
+        "signals": [
+          69,
+          101,
+          190
+        ],
+        "three": [
+          71
+        ],
+        "biomedical": [
+          72
+        ],
+        "datasets.": [
+          73
+        ],
+        "The": [
+          74,
+          143,
+          201
+        ],
+        "RCMSE": [
+          78
+        ],
+        "methods": [
+          79
+        ],
+        "show": [
+          80
+        ],
+        "similar": [
+          81
+        ],
+        "results,": [
+          82,
+          94
+        ],
+        "although": [
+          83
+        ],
+        "RCMDE": [
+          87,
+          117,
+          147,
+          179
+        ],
+        "are": [
+          88,
+          118,
+          148,
+          180,
+          208
+        ],
+        "faster,": [
+          89
+        ],
+        "lead": [
+          90,
+          139,
+          160
+        ],
+        "more": [
+          92,
+          120
+        ],
+        "stable": [
+          93,
+          121
+        ],
+        "discriminate": [
+          96
+        ],
+        "different": [
+          97,
+          197
+        ],
+        "types": [
+          98,
+          198
+        ],
+        "physiological": [
+          100,
+          165,
+          174,
+          189
+        ],
+        "better": [
+          102
+        ],
+        "than": [
+          103,
+          122,
+          151
+        ],
+        "RCMSE.": [
+          106
+        ],
+        "CONCLUSION:": [
+          107
+        ],
+        "For": [
+          108,
+          127
+        ],
+        "noisy": [
+          109
+        ],
+        "long": [
+          112,
+          157
+        ],
+        "time": [
+          113
+        ],
+        "series,": [
+          114
+        ],
+        "noticeably": [
+          119
+        ],
+        "RCMSE,": [
+          125,
+          136,
+          154
+        ],
+        "respectively.": [
+          126
+        ],
+        "unlike": [
+          133
+        ],
+        "do": [
+          137
+        ],
+        "not": [
+          138
+        ],
+        "values.": [
+          142
+        ],
+        "proposed": [
+          144
+        ],
+        "significantly": [
+          149
+        ],
+        "faster": [
+          150
+        ],
+        "especially": [
+          155
+        ],
+        "larger": [
+          162
+        ],
+        "differences": [
+          163
+        ],
+        "between": [
+          164
+        ],
+        "conditions": [
+          166
+        ],
+        "known": [
+          167
+        ],
+        "alter": [
+          169
+        ],
+        "recordings.": [
+          175
+        ],
+        "SIGNIFICANCE:": [
+          176
+        ],
+        "expected": [
+          181
+        ],
+        "useful": [
+          184
+        ],
+        "analysis": [
+          187
+        ],
+        "thanks": [
+          191
+        ],
+        "their": [
+          193
+        ],
+        "ability": [
+          194
+        ],
+        "distinguish": [
+          196
+        ],
+        "dynamics.": [
+          200
+        ],
+        "MATLAB": [
+          202
+        ],
+        "codes": [
+          203
+        ],
+        "this": [
+          206
+        ],
+        "paper": [
+          207
+        ],
+        "freely": [
+          209
+        ],
+        "available": [
+          210
+        ],
+        "at": [
+          211
+        ],
+        "http://dx.doi.org/10.7488/ds/1982.": [
+          212
+        ]
+      }
+    },
+    {
+      "id": "https://openalex.org/W2792354770",
+      "doi": "https://doi.org/10.3390/e20030210",
+      "display_name": "Amplitude- and Fluctuation-Based Dispersion Entropy",
+      "publication_year": 2018,
+      "cited_by_count": 222,
+      "primary_location": {
+        "id": "doi:10.3390/e20030210",
+        "doi": "https://doi.org/10.3390/e20030210",
+        "is_oa": true,
+        "landing_page_url": "https://doi.org/10.3390/e20030210",
+        "pdf_url": null,
+        "source": {
+          "id": "https://openalex.org/S195231649",
+          "display_name": "Entropy",
+          "issn_l": "1099-4300",
+          "issn": [
+            "1099-4300"
+          ],
+          "is_oa": true,
+          "is_in_doaj": true,
+          "is_core": true,
+          "listed_in": [
+            "anvur-class-a",
+            "anvur-scientific",
+            "cwts-core",
+            "doaj",
+            "norway-1",
+            "poland-100",
+            "russia-white-list-2",
+            "vabb-shw"
+          ],
+          "host_organization": "https://openalex.org/P4310310987",
+          "host_organization_name": "Multidisciplinary Digital Publishing Institute",
+          "host_organization_lineage": [
+            "https://openalex.org/P4310310987"
+          ],
+          "host_organization_lineage_names": [
+            "Multidisciplinary Digital Publishing Institute"
+          ],
+          "type": "journal"
+        },
+        "license": "cc-by",
+        "license_id": "https://openalex.org/licenses/cc-by",
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "Entropy",
+        "raw_type": "journal-article"
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5080730972",
+            "display_name": "Hamed Azami",
+            "orcid": "https://orcid.org/0000-0001-7612-0840",
+            "observed_orcids": [
+              "https://orcid.org/0000-0001-7612-0840"
+            ]
+          },
+          "institutions": [
+            {
+              "id": "https://openalex.org/I98677209",
+              "display_name": "University of Edinburgh",
+              "ror": "https://ror.org/01nrxwf90",
+              "country_code": "GB",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I98677209"
+              ]
+            }
+          ],
+          "countries": [
+            "GB"
+          ],
+          "is_corresponding": true,
+          "contributor_roles": [],
+          "raw_author_name": "Hamed Azami",
+          "raw_affiliation_strings": [
+            "School of Engineering, Institute for Digital Communications, University of Edinburgh, Edinburgh EH9 3FB, UK"
+          ],
+          "raw_orcid": "https://orcid.org/0000-0001-7612-0840",
+          "affiliations": [
+            {
+              "raw_affiliation_string": "School of Engineering, Institute for Digital Communications, University of Edinburgh, Edinburgh EH9 3FB, UK",
+              "institution_ids": [
+                "https://openalex.org/I98677209"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "last",
+          "author": {
+            "id": "https://openalex.org/A5060254662",
+            "display_name": "Javier Escudero",
+            "orcid": "https://orcid.org/0000-0002-2105-8725",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-2105-8725"
+            ]
+          },
+          "institutions": [
+            {
+              "id": "https://openalex.org/I98677209",
+              "display_name": "University of Edinburgh",
+              "ror": "https://ror.org/01nrxwf90",
+              "country_code": "GB",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I98677209"
+              ]
+            }
+          ],
+          "countries": [
+            "GB"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Javier Escudero",
+          "raw_affiliation_strings": [
+            "School of Engineering, Institute for Digital Communications, University of Edinburgh, Edinburgh EH9 3FB, UK"
+          ],
+          "raw_orcid": "https://orcid.org/0000-0002-2105-8725",
+          "affiliations": [
+            {
+              "raw_affiliation_string": "School of Engineering, Institute for Digital Communications, University of Edinburgh, Edinburgh EH9 3FB, UK",
+              "institution_ids": [
+                "https://openalex.org/I98677209"
+              ]
+            }
+          ]
+        }
+      ],
+      "ids": {
+        "openalex": "https://openalex.org/W2792354770",
+        "doi": "https://doi.org/10.3390/e20030210",
+        "mag": "2792354770",
+        "pmid": "https://pubmed.ncbi.nlm.nih.gov/33265301",
+        "pmcid": "https://www.ncbi.nlm.nih.gov/pmc/articles/7512725"
+      },
+      "abstract_inverted_index": {
+        "Dispersion": [
+          0
+        ],
+        "entropy": [
+          1,
+          7,
+          153
+        ],
+        "(DispEn)": [
+          2
+        ],
+        "is": [
+          3,
+          17,
+          134
+        ],
+        "a": [
+          4,
+          36,
+          82,
+          168
+        ],
+        "recently": [
+          5
+        ],
+        "introduced": [
+          6,
+          102
+        ],
+        "metric": [
+          8
+        ],
+        "to": [
+          9,
+          73,
+          84,
+          103,
+          139,
+          148,
+          160
+        ],
+        "quantify": [
+          10
+        ],
+        "the": [
+          11,
+          29,
+          40,
+          53,
+          66,
+          88,
+          94,
+          113,
+          135,
+          144,
+          165
+        ],
+        "uncertainty": [
+          12
+        ],
+        "of": [
+          13,
+          31,
+          42,
+          55,
+          68,
+          71,
+          90,
+          115,
+          143,
+          167,
+          171
+        ],
+        "time": [
+          14,
+          32,
+          91,
+          108,
+          173
+        ],
+        "series.": [
+          15,
+          33,
+          92,
+          109,
+          174
+        ],
+        "It": [
+          16,
+          34
+        ],
+        "fast": [
+          18
+        ],
+        "and,": [
+          19
+        ],
+        "so": [
+          20
+        ],
+        "far,": [
+          21
+        ],
+        "it": [
+          22
+        ],
+        "has": [
+          23,
+          45
+        ],
+        "demonstrated": [
+          24
+        ],
+        "very": [
+          25
+        ],
+        "good": [
+          26
+        ],
+        "performance": [
+          27,
+          114
+        ],
+        "in": [
+          28,
+          61,
+          179
+        ],
+        "characterisation": [
+          30
+        ],
+        "includes": [
+          35
+        ],
+        "mapping": [
+          37,
+          59
+        ],
+        "step,": [
+          38
+        ],
+        "but": [
+          39
+        ],
+        "effect": [
+          41,
+          54
+        ],
+        "different": [
+          43,
+          69
+        ],
+        "mappings": [
+          44
+        ],
+        "not": [
+          46
+        ],
+        "been": [
+          47
+        ],
+        "studied": [
+          48
+        ],
+        "yet.": [
+          49
+        ],
+        "Here,": [
+          50
+        ],
+        "we": [
+          51,
+          76,
+          111
+        ],
+        "investigate": [
+          52
+        ],
+        "linear": [
+          56
+        ],
+        "and": [
+          57,
+          96,
+          122,
+          156
+        ],
+        "nonlinear": [
+          58
+        ],
+        "approaches": [
+          60
+        ],
+        "DispEn.": [
+          62
+        ],
+        "We": [
+          63
+        ],
+        "also": [
+          64
+        ],
+        "inspect": [
+          65
+        ],
+        "sensitivity": [
+          67
+        ],
+        "parameters": [
+          70
+        ],
+        "DispEn": [
+          72,
+          79,
+          133,
+          155
+        ],
+        "noise.": [
+          74
+        ],
+        "Moreover,": [
+          75
+        ],
+        "develop": [
+          77
+        ],
+        "fluctuation-based": [
+          78,
+          97
+        ],
+        "(FDispEn)": [
+          80
+        ],
+        "as": [
+          81
+        ],
+        "measure": [
+          83
+        ],
+        "deal": [
+          85
+        ],
+        "with": [
+          86
+        ],
+        "only": [
+          87
+        ],
+        "fluctuations": [
+          89
+        ],
+        "Furthermore,": [
+          93
+        ],
+        "original": [
+          95
+        ],
+        "forbidden": [
+          98
+        ],
+        "dispersion": [
+          99
+        ],
+        "patterns": [
+          100
+        ],
+        "are": [
+          101,
+          158,
+          182
+        ],
+        "discriminate": [
+          104
+        ],
+        "deterministic": [
+          105
+        ],
+        "from": [
+          106
+        ],
+        "stochastic": [
+          107
+        ],
+        "Finally,": [
+          110
+        ],
+        "compare": [
+          112
+        ],
+        "DispEn,": [
+          116
+        ],
+        "FDispEn,": [
+          117
+        ],
+        "permutation": [
+          118
+        ],
+        "entropy,": [
+          119,
+          121
+        ],
+        "sample": [
+          120
+        ],
+        "Lempel-Ziv": [
+          123
+        ],
+        "complexity": [
+          124
+        ],
+        "on": [
+          125
+        ],
+        "two": [
+          126
+        ],
+        "physiological": [
+          127
+        ],
+        "datasets.": [
+          128
+        ],
+        "The": [
+          129,
+          175
+        ],
+        "results": [
+          130
+        ],
+        "show": [
+          131
+        ],
+        "that": [
+          132
+        ],
+        "most": [
+          136
+        ],
+        "consistent": [
+          137
+        ],
+        "technique": [
+          138
+        ],
+        "distinguish": [
+          140
+        ],
+        "various": [
+          141
+        ],
+        "dynamics": [
+          142
+        ],
+        "biomedical": [
+          145
+        ],
+        "signals.": [
+          146
+        ],
+        "Due": [
+          147
+        ],
+        "their": [
+          149
+        ],
+        "advantages": [
+          150
+        ],
+        "over": [
+          151
+        ],
+        "existing": [
+          152
+        ],
+        "methods,": [
+          154
+        ],
+        "FDispEn": [
+          157
+        ],
+        "expected": [
+          159
+        ],
+        "be": [
+          161
+        ],
+        "broadly": [
+          162
+        ],
+        "used": [
+          163,
+          178
+        ],
+        "for": [
+          164
+        ],
+        "characterization": [
+          166
+        ],
+        "wide": [
+          169
+        ],
+        "variety": [
+          170
+        ],
+        "real-world": [
+          172
+        ],
+        "MATLAB": [
+          176
+        ],
+        "codes": [
+          177
+        ],
+        "this": [
+          180
+        ],
+        "paper": [
+          181
+        ],
+        "freely": [
+          183
+        ],
+        "available": [
+          184
+        ],
+        "at": [
+          185
+        ],
+        "http://dx.doi.org/10.7488/ds/2326.": [
+          186
+        ]
+      }
+    },
+    {
+      "id": "https://openalex.org/W2318640187",
+      "doi": "https://doi.org/10.1103/physreve.85.021906",
+      "display_name": "Modified permutation-entropy analysis of heartbeat dynamics",
+      "publication_year": 2012,
+      "cited_by_count": 212,
+      "primary_location": {
+        "id": "doi:10.1103/physreve.85.021906",
+        "doi": "https://doi.org/10.1103/physreve.85.021906",
+        "is_oa": false,
+        "landing_page_url": "https://doi.org/10.1103/physreve.85.021906",
+        "pdf_url": null,
+        "source": {
+          "id": "https://openalex.org/S35412551",
+          "display_name": "Physical Review E",
+          "issn_l": "1539-3755",
+          "issn": [
+            "1539-3755",
+            "1550-2376"
+          ],
+          "is_oa": false,
+          "is_in_doaj": false,
+          "is_core": true,
+          "listed_in": [
+            "anvur-scientific",
+            "cwts-core",
+            "vabb-shw"
+          ],
+          "host_organization": "https://openalex.org/P4310320261",
+          "host_organization_name": "American Physical Society",
+          "host_organization_lineage": [
+            "https://openalex.org/P4310320261"
+          ],
+          "host_organization_lineage_names": [
+            "American Physical Society"
+          ],
+          "type": "journal"
+        },
+        "license": null,
+        "license_id": null,
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "Physical Review E",
+        "raw_type": "journal-article"
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5079677802",
+            "display_name": "Chunhua Bian",
+            "orcid": null,
+            "observed_orcids": []
+          },
+          "institutions": [
+            {
+              "id": "https://openalex.org/I881766915",
+              "display_name": "Nanjing University",
+              "ror": "https://ror.org/01rxvg760",
+              "country_code": "CN",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I881766915"
+              ]
+            }
+          ],
+          "countries": [
+            "CN"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Chunhua Bian",
+          "raw_affiliation_strings": [
+            "School of Electronic Science and Engineering, Nanjing University, Nanjing 210093, China"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "School of Electronic Science and Engineering, Nanjing University, Nanjing 210093, China",
+              "institution_ids": [
+                "https://openalex.org/I881766915"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5102013455",
+            "display_name": "Qin Chang",
+            "orcid": "https://orcid.org/0000-0002-0718-1583",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-0718-1583"
+            ]
+          },
+          "institutions": [
+            {
+              "id": "https://openalex.org/I881766915",
+              "display_name": "Nanjing University",
+              "ror": "https://ror.org/01rxvg760",
+              "country_code": "CN",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I881766915"
+              ]
+            }
+          ],
+          "countries": [
+            "CN"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Chang Qin",
+          "raw_affiliation_strings": [
+            "School of Electronic Science and Engineering, Nanjing University, Nanjing 210093, China"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "School of Electronic Science and Engineering, Nanjing University, Nanjing 210093, China",
+              "institution_ids": [
+                "https://openalex.org/I881766915"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5059253214",
+            "display_name": "Qianli D. Y. Ma",
+            "orcid": "https://orcid.org/0000-0001-9494-0244",
+            "observed_orcids": [
+              "https://orcid.org/0000-0001-9494-0244"
+            ]
+          },
+          "institutions": [
+            {
+              "id": "https://openalex.org/I1283280774",
+              "display_name": "Brigham and Women's Hospital",
+              "ror": "https://ror.org/04b6nzv94",
+              "country_code": "US",
+              "type": "healthcare",
+              "lineage": [
+                "https://openalex.org/I121934306",
+                "https://openalex.org/I1283280774",
+                "https://openalex.org/I48633490"
+              ]
+            },
+            {
+              "id": "https://openalex.org/I136199984",
+              "display_name": "Harvard University",
+              "ror": "https://ror.org/03vek6s52",
+              "country_code": "US",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I136199984"
+              ]
+            },
+            {
+              "id": "https://openalex.org/I41198531",
+              "display_name": "Nanjing University of Posts and Telecommunications",
+              "ror": "https://ror.org/043bpky34",
+              "country_code": "CN",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I41198531"
+              ]
+            }
+          ],
+          "countries": [
+            "CN",
+            "US"
+          ],
+          "is_corresponding": true,
+          "contributor_roles": [],
+          "raw_author_name": "Qianli D. Y. Ma",
+          "raw_affiliation_strings": [
+            "College of Geography and Biological Information, Nanjing University of Posts and Telecommunications, Nanjing 210003, China",
+            "Harvard Medical School and Division of Sleep Medicine, Brigham & Women's Hospital, Boston, Massachusetts 02215, USA"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "College of Geography and Biological Information, Nanjing University of Posts and Telecommunications, Nanjing 210003, China",
+              "institution_ids": [
+                "https://openalex.org/I41198531"
+              ]
+            },
+            {
+              "raw_affiliation_string": "Harvard Medical School and Division of Sleep Medicine, Brigham & Women's Hospital, Boston, Massachusetts 02215, USA",
+              "institution_ids": [
+                "https://openalex.org/I1283280774",
+                "https://openalex.org/I136199984"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "last",
+          "author": {
+            "id": "https://openalex.org/A5034410301",
+            "display_name": "Qinghong Shen",
+            "orcid": "https://orcid.org/0000-0003-3104-8659",
+            "observed_orcids": [
+              "https://orcid.org/0000-0003-3104-8659"
+            ]
+          },
+          "institutions": [
+            {
+              "id": "https://openalex.org/I881766915",
+              "display_name": "Nanjing University",
+              "ror": "https://ror.org/01rxvg760",
+              "country_code": "CN",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I881766915"
+              ]
+            }
+          ],
+          "countries": [
+            "CN"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Qinghong Shen",
+          "raw_affiliation_strings": [
+            "School of Electronic Science and Engineering, Nanjing University, Nanjing 210093, China"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "School of Electronic Science and Engineering, Nanjing University, Nanjing 210093, China",
+              "institution_ids": [
+                "https://openalex.org/I881766915"
+              ]
+            }
+          ]
+        }
+      ],
+      "ids": {
+        "openalex": "https://openalex.org/W2318640187",
+        "doi": "https://doi.org/10.1103/physreve.85.021906",
+        "mag": "2318640187",
+        "pmid": "https://pubmed.ncbi.nlm.nih.gov/22463243"
+      },
+      "abstract_inverted_index": {
+        "Heart": [
+          0
+        ],
+        "rate": [
+          1
+        ],
+        "variability": [
+          2
+        ],
+        "(HRV)": [
+          3
+        ],
+        "contains": [
+          4
+        ],
+        "important": [
+          5
+        ],
+        "information": [
+          6
+        ],
+        "about": [
+          7
+        ],
+        "the": [
+          8,
+          11,
+          74,
+          119,
+          137,
+          145,
+          159,
+          171,
+          175,
+          191,
+          196,
+          215,
+          219,
+          231,
+          238
+        ],
+        "modulation": [
+          9
+        ],
+        "of": [
+          10,
+          16,
+          66,
+          99,
+          133,
+          144,
+          185,
+          190,
+          198,
+          233
+        ],
+        "cardiovascular": [
+          12
+        ],
+        "system.": [
+          13
+        ],
+        "Various": [
+          14
+        ],
+        "methods": [
+          15
+        ],
+        "nonlinear": [
+          17
+        ],
+        "dynamics": [
+          18
+        ],
+        "(e.g.,": [
+          19,
+          26
+        ],
+        "estimating": [
+          20
+        ],
+        "Lyapunov": [
+          21
+        ],
+        "exponents)": [
+          22
+        ],
+        "and": [
+          23,
+          54,
+          88,
+          225
+        ],
+        "complexity": [
+          24,
+          232
+        ],
+        "measures": [
+          25
+        ],
+        "correlation": [
+          27
+        ],
+        "dimension": [
+          28
+        ],
+        "or": [
+          29,
+          101,
+          136,
+          155
+        ],
+        "entropies)": [
+          30
+        ],
+        "have": [
+          31
+        ],
+        "been": [
+          32,
+          44
+        ],
+        "applied": [
+          33
+        ],
+        "to": [
+          34,
+          51,
+          96,
+          108,
+          129,
+          152,
+          195,
+          217
+        ],
+        "HRV": [
+          35,
+          199,
+          220,
+          234
+        ],
+        "analysis.": [
+          36
+        ],
+        "Permutation": [
+          37
+        ],
+        "entropy,": [
+          38
+        ],
+        "which": [
+          39
+        ],
+        "was": [
+          40
+        ],
+        "proposed": [
+          41,
+          167
+        ],
+        "recently,": [
+          42
+        ],
+        "has": [
+          43,
+          79
+        ],
+        "widely": [
+          45
+        ],
+        "used": [
+          46
+        ],
+        "in": [
+          47,
+          112
+        ],
+        "many": [
+          48
+        ],
+        "fields": [
+          49
+        ],
+        "due": [
+          50
+        ],
+        "its": [
+          52
+        ],
+        "conceptual": [
+          53
+        ],
+        "computational": [
+          55
+        ],
+        "simplicity.": [
+          56
+        ],
+        "It": [
+          57,
+          228
+        ],
+        "maps": [
+          58
+        ],
+        "a": [
+          59,
+          63,
+          80,
+          113,
+          130,
+          162,
+          181
+        ],
+        "time": [
+          60,
+          75,
+          121
+        ],
+        "series": [
+          61,
+          76,
+          122
+        ],
+        "onto": [
+          62,
+          174
+        ],
+        "symbolic": [
+          64
+        ],
+        "sequence": [
+          65,
+          114
+        ],
+        "permutation": [
+          67,
+          71,
+          164,
+          193,
+          210,
+          240
+        ],
+        "ranks.": [
+          68
+        ],
+        "The": [
+          69,
+          188
+        ],
+        "original": [
+          70,
+          239
+        ],
+        "entropy": [
+          72,
+          165,
+          194,
+          211
+        ],
+        "assumes": [
+          73
+        ],
+        "under": [
+          77,
+          222
+        ],
+        "study": [
+          78
+        ],
+        "continuous": [
+          81
+        ],
+        "distribution,": [
+          82
+        ],
+        "thus": [
+          83
+        ],
+        "equal": [
+          84,
+          134,
+          172
+        ],
+        "values": [
+          85
+        ],
+        "are": [
+          86
+        ],
+        "rare": [
+          87
+        ],
+        "can": [
+          89,
+          212,
+          229
+        ],
+        "be": [
+          90,
+          150
+        ],
+        "ignored": [
+          91
+        ],
+        "by": [
+          92,
+          103,
+          169
+        ],
+        "ranking": [
+          93
+        ],
+        "them": [
+          94
+        ],
+        "according": [
+          95
+        ],
+        "their": [
+          97
+        ],
+        "order": [
+          98
+        ],
+        "emergence,": [
+          100
+        ],
+        "broken": [
+          102
+        ],
+        "adding": [
+          104
+        ],
+        "small": [
+          105
+        ],
+        "random": [
+          106
+        ],
+        "perturbations": [
+          107
+        ],
+        "ensure": [
+          109
+        ],
+        "every": [
+          110
+        ],
+        "symbol": [
+          111,
+          177
+        ],
+        "is": [
+          115,
+          123,
+          166,
+          200
+        ],
+        "different.": [
+          116
+        ],
+        "However,": [
+          117
+        ],
+        "when": [
+          118
+        ],
+        "observed": [
+          120
+        ],
+        "digitized": [
+          124
+        ],
+        "with": [
+          125
+        ],
+        "lower": [
+          126
+        ],
+        "resolution": [
+          127
+        ],
+        "leading": [
+          128
+        ],
+        "greater": [
+          131
+        ],
+        "number": [
+          132
+        ],
+        "values,": [
+          135
+        ],
+        "equalities": [
+          138
+        ],
+        "represent": [
+          139
+        ],
+        "certain": [
+          140
+        ],
+        "characteristic": [
+          141
+        ],
+        "sequential": [
+          142
+        ],
+        "patterns": [
+          143
+        ],
+        "system,": [
+          146
+        ],
+        "it": [
+          147
+        ],
+        "may": [
+          148
+        ],
+        "not": [
+          149
+        ],
+        "rational": [
+          151
+        ],
+        "simply": [
+          153
+        ],
+        "ignore": [
+          154
+        ],
+        "break": [
+          156
+        ],
+        "them.": [
+          157
+        ],
+        "In": [
+          158
+        ],
+        "present": [
+          160
+        ],
+        "paper,": [
+          161
+        ],
+        "modified": [
+          163,
+          192,
+          209
+        ],
+        "that,": [
+          168
+        ],
+        "mapping": [
+          170
+        ],
+        "value": [
+          173
+        ],
+        "same": [
+          176
+        ],
+        "(rank),": [
+          178
+        ],
+        "allows": [
+          179
+        ],
+        "for": [
+          180
+        ],
+        "more": [
+          182,
+          235
+        ],
+        "accurate": [
+          183
+        ],
+        "characterization": [
+          184
+        ],
+        "system": [
+          186
+        ],
+        "states.": [
+          187
+        ],
+        "application": [
+          189
+        ],
+        "analysis": [
+          197
+        ],
+        "investigated": [
+          201
+        ],
+        "using": [
+          202
+        ],
+        "clinically": [
+          203
+        ],
+        "collected": [
+          204
+        ],
+        "data.": [
+          205
+        ],
+        "Results": [
+          206
+        ],
+        "show": [
+          207
+        ],
+        "that": [
+          208
+        ],
+        "greatly": [
+          213
+        ],
+        "improve": [
+          214
+        ],
+        "ability": [
+          216
+        ],
+        "distinguish": [
+          218
+        ],
+        "signals": [
+          221
+        ],
+        "different": [
+          223
+        ],
+        "physiological": [
+          224
+        ],
+        "pathological": [
+          226
+        ],
+        "conditions.": [
+          227
+        ],
+        "characterize": [
+          230
+        ],
+        "effectively": [
+          236
+        ],
+        "than": [
+          237
+        ],
+        "entropy.": [
+          241
+        ]
+      }
+    },
+    {
+      "id": "https://openalex.org/W2280719928",
+      "doi": "https://doi.org/10.1016/j.cmpb.2016.02.008",
+      "display_name": "Amplitude-aware permutation entropy: Illustration in spike detection and signal segmentation",
+      "publication_year": 2016,
+      "cited_by_count": 200,
+      "primary_location": {
+        "id": "doi:10.1016/j.cmpb.2016.02.008",
+        "doi": "https://doi.org/10.1016/j.cmpb.2016.02.008",
+        "is_oa": false,
+        "landing_page_url": "https://doi.org/10.1016/j.cmpb.2016.02.008",
+        "pdf_url": null,
+        "source": {
+          "id": "https://openalex.org/S138959710",
+          "display_name": "Computer Methods and Programs in Biomedicine",
+          "issn_l": "0169-2607",
+          "issn": [
+            "0169-2607",
+            "1872-7565"
+          ],
+          "is_oa": false,
+          "is_in_doaj": false,
+          "is_core": true,
+          "listed_in": [
+            "anvur-scientific",
+            "cwts-core",
+            "dongbi-b",
+            "doyens",
+            "jufo-1",
+            "ki-jl-1",
+            "medline",
+            "norway-1",
+            "poland-100",
+            "russia-white-list-1",
+            "vabb-shw"
+          ],
+          "host_organization": "https://openalex.org/P4310320990",
+          "host_organization_name": "Elsevier BV",
+          "host_organization_lineage": [
+            "https://openalex.org/P4310320990"
+          ],
+          "host_organization_lineage_names": [
+            "Elsevier BV"
+          ],
+          "type": "journal"
+        },
+        "license": null,
+        "license_id": null,
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "Computer Methods and Programs in Biomedicine",
+        "raw_type": "journal-article"
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5080730972",
+            "display_name": "Hamed Azami",
+            "orcid": "https://orcid.org/0000-0001-7612-0840",
+            "observed_orcids": [
+              "https://orcid.org/0000-0001-7612-0840"
+            ]
+          },
+          "institutions": [
+            {
+              "id": "https://openalex.org/I98677209",
+              "display_name": "University of Edinburgh",
+              "ror": "https://ror.org/01nrxwf90",
+              "country_code": "GB",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I98677209"
+              ]
+            }
+          ],
+          "countries": [
+            "GB"
+          ],
+          "is_corresponding": true,
+          "contributor_roles": [],
+          "raw_author_name": "Hamed Azami",
+          "raw_affiliation_strings": [
+            "Institute for Digital Communications, School of Engineering, University of Edinburgh, King's Buildings, Edinburgh EH9 3JL, UK. Electronic address: hamed.azami@ed.ac.uk",
+            "Institute for Digital Communications, School of Engineering, University of Edinburgh, King's Buildings, Edinburgh EH9 3JL, UK"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Institute for Digital Communications, School of Engineering, University of Edinburgh, King's Buildings, Edinburgh EH9 3JL, UK. Electronic address: hamed.azami@ed.ac.uk",
+              "institution_ids": [
+                "https://openalex.org/I98677209"
+              ]
+            },
+            {
+              "raw_affiliation_string": "Institute for Digital Communications, School of Engineering, University of Edinburgh, King's Buildings, Edinburgh EH9 3JL, UK",
+              "institution_ids": [
+                "https://openalex.org/I98677209"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "last",
+          "author": {
+            "id": "https://openalex.org/A5060254662",
+            "display_name": "Javier Escudero",
+            "orcid": "https://orcid.org/0000-0002-2105-8725",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-2105-8725"
+            ]
+          },
+          "institutions": [
+            {
+              "id": "https://openalex.org/I98677209",
+              "display_name": "University of Edinburgh",
+              "ror": "https://ror.org/01nrxwf90",
+              "country_code": "GB",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I98677209"
+              ]
+            }
+          ],
+          "countries": [
+            "GB"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Javier Escudero",
+          "raw_affiliation_strings": [
+            "Institute for Digital Communications, School of Engineering, University of Edinburgh, King's Buildings, Edinburgh EH9 3JL, UK. Electronic address: javier.escudero@ed.ac.uk",
+            "Institute for Digital Communications, School of Engineering, University of Edinburgh, King's Buildings, Edinburgh EH9 3JL, UK"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Institute for Digital Communications, School of Engineering, University of Edinburgh, King's Buildings, Edinburgh EH9 3JL, UK. Electronic address: javier.escudero@ed.ac.uk",
+              "institution_ids": [
+                "https://openalex.org/I98677209"
+              ]
+            },
+            {
+              "raw_affiliation_string": "Institute for Digital Communications, School of Engineering, University of Edinburgh, King's Buildings, Edinburgh EH9 3JL, UK",
+              "institution_ids": [
+                "https://openalex.org/I98677209"
+              ]
+            }
+          ]
+        }
+      ],
+      "ids": {
+        "openalex": "https://openalex.org/W2280719928",
+        "doi": "https://doi.org/10.1016/j.cmpb.2016.02.008",
+        "mag": "2280719928",
+        "pmid": "https://pubmed.ncbi.nlm.nih.gov/27040830"
+      },
+      "abstract_inverted_index": null
+    },
+    {
+      "id": "https://openalex.org/W3210357390",
+      "doi": "https://doi.org/10.1371/journal.pone.0259448",
+      "display_name": "EntropyHub: An open-source toolkit for entropic time series analysis",
+      "publication_year": 2021,
+      "cited_by_count": 163,
+      "primary_location": {
+        "id": "doi:10.1371/journal.pone.0259448",
+        "doi": "https://doi.org/10.1371/journal.pone.0259448",
+        "is_oa": true,
+        "landing_page_url": "https://doi.org/10.1371/journal.pone.0259448",
+        "pdf_url": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0259448&type=printable",
+        "source": {
+          "id": "https://openalex.org/S202381698",
+          "display_name": "PLoS ONE",
+          "issn_l": "1932-6203",
+          "issn": [
+            "1932-6203"
+          ],
+          "is_oa": true,
+          "is_in_doaj": true,
+          "is_core": true,
+          "listed_in": [
+            "anvur-class-a",
+            "anvur-scientific",
+            "cwts-core",
+            "doaj",
+            "dongbi-c",
+            "doyens",
+            "erih-plus",
+            "jufo-1",
+            "ki-jl-1",
+            "medline",
+            "norway-1",
+            "poland-100",
+            "russia-white-list-1",
+            "vabb-shw"
+          ],
+          "host_organization": "https://openalex.org/P4310315706",
+          "host_organization_name": "Public Library of Science",
+          "host_organization_lineage": [
+            "https://openalex.org/P4310315706"
+          ],
+          "host_organization_lineage_names": [
+            "Public Library of Science"
+          ],
+          "type": "journal"
+        },
+        "license": "cc-by",
+        "license_id": "https://openalex.org/licenses/cc-by",
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "PLOS ONE",
+        "raw_type": "journal-article"
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5082214138",
+            "display_name": "Matthew W. Flood",
+            "orcid": "https://orcid.org/0000-0002-5674-424X",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-5674-424X"
+            ]
+          },
+          "institutions": [
+            {
+              "id": "https://openalex.org/I4210101141",
+              "display_name": "Luxembourg Institute of Health",
+              "ror": "https://ror.org/012m8gv78",
+              "country_code": "LU",
+              "type": "nonprofit",
+              "lineage": [
+                "https://openalex.org/I4210101141"
+              ]
+            }
+          ],
+          "countries": [
+            "LU"
+          ],
+          "is_corresponding": true,
+          "contributor_roles": [
+            {
+              "id": "https://openalex.org/contributor-roles/conceptualization",
+              "display_name": "Conceptualization"
+            },
+            {
+              "id": "https://openalex.org/contributor-roles/investigation",
+              "display_name": "Investigation"
+            },
+            {
+              "id": "https://openalex.org/contributor-roles/methodology",
+              "display_name": "Methodology"
+            },
+            {
+              "id": "https://openalex.org/contributor-roles/project-administration",
+              "display_name": "Project administration"
+            },
+            {
+              "id": "https://openalex.org/contributor-roles/resources",
+              "display_name": "Resources"
+            },
+            {
+              "id": "https://openalex.org/contributor-roles/software",
+              "display_name": "Software"
+            },
+            {
+              "id": "https://openalex.org/contributor-roles/supervision",
+              "display_name": "Supervision"
+            },
+            {
+              "id": "https://openalex.org/contributor-roles/validation",
+              "display_name": "Validation"
+            },
+            {
+              "id": "https://openalex.org/contributor-roles/visualization",
+              "display_name": "Visualization"
+            },
+            {
+              "id": "https://openalex.org/contributor-roles/writing-original-draft",
+              "display_name": "Writing \u2013 original draft"
+            },
+            {
+              "id": "https://openalex.org/contributor-roles/writing-review-editing",
+              "display_name": "Writing \u2013 review & editing"
+            }
+          ],
+          "raw_author_name": "Matthew W. Flood",
+          "raw_affiliation_strings": [
+            "Human Motion, Orthopaedics, Sports Medicine and Digital Methods (HOSD), Luxembourg Institute of Health (LIH), Eich, Luxembourg"
+          ],
+          "raw_orcid": "https://orcid.org/0000-0002-5674-424X",
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Human Motion, Orthopaedics, Sports Medicine and Digital Methods (HOSD), Luxembourg Institute of Health (LIH), Eich, Luxembourg",
+              "institution_ids": [
+                "https://openalex.org/I4210101141"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "last",
+          "author": {
+            "id": "https://openalex.org/A5029252814",
+            "display_name": "Bernd P. Grimm",
+            "orcid": "https://orcid.org/0000-0003-4585-4643",
+            "observed_orcids": [
+              "https://orcid.org/0000-0003-4585-4643"
+            ]
+          },
+          "institutions": [
+            {
+              "id": "https://openalex.org/I4210101141",
+              "display_name": "Luxembourg Institute of Health",
+              "ror": "https://ror.org/012m8gv78",
+              "country_code": "LU",
+              "type": "nonprofit",
+              "lineage": [
+                "https://openalex.org/I4210101141"
+              ]
+            }
+          ],
+          "countries": [
+            "LU"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [
+            {
+              "id": "https://openalex.org/contributor-roles/writing-review-editing",
+              "display_name": "Writing \u2013 review & editing"
+            }
+          ],
+          "raw_author_name": "Bernd Grimm",
+          "raw_affiliation_strings": [
+            "Human Motion, Orthopaedics, Sports Medicine and Digital Methods (HOSD), Luxembourg Institute of Health (LIH), Eich, Luxembourg"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Human Motion, Orthopaedics, Sports Medicine and Digital Methods (HOSD), Luxembourg Institute of Health (LIH), Eich, Luxembourg",
+              "institution_ids": [
+                "https://openalex.org/I4210101141"
+              ]
+            }
+          ]
+        }
+      ],
+      "ids": {
+        "openalex": "https://openalex.org/W3210357390",
+        "doi": "https://doi.org/10.1371/journal.pone.0259448",
+        "mag": "3210357390",
+        "pmid": "https://pubmed.ncbi.nlm.nih.gov/34735497",
+        "pmcid": "https://www.ncbi.nlm.nih.gov/pmc/articles/8568273"
+      },
+      "abstract_inverted_index": {
+        "An": [
+          0
+        ],
+        "increasing": [
+          1
+        ],
+        "number": [
+          2,
+          170
+        ],
+        "of": [
+          3,
+          17,
+          26,
+          75,
+          126,
+          153,
+          171,
+          190,
+          195,
+          238
+        ],
+        "studies": [
+          4
+        ],
+        "across": [
+          5
+        ],
+        "many": [
+          6,
+          47,
+          244
+        ],
+        "research": [
+          7
+        ],
+        "fields": [
+          8
+        ],
+        "from": [
+          9
+        ],
+        "biomedical": [
+          10
+        ],
+        "engineering": [
+          11
+        ],
+        "to": [
+          12,
+          19,
+          36,
+          83,
+          178,
+          241
+        ],
+        "finance": [
+          13
+        ],
+        "are": [
+          14,
+          94,
+          197
+        ],
+        "employing": [
+          15
+        ],
+        "measures": [
+          16
+        ],
+        "entropy": [
+          18,
+          92,
+          114,
+          184,
+          246
+        ],
+        "quantify": [
+          20
+        ],
+        "the": [
+          21,
+          57,
+          61,
+          102,
+          176,
+          183,
+          201,
+          206,
+          226,
+          243
+        ],
+        "regularity,": [
+          22
+        ],
+        "variability": [
+          23
+        ],
+        "or": [
+          24,
+          106,
+          121
+        ],
+        "randomness": [
+          25
+        ],
+        "time": [
+          27,
+          66,
+          138,
+          258
+        ],
+        "series": [
+          28,
+          67,
+          139,
+          259
+        ],
+        "and": [
+          29,
+          39,
+          68,
+          144,
+          164,
+          193,
+          214,
+          233,
+          262
+        ],
+        "image": [
+          30,
+          69
+        ],
+        "data.": [
+          31
+        ],
+        "Entropy,": [
+          32
+        ],
+        "as": [
+          33,
+          117,
+          223,
+          225
+        ],
+        "it": [
+          34
+        ],
+        "relates": [
+          35
+        ],
+        "information": [
+          37
+        ],
+        "theory": [
+          38
+        ],
+        "dynamical": [
+          40
+        ],
+        "systems": [
+          41
+        ],
+        "theory,": [
+          42
+        ],
+        "can": [
+          43
+        ],
+        "be": [
+          44
+        ],
+        "estimated": [
+          45
+        ],
+        "in": [
+          46,
+          56,
+          64,
+          141,
+          182,
+          200
+        ],
+        "ways,": [
+          48
+        ],
+        "with": [
+          49,
+          211
+        ],
+        "newly": [
+          50
+        ],
+        "developed": [
+          51
+        ],
+        "methods": [
+          52,
+          247
+        ],
+        "being": [
+          53
+        ],
+        "continuously": [
+          54
+        ],
+        "introduced": [
+          55
+        ],
+        "scientific": [
+          58
+        ],
+        "literature.": [
+          59
+        ],
+        "Despite": [
+          60
+        ],
+        "growing": [
+          62
+        ],
+        "interest": [
+          63
+        ],
+        "entropic": [
+          65,
+          137,
+          257
+        ],
+        "analysis,": [
+          70
+        ],
+        "there": [
+          71
+        ],
+        "is": [
+          72,
+          219,
+          240
+        ],
+        "a": [
+          73,
+          169
+        ],
+        "shortage": [
+          74
+        ],
+        "validated,": [
+          76
+        ],
+        "open-source": [
+          77,
+          133
+        ],
+        "software": [
+          78
+        ],
+        "tools": [
+          79,
+          253
+        ],
+        "that": [
+          80,
+          174,
+          254
+        ],
+        "enable": [
+          81
+        ],
+        "researchers": [
+          82
+        ],
+        "apply": [
+          84
+        ],
+        "these": [
+          85
+        ],
+        "methods.": [
+          86
+        ],
+        "To": [
+          87
+        ],
+        "date,": [
+          88
+        ],
+        "packages": [
+          89
+        ],
+        "for": [
+          90,
+          111,
+          135,
+          158,
+          187,
+          230
+        ],
+        "performing": [
+          91,
+          136
+        ],
+        "analysis": [
+          93,
+          140,
+          260
+        ],
+        "often": [
+          95
+        ],
+        "run": [
+          96
+        ],
+        "using": [
+          97
+        ],
+        "graphical": [
+          98
+        ],
+        "user": [
+          99,
+          177
+        ],
+        "interfaces,": [
+          100
+        ],
+        "lack": [
+          101
+        ],
+        "necessary": [
+          103
+        ],
+        "supporting": [
+          104,
+          202
+        ],
+        "documentation,": [
+          105,
+          203
+        ],
+        "do": [
+          107
+        ],
+        "not": [
+          108
+        ],
+        "include": [
+          109
+        ],
+        "functions": [
+          110,
+          157
+        ],
+        "more": [
+          112,
+          154
+        ],
+        "advanced": [
+          113,
+          256
+        ],
+        "methods,": [
+          115
+        ],
+        "such": [
+          116
+        ],
+        "cross-entropy,": [
+          118
+        ],
+        "multiscale": [
+          119,
+          162
+        ],
+        "cross-entropy": [
+          120
+        ],
+        "bidimensional": [
+          122,
+          165
+        ],
+        "entropy.": [
+          123
+        ],
+        "In": [
+          124
+        ],
+        "light": [
+          125
+        ],
+        "this,": [
+          127
+        ],
+        "this": [
+          128
+        ],
+        "paper": [
+          129
+        ],
+        "introduces": [
+          130
+        ],
+        "EntropyHub,": [
+          131
+        ],
+        "an": [
+          132,
+          150
+        ],
+        "toolkit": [
+          134
+        ],
+        "MATLAB,": [
+          142,
+          231
+        ],
+        "Python": [
+          143,
+          232
+        ],
+        "Julia.": [
+          145
+        ],
+        "EntropyHub": [
+          146,
+          207,
+          218,
+          239
+        ],
+        "(version": [
+          147
+        ],
+        "0.1)": [
+          148
+        ],
+        "provides": [
+          149
+        ],
+        "extensive": [
+          151
+        ],
+        "range": [
+          152
+        ],
+        "than": [
+          155
+        ],
+        "forty": [
+          156
+        ],
+        "estimating": [
+          159
+        ],
+        "cross-,": [
+          160,
+          163
+        ],
+        "multiscale,": [
+          161
+        ],
+        "entropy,": [
+          166
+        ],
+        "each": [
+          167
+        ],
+        "including": [
+          168
+        ],
+        "keyword": [
+          172
+        ],
+        "arguments": [
+          173
+        ],
+        "allows": [
+          175
+        ],
+        "specify": [
+          179
+        ],
+        "multiple": [
+          180
+        ],
+        "parameters": [
+          181
+        ],
+        "calculation.": [
+          185
+        ],
+        "Instructions": [
+          186
+        ],
+        "installation,": [
+          188
+        ],
+        "descriptions": [
+          189
+        ],
+        "function": [
+          191
+        ],
+        "syntax,": [
+          192
+        ],
+        "examples": [
+          194
+        ],
+        "use": [
+          196
+        ],
+        "fully": [
+          198
+        ],
+        "detailed": [
+          199
+        ],
+        "available": [
+          204
+        ],
+        "on": [
+          205,
+          221
+        ],
+        "website-": [
+          208
+        ],
+        "www.EntropyHub.xyz.": [
+          209
+        ],
+        "Compatible": [
+          210
+        ],
+        "Windows,": [
+          212
+        ],
+        "Mac": [
+          213
+        ],
+        "Linux": [
+          215
+        ],
+        "operating": [
+          216
+        ],
+        "systems,": [
+          217
+        ],
+        "hosted": [
+          220
+        ],
+        "GitHub,": [
+          222
+        ],
+        "well": [
+          224
+        ],
+        "native": [
+          227
+        ],
+        "package": [
+          228
+        ],
+        "repository": [
+          229
+        ],
+        "Julia,": [
+          234
+        ],
+        "respectively.": [
+          235
+        ],
+        "The": [
+          236
+        ],
+        "goal": [
+          237
+        ],
+        "integrate": [
+          242
+        ],
+        "established": [
+          245
+        ],
+        "into": [
+          248
+        ],
+        "one": [
+          249
+        ],
+        "complete": [
+          250
+        ],
+        "resource,": [
+          251
+        ],
+        "providing": [
+          252
+        ],
+        "make": [
+          255
+        ],
+        "straightforward": [
+          261
+        ],
+        "reproducible.": [
+          263
+        ]
+      }
+    },
+    {
+      "id": "https://openalex.org/W2075415616",
+      "doi": "https://doi.org/10.3390/e16126212",
+      "display_name": "Ordinal Patterns, Entropy, and EEG",
+      "publication_year": 2014,
+      "cited_by_count": 107,
+      "primary_location": {
+        "id": "doi:10.3390/e16126212",
+        "doi": "https://doi.org/10.3390/e16126212",
+        "is_oa": true,
+        "landing_page_url": "http://dx.doi.org/10.3390/e16126212",
+        "pdf_url": "https://www.mdpi.com/1099-4300/16/12/6212/pdf?version=1424785871",
+        "source": {
+          "id": "https://openalex.org/S195231649",
+          "display_name": "Entropy",
+          "issn_l": "1099-4300",
+          "issn": [
+            "1099-4300"
+          ],
+          "is_oa": true,
+          "is_in_doaj": true,
+          "is_core": true,
+          "listed_in": [
+            "anvur-class-a",
+            "anvur-scientific",
+            "cwts-core",
+            "doaj",
+            "norway-1",
+            "poland-100",
+            "russia-white-list-2",
+            "vabb-shw"
+          ],
+          "host_organization": "https://openalex.org/P4310310987",
+          "host_organization_name": "Multidisciplinary Digital Publishing Institute",
+          "host_organization_lineage": [
+            "https://openalex.org/P4310310987"
+          ],
+          "host_organization_lineage_names": [
+            "Multidisciplinary Digital Publishing Institute"
+          ],
+          "type": "journal"
+        },
+        "license": "cc-by",
+        "license_id": "https://openalex.org/licenses/cc-by",
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "Entropy",
+        "raw_type": "journal-article"
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5003063976",
+            "display_name": "Karsten Keller",
+            "orcid": "https://orcid.org/0000-0002-6321-0465",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-6321-0465"
+            ]
+          },
+          "institutions": [
+            {
+              "id": "https://openalex.org/I9341345",
+              "display_name": "University of L\u00fcbeck",
+              "ror": "https://ror.org/00t3r8h32",
+              "country_code": "DE",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I9341345"
+              ]
+            }
+          ],
+          "countries": [
+            "DE"
+          ],
+          "is_corresponding": true,
+          "contributor_roles": [],
+          "raw_author_name": "Karsten Keller",
+          "raw_affiliation_strings": [
+            "Institute of Mathematics, University of L\u00fcbeck, L\u00fcbeck D-23562, Germany"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Institute of Mathematics, University of L\u00fcbeck, L\u00fcbeck D-23562, Germany",
+              "institution_ids": [
+                "https://openalex.org/I9341345"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5083658152",
+            "display_name": "\u0423\u043d\u0430\u043a\u0430\u0444\u043e\u0432 \u0410\u043d\u0442\u043e\u043d \u041c\u0438\u0445\u0430\u0439\u043b\u043e\u0432\u0438\u0447",
+            "orcid": "https://orcid.org/0000-0001-6782-5099",
+            "observed_orcids": [
+              "https://orcid.org/0000-0001-6782-5099"
+            ]
+          },
+          "institutions": [
+            {
+              "id": "https://openalex.org/I9341345",
+              "display_name": "University of L\u00fcbeck",
+              "ror": "https://ror.org/00t3r8h32",
+              "country_code": "DE",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I9341345"
+              ]
+            }
+          ],
+          "countries": [
+            "DE"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Anton Unakafov",
+          "raw_affiliation_strings": [
+            "Graduate School for Computing in Medicine and Life Sciences, University of L\u00fcbeck, L\u00fcbeck D-23562, Germany",
+            "Institute of Mathematics, University of L\u00fcbeck, L\u00fcbeck D-23562, Germany"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Graduate School for Computing in Medicine and Life Sciences, University of L\u00fcbeck, L\u00fcbeck D-23562, Germany",
+              "institution_ids": [
+                "https://openalex.org/I9341345"
+              ]
+            },
+            {
+              "raw_affiliation_string": "Institute of Mathematics, University of L\u00fcbeck, L\u00fcbeck D-23562, Germany",
+              "institution_ids": [
+                "https://openalex.org/I9341345"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "last",
+          "author": {
+            "id": "https://openalex.org/A5059840084",
+            "display_name": "Valentina A. Unakafova",
+            "orcid": "https://orcid.org/0000-0002-8545-3054",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-8545-3054"
+            ]
+          },
+          "institutions": [
+            {
+              "id": "https://openalex.org/I9341345",
+              "display_name": "University of L\u00fcbeck",
+              "ror": "https://ror.org/00t3r8h32",
+              "country_code": "DE",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I9341345"
+              ]
+            }
+          ],
+          "countries": [
+            "DE"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Valentina Unakafova",
+          "raw_affiliation_strings": [
+            "Graduate School for Computing in Medicine and Life Sciences, University of L\u00fcbeck, L\u00fcbeck D-23562, Germany",
+            "Institute of Mathematics, University of L\u00fcbeck, L\u00fcbeck D-23562, Germany"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Graduate School for Computing in Medicine and Life Sciences, University of L\u00fcbeck, L\u00fcbeck D-23562, Germany",
+              "institution_ids": [
+                "https://openalex.org/I9341345"
+              ]
+            },
+            {
+              "raw_affiliation_string": "Institute of Mathematics, University of L\u00fcbeck, L\u00fcbeck D-23562, Germany",
+              "institution_ids": [
+                "https://openalex.org/I9341345"
+              ]
+            }
+          ]
+        }
+      ],
+      "ids": {
+        "openalex": "https://openalex.org/W2075415616",
+        "doi": "https://doi.org/10.3390/e16126212",
+        "mag": "2075415616"
+      },
+      "abstract_inverted_index": {
+        "In": [
+          0
+        ],
+        "this": [
+          1
+        ],
+        "paper": [
+          2
+        ],
+        "we": [
+          3
+        ],
+        "illustrate": [
+          4
+        ],
+        "the": [
+          5
+        ],
+        "potential": [
+          6
+        ],
+        "of": [
+          7,
+          12,
+          17,
+          36,
+          52
+        ],
+        "ordinal-patterns-based": [
+          8
+        ],
+        "methods": [
+          9,
+          45
+        ],
+        "for": [
+          10,
+          46
+        ],
+        "analysis": [
+          11
+        ],
+        "real-world": [
+          13
+        ],
+        "data": [
+          14
+        ],
+        "and,": [
+          15
+        ],
+        "especially,": [
+          16
+        ],
+        "electroencephalogram": [
+          18
+        ],
+        "(EEG)": [
+          19
+        ],
+        "data.": [
+          20
+        ],
+        "We": [
+          21
+        ],
+        "apply": [
+          22
+        ],
+        "already": [
+          23
+        ],
+        "known": [
+          24
+        ],
+        "(empirical": [
+          25,
+          33
+        ],
+        "permutation": [
+          26,
+          43
+        ],
+        "entropy,": [
+          27
+        ],
+        "ordinal": [
+          28,
+          37
+        ],
+        "pattern": [
+          29
+        ],
+        "distributions)": [
+          30
+        ],
+        "and": [
+          31,
+          50
+        ],
+        "new": [
+          32
+        ],
+        "conditional": [
+          34
+        ],
+        "entropy": [
+          35
+        ],
+        "patterns,": [
+          38
+        ],
+        "robust": [
+          39
+        ],
+        "to": [
+          40
+        ],
+        "noise": [
+          41
+        ],
+        "empirical": [
+          42
+        ],
+        "entropy)": [
+          44
+        ],
+        "measuring": [
+          47
+        ],
+        "complexity,": [
+          48
+        ],
+        "segmentation": [
+          49
+        ],
+        "classification": [
+          51
+        ],
+        "time": [
+          53
+        ],
+        "series.": [
+          54
+        ]
+      }
+    },
+    {
+      "id": "https://openalex.org/W2075802228",
+      "doi": "https://doi.org/10.3390/e15104392",
+      "display_name": "Efficiently Measuring Complexity on the Basis of Real-World Data",
+      "publication_year": 2013,
+      "cited_by_count": 85,
+      "primary_location": {
+        "id": "doi:10.3390/e15104392",
+        "doi": "https://doi.org/10.3390/e15104392",
+        "is_oa": true,
+        "landing_page_url": "https://doi.org/10.3390/e15104392",
+        "pdf_url": "https://www.mdpi.com/1099-4300/15/10/4392/pdf?version=1424785128",
+        "source": {
+          "id": "https://openalex.org/S195231649",
+          "display_name": "Entropy",
+          "issn_l": "1099-4300",
+          "issn": [
+            "1099-4300"
+          ],
+          "is_oa": true,
+          "is_in_doaj": true,
+          "is_core": true,
+          "listed_in": [
+            "anvur-class-a",
+            "anvur-scientific",
+            "cwts-core",
+            "doaj",
+            "norway-1",
+            "poland-100",
+            "russia-white-list-2",
+            "vabb-shw"
+          ],
+          "host_organization": "https://openalex.org/P4310310987",
+          "host_organization_name": "Multidisciplinary Digital Publishing Institute",
+          "host_organization_lineage": [
+            "https://openalex.org/P4310310987"
+          ],
+          "host_organization_lineage_names": [
+            "Multidisciplinary Digital Publishing Institute"
+          ],
+          "type": "journal"
+        },
+        "license": "cc-by",
+        "license_id": "https://openalex.org/licenses/cc-by",
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "Entropy",
+        "raw_type": "journal-article"
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5059840084",
+            "display_name": "Valentina A. Unakafova",
+            "orcid": "https://orcid.org/0000-0002-8545-3054",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-8545-3054"
+            ]
+          },
+          "institutions": [
+            {
+              "id": "https://openalex.org/I9341345",
+              "display_name": "University of L\u00fcbeck",
+              "ror": "https://ror.org/00t3r8h32",
+              "country_code": "DE",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I9341345"
+              ]
+            }
+          ],
+          "countries": [
+            "DE"
+          ],
+          "is_corresponding": true,
+          "contributor_roles": [],
+          "raw_author_name": "Valentina Unakafova",
+          "raw_affiliation_strings": [
+            "Graduate School for Computing in Medicine and Life Sciences, University of L\u00fcbeck, L\u00fcbeck D-23562, Germany",
+            "Institute of Mathematics, University of L\u00fcbeck, L\u00fcbeck D-23562, Germany"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Graduate School for Computing in Medicine and Life Sciences, University of L\u00fcbeck, L\u00fcbeck D-23562, Germany",
+              "institution_ids": [
+                "https://openalex.org/I9341345"
+              ]
+            },
+            {
+              "raw_affiliation_string": "Institute of Mathematics, University of L\u00fcbeck, L\u00fcbeck D-23562, Germany",
+              "institution_ids": [
+                "https://openalex.org/I9341345"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "last",
+          "author": {
+            "id": "https://openalex.org/A5003063976",
+            "display_name": "Karsten Keller",
+            "orcid": "https://orcid.org/0000-0002-6321-0465",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-6321-0465"
+            ]
+          },
+          "institutions": [
+            {
+              "id": "https://openalex.org/I9341345",
+              "display_name": "University of L\u00fcbeck",
+              "ror": "https://ror.org/00t3r8h32",
+              "country_code": "DE",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I9341345"
+              ]
+            }
+          ],
+          "countries": [
+            "DE"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Karsten Keller",
+          "raw_affiliation_strings": [
+            "Institute of Mathematics, University of L\u00fcbeck, L\u00fcbeck D-23562, Germany"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Institute of Mathematics, University of L\u00fcbeck, L\u00fcbeck D-23562, Germany",
+              "institution_ids": [
+                "https://openalex.org/I9341345"
+              ]
+            }
+          ]
+        }
+      ],
+      "ids": {
+        "openalex": "https://openalex.org/W2075802228",
+        "doi": "https://doi.org/10.3390/e15104392",
+        "mag": "2075802228"
+      },
+      "abstract_inverted_index": {
+        "Permutation": [
+          0
+        ],
+        "entropy,": [
+          1
+        ],
+        "introduced": [
+          2
+        ],
+        "by": [
+          3
+        ],
+        "Bandt": [
+          4
+        ],
+        "and": [
+          5,
+          11,
+          28,
+          56
+        ],
+        "Pompe,": [
+          6
+        ],
+        "is": [
+          7
+        ],
+        "a": [
+          8
+        ],
+        "conceptually": [
+          9
+        ],
+        "simple": [
+          10
+        ],
+        "well-interpretable": [
+          12
+        ],
+        "measure": [
+          13
+        ],
+        "of": [
+          14,
+          39,
+          43,
+          61,
+          76,
+          79
+        ],
+        "time": [
+          15
+        ],
+        "series": [
+          16
+        ],
+        "complexity.": [
+          17
+        ],
+        "In": [
+          18
+        ],
+        "this": [
+          19
+        ],
+        "paper,": [
+          20
+        ],
+        "we": [
+          21
+        ],
+        "propose": [
+          22
+        ],
+        "efficient": [
+          23
+        ],
+        "methods": [
+          24,
+          33,
+          72
+        ],
+        "for": [
+          25,
+          74
+        ],
+        "computing": [
+          26
+        ],
+        "it": [
+          27
+        ],
+        "related": [
+          29,
+          65
+        ],
+        "ordinal-patterns-based": [
+          30
+        ],
+        "characteristics.": [
+          31
+        ],
+        "The": [
+          32,
+          70
+        ],
+        "are": [
+          34,
+          51
+        ],
+        "based": [
+          35
+        ],
+        "on": [
+          36,
+          57
+        ],
+        "precomputing": [
+          37,
+          58
+        ],
+        "values": [
+          38,
+          60
+        ],
+        "successive": [
+          40,
+          59,
+          68
+        ],
+        "ordinal": [
+          41
+        ],
+        "patterns": [
+          42
+        ],
+        "order": [
+          44
+        ],
+        "d,": [
+          45
+        ],
+        "considering": [
+          46
+        ],
+        "the": [
+          47,
+          62,
+          77
+        ],
+        "fact": [
+          48
+        ],
+        "that": [
+          49
+        ],
+        "they": [
+          50
+        ],
+        "\u201coverlapped\u201d": [
+          52
+        ],
+        "in": [
+          53,
+          83
+        ],
+        "d": [
+          54
+        ],
+        "points,": [
+          55
+        ],
+        "permutation": [
+          63
+        ],
+        "entropy": [
+          64
+        ],
+        "to": [
+          66
+        ],
+        "\u201coverlapping\u201d": [
+          67
+        ],
+        "time-windows.": [
+          69
+        ],
+        "proposed": [
+          71
+        ],
+        "allow": [
+          73
+        ],
+        "measurement": [
+          75
+        ],
+        "complexity": [
+          78
+        ],
+        "very": [
+          80
+        ],
+        "large": [
+          81
+        ],
+        "datasets": [
+          82
+        ],
+        "real-time.": [
+          84
+        ]
+      }
+    },
+    {
+      "id": "https://openalex.org/W2921723074",
+      "doi": "https://doi.org/10.1155/2019/1403829",
+      "display_name": "Improved Permutation Entropy for Measuring Complexity of Time Series under Noisy Condition",
+      "publication_year": 2019,
+      "cited_by_count": 76,
+      "primary_location": {
+        "id": "doi:10.1155/2019/1403829",
+        "doi": "https://doi.org/10.1155/2019/1403829",
+        "is_oa": true,
+        "landing_page_url": "https://doi.org/10.1155/2019/1403829",
+        "pdf_url": "https://downloads.hindawi.com/journals/complexity/2019/1403829.pdf",
+        "source": {
+          "id": "https://openalex.org/S207319443",
+          "display_name": "Complexity",
+          "issn_l": "1076-2787",
+          "issn": [
+            "1076-2787",
+            "1099-0526"
+          ],
+          "is_oa": true,
+          "is_in_doaj": true,
+          "is_core": true,
+          "listed_in": [
+            "anvur-scientific",
+            "cwts-core",
+            "doaj",
+            "jufo-1",
+            "poland-70",
+            "russia-white-list-1",
+            "vabb-shw"
+          ],
+          "host_organization": "https://openalex.org/P4310319869",
+          "host_organization_name": "Hindawi Publishing Corporation",
+          "host_organization_lineage": [
+            "https://openalex.org/P4310319869",
+            "https://openalex.org/P4310320595"
+          ],
+          "host_organization_lineage_names": [
+            "Hindawi Publishing Corporation",
+            "Wiley"
+          ],
+          "type": "journal"
+        },
+        "license": "cc-by",
+        "license_id": "https://openalex.org/licenses/cc-by",
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "Complexity",
+        "raw_type": "journal-article"
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": null,
+            "display_name": "Zhe Chen",
+            "orcid": null,
+            "observed_orcids": []
+          },
+          "institutions": [
+            {
+              "id": "https://openalex.org/I17145004",
+              "display_name": "Northwestern Polytechnical University",
+              "ror": "https://ror.org/01y0j0j86",
+              "country_code": "CN",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I17145004"
+              ]
+            }
+          ],
+          "countries": [
+            "CN"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Zhe Chen",
+          "raw_affiliation_strings": [
+            "School of Marine Science and Technology , Northwestern Polytechnical University , Xi' an 710072 , China",
+            "School of Marine Science and Technology, Northwestern Polytechnical University, Xi'an 710072"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "School of Marine Science and Technology , Northwestern Polytechnical University , Xi' an 710072 , China",
+              "institution_ids": [
+                "https://openalex.org/I17145004"
+              ]
+            },
+            {
+              "raw_affiliation_string": "School of Marine Science and Technology, Northwestern Polytechnical University, Xi'an 710072",
+              "institution_ids": [
+                "https://openalex.org/I17145004"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5017078676",
+            "display_name": "Yaan Li",
+            "orcid": "https://orcid.org/0000-0001-5973-9780",
+            "observed_orcids": [
+              "https://orcid.org/0000-0001-5973-9780"
+            ]
+          },
+          "institutions": [
+            {
+              "id": "https://openalex.org/I17145004",
+              "display_name": "Northwestern Polytechnical University",
+              "ror": "https://ror.org/01y0j0j86",
+              "country_code": "CN",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I17145004"
+              ]
+            }
+          ],
+          "countries": [
+            "CN"
+          ],
+          "is_corresponding": true,
+          "contributor_roles": [],
+          "raw_author_name": "Yaan Li",
+          "raw_affiliation_strings": [
+            "School of Marine Science and Technology , Northwestern Polytechnical University , Xi' an 710072 , China",
+            "School of Marine Science and Technology, Northwestern Polytechnical University, Xi'an 710072"
+          ],
+          "raw_orcid": "https://orcid.org/0000-0001-5973-9780",
+          "affiliations": [
+            {
+              "raw_affiliation_string": "School of Marine Science and Technology , Northwestern Polytechnical University , Xi' an 710072 , China",
+              "institution_ids": [
+                "https://openalex.org/I17145004"
+              ]
+            },
+            {
+              "raw_affiliation_string": "School of Marine Science and Technology, Northwestern Polytechnical University, Xi'an 710072",
+              "institution_ids": [
+                "https://openalex.org/I17145004"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5010555790",
+            "display_name": "Hongtao Liang",
+            "orcid": "https://orcid.org/0000-0003-2817-6289",
+            "observed_orcids": [
+              "https://orcid.org/0000-0003-2817-6289"
+            ]
+          },
+          "institutions": [
+            {
+              "id": "https://openalex.org/I88830068",
+              "display_name": "Shaanxi Normal University",
+              "ror": "https://ror.org/0170z8493",
+              "country_code": "CN",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I88830068"
+              ]
+            }
+          ],
+          "countries": [
+            "CN"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Hongtao Liang",
+          "raw_affiliation_strings": [
+            "School of Physics and Information Technology , Shaanxi Normal University , Xi' an 710119 , China",
+            "School of Physics and Information Technology, Shaanxi Normal University, Xi'an 710119"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "School of Physics and Information Technology , Shaanxi Normal University , Xi' an 710119 , China",
+              "institution_ids": [
+                "https://openalex.org/I88830068"
+              ]
+            },
+            {
+              "raw_affiliation_string": "School of Physics and Information Technology, Shaanxi Normal University, Xi'an 710119",
+              "institution_ids": [
+                "https://openalex.org/I88830068"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "last",
+          "author": {
+            "id": "https://openalex.org/A5029364045",
+            "display_name": "Jing Jiang Yu",
+            "orcid": "https://orcid.org/0000-0002-3285-6490",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-3285-6490"
+            ]
+          },
+          "institutions": [
+            {
+              "id": "https://openalex.org/I17145004",
+              "display_name": "Northwestern Polytechnical University",
+              "ror": "https://ror.org/01y0j0j86",
+              "country_code": "CN",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I17145004"
+              ]
+            }
+          ],
+          "countries": [
+            "CN"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Jing Yu",
+          "raw_affiliation_strings": [
+            "School of Marine Science and Technology , Northwestern Polytechnical University , Xi' an 710072 , China",
+            "School of Marine Science and Technology, Northwestern Polytechnical University, Xi'an 710072"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "School of Marine Science and Technology , Northwestern Polytechnical University , Xi' an 710072 , China",
+              "institution_ids": [
+                "https://openalex.org/I17145004"
+              ]
+            },
+            {
+              "raw_affiliation_string": "School of Marine Science and Technology, Northwestern Polytechnical University, Xi'an 710072",
+              "institution_ids": [
+                "https://openalex.org/I17145004"
+              ]
+            }
+          ]
+        }
+      ],
+      "ids": {
+        "openalex": "https://openalex.org/W2921723074",
+        "doi": "https://doi.org/10.1155/2019/1403829",
+        "mag": "2921723074"
+      },
+      "abstract_inverted_index": {
+        "Measuring": [
+          0
+        ],
+        "complexity": [
+          1,
+          27
+        ],
+        "of": [
+          2,
+          14,
+          81,
+          84,
+          102,
+          145
+        ],
+        "observed": [
+          3
+        ],
+        "time": [
+          4,
+          149
+        ],
+        "series": [
+          5,
+          150
+        ],
+        "plays": [
+          6
+        ],
+        "an": [
+          7,
+          143
+        ],
+        "important": [
+          8
+        ],
+        "role": [
+          9
+        ],
+        "for": [
+          10,
+          26,
+          147
+        ],
+        "understanding": [
+          11
+        ],
+        "the": [
+          12,
+          15,
+          36,
+          41,
+          47,
+          56,
+          68
+        ],
+        "characteristics": [
+          13
+        ],
+        "system": [
+          16
+        ],
+        "under": [
+          17,
+          58,
+          118,
+          151
+        ],
+        "study.": [
+          18
+        ],
+        "Permutation": [
+          19
+        ],
+        "entropy": [
+          20,
+          71
+        ],
+        "(PE)": [
+          21
+        ],
+        "is": [
+          22,
+          39,
+          73,
+          88,
+          100
+        ],
+        "a": [
+          23
+        ],
+        "powerful": [
+          24
+        ],
+        "tool": [
+          25
+        ],
+        "analysis,": [
+          28
+        ],
+        "but": [
+          29
+        ],
+        "it": [
+          30,
+          115
+        ],
+        "has": [
+          31
+        ],
+        "some": [
+          32,
+          79
+        ],
+        "limitations.": [
+          33
+        ],
+        "For": [
+          34
+        ],
+        "example,": [
+          35
+        ],
+        "amplitude": [
+          37
+        ],
+        "information": [
+          38
+        ],
+        "discarded;": [
+          40
+        ],
+        "equalities": [
+          42
+        ],
+        "(i.e.,": [
+          43
+        ],
+        "equal": [
+          44
+        ],
+        "values": [
+          45
+        ],
+        "in": [
+          46
+        ],
+        "analysed": [
+          48
+        ],
+        "signal)": [
+          49
+        ],
+        "are": [
+          50
+        ],
+        "not": [
+          51
+        ],
+        "properly": [
+          52
+        ],
+        "dealt": [
+          53
+        ],
+        "with;": [
+          54
+        ],
+        "and": [
+          55,
+          93,
+          106
+        ],
+        "performance": [
+          57
+        ],
+        "noisy": [
+          59,
+          119,
+          152
+        ],
+        "condition": [
+          60
+        ],
+        "remains": [
+          61
+        ],
+        "to": [
+          62
+        ],
+        "be": [
+          63,
+          140
+        ],
+        "improved.": [
+          64
+        ],
+        "In": [
+          65
+        ],
+        "this": [
+          66
+        ],
+        "paper,": [
+          67
+        ],
+        "improved": [
+          69
+        ],
+        "permutation": [
+          70
+        ],
+        "(IPE)": [
+          72
+        ],
+        "proposed.": [
+          74
+        ],
+        "The": [
+          75
+        ],
+        "presented": [
+          76
+        ],
+        "method": [
+          77
+        ],
+        "combines": [
+          78
+        ],
+        "advantages": [
+          80
+        ],
+        "previous": [
+          82
+        ],
+        "modifications": [
+          83
+        ],
+        "PE.": [
+          85
+        ],
+        "Its": [
+          86
+        ],
+        "effectiveness": [
+          87
+        ],
+        "validated": [
+          89
+        ],
+        "through": [
+          90
+        ],
+        "both": [
+          91
+        ],
+        "synthetic": [
+          92
+        ],
+        "experimental": [
+          94
+        ],
+        "analyses.": [
+          95
+        ],
+        "Compared": [
+          96
+        ],
+        "with": [
+          97
+        ],
+        "PE,": [
+          98
+        ],
+        "IPE": [
+          99,
+          127,
+          138
+        ],
+        "capable": [
+          101
+        ],
+        "detecting": [
+          103
+        ],
+        "spiky": [
+          104
+        ],
+        "features": [
+          105
+        ],
+        "correctly": [
+          107
+        ],
+        "differentiating": [
+          108
+        ],
+        "heart": [
+          109
+        ],
+        "rate": [
+          110,
+          132
+        ],
+        "variability": [
+          111
+        ],
+        "(HRV)": [
+          112
+        ],
+        "signals.": [
+          113
+        ],
+        "Moreover,": [
+          114
+        ],
+        "performs": [
+          116
+        ],
+        "better": [
+          117
+        ],
+        "condition.": [
+          120,
+          153
+        ],
+        "Ship": [
+          121
+        ],
+        "classification": [
+          122
+        ],
+        "experiment": [
+          123
+        ],
+        "results": [
+          124
+        ],
+        "demonstrate": [
+          125
+        ],
+        "that": [
+          126
+        ],
+        "achieves": [
+          128
+        ],
+        "28.66%": [
+          129
+        ],
+        "higher": [
+          130
+        ],
+        "recognition": [
+          131
+        ],
+        "than": [
+          133
+        ],
+        "PE": [
+          134,
+          146
+        ],
+        "at": [
+          135
+        ],
+        "0dB.": [
+          136
+        ],
+        "Hence,": [
+          137
+        ],
+        "could": [
+          139
+        ],
+        "used": [
+          141
+        ],
+        "as": [
+          142
+        ],
+        "alternative": [
+          144
+        ],
+        "analysing": [
+          148
+        ]
+      }
+    },
+    {
+      "id": "https://openalex.org/W3034934354",
+      "doi": "https://doi.org/10.3390/e22060644",
+      "display_name": "Multiscale Entropy Approaches and Their Applications",
+      "publication_year": 2020,
+      "cited_by_count": 74,
+      "primary_location": {
+        "id": "doi:10.3390/e22060644",
+        "doi": "https://doi.org/10.3390/e22060644",
+        "is_oa": true,
+        "landing_page_url": "http://dx.doi.org/10.3390/e22060644",
+        "pdf_url": "https://www.mdpi.com/1099-4300/22/6/644/pdf?version=1593419519",
+        "source": {
+          "id": "https://openalex.org/S195231649",
+          "display_name": "Entropy",
+          "issn_l": "1099-4300",
+          "issn": [
+            "1099-4300"
+          ],
+          "is_oa": true,
+          "is_in_doaj": true,
+          "is_core": true,
+          "listed_in": [
+            "anvur-class-a",
+            "anvur-scientific",
+            "cwts-core",
+            "doaj",
+            "norway-1",
+            "poland-100",
+            "russia-white-list-2",
+            "vabb-shw"
+          ],
+          "host_organization": "https://openalex.org/P4310310987",
+          "host_organization_name": "Multidisciplinary Digital Publishing Institute",
+          "host_organization_lineage": [
+            "https://openalex.org/P4310310987"
+          ],
+          "host_organization_lineage_names": [
+            "Multidisciplinary Digital Publishing Institute"
+          ],
+          "type": "journal"
+        },
+        "license": "cc-by",
+        "license_id": "https://openalex.org/licenses/cc-by",
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "Entropy",
+        "raw_type": "journal-article"
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5062310352",
+            "display_name": "Anne Humeau\u2010Heurtier",
+            "orcid": "https://orcid.org/0000-0002-6289-0040",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-6289-0040"
+            ]
+          },
+          "institutions": [
+            {
+              "id": "https://openalex.org/I49451733",
+              "display_name": "Universit\u00e9 d'Angers",
+              "ror": "https://ror.org/04yrqp957",
+              "country_code": "FR",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I49451733"
+              ]
+            }
+          ],
+          "countries": [
+            "FR"
+          ],
+          "is_corresponding": true,
+          "contributor_roles": [],
+          "raw_author_name": "Anne Humeau-Heurtier",
+          "raw_affiliation_strings": [
+            "LARIS\u2014Laboratoire Angevin de Recherche en Ing\u00e9nierie des Syst\u00e8mes, University of Angers, 49035 Angers, France"
+          ],
+          "raw_orcid": "https://orcid.org/0000-0002-6289-0040",
+          "affiliations": [
+            {
+              "raw_affiliation_string": "LARIS\u2014Laboratoire Angevin de Recherche en Ing\u00e9nierie des Syst\u00e8mes, University of Angers, 49035 Angers, France",
+              "institution_ids": [
+                "https://openalex.org/I49451733"
+              ]
+            }
+          ]
+        }
+      ],
+      "ids": {
+        "openalex": "https://openalex.org/W3034934354",
+        "doi": "https://doi.org/10.3390/e22060644",
+        "mag": "3034934354",
+        "pmid": "https://pubmed.ncbi.nlm.nih.gov/33286416",
+        "pmcid": "https://www.ncbi.nlm.nih.gov/pmc/articles/7517182"
+      },
+      "abstract_inverted_index": {
+        "Multiscale": [
+          0
+        ],
+        "entropy": [
+          1
+        ],
+        "(MSE)": [
+          2
+        ],
+        "measures": [
+          3
+        ],
+        "have": [
+          4
+        ],
+        "been": [
+          5
+        ],
+        "proposed": [
+          6
+        ],
+        "from": [
+          7
+        ],
+        "the": [
+          8,
+          11,
+          15,
+          24
+        ],
+        "beginning": [
+          9
+        ],
+        "of": [
+          10,
+          17
+        ],
+        "2000s": [
+          12
+        ],
+        "to": [
+          13
+        ],
+        "evaluate": [
+          14
+        ],
+        "complexity": [
+          16
+        ],
+        "time": [
+          18,
+          26
+        ],
+        "series,": [
+          19
+        ],
+        "by": [
+          20
+        ],
+        "taking": [
+          21
+        ],
+        "into": [
+          22
+        ],
+        "account": [
+          23
+        ],
+        "multiple": [
+          25
+        ],
+        "scales": [
+          27
+        ],
+        "in": [
+          28
+        ],
+        "physical": [
+          29
+        ],
+        "systems": [
+          30
+        ],
+        "[...]": [
+          31
+        ]
+      }
+    }
+  ],
+  "group_by": []
+}

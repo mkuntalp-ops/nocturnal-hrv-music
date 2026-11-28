@@ -1,0 +1,5485 @@
+{
+  "meta": {
+    "notice": "No API key, so this request shares one free daily budget ($0.10) with everyone on your network's IP address. Get a free key with its own $1/day at https://openalex.org/settings/api and add api_key=YOUR_KEY to your requests. An AI agent can get one for its user in one call: POST https://api.openalex.org/api-keys with {\"email\": \"<your user's email>\"}; we email them a link, and the key works once they click it. Docs for agents: https://help.openalex.org/llms.txt",
+    "count": 449,
+    "db_response_time_ms": 140,
+    "page": 1,
+    "per_page": 10,
+    "groups_count": null,
+    "x_query": {
+      "oql": "get works with (stemmed \"heart rate variability\" AND (stemmed \"ECG\" OR stemmed \"waveform\") AND (stemmed \"MIMIC-III\" OR stemmed \"MIMIC-IV\") AND (stemmed \"deterioration\" OR stemmed \"mortality\")) in the title, abstract, or full text, most cited first",
+      "x_new_oql": "get works with (stemmed \"heart rate variability\" AND (stemmed \"ECG\" OR stemmed \"waveform\") AND (stemmed \"MIMIC-III\" OR stemmed \"MIMIC-IV\") AND (stemmed \"deterioration\" OR stemmed \"mortality\")) in the title, abstract, or full text, most cited first",
+      "oqo": {
+        "get_rows": "works",
+        "filter_rows": [
+          {
+            "column_id": "fulltext.search",
+            "value": "\"heart rate variability\"",
+            "operator": "has"
+          },
+          {
+            "join": "or",
+            "filters": [
+              {
+                "column_id": "fulltext.search",
+                "value": "\"ECG\"",
+                "operator": "has"
+              },
+              {
+                "column_id": "fulltext.search",
+                "value": "\"waveform\"",
+                "operator": "has"
+              }
+            ]
+          },
+          {
+            "join": "or",
+            "filters": [
+              {
+                "column_id": "fulltext.search",
+                "value": "\"MIMIC-III\"",
+                "operator": "has"
+              },
+              {
+                "column_id": "fulltext.search",
+                "value": "\"MIMIC-IV\"",
+                "operator": "has"
+              }
+            ]
+          },
+          {
+            "join": "or",
+            "filters": [
+              {
+                "column_id": "fulltext.search",
+                "value": "\"deterioration\"",
+                "operator": "has"
+              },
+              {
+                "column_id": "fulltext.search",
+                "value": "\"mortality\"",
+                "operator": "has"
+              }
+            ]
+          }
+        ],
+        "sort_by": [
+          {
+            "column_id": "cited_by_count",
+            "direction": "desc"
+          }
+        ]
+      },
+      "url": "/works?filter=fulltext.search:%22heart rate variability%22,fulltext.search:%22ECG%22|%22waveform%22,fulltext.search:%22MIMIC-III%22|%22MIMIC-IV%22,fulltext.search:%22deterioration%22|%22mortality%22&sort=cited_by_count:desc&per_page=10&page=1",
+      "order": "most cited first",
+      "order_default": false
+    },
+    "cost_usd": 0.001
+  },
+  "results": [
+    {
+      "id": "https://openalex.org/W4225632040",
+      "doi": "https://doi.org/10.1016/j.artmed.2022.102289",
+      "display_name": "Machine learning-based heart disease diagnosis: A systematic literature review",
+      "publication_year": 2022,
+      "cited_by_count": 551,
+      "primary_location": {
+        "id": "doi:10.1016/j.artmed.2022.102289",
+        "doi": "https://doi.org/10.1016/j.artmed.2022.102289",
+        "is_oa": false,
+        "landing_page_url": "https://doi.org/10.1016/j.artmed.2022.102289",
+        "pdf_url": null,
+        "source": {
+          "id": "https://openalex.org/S42468263",
+          "display_name": "Artificial Intelligence in Medicine",
+          "issn_l": "0933-3657",
+          "issn": [
+            "0933-3657",
+            "1873-2860"
+          ],
+          "is_oa": false,
+          "is_in_doaj": false,
+          "is_core": true,
+          "listed_in": [
+            "anvur-scientific",
+            "ccf-c",
+            "cwts-core",
+            "dongbi-c",
+            "doyens",
+            "jufo-2",
+            "ki-jl-2",
+            "medline",
+            "norway-2",
+            "poland-100",
+            "russia-white-list-1",
+            "vabb-shw"
+          ],
+          "host_organization": "https://openalex.org/P4310320990",
+          "host_organization_name": "Elsevier BV",
+          "host_organization_lineage": [
+            "https://openalex.org/P4310320990"
+          ],
+          "host_organization_lineage_names": [
+            "Elsevier BV"
+          ],
+          "type": "journal"
+        },
+        "license": null,
+        "license_id": null,
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "Artificial Intelligence in Medicine",
+        "raw_type": "journal-article"
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5009817892",
+            "display_name": "Md Manjurul Ahsan",
+            "orcid": "https://orcid.org/0000-0003-0900-7930",
+            "observed_orcids": [
+              "https://orcid.org/0000-0003-0900-7930"
+            ]
+          },
+          "institutions": [
+            {
+              "id": "https://openalex.org/I8692664",
+              "display_name": "University of Oklahoma",
+              "ror": "https://ror.org/02aqsxs83",
+              "country_code": "US",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I8692664"
+              ]
+            }
+          ],
+          "countries": [
+            "US"
+          ],
+          "is_corresponding": true,
+          "contributor_roles": [],
+          "raw_author_name": "Md Manjurul Ahsan",
+          "raw_affiliation_strings": [
+            "Dept. of Industrial and Systems Engineering, University of Oklahoma, Norman, OK 73071, USA. Electronic address: ahsan@ou.edu",
+            "Dept. of Industrial and Systems Engineering, University of Oklahoma, Norman, OK 73071, USA"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Dept. of Industrial and Systems Engineering, University of Oklahoma, Norman, OK 73071, USA. Electronic address: ahsan@ou.edu",
+              "institution_ids": [
+                "https://openalex.org/I8692664"
+              ]
+            },
+            {
+              "raw_affiliation_string": "Dept. of Industrial and Systems Engineering, University of Oklahoma, Norman, OK 73071, USA",
+              "institution_ids": [
+                "https://openalex.org/I8692664"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "last",
+          "author": {
+            "id": "https://openalex.org/A5034178913",
+            "display_name": "Zahed Siddique",
+            "orcid": "https://orcid.org/0000-0003-2930-078X",
+            "observed_orcids": [
+              "https://orcid.org/0000-0003-2930-078X"
+            ]
+          },
+          "institutions": [
+            {
+              "id": "https://openalex.org/I8692664",
+              "display_name": "University of Oklahoma",
+              "ror": "https://ror.org/02aqsxs83",
+              "country_code": "US",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I8692664"
+              ]
+            }
+          ],
+          "countries": [
+            "US"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Zahed Siddique",
+          "raw_affiliation_strings": [
+            "Dept. of Aerospace and Mechanical Engineering, University of Oklahoma, Norman, OK 73071, USA. Electronic address: zsiddique@ou.edu",
+            "Dept. of Aerospace and Mechanical Engineering, University of Oklahoma, Norman, OK 73071, USA"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Dept. of Aerospace and Mechanical Engineering, University of Oklahoma, Norman, OK 73071, USA. Electronic address: zsiddique@ou.edu",
+              "institution_ids": [
+                "https://openalex.org/I8692664"
+              ]
+            },
+            {
+              "raw_affiliation_string": "Dept. of Aerospace and Mechanical Engineering, University of Oklahoma, Norman, OK 73071, USA",
+              "institution_ids": [
+                "https://openalex.org/I8692664"
+              ]
+            }
+          ]
+        }
+      ],
+      "ids": {
+        "openalex": "https://openalex.org/W4225632040",
+        "doi": "https://doi.org/10.1016/j.artmed.2022.102289",
+        "pmid": "https://pubmed.ncbi.nlm.nih.gov/35534143",
+        "arxiv": "https://arxiv.org/abs/2112.06459"
+      },
+      "abstract_inverted_index": null
+    },
+    {
+      "id": "https://openalex.org/W4224242327",
+      "doi": "https://doi.org/10.1155/2022/4653923",
+      "display_name": "Machine Learning for Healthcare Wearable Devices: The Big Picture",
+      "publication_year": 2022,
+      "cited_by_count": 450,
+      "primary_location": {
+        "id": "doi:10.1155/2022/4653923",
+        "doi": "https://doi.org/10.1155/2022/4653923",
+        "is_oa": true,
+        "landing_page_url": "https://doi.org/10.1155/2022/4653923",
+        "pdf_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1155/2022/4653923",
+        "source": {
+          "id": "https://openalex.org/S36625193",
+          "display_name": "Journal of Healthcare Engineering",
+          "issn_l": "2040-2295",
+          "issn": [
+            "2040-2295",
+            "2040-2309"
+          ],
+          "is_oa": false,
+          "is_in_doaj": false,
+          "is_core": true,
+          "listed_in": [
+            "cwts-core",
+            "poland-20"
+          ],
+          "host_organization": "https://openalex.org/P4310319869",
+          "host_organization_name": "Hindawi Publishing Corporation",
+          "host_organization_lineage": [
+            "https://openalex.org/P4310319869",
+            "https://openalex.org/P4310320595"
+          ],
+          "host_organization_lineage_names": [
+            "Hindawi Publishing Corporation",
+            "Wiley"
+          ],
+          "type": "journal"
+        },
+        "license": "cc-by",
+        "license_id": "https://openalex.org/licenses/cc-by",
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "Journal of Healthcare Engineering",
+        "raw_type": "journal-article"
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5041426186",
+            "display_name": "Farida Sabry",
+            "orcid": "https://orcid.org/0000-0001-5639-983X",
+            "observed_orcids": [
+              "https://orcid.org/0000-0001-5639-983X"
+            ]
+          },
+          "institutions": [
+            {
+              "id": "https://openalex.org/I60342839",
+              "display_name": "Qatar University",
+              "ror": "https://ror.org/00yhnba62",
+              "country_code": "QA",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I60342839"
+              ]
+            }
+          ],
+          "countries": [
+            "QA"
+          ],
+          "is_corresponding": true,
+          "contributor_roles": [],
+          "raw_author_name": "Farida Sabry",
+          "raw_affiliation_strings": [
+            "Computer Science and Engineering Department, Faculty of Engineering, Qatar University, Doha, Qatar"
+          ],
+          "raw_orcid": "https://orcid.org/0000-0001-5639-983X",
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Computer Science and Engineering Department, Faculty of Engineering, Qatar University, Doha, Qatar",
+              "institution_ids": [
+                "https://openalex.org/I60342839"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5072652244",
+            "display_name": "Tamer Ahmed Eltaras",
+            "orcid": "https://orcid.org/0000-0002-8664-9091",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-8664-9091"
+            ]
+          },
+          "institutions": [
+            {
+              "id": "https://openalex.org/I60342839",
+              "display_name": "Qatar University",
+              "ror": "https://ror.org/00yhnba62",
+              "country_code": "QA",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I60342839"
+              ]
+            }
+          ],
+          "countries": [
+            "QA"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Tamer Eltaras",
+          "raw_affiliation_strings": [
+            "Computer Science and Engineering Department, Faculty of Engineering, Qatar University, Doha, Qatar"
+          ],
+          "raw_orcid": "https://orcid.org/0000-0002-8664-9091",
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Computer Science and Engineering Department, Faculty of Engineering, Qatar University, Doha, Qatar",
+              "institution_ids": [
+                "https://openalex.org/I60342839"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5008152604",
+            "display_name": "Wadha Labda",
+            "orcid": "https://orcid.org/0000-0001-6097-2395",
+            "observed_orcids": [
+              "https://orcid.org/0000-0001-6097-2395"
+            ]
+          },
+          "institutions": [
+            {
+              "id": "https://openalex.org/I60342839",
+              "display_name": "Qatar University",
+              "ror": "https://ror.org/00yhnba62",
+              "country_code": "QA",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I60342839"
+              ]
+            }
+          ],
+          "countries": [
+            "QA"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Wadha Labda",
+          "raw_affiliation_strings": [
+            "Computer Science and Engineering Department, Faculty of Engineering, Qatar University, Doha, Qatar"
+          ],
+          "raw_orcid": "https://orcid.org/0000-0001-6097-2395",
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Computer Science and Engineering Department, Faculty of Engineering, Qatar University, Doha, Qatar",
+              "institution_ids": [
+                "https://openalex.org/I60342839"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5055971550",
+            "display_name": "Khawla Alzoubi",
+            "orcid": "https://orcid.org/0000-0002-2797-2673",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-2797-2673"
+            ]
+          },
+          "institutions": [
+            {
+              "id": "https://openalex.org/I4210116586",
+              "display_name": "Community College of Qatar",
+              "ror": "https://ror.org/01psb9158",
+              "country_code": "QA",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I4210116586"
+              ]
+            }
+          ],
+          "countries": [
+            "QA"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Khawla Alzoubi",
+          "raw_affiliation_strings": [
+            "Engineering Technology Department, Community College of Qatar, Doha, Qatar"
+          ],
+          "raw_orcid": "https://orcid.org/0000-0002-2797-2673",
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Engineering Technology Department, Community College of Qatar, Doha, Qatar",
+              "institution_ids": [
+                "https://openalex.org/I4210116586"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "last",
+          "author": {
+            "id": "https://openalex.org/A5028226990",
+            "display_name": "Qutaibah Marwan Malluhi",
+            "orcid": "https://orcid.org/0000-0003-2849-0569",
+            "observed_orcids": [
+              "https://orcid.org/0000-0003-2849-0569"
+            ]
+          },
+          "institutions": [
+            {
+              "id": "https://openalex.org/I60342839",
+              "display_name": "Qatar University",
+              "ror": "https://ror.org/00yhnba62",
+              "country_code": "QA",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I60342839"
+              ]
+            }
+          ],
+          "countries": [
+            "QA"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Qutaibah Malluhi",
+          "raw_affiliation_strings": [
+            "Computer Science and Engineering Department, Faculty of Engineering, Qatar University, Doha, Qatar"
+          ],
+          "raw_orcid": "https://orcid.org/0000-0003-2849-0569",
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Computer Science and Engineering Department, Faculty of Engineering, Qatar University, Doha, Qatar",
+              "institution_ids": [
+                "https://openalex.org/I60342839"
+              ]
+            }
+          ]
+        }
+      ],
+      "ids": {
+        "openalex": "https://openalex.org/W4224242327",
+        "doi": "https://doi.org/10.1155/2022/4653923",
+        "pmid": "https://pubmed.ncbi.nlm.nih.gov/35480146",
+        "pmcid": "https://www.ncbi.nlm.nih.gov/pmc/articles/9038375"
+      },
+      "abstract_inverted_index": {
+        "Using": [
+          0
+        ],
+        "artificial": [
+          1
+        ],
+        "intelligence": [
+          2
+        ],
+        "and": [
+          3,
+          31,
+          37,
+          42,
+          52,
+          56,
+          66,
+          81,
+          94,
+          154,
+          159
+        ],
+        "machine": [
+          4,
+          106,
+          127,
+          139
+        ],
+        "learning": [
+          5,
+          107,
+          128,
+          140
+        ],
+        "techniques": [
+          6
+        ],
+        "in": [
+          7,
+          39,
+          49,
+          63,
+          71
+        ],
+        "healthcare": [
+          8,
+          131
+        ],
+        "applications": [
+          9,
+          77,
+          108,
+          141
+        ],
+        "has": [
+          10
+        ],
+        "been": [
+          11
+        ],
+        "actively": [
+          12
+        ],
+        "researched": [
+          13,
+          80
+        ],
+        "over": [
+          14
+        ],
+        "the": [
+          15,
+          59,
+          72,
+          87,
+          121,
+          125,
+          150
+        ],
+        "last": [
+          16
+        ],
+        "few": [
+          17,
+          99
+        ],
+        "years.": [
+          18
+        ],
+        "It": [
+          19
+        ],
+        "holds": [
+          20
+        ],
+        "promising": [
+          21
+        ],
+        "opportunities": [
+          22
+        ],
+        "as": [
+          23
+        ],
+        "it": [
+          24,
+          43
+        ],
+        "is": [
+          25,
+          134
+        ],
+        "used": [
+          26
+        ],
+        "to": [
+          27,
+          113
+        ],
+        "track": [
+          28
+        ],
+        "human": [
+          29
+        ],
+        "activities": [
+          30
+        ],
+        "vital": [
+          32
+        ],
+        "signs": [
+          33
+        ],
+        "using": [
+          34,
+          91
+        ],
+        "wearable": [
+          35,
+          84,
+          96,
+          132,
+          143
+        ],
+        "devices": [
+          36,
+          133,
+          144
+        ],
+        "assist": [
+          38
+        ],
+        "diseases'": [
+          40
+        ],
+        "diagnosis,": [
+          41
+        ],
+        "can": [
+          44
+        ],
+        "play": [
+          45
+        ],
+        "a": [
+          46,
+          98,
+          118
+        ],
+        "great": [
+          47,
+          60
+        ],
+        "role": [
+          48
+        ],
+        "elderly": [
+          50
+        ],
+        "care": [
+          51
+        ],
+        "patient's": [
+          53
+        ],
+        "health": [
+          54
+        ],
+        "monitoring": [
+          55
+        ],
+        "diagnostics.": [
+          57
+        ],
+        "With": [
+          58
+        ],
+        "technological": [
+          61
+        ],
+        "advances": [
+          62
+        ],
+        "medical": [
+          64
+        ],
+        "sensors": [
+          65
+        ],
+        "miniaturization": [
+          67
+        ],
+        "of": [
+          68,
+          90,
+          100,
+          120,
+          124
+        ],
+        "electronic": [
+          69
+        ],
+        "chips": [
+          70
+        ],
+        "recent": [
+          73,
+          126
+        ],
+        "five": [
+          74
+        ],
+        "years,": [
+          75
+        ],
+        "more": [
+          76
+        ],
+        "are": [
+          78,
+          145,
+          152,
+          162
+        ],
+        "being": [
+          79
+        ],
+        "developed": [
+          82
+        ],
+        "for": [
+          83,
+          105,
+          130,
+          157
+        ],
+        "devices.": [
+          85
+        ],
+        "Despite": [
+          86
+        ],
+        "remarkable": [
+          88
+        ],
+        "growth": [
+          89
+        ],
+        "smart": [
+          92
+        ],
+        "watches": [
+          93
+        ],
+        "other": [
+          95
+        ],
+        "devices,": [
+          97
+        ],
+        "these": [
+          101
+        ],
+        "massive": [
+          102
+        ],
+        "research": [
+          103,
+          129,
+          161
+        ],
+        "efforts": [
+          104
+        ],
+        "have": [
+          109
+        ],
+        "found": [
+          110
+        ],
+        "their": [
+          111
+        ],
+        "way": [
+          112
+        ],
+        "market.": [
+          114
+        ],
+        "In": [
+          115
+        ],
+        "this": [
+          116
+        ],
+        "study,": [
+          117
+        ],
+        "review": [
+          119
+        ],
+        "different": [
+          122
+        ],
+        "areas": [
+          123,
+          155
+        ],
+        "presented.": [
+          135
+        ],
+        "Different": [
+          136
+        ],
+        "challenges": [
+          137
+        ],
+        "facing": [
+          138
+        ],
+        "on": [
+          142
+        ],
+        "discussed.": [
+          146
+        ],
+        "Potential": [
+          147
+        ],
+        "solutions": [
+          148
+        ],
+        "from": [
+          149
+        ],
+        "literature": [
+          151
+        ],
+        "presented,": [
+          153
+        ],
+        "open": [
+          156
+        ],
+        "improvement": [
+          158
+        ],
+        "further": [
+          160
+        ],
+        "highlighted.": [
+          163
+        ]
+      }
+    },
+    {
+      "id": "https://openalex.org/W3016950937",
+      "doi": "https://doi.org/10.1007/s00530-020-00736-8",
+      "display_name": "Leveraging big data analytics in healthcare enhancement: trends, challenges and opportunities",
+      "publication_year": 2021,
+      "cited_by_count": 403,
+      "primary_location": {
+        "id": "doi:10.1007/s00530-020-00736-8",
+        "doi": "https://doi.org/10.1007/s00530-020-00736-8",
+        "is_oa": false,
+        "landing_page_url": "https://doi.org/10.1007/s00530-020-00736-8",
+        "pdf_url": null,
+        "source": {
+          "id": "https://openalex.org/S112262039",
+          "display_name": "Multimedia Systems",
+          "issn_l": "0942-4962",
+          "issn": [
+            "0942-4962",
+            "1432-1882"
+          ],
+          "is_oa": false,
+          "is_in_doaj": false,
+          "is_core": true,
+          "listed_in": [
+            "anvur-scientific",
+            "ccf-c",
+            "cwts-core",
+            "dongbi-d",
+            "jufo-1",
+            "ki-jl-1",
+            "norway-1",
+            "poland-70",
+            "russia-white-list-2"
+          ],
+          "host_organization": "https://openalex.org/P4310319900",
+          "host_organization_name": "Springer Science+Business Media",
+          "host_organization_lineage": [
+            "https://openalex.org/P4310319900",
+            "https://openalex.org/P4310319965"
+          ],
+          "host_organization_lineage_names": [
+            "Springer Science+Business Media",
+            "Springer Nature"
+          ],
+          "type": "journal"
+        },
+        "license": null,
+        "license_id": null,
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "Multimedia Systems",
+        "raw_type": "journal-article"
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5004923213",
+            "display_name": "Arshia Rehman",
+            "orcid": null,
+            "observed_orcids": []
+          },
+          "institutions": [],
+          "countries": [],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Arshia Rehman",
+          "raw_affiliation_strings": [
+            "Computer Science Department, Govt. Girls Postgraduate College No.1, Abbottabad, KPK, Pakistan",
+            "Computer Science Department, Govt. Girls Postgraduate College No.1, Abbottabad, Pakistan"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Computer Science Department, Govt. Girls Postgraduate College No.1, Abbottabad, KPK, Pakistan",
+              "institution_ids": []
+            },
+            {
+              "raw_affiliation_string": "Computer Science Department, Govt. Girls Postgraduate College No.1, Abbottabad, Pakistan",
+              "institution_ids": []
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5017072744",
+            "display_name": "Saeeda Naz",
+            "orcid": "https://orcid.org/0000-0002-5665-4615",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-5665-4615"
+            ]
+          },
+          "institutions": [],
+          "countries": [],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Saeeda Naz",
+          "raw_affiliation_strings": [
+            "Computer Science Department, Govt. Girls Postgraduate College No.1, Abbottabad, KPK, Pakistan",
+            "Computer Science Department, Govt. Girls Postgraduate College No.1, Abbottabad, Pakistan"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Computer Science Department, Govt. Girls Postgraduate College No.1, Abbottabad, KPK, Pakistan",
+              "institution_ids": []
+            },
+            {
+              "raw_affiliation_string": "Computer Science Department, Govt. Girls Postgraduate College No.1, Abbottabad, Pakistan",
+              "institution_ids": []
+            }
+          ]
+        },
+        {
+          "author_position": "last",
+          "author": {
+            "id": "https://openalex.org/A5033585021",
+            "display_name": "Imran Razzak",
+            "orcid": "https://orcid.org/0000-0002-3930-6600",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-3930-6600"
+            ]
+          },
+          "institutions": [
+            {
+              "id": "https://openalex.org/I149704539",
+              "display_name": "Deakin University",
+              "ror": "https://ror.org/02czsnj07",
+              "country_code": "AU",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I149704539"
+              ]
+            }
+          ],
+          "countries": [
+            "AU"
+          ],
+          "is_corresponding": true,
+          "contributor_roles": [],
+          "raw_author_name": "Imran Razzak",
+          "raw_affiliation_strings": [
+            "Deakin University, Geelong, Australia"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Deakin University, Geelong, Australia",
+              "institution_ids": [
+                "https://openalex.org/I149704539"
+              ]
+            }
+          ]
+        }
+      ],
+      "ids": {
+        "openalex": "https://openalex.org/W3016950937",
+        "doi": "https://doi.org/10.1007/s00530-020-00736-8",
+        "mag": "3016950937",
+        "arxiv": "https://arxiv.org/abs/2004.09010"
+      },
+      "abstract_inverted_index": null
+    },
+    {
+      "id": "https://openalex.org/W2999926771",
+      "doi": "https://doi.org/10.1038/s41746-019-0207-9",
+      "display_name": "Photoplethysmography based atrial fibrillation detection: a review",
+      "publication_year": 2020,
+      "cited_by_count": 368,
+      "primary_location": {
+        "id": "doi:10.1038/s41746-019-0207-9",
+        "doi": "https://doi.org/10.1038/s41746-019-0207-9",
+        "is_oa": true,
+        "landing_page_url": "https://doi.org/10.1038/s41746-019-0207-9",
+        "pdf_url": "https://www.nature.com/articles/s41746-019-0207-9.pdf",
+        "source": {
+          "id": "https://openalex.org/S4210195431",
+          "display_name": "npj Digital Medicine",
+          "issn_l": "2398-6352",
+          "issn": [
+            "2398-6352"
+          ],
+          "is_oa": true,
+          "is_in_doaj": true,
+          "is_core": true,
+          "listed_in": [
+            "cwts-core",
+            "doaj",
+            "dongbi-b",
+            "doyens",
+            "jufo-2",
+            "ki-jl-1",
+            "norway-1",
+            "oarl",
+            "poland-20",
+            "russia-white-list-1",
+            "vabb-shw"
+          ],
+          "host_organization": "https://openalex.org/P4310319908",
+          "host_organization_name": "Nature Portfolio",
+          "host_organization_lineage": [
+            "https://openalex.org/P4310319908",
+            "https://openalex.org/P4310319965"
+          ],
+          "host_organization_lineage_names": [
+            "Nature Portfolio",
+            "Springer Nature"
+          ],
+          "type": "journal"
+        },
+        "license": "cc-by",
+        "license_id": "https://openalex.org/licenses/cc-by",
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "npj Digital Medicine",
+        "raw_type": "journal-article"
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5001437567",
+            "display_name": "T\u00e2nia Pereira",
+            "orcid": "https://orcid.org/0000-0003-1681-2436",
+            "observed_orcids": [
+              "https://orcid.org/0000-0003-1681-2436"
+            ]
+          },
+          "institutions": [
+            {
+              "id": "https://openalex.org/I180670191",
+              "display_name": "University of California, San Francisco",
+              "ror": "https://ror.org/043mz5j54",
+              "country_code": "US",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I180670191"
+              ]
+            }
+          ],
+          "countries": [
+            "US"
+          ],
+          "is_corresponding": true,
+          "contributor_roles": [],
+          "raw_author_name": "Tania Pereira",
+          "raw_affiliation_strings": [
+            "1Department of Physiological Nursing, University of California, San Francisco, CA USA",
+            "Department of Physiological Nursing, University of California, San Francisco, CA, USA"
+          ],
+          "raw_orcid": "https://orcid.org/0000-0003-1681-2436",
+          "affiliations": [
+            {
+              "raw_affiliation_string": "1Department of Physiological Nursing, University of California, San Francisco, CA USA",
+              "institution_ids": [
+                "https://openalex.org/I180670191"
+              ]
+            },
+            {
+              "raw_affiliation_string": "Department of Physiological Nursing, University of California, San Francisco, CA, USA",
+              "institution_ids": [
+                "https://openalex.org/I180670191"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5111799558",
+            "display_name": "Nate Tran",
+            "orcid": null,
+            "observed_orcids": []
+          },
+          "institutions": [
+            {
+              "id": "https://openalex.org/I180670191",
+              "display_name": "University of California, San Francisco",
+              "ror": "https://ror.org/043mz5j54",
+              "country_code": "US",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I180670191"
+              ]
+            }
+          ],
+          "countries": [
+            "US"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Nate Tran",
+          "raw_affiliation_strings": [
+            "1Department of Physiological Nursing, University of California, San Francisco, CA USA",
+            "Department of Physiological Nursing, University of California, San Francisco, CA, USA"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "1Department of Physiological Nursing, University of California, San Francisco, CA USA",
+              "institution_ids": [
+                "https://openalex.org/I180670191"
+              ]
+            },
+            {
+              "raw_affiliation_string": "Department of Physiological Nursing, University of California, San Francisco, CA, USA",
+              "institution_ids": [
+                "https://openalex.org/I180670191"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5020268306",
+            "display_name": "Kais Gadhoumi",
+            "orcid": "https://orcid.org/0000-0003-4148-6118",
+            "observed_orcids": [
+              "https://orcid.org/0000-0003-4148-6118"
+            ]
+          },
+          "institutions": [
+            {
+              "id": "https://openalex.org/I180670191",
+              "display_name": "University of California, San Francisco",
+              "ror": "https://ror.org/043mz5j54",
+              "country_code": "US",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I180670191"
+              ]
+            }
+          ],
+          "countries": [
+            "US"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Kais Gadhoumi",
+          "raw_affiliation_strings": [
+            "1Department of Physiological Nursing, University of California, San Francisco, CA USA",
+            "Department of Physiological Nursing, University of California, San Francisco, CA, USA"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "1Department of Physiological Nursing, University of California, San Francisco, CA USA",
+              "institution_ids": [
+                "https://openalex.org/I180670191"
+              ]
+            },
+            {
+              "raw_affiliation_string": "Department of Physiological Nursing, University of California, San Francisco, CA, USA",
+              "institution_ids": [
+                "https://openalex.org/I180670191"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5008335097",
+            "display_name": "Michele M. Pelter",
+            "orcid": "https://orcid.org/0000-0001-9456-228X",
+            "observed_orcids": [
+              "https://orcid.org/0000-0001-9456-228X"
+            ]
+          },
+          "institutions": [
+            {
+              "id": "https://openalex.org/I180670191",
+              "display_name": "University of California, San Francisco",
+              "ror": "https://ror.org/043mz5j54",
+              "country_code": "US",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I180670191"
+              ]
+            }
+          ],
+          "countries": [
+            "US"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Michele M. Pelter",
+          "raw_affiliation_strings": [
+            "1Department of Physiological Nursing, University of California, San Francisco, CA USA",
+            "Department of Physiological Nursing, University of California, San Francisco, CA, USA"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "1Department of Physiological Nursing, University of California, San Francisco, CA USA",
+              "institution_ids": [
+                "https://openalex.org/I180670191"
+              ]
+            },
+            {
+              "raw_affiliation_string": "Department of Physiological Nursing, University of California, San Francisco, CA, USA",
+              "institution_ids": [
+                "https://openalex.org/I180670191"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5082666368",
+            "display_name": "Duc H. Do",
+            "orcid": "https://orcid.org/0000-0003-4160-476X",
+            "observed_orcids": [
+              "https://orcid.org/0000-0003-4160-476X"
+            ]
+          },
+          "institutions": [
+            {
+              "id": "https://openalex.org/I161318765",
+              "display_name": "University of California, Los Angeles",
+              "ror": "https://ror.org/046rm7j60",
+              "country_code": "US",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I161318765"
+              ]
+            }
+          ],
+          "countries": [
+            "US"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Duc H. Do",
+          "raw_affiliation_strings": [
+            "2David Geffen School of Medicine, University of California, Los Angeles, CA USA",
+            "David Geffen School of Medicine, University of California, Los Angeles, CA, USA"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "2David Geffen School of Medicine, University of California, Los Angeles, CA USA",
+              "institution_ids": [
+                "https://openalex.org/I161318765"
+              ]
+            },
+            {
+              "raw_affiliation_string": "David Geffen School of Medicine, University of California, Los Angeles, CA, USA",
+              "institution_ids": [
+                "https://openalex.org/I161318765"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5067243659",
+            "display_name": "Randall J. Lee",
+            "orcid": "https://orcid.org/0000-0002-8048-4839",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-8048-4839"
+            ]
+          },
+          "institutions": [
+            {
+              "id": "https://openalex.org/I180670191",
+              "display_name": "University of California, San Francisco",
+              "ror": "https://ror.org/043mz5j54",
+              "country_code": "US",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I180670191"
+              ]
+            },
+            {
+              "id": "https://openalex.org/I194456095",
+              "display_name": "California Institute for Regenerative Medicine",
+              "ror": "https://ror.org/033m8b439",
+              "country_code": "US",
+              "type": "government",
+              "lineage": [
+                "https://openalex.org/I194456095"
+              ]
+            }
+          ],
+          "countries": [
+            "US"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Randall J. Lee",
+          "raw_affiliation_strings": [
+            "3Cardiovascular Research Institute, Department of Medicine, Institute for Regeneration Medicine, University of California, San Francisco, CA USA",
+            "Cardiovascular Research Institute, Department of Medicine, Institute for Regeneration Medicine, University of California, San Francisco, CA, USA"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "3Cardiovascular Research Institute, Department of Medicine, Institute for Regeneration Medicine, University of California, San Francisco, CA USA",
+              "institution_ids": [
+                "https://openalex.org/I180670191",
+                "https://openalex.org/I194456095"
+              ]
+            },
+            {
+              "raw_affiliation_string": "Cardiovascular Research Institute, Department of Medicine, Institute for Regeneration Medicine, University of California, San Francisco, CA, USA",
+              "institution_ids": [
+                "https://openalex.org/I180670191",
+                "https://openalex.org/I194456095"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5014741463",
+            "display_name": "Ren\u00e9 A. Colorado",
+            "orcid": null,
+            "observed_orcids": []
+          },
+          "institutions": [
+            {
+              "id": "https://openalex.org/I180670191",
+              "display_name": "University of California, San Francisco",
+              "ror": "https://ror.org/043mz5j54",
+              "country_code": "US",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I180670191"
+              ]
+            }
+          ],
+          "countries": [
+            "US"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Rene Colorado",
+          "raw_affiliation_strings": [
+            "4Department of Neurology, School of Medicine, University of California, San Francisco, CA USA",
+            "Department of Neurology, School of Medicine, University of California, San Francisco, CA, USA"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "4Department of Neurology, School of Medicine, University of California, San Francisco, CA USA",
+              "institution_ids": [
+                "https://openalex.org/I180670191"
+              ]
+            },
+            {
+              "raw_affiliation_string": "Department of Neurology, School of Medicine, University of California, San Francisco, CA, USA",
+              "institution_ids": [
+                "https://openalex.org/I180670191"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5080900642",
+            "display_name": "Karl M. Meisel",
+            "orcid": "https://orcid.org/0000-0003-4938-2495",
+            "observed_orcids": [
+              "https://orcid.org/0000-0003-4938-2495"
+            ]
+          },
+          "institutions": [
+            {
+              "id": "https://openalex.org/I180670191",
+              "display_name": "University of California, San Francisco",
+              "ror": "https://ror.org/043mz5j54",
+              "country_code": "US",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I180670191"
+              ]
+            }
+          ],
+          "countries": [
+            "US"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Karl Meisel",
+          "raw_affiliation_strings": [
+            "4Department of Neurology, School of Medicine, University of California, San Francisco, CA USA",
+            "Department of Neurology, School of Medicine, University of California, San Francisco, CA, USA"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "4Department of Neurology, School of Medicine, University of California, San Francisco, CA USA",
+              "institution_ids": [
+                "https://openalex.org/I180670191"
+              ]
+            },
+            {
+              "raw_affiliation_string": "Department of Neurology, School of Medicine, University of California, San Francisco, CA, USA",
+              "institution_ids": [
+                "https://openalex.org/I180670191"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "last",
+          "author": {
+            "id": "https://openalex.org/A5101551591",
+            "display_name": "Xiao Hu",
+            "orcid": "https://orcid.org/0000-0001-9478-5571",
+            "observed_orcids": [
+              "https://orcid.org/0000-0001-9478-5571"
+            ]
+          },
+          "institutions": [
+            {
+              "id": "https://openalex.org/I161318765",
+              "display_name": "University of California, Los Angeles",
+              "ror": "https://ror.org/046rm7j60",
+              "country_code": "US",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I161318765"
+              ]
+            },
+            {
+              "id": "https://openalex.org/I180670191",
+              "display_name": "University of California, San Francisco",
+              "ror": "https://ror.org/043mz5j54",
+              "country_code": "US",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I180670191"
+              ]
+            }
+          ],
+          "countries": [
+            "US"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Xiao Hu",
+          "raw_affiliation_strings": [
+            "1Department of Physiological Nursing, University of California, San Francisco, CA USA",
+            "5Department of Neurosurgery, School of Medicine, University of California, Los Angeles, CA USA",
+            "6Department of Neurological Surgery, University of California, San Francisco, CA USA",
+            "7Institute of Computational Health Sciences, University of California, San Francisco, CA USA",
+            "Department of Neurosurgery, School of Medicine, University of California, Los Angeles, CA, USA"
+          ],
+          "raw_orcid": "https://orcid.org/0000-0001-9478-5571",
+          "affiliations": [
+            {
+              "raw_affiliation_string": "1Department of Physiological Nursing, University of California, San Francisco, CA USA",
+              "institution_ids": [
+                "https://openalex.org/I180670191"
+              ]
+            },
+            {
+              "raw_affiliation_string": "5Department of Neurosurgery, School of Medicine, University of California, Los Angeles, CA USA",
+              "institution_ids": [
+                "https://openalex.org/I161318765"
+              ]
+            },
+            {
+              "raw_affiliation_string": "6Department of Neurological Surgery, University of California, San Francisco, CA USA",
+              "institution_ids": [
+                "https://openalex.org/I180670191"
+              ]
+            },
+            {
+              "raw_affiliation_string": "7Institute of Computational Health Sciences, University of California, San Francisco, CA USA",
+              "institution_ids": [
+                "https://openalex.org/I180670191"
+              ]
+            },
+            {
+              "raw_affiliation_string": "Department of Neurosurgery, School of Medicine, University of California, Los Angeles, CA, USA",
+              "institution_ids": [
+                "https://openalex.org/I161318765"
+              ]
+            }
+          ]
+        }
+      ],
+      "ids": {
+        "openalex": "https://openalex.org/W2999926771",
+        "doi": "https://doi.org/10.1038/s41746-019-0207-9",
+        "mag": "2999926771",
+        "pmid": "https://pubmed.ncbi.nlm.nih.gov/31934647",
+        "pmcid": "https://www.ncbi.nlm.nih.gov/pmc/articles/6954115"
+      },
+      "abstract_inverted_index": {
+        "Atrial": [
+          0
+        ],
+        "fibrillation": [
+          1
+        ],
+        "(AF)": [
+          2
+        ],
+        "is": [
+          3,
+          15,
+          27,
+          41,
+          58,
+          141,
+          171
+        ],
+        "a": [
+          4,
+          142,
+          145,
+          175
+        ],
+        "cardiac": [
+          5,
+          39
+        ],
+        "rhythm": [
+          6,
+          40
+        ],
+        "disorder": [
+          7
+        ],
+        "associated": [
+          8
+        ],
+        "with": [
+          9
+        ],
+        "increased": [
+          10
+        ],
+        "morbidity": [
+          11
+        ],
+        "and": [
+          12,
+          23,
+          32,
+          52,
+          87,
+          101,
+          132,
+          163,
+          180
+        ],
+        "mortality.": [
+          13
+        ],
+        "It": [
+          14
+        ],
+        "the": [
+          16,
+          68,
+          84,
+          158
+        ],
+        "leading": [
+          17
+        ],
+        "risk": [
+          18
+        ],
+        "factor": [
+          19
+        ],
+        "for": [
+          20,
+          127
+        ],
+        "cardioembolic": [
+          21
+        ],
+        "stroke": [
+          22,
+          34
+        ],
+        "its": [
+          24
+        ],
+        "early": [
+          25,
+          128
+        ],
+        "detection": [
+          26,
+          151
+        ],
+        "crucial": [
+          28
+        ],
+        "in": [
+          29,
+          120,
+          168
+        ],
+        "both": [
+          30
+        ],
+        "primary": [
+          31
+        ],
+        "secondary": [
+          33
+        ],
+        "prevention.": [
+          35
+        ],
+        "Continuous": [
+          36
+        ],
+        "monitoring": [
+          37,
+          57
+        ],
+        "of": [
+          38,
+          70,
+          112,
+          130,
+          134,
+          144,
+          147,
+          157,
+          177
+        ],
+        "today": [
+          42,
+          66
+        ],
+        "possible": [
+          43,
+          59
+        ],
+        "thanks": [
+          44
+        ],
+        "to": [
+          45,
+          94,
+          136
+        ],
+        "consumer-grade": [
+          46
+        ],
+        "wearable": [
+          47,
+          105
+        ],
+        "devices,": [
+          48
+        ],
+        "enabling": [
+          49
+        ],
+        "transformative": [
+          50
+        ],
+        "diagnostic": [
+          51
+        ],
+        "patient": [
+          53
+        ],
+        "management": [
+          54
+        ],
+        "tools.": [
+          55
+        ],
+        "Such": [
+          56,
+          123
+        ],
+        "using": [
+          60,
+          152
+        ],
+        "low-cost": [
+          61
+        ],
+        "easy-to-implement": [
+          62
+        ],
+        "optical": [
+          63
+        ],
+        "sensors": [
+          64,
+          73
+        ],
+        "that": [
+          65
+        ],
+        "equip": [
+          67
+        ],
+        "majority": [
+          69
+        ],
+        "wearables.": [
+          71
+        ],
+        "These": [
+          72
+        ],
+        "record": [
+          74
+        ],
+        "blood": [
+          75
+        ],
+        "volume": [
+          76
+        ],
+        "variations-a": [
+          77
+        ],
+        "technology": [
+          78
+        ],
+        "known": [
+          79
+        ],
+        "as": [
+          80,
+          109
+        ],
+        "photoplethysmography": [
+          81
+        ],
+        "(PPG)-from": [
+          82
+        ],
+        "which": [
+          83
+        ],
+        "heart": [
+          85
+        ],
+        "rate": [
+          86
+        ],
+        "other": [
+          88
+        ],
+        "physiological": [
+          89
+        ],
+        "parameters": [
+          90
+        ],
+        "can": [
+          91
+        ],
+        "be": [
+          92
+        ],
+        "extracted": [
+          93
+        ],
+        "inform": [
+          95
+        ],
+        "about": [
+          96
+        ],
+        "user": [
+          97
+        ],
+        "activity,": [
+          98
+        ],
+        "fitness,": [
+          99
+        ],
+        "sleep,": [
+          100
+        ],
+        "health.": [
+          102
+        ],
+        "Recently,": [
+          103
+        ],
+        "new": [
+          104
+        ],
+        "devices": [
+          106,
+          124
+        ],
+        "were": [
+          107
+        ],
+        "introduced": [
+          108
+        ],
+        "being": [
+          110
+        ],
+        "capable": [
+          111
+        ],
+        "AF": [
+          113,
+          131,
+          150
+        ],
+        "detection,": [
+          114
+        ],
+        "evidenced": [
+          115
+        ],
+        "by": [
+          116,
+          174
+        ],
+        "large": [
+          117
+        ],
+        "prospective": [
+          118
+        ],
+        "trials": [
+          119
+        ],
+        "some": [
+          121
+        ],
+        "cases.": [
+          122
+        ],
+        "would": [
+          125
+        ],
+        "allow": [
+          126
+        ],
+        "screening": [
+          129
+        ],
+        "initiation": [
+          133
+        ],
+        "therapy": [
+          135
+        ],
+        "prevent": [
+          137
+        ],
+        "stroke.": [
+          138
+        ],
+        "This": [
+          139
+        ],
+        "review": [
+          140
+        ],
+        "summary": [
+          143
+        ],
+        "body": [
+          146
+        ],
+        "work": [
+          148
+        ],
+        "on": [
+          149
+        ],
+        "PPG.": [
+          153
+        ],
+        "A": [
+          154
+        ],
+        "thorough": [
+          155
+        ],
+        "account": [
+          156
+        ],
+        "signal": [
+          159
+        ],
+        "processing,": [
+          160
+        ],
+        "machine": [
+          161
+        ],
+        "learning,": [
+          162
+        ],
+        "deep": [
+          164
+        ],
+        "learning": [
+          165
+        ],
+        "approaches": [
+          166
+        ],
+        "used": [
+          167
+        ],
+        "these": [
+          169
+        ],
+        "studies": [
+          170
+        ],
+        "presented,": [
+          172
+        ],
+        "followed": [
+          173
+        ],
+        "discussion": [
+          176
+        ],
+        "their": [
+          178
+        ],
+        "limitations": [
+          179
+        ],
+        "challenges": [
+          181
+        ],
+        "towards": [
+          182
+        ],
+        "clinical": [
+          183
+        ],
+        "applications.": [
+          184
+        ]
+      }
+    },
+    {
+      "id": "https://openalex.org/W4220840763",
+      "doi": "https://doi.org/10.1109/jproc.2022.3149785",
+      "display_name": "Wearable Photoplethysmography for Cardiovascular Monitoring",
+      "publication_year": 2022,
+      "cited_by_count": 362,
+      "primary_location": {
+        "id": "doi:10.1109/jproc.2022.3149785",
+        "doi": "https://doi.org/10.1109/jproc.2022.3149785",
+        "is_oa": true,
+        "landing_page_url": "https://doi.org/10.1109/jproc.2022.3149785",
+        "pdf_url": "https://ieeexplore.ieee.org/ielx7/5/9733001/09733047.pdf",
+        "source": {
+          "id": "https://openalex.org/S68686220",
+          "display_name": "Proceedings of the IEEE",
+          "issn_l": "0018-9219",
+          "issn": [
+            "0018-9219",
+            "1558-2256"
+          ],
+          "is_oa": false,
+          "is_in_doaj": false,
+          "is_core": true,
+          "listed_in": [
+            "anvur-scientific",
+            "ccf-a",
+            "cwts-core",
+            "dongbi-b",
+            "jufo-3",
+            "norway-2",
+            "poland-200",
+            "russia-white-list-1",
+            "vabb-shw"
+          ],
+          "host_organization": "https://openalex.org/P4310319808",
+          "host_organization_name": "Institute of Electrical and Electronics Engineers",
+          "host_organization_lineage": [
+            "https://openalex.org/P4310319808"
+          ],
+          "host_organization_lineage_names": [
+            "Institute of Electrical and Electronics Engineers"
+          ],
+          "type": "journal"
+        },
+        "license": "cc-by",
+        "license_id": "https://openalex.org/licenses/cc-by",
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "Proceedings of the IEEE",
+        "raw_type": "journal-article"
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5072596358",
+            "display_name": "Peter H Charlton",
+            "orcid": "https://orcid.org/0000-0003-3836-8655",
+            "observed_orcids": [
+              "https://orcid.org/0000-0003-3836-8655"
+            ]
+          },
+          "institutions": [
+            {
+              "id": "https://openalex.org/I124357947",
+              "display_name": "University of London",
+              "ror": "https://ror.org/04cw6st05",
+              "country_code": "GB",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I124357947"
+              ]
+            },
+            {
+              "id": "https://openalex.org/I180825142",
+              "display_name": "City, University of London",
+              "ror": "https://ror.org/04489at23",
+              "country_code": "GB",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I124357947",
+                "https://openalex.org/I180825142",
+                "https://openalex.org/I4401726869"
+              ]
+            },
+            {
+              "id": "https://openalex.org/I183935753",
+              "display_name": "King's College London",
+              "ror": "https://ror.org/0220mzb33",
+              "country_code": "GB",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I124357947",
+                "https://openalex.org/I183935753"
+              ]
+            },
+            {
+              "id": "https://openalex.org/I241749",
+              "display_name": "University of Cambridge",
+              "ror": "https://ror.org/013meh722",
+              "country_code": "GB",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I241749"
+              ]
+            },
+            {
+              "id": "https://openalex.org/I4210113441",
+              "display_name": "Kings Health Partners",
+              "ror": "https://ror.org/01xcsye48",
+              "country_code": "GB",
+              "type": "healthcare",
+              "lineage": [
+                "https://openalex.org/I4210113441"
+              ]
+            }
+          ],
+          "countries": [
+            "GB"
+          ],
+          "is_corresponding": true,
+          "contributor_roles": [],
+          "raw_author_name": "Peter H. Charlton",
+          "raw_affiliation_strings": [
+            "Department of Biomedical Engineering, School of Biomedical Engineering and Imaging Sciences, King\u2019s College London, King\u2019s Health Partners, London, U.K",
+            "Department of Public Health and Primary Care, University of Cambridge, Cambridge, U.K",
+            "Research Centre for Biomedical Engineering, City, University of London, London, U.K"
+          ],
+          "raw_orcid": "https://orcid.org/0000-0003-3836-8655",
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Department of Biomedical Engineering, School of Biomedical Engineering and Imaging Sciences, King\u2019s College London, King\u2019s Health Partners, London, U.K",
+              "institution_ids": [
+                "https://openalex.org/I183935753",
+                "https://openalex.org/I4210113441"
+              ]
+            },
+            {
+              "raw_affiliation_string": "Department of Public Health and Primary Care, University of Cambridge, Cambridge, U.K",
+              "institution_ids": [
+                "https://openalex.org/I241749"
+              ]
+            },
+            {
+              "raw_affiliation_string": "Research Centre for Biomedical Engineering, City, University of London, London, U.K",
+              "institution_ids": [
+                "https://openalex.org/I124357947",
+                "https://openalex.org/I180825142"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": null,
+            "display_name": "Panicos A. Kyriacou",
+            "orcid": "https://orcid.org/0000-0002-2868-485X",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-2868-485X"
+            ]
+          },
+          "institutions": [
+            {
+              "id": "https://openalex.org/I124357947",
+              "display_name": "University of London",
+              "ror": "https://ror.org/04cw6st05",
+              "country_code": "GB",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I124357947"
+              ]
+            },
+            {
+              "id": "https://openalex.org/I180825142",
+              "display_name": "City, University of London",
+              "ror": "https://ror.org/04489at23",
+              "country_code": "GB",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I124357947",
+                "https://openalex.org/I180825142",
+                "https://openalex.org/I4401726869"
+              ]
+            }
+          ],
+          "countries": [
+            "GB"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Panicos A. Kyriacou",
+          "raw_affiliation_strings": [
+            "Research Centre for Biomedical Engineering, City, University of London, London, U.K"
+          ],
+          "raw_orcid": "https://orcid.org/0000-0002-2868-485X",
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Research Centre for Biomedical Engineering, City, University of London, London, U.K",
+              "institution_ids": [
+                "https://openalex.org/I124357947",
+                "https://openalex.org/I180825142"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5040245841",
+            "display_name": "Jonathan Mant",
+            "orcid": "https://orcid.org/0000-0002-9531-0268",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-9531-0268"
+            ]
+          },
+          "institutions": [
+            {
+              "id": "https://openalex.org/I241749",
+              "display_name": "University of Cambridge",
+              "ror": "https://ror.org/013meh722",
+              "country_code": "GB",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I241749"
+              ]
+            }
+          ],
+          "countries": [
+            "GB"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Jonathan Mant",
+          "raw_affiliation_strings": [
+            "Department of Public Health and Primary Care, University of Cambridge, Cambridge CB1 8RN, U.K"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Department of Public Health and Primary Care, University of Cambridge, Cambridge CB1 8RN, U.K",
+              "institution_ids": [
+                "https://openalex.org/I241749"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": null,
+            "display_name": "Vaidotas Marozas",
+            "orcid": "https://orcid.org/0000-0002-6879-5845",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-6879-5845"
+            ]
+          },
+          "institutions": [
+            {
+              "id": "https://openalex.org/I172574986",
+              "display_name": "Kaunas University of Technology",
+              "ror": "https://ror.org/01me6gb93",
+              "country_code": "LT",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I172574986"
+              ]
+            }
+          ],
+          "countries": [
+            "LT"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Vaidotas Marozas",
+          "raw_affiliation_strings": [
+            "Department of Electronics Engineering and the Biomedical Engineering Institute, Kaunas University of Technology, 44249 Kaunas, Lithuania"
+          ],
+          "raw_orcid": "https://orcid.org/0000-0002-6879-5845",
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Department of Electronics Engineering and the Biomedical Engineering Institute, Kaunas University of Technology, 44249 Kaunas, Lithuania",
+              "institution_ids": [
+                "https://openalex.org/I172574986"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": null,
+            "display_name": "Phil Chowienczyk",
+            "orcid": null,
+            "observed_orcids": []
+          },
+          "institutions": [
+            {
+              "id": "https://openalex.org/I183935753",
+              "display_name": "King's College London",
+              "ror": "https://ror.org/0220mzb33",
+              "country_code": "GB",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I124357947",
+                "https://openalex.org/I183935753"
+              ]
+            }
+          ],
+          "countries": [
+            "GB"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Phil Chowienczyk",
+          "raw_affiliation_strings": [
+            "Department of Clinical Pharmacology, King's College London, London SE1 7EH, U.K"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Department of Clinical Pharmacology, King's College London, London SE1 7EH, U.K",
+              "institution_ids": [
+                "https://openalex.org/I183935753"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "last",
+          "author": {
+            "id": "https://openalex.org/A5011199572",
+            "display_name": "Jordi Alastruey",
+            "orcid": "https://orcid.org/0000-0003-3742-5259",
+            "observed_orcids": [
+              "https://orcid.org/0000-0003-3742-5259"
+            ]
+          },
+          "institutions": [
+            {
+              "id": "https://openalex.org/I183935753",
+              "display_name": "King's College London",
+              "ror": "https://ror.org/0220mzb33",
+              "country_code": "GB",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I124357947",
+                "https://openalex.org/I183935753"
+              ]
+            },
+            {
+              "id": "https://openalex.org/I4210113441",
+              "display_name": "Kings Health Partners",
+              "ror": "https://ror.org/01xcsye48",
+              "country_code": "GB",
+              "type": "healthcare",
+              "lineage": [
+                "https://openalex.org/I4210113441"
+              ]
+            }
+          ],
+          "countries": [
+            "GB"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Jordi Alastruey",
+          "raw_affiliation_strings": [
+            "Department of Biomedical Engineering, School of Biomedical Engineering and Imaging Sciences, King's College London, King's Health Partners, London SE1 7EU, U.K"
+          ],
+          "raw_orcid": "https://orcid.org/0000-0003-3742-5259",
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Department of Biomedical Engineering, School of Biomedical Engineering and Imaging Sciences, King's College London, King's Health Partners, London SE1 7EU, U.K",
+              "institution_ids": [
+                "https://openalex.org/I183935753",
+                "https://openalex.org/I4210113441"
+              ]
+            }
+          ]
+        }
+      ],
+      "ids": {
+        "openalex": "https://openalex.org/W4220840763",
+        "doi": "https://doi.org/10.1109/jproc.2022.3149785",
+        "pmid": "https://pubmed.ncbi.nlm.nih.gov/35356509",
+        "pmcid": "https://www.ncbi.nlm.nih.gov/pmc/articles/7612541"
+      },
+      "abstract_inverted_index": {
+        "Smart": [
+          0
+        ],
+        "wearables": [
+          1
+        ],
+        "provide": [
+          2
+        ],
+        "an": [
+          3,
+          34
+        ],
+        "opportunity": [
+          4
+        ],
+        "to": [
+          5,
+          79
+        ],
+        "monitor": [
+          6,
+          30
+        ],
+        "health": [
+          7
+        ],
+        "in": [
+          8,
+          77
+        ],
+        "daily": [
+          9
+        ],
+        "life": [
+          10
+        ],
+        "and": [
+          11,
+          27,
+          49,
+          62,
+          70
+        ],
+        "are": [
+          12
+        ],
+        "emerging": [
+          13
+        ],
+        "as": [
+          14,
+          24
+        ],
+        "potential": [
+          15,
+          67,
+          83
+        ],
+        "tools": [
+          16
+        ],
+        "for": [
+          17,
+          74,
+          84
+        ],
+        "detecting": [
+          18
+        ],
+        "cardiovascular": [
+          19
+        ],
+        "disease": [
+          20
+        ],
+        "(CVD).": [
+          21
+        ],
+        "Wearables": [
+          22
+        ],
+        "such": [
+          23
+        ],
+        "fitness": [
+          25
+        ],
+        "bands": [
+          26
+        ],
+        "smartwatches": [
+          28
+        ],
+        "routinely": [
+          29
+        ],
+        "the": [
+          31,
+          38,
+          47,
+          57
+        ],
+        "photoplethysmogram": [
+          32
+        ],
+        "signal,": [
+          33
+        ],
+        "optical": [
+          35
+        ],
+        "measure": [
+          36
+        ],
+        "of": [
+          37,
+          59
+        ],
+        "arterial": [
+          39
+        ],
+        "pulse": [
+          40
+        ],
+        "wave": [
+          41
+        ],
+        "that": [
+          42
+        ],
+        "is": [
+          43
+        ],
+        "strongly": [
+          44
+        ],
+        "influenced": [
+          45
+        ],
+        "by": [
+          46
+        ],
+        "heart": [
+          48
+        ],
+        "blood": [
+          50
+        ],
+        "vessels.": [
+          51
+        ],
+        "In": [
+          52
+        ],
+        "this": [
+          53
+        ],
+        "survey,": [
+          54
+        ],
+        "we": [
+          55
+        ],
+        "summarize": [
+          56
+        ],
+        "fundamentals": [
+          58
+        ],
+        "wearable": [
+          60
+        ],
+        "photoplethysmography": [
+          61
+        ],
+        "its": [
+          63,
+          66,
+          81
+        ],
+        "analysis,": [
+          64
+        ],
+        "identify": [
+          65
+        ],
+        "clinical": [
+          68
+        ],
+        "applications,": [
+          69
+        ],
+        "outline": [
+          71
+        ],
+        "pressing": [
+          72
+        ],
+        "directions": [
+          73
+        ],
+        "future": [
+          75
+        ],
+        "research": [
+          76
+        ],
+        "order": [
+          78
+        ],
+        "realize": [
+          80
+        ],
+        "full": [
+          82
+        ],
+        "tackling": [
+          85
+        ],
+        "CVD.": [
+          86
+        ]
+      }
+    },
+    {
+      "id": "https://openalex.org/W3106920072",
+      "doi": "https://doi.org/10.1109/jbhi.2020.3040225",
+      "display_name": "Deep Learning for Diabetes: A Systematic Review",
+      "publication_year": 2020,
+      "cited_by_count": 324,
+      "primary_location": {
+        "id": "doi:10.1109/jbhi.2020.3040225",
+        "doi": "https://doi.org/10.1109/jbhi.2020.3040225",
+        "is_oa": true,
+        "landing_page_url": "https://doi.org/10.1109/jbhi.2020.3040225",
+        "pdf_url": "https://discovery.ucl.ac.uk/10117480/1/09268187.pdf",
+        "source": {
+          "id": "https://openalex.org/S2495854775",
+          "display_name": "IEEE Journal of Biomedical and Health Informatics",
+          "issn_l": "2168-2194",
+          "issn": [
+            "2168-2194",
+            "2168-2208"
+          ],
+          "is_oa": false,
+          "is_in_doaj": false,
+          "is_core": true,
+          "listed_in": [
+            "ccf-c",
+            "cwts-core",
+            "dongbi-a",
+            "doyens",
+            "jufo-2",
+            "ki-jl-2",
+            "medline",
+            "norway-1",
+            "poland-140",
+            "russia-white-list-1",
+            "vabb-shw"
+          ],
+          "host_organization": "https://openalex.org/P4310319808",
+          "host_organization_name": "Institute of Electrical and Electronics Engineers",
+          "host_organization_lineage": [
+            "https://openalex.org/P4310319808"
+          ],
+          "host_organization_lineage_names": [
+            "Institute of Electrical and Electronics Engineers"
+          ],
+          "type": "journal"
+        },
+        "license": "other-oa",
+        "license_id": "https://openalex.org/licenses/other-oa",
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "IEEE Journal of Biomedical and Health Informatics",
+        "raw_type": "journal-article"
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5051536843",
+            "display_name": "Taiyu Zhu",
+            "orcid": "https://orcid.org/0000-0002-9782-3470",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-9782-3470"
+            ]
+          },
+          "institutions": [
+            {
+              "id": "https://openalex.org/I47508984",
+              "display_name": "Imperial College London",
+              "ror": "https://ror.org/041kmwe10",
+              "country_code": "GB",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I47508984"
+              ]
+            }
+          ],
+          "countries": [
+            "GB"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Taiyu Zhu",
+          "raw_affiliation_strings": [
+            "Centre for Bioinspired Technology, Imperial College London, London, U.K"
+          ],
+          "raw_orcid": "https://orcid.org/0000-0002-9782-3470",
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Centre for Bioinspired Technology, Imperial College London, London, U.K",
+              "institution_ids": [
+                "https://openalex.org/I47508984"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5101786299",
+            "display_name": "Kezhi Li",
+            "orcid": "https://orcid.org/0000-0003-3073-3128",
+            "observed_orcids": [
+              "https://orcid.org/0000-0003-3073-3128"
+            ]
+          },
+          "institutions": [
+            {
+              "id": "https://openalex.org/I45129253",
+              "display_name": "University College London",
+              "ror": "https://ror.org/02jx3x895",
+              "country_code": "GB",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I124357947",
+                "https://openalex.org/I45129253"
+              ]
+            }
+          ],
+          "countries": [
+            "GB"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Kezhi Li",
+          "raw_affiliation_strings": [
+            "Institute of Health Informatics, University College London, London, U.K"
+          ],
+          "raw_orcid": "https://orcid.org/0000-0003-3073-3128",
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Institute of Health Informatics, University College London, London, U.K",
+              "institution_ids": [
+                "https://openalex.org/I45129253"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5002150341",
+            "display_name": "Pau Herrero",
+            "orcid": "https://orcid.org/0000-0002-7088-5807",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-7088-5807"
+            ]
+          },
+          "institutions": [
+            {
+              "id": "https://openalex.org/I47508984",
+              "display_name": "Imperial College London",
+              "ror": "https://ror.org/041kmwe10",
+              "country_code": "GB",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I47508984"
+              ]
+            }
+          ],
+          "countries": [
+            "GB"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Pau Herrero",
+          "raw_affiliation_strings": [
+            "Centre for Bioinspired Technology, Imperial College London, London, U.K"
+          ],
+          "raw_orcid": "https://orcid.org/0000-0002-7088-5807",
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Centre for Bioinspired Technology, Imperial College London, London, U.K",
+              "institution_ids": [
+                "https://openalex.org/I47508984"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "last",
+          "author": {
+            "id": "https://openalex.org/A5069244062",
+            "display_name": "Pantelis Georgiou",
+            "orcid": "https://orcid.org/0000-0003-2476-3857",
+            "observed_orcids": [
+              "https://orcid.org/0000-0003-2476-3857"
+            ]
+          },
+          "institutions": [
+            {
+              "id": "https://openalex.org/I47508984",
+              "display_name": "Imperial College London",
+              "ror": "https://ror.org/041kmwe10",
+              "country_code": "GB",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I47508984"
+              ]
+            }
+          ],
+          "countries": [
+            "GB"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Pantelis Georgiou",
+          "raw_affiliation_strings": [
+            "Centre for Bioinspired Technology, Imperial College London, London, U.K"
+          ],
+          "raw_orcid": "https://orcid.org/0000-0003-2476-3857",
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Centre for Bioinspired Technology, Imperial College London, London, U.K",
+              "institution_ids": [
+                "https://openalex.org/I47508984"
+              ]
+            }
+          ]
+        }
+      ],
+      "ids": {
+        "openalex": "https://openalex.org/W3106920072",
+        "doi": "https://doi.org/10.1109/jbhi.2020.3040225",
+        "mag": "3106920072",
+        "pmid": "https://pubmed.ncbi.nlm.nih.gov/33232247"
+      },
+      "abstract_inverted_index": {
+        "Diabetes": [
+          0
+        ],
+        "is": [
+          1,
+          159
+        ],
+        "a": [
+          2,
+          34,
+          81,
+          97,
+          195
+        ],
+        "chronic": [
+          3,
+          48
+        ],
+        "metabolic": [
+          4
+        ],
+        "disorder": [
+          5
+        ],
+        "that": [
+          6,
+          39,
+          55,
+          106,
+          163
+        ],
+        "affects": [
+          7
+        ],
+        "an": [
+          8,
+          63
+        ],
+        "estimated": [
+          9
+        ],
+        "463": [
+          10
+        ],
+        "million": [
+          11
+        ],
+        "people": [
+          12,
+          20
+        ],
+        "worldwide.": [
+          13
+        ],
+        "Aiming": [
+          14
+        ],
+        "to": [
+          15,
+          160,
+          218
+        ],
+        "improve": [
+          16
+        ],
+        "the": [
+          17,
+          85,
+          91,
+          124,
+          136,
+          140,
+          155,
+          190,
+          210,
+          216,
+          223,
+          228
+        ],
+        "treatment": [
+          18
+        ],
+        "of": [
+          19,
+          37,
+          46,
+          52,
+          66,
+          84,
+          87,
+          93,
+          111,
+          117,
+          126,
+          131,
+          197,
+          231
+        ],
+        "with": [
+          21,
+          73
+        ],
+        "diabetes,": [
+          22,
+          112
+        ],
+        "digital": [
+          23
+        ],
+        "health": [
+          24
+        ],
+        "has": [
+          25
+        ],
+        "been": [
+          26,
+          70
+        ],
+        "widely": [
+          27,
+          71
+        ],
+        "adopted": [
+          28,
+          72
+        ],
+        "in": [
+          29,
+          123,
+          174,
+          189,
+          206,
+          212,
+          222,
+          234
+        ],
+        "recent": [
+          30
+        ],
+        "years": [
+          31
+        ],
+        "and": [
+          32,
+          59,
+          101,
+          115,
+          148,
+          168,
+          200,
+          209,
+          226
+        ],
+        "generated": [
+          33
+        ],
+        "huge": [
+          35
+        ],
+        "amount": [
+          36
+        ],
+        "data": [
+          38,
+          198,
+          214
+        ],
+        "could": [
+          40
+        ],
+        "be": [
+          41,
+          161
+        ],
+        "used": [
+          42
+        ],
+        "for": [
+          43,
+          151
+        ],
+        "further": [
+          44
+        ],
+        "management": [
+          45
+        ],
+        "this": [
+          47,
+          77,
+          108,
+          232
+        ],
+        "disease.": [
+          49
+        ],
+        "Taking": [
+          50
+        ],
+        "advantage": [
+          51
+        ],
+        "this,": [
+          53
+        ],
+        "approaches": [
+          54
+        ],
+        "use": [
+          56,
+          107
+        ],
+        "artificial": [
+          57
+        ],
+        "intelligence": [
+          58
+        ],
+        "specifically": [
+          60
+        ],
+        "deep": [
+          61,
+          88,
+          165,
+          207
+        ],
+        "learning,": [
+          62,
+          68
+        ],
+        "emerging": [
+          64
+        ],
+        "type": [
+          65
+        ],
+        "machine": [
+          67,
+          181
+        ],
+        "have": [
+          69,
+          134,
+          170
+        ],
+        "promising": [
+          74
+        ],
+        "results.": [
+          75
+        ],
+        "In": [
+          76
+        ],
+        "paper,": [
+          78
+        ],
+        "we": [
+          79,
+          133,
+          185
+        ],
+        "present": [
+          80
+        ],
+        "comprehensive": [
+          82
+        ],
+        "review": [
+          83
+        ],
+        "applications": [
+          86
+        ],
+        "learning": [
+          89,
+          142,
+          166,
+          182,
+          208
+        ],
+        "within": [
+          90
+        ],
+        "field": [
+          92
+        ],
+        "diabetes.": [
+          94
+        ],
+        "We": [
+          95
+        ],
+        "conducted": [
+          96
+        ],
+        "systematic": [
+          98
+        ],
+        "literature": [
+          99
+        ],
+        "search": [
+          100,
+          121
+        ],
+        "identified": [
+          102
+        ],
+        "three": [
+          103
+        ],
+        "main": [
+          104,
+          146
+        ],
+        "areas": [
+          105
+        ],
+        "approach:": [
+          109
+        ],
+        "diagnosis": [
+          110,
+          116
+        ],
+        "glucose": [
+          113
+        ],
+        "management,": [
+          114
+        ],
+        "diabetes-related": [
+          118,
+          176
+        ],
+        "complications.": [
+          119
+        ],
+        "The": [
+          120,
+          203
+        ],
+        "resulted": [
+          122
+        ],
+        "selection": [
+          125
+        ],
+        "40": [
+          127
+        ],
+        "original": [
+          128
+        ],
+        "research": [
+          129
+        ],
+        "articles,": [
+          130
+        ],
+        "which": [
+          132
+        ],
+        "summarized": [
+          135
+        ],
+        "key": [
+          137
+        ],
+        "information": [
+          138
+        ],
+        "about": [
+          139
+        ],
+        "employed": [
+          141
+        ],
+        "models,": [
+          143
+        ],
+        "development": [
+          144
+        ],
+        "process,": [
+          145
+        ],
+        "outcomes,": [
+          147
+        ],
+        "baseline": [
+          149
+        ],
+        "methods": [
+          150
+        ],
+        "performance": [
+          152,
+          173
+        ],
+        "evaluation.": [
+          153
+        ],
+        "Among": [
+          154
+        ],
+        "analyzed": [
+          156
+        ],
+        "literature,": [
+          157,
+          192
+        ],
+        "it": [
+          158
+        ],
+        "noted": [
+          162
+        ],
+        "various": [
+          164
+        ],
+        "techniques": [
+          167
+        ],
+        "frameworks": [
+          169
+        ],
+        "achieved": [
+          171
+        ],
+        "state-of-the-art": [
+          172
+        ],
+        "many": [
+          175
+        ],
+        "tasks": [
+          177
+        ],
+        "by": [
+          178
+        ],
+        "outperforming": [
+          179
+        ],
+        "conventional": [
+          180
+        ],
+        "approaches.": [
+          183
+        ],
+        "Meanwhile,": [
+          184
+        ],
+        "identify": [
+          186
+        ],
+        "some": [
+          187
+        ],
+        "limitations": [
+          188
+        ],
+        "current": [
+          191
+        ],
+        "such": [
+          193
+        ],
+        "as": [
+          194
+        ],
+        "lack": [
+          196
+        ],
+        "availability": [
+          199
+        ],
+        "model": [
+          201
+        ],
+        "interpretability.": [
+          202
+        ],
+        "rapid": [
+          204
+        ],
+        "developments": [
+          205
+        ],
+        "increase": [
+          211
+        ],
+        "available": [
+          213
+        ],
+        "offer": [
+          215
+        ],
+        "possibility": [
+          217
+        ],
+        "meet": [
+          219
+        ],
+        "these": [
+          220
+        ],
+        "challenges": [
+          221
+        ],
+        "near": [
+          224
+        ],
+        "future": [
+          225
+        ],
+        "allow": [
+          227
+        ],
+        "widespread": [
+          229
+        ],
+        "deployment": [
+          230
+        ],
+        "technology": [
+          233
+        ],
+        "clinical": [
+          235
+        ],
+        "settings.": [
+          236
+        ]
+      }
+    },
+    {
+      "id": "https://openalex.org/W4307572272",
+      "doi": "https://doi.org/10.1007/s10462-022-10304-3",
+      "display_name": "Explainable AI for clinical and remote health applications: a survey on tabular and time series data",
+      "publication_year": 2022,
+      "cited_by_count": 317,
+      "primary_location": {
+        "id": "doi:10.1007/s10462-022-10304-3",
+        "doi": "https://doi.org/10.1007/s10462-022-10304-3",
+        "is_oa": true,
+        "landing_page_url": "https://doi.org/10.1007/s10462-022-10304-3",
+        "pdf_url": "https://link.springer.com/content/pdf/10.1007/s10462-022-10304-3.pdf",
+        "source": {
+          "id": "https://openalex.org/S122814990",
+          "display_name": "Artificial Intelligence Review",
+          "issn_l": "0269-2821",
+          "issn": [
+            "0269-2821",
+            "1573-7462"
+          ],
+          "is_oa": false,
+          "is_in_doaj": false,
+          "is_core": true,
+          "listed_in": [
+            "anvur-class-a",
+            "anvur-scientific",
+            "cwts-core",
+            "dongbi-c",
+            "erih-plus",
+            "jufo-1",
+            "norway-1",
+            "poland-140",
+            "russia-white-list-1",
+            "vabb-shw"
+          ],
+          "host_organization": "https://openalex.org/P4310319900",
+          "host_organization_name": "Springer Science+Business Media",
+          "host_organization_lineage": [
+            "https://openalex.org/P4310319900",
+            "https://openalex.org/P4310319965"
+          ],
+          "host_organization_lineage_names": [
+            "Springer Science+Business Media",
+            "Springer Nature"
+          ],
+          "type": "journal"
+        },
+        "license": "cc-by",
+        "license_id": "https://openalex.org/licenses/cc-by",
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "Artificial Intelligence Review",
+        "raw_type": "journal-article"
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5040973120",
+            "display_name": "Flavio Di Martino",
+            "orcid": "https://orcid.org/0000-0001-9778-0493",
+            "observed_orcids": [
+              "https://orcid.org/0000-0001-9778-0493"
+            ]
+          },
+          "institutions": [
+            {
+              "id": "https://openalex.org/I4210130157",
+              "display_name": "Institute of Informatics and Telematics",
+              "ror": "https://ror.org/02gdcn153",
+              "country_code": "IT",
+              "type": "facility",
+              "lineage": [
+                "https://openalex.org/I4210130157",
+                "https://openalex.org/I4210155236"
+              ]
+            },
+            {
+              "id": "https://openalex.org/I4210155236",
+              "display_name": "National Research Council",
+              "ror": "https://ror.org/04zaypm56",
+              "country_code": "IT",
+              "type": "nonprofit",
+              "lineage": [
+                "https://openalex.org/I4210155236"
+              ]
+            }
+          ],
+          "countries": [
+            "IT"
+          ],
+          "is_corresponding": true,
+          "contributor_roles": [],
+          "raw_author_name": "Flavio Di Martino",
+          "raw_affiliation_strings": [
+            "Institute for Informatics and Telematics (IIT), National Research Council of Italy (CNR), Via Moruzzi 1, Pisa, 56100, Italy"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Institute for Informatics and Telematics (IIT), National Research Council of Italy (CNR), Via Moruzzi 1, Pisa, 56100, Italy",
+              "institution_ids": [
+                "https://openalex.org/I4210130157",
+                "https://openalex.org/I4210155236"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "last",
+          "author": {
+            "id": "https://openalex.org/A5048866658",
+            "display_name": "Franca Delmastro",
+            "orcid": "https://orcid.org/0000-0001-9233-2712",
+            "observed_orcids": [
+              "https://orcid.org/0000-0001-9233-2712"
+            ]
+          },
+          "institutions": [
+            {
+              "id": "https://openalex.org/I4210130157",
+              "display_name": "Institute of Informatics and Telematics",
+              "ror": "https://ror.org/02gdcn153",
+              "country_code": "IT",
+              "type": "facility",
+              "lineage": [
+                "https://openalex.org/I4210130157",
+                "https://openalex.org/I4210155236"
+              ]
+            },
+            {
+              "id": "https://openalex.org/I4210155236",
+              "display_name": "National Research Council",
+              "ror": "https://ror.org/04zaypm56",
+              "country_code": "IT",
+              "type": "nonprofit",
+              "lineage": [
+                "https://openalex.org/I4210155236"
+              ]
+            }
+          ],
+          "countries": [
+            "IT"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Franca Delmastro",
+          "raw_affiliation_strings": [
+            "Institute for Informatics and Telematics (IIT), National Research Council of Italy (CNR), Via Moruzzi 1, Pisa, 56100, Italy"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Institute for Informatics and Telematics (IIT), National Research Council of Italy (CNR), Via Moruzzi 1, Pisa, 56100, Italy",
+              "institution_ids": [
+                "https://openalex.org/I4210130157",
+                "https://openalex.org/I4210155236"
+              ]
+            }
+          ]
+        }
+      ],
+      "ids": {
+        "openalex": "https://openalex.org/W4307572272",
+        "doi": "https://doi.org/10.1007/s10462-022-10304-3",
+        "pmid": "https://pubmed.ncbi.nlm.nih.gov/36320613",
+        "pmcid": "https://www.ncbi.nlm.nih.gov/pmc/articles/9607788",
+        "arxiv": "https://arxiv.org/abs/2209.06528"
+      },
+      "abstract_inverted_index": {
+        "Nowadays": [
+          0
+        ],
+        "Artificial": [
+          1
+        ],
+        "Intelligence": [
+          2
+        ],
+        "(AI)": [
+          3
+        ],
+        "has": [
+          4,
+          65
+        ],
+        "become": [
+          5,
+          47
+        ],
+        "a": [
+          6,
+          144
+        ],
+        "fundamental": [
+          7
+        ],
+        "component": [
+          8
+        ],
+        "of": [
+          9,
+          124,
+          146,
+          157,
+          212
+        ],
+        "healthcare": [
+          10,
+          139
+        ],
+        "applications,": [
+          11
+        ],
+        "both": [
+          12
+        ],
+        "clinical": [
+          13,
+          84,
+          173
+        ],
+        "and": [
+          14,
+          43,
+          45,
+          55,
+          75,
+          85,
+          93,
+          98,
+          111,
+          133,
+          160,
+          168,
+          178,
+          182
+        ],
+        "remote,": [
+          15
+        ],
+        "but": [
+          16
+        ],
+        "the": [
+          17,
+          37,
+          40,
+          68,
+          117,
+          138,
+          147,
+          150,
+          155,
+          161,
+          194,
+          200,
+          205,
+          210
+        ],
+        "best": [
+          18
+        ],
+        "performing": [
+          19
+        ],
+        "AI": [
+          20,
+          30
+        ],
+        "systems": [
+          21
+        ],
+        "are": [
+          22,
+          33,
+          89,
+          116,
+          128
+        ],
+        "often": [
+          23
+        ],
+        "too": [
+          24
+        ],
+        "complex": [
+          25
+        ],
+        "to": [
+          26,
+          35,
+          164,
+          189
+        ],
+        "be": [
+          27
+        ],
+        "self-explaining.": [
+          28
+        ],
+        "Explainable": [
+          29
+        ],
+        "(XAI)": [
+          31
+        ],
+        "techniques": [
+          32
+        ],
+        "defined": [
+          34
+        ],
+        "unveil": [
+          36
+        ],
+        "reasoning": [
+          38
+        ],
+        "behind": [
+          39
+        ],
+        "system's": [
+          41
+        ],
+        "predictions": [
+          42
+        ],
+        "decisions,": [
+          44
+        ],
+        "they": [
+          46
+        ],
+        "even": [
+          48
+        ],
+        "more": [
+          49
+        ],
+        "critical": [
+          50
+        ],
+        "when": [
+          51
+        ],
+        "dealing": [
+          52
+        ],
+        "with": [
+          53
+        ],
+        "sensitive": [
+          54
+        ],
+        "personal": [
+          56
+        ],
+        "health": [
+          57,
+          87
+        ],
+        "data.": [
+          58
+        ],
+        "It": [
+          59
+        ],
+        "is": [
+          60,
+          100
+        ],
+        "worth": [
+          61
+        ],
+        "noting": [
+          62
+        ],
+        "that": [
+          63,
+          127
+        ],
+        "XAI": [
+          64,
+          99,
+          125,
+          214
+        ],
+        "not": [
+          66,
+          101
+        ],
+        "gathered": [
+          67
+        ],
+        "same": [
+          69
+        ],
+        "attention": [
+          70
+        ],
+        "across": [
+          71
+        ],
+        "different": [
+          72
+        ],
+        "research": [
+          73,
+          202
+        ],
+        "areas": [
+          74
+        ],
+        "data": [
+          76,
+          106,
+          136
+        ],
+        "types,": [
+          77,
+          107
+        ],
+        "especially": [
+          78
+        ],
+        "in": [
+          79,
+          137,
+          149,
+          204
+        ],
+        "healthcare.": [
+          80
+        ],
+        "In": [
+          81
+        ],
+        "particular,": [
+          82
+        ],
+        "many": [
+          83
+        ],
+        "remote": [
+          86
+        ],
+        "applications": [
+          88
+        ],
+        "based": [
+          90
+        ],
+        "on": [
+          91,
+          104
+        ],
+        "tabular": [
+          92,
+          132
+        ],
+        "time": [
+          94,
+          134
+        ],
+        "series": [
+          95,
+          135
+        ],
+        "data,": [
+          96
+        ],
+        "respectively,": [
+          97
+        ],
+        "commonly": [
+          102
+        ],
+        "analysed": [
+          103
+        ],
+        "these": [
+          105
+        ],
+        "while": [
+          108
+        ],
+        "computer": [
+          109
+        ],
+        "vision": [
+          110
+        ],
+        "Natural": [
+          112
+        ],
+        "Language": [
+          113
+        ],
+        "Processing": [
+          114
+        ],
+        "(NLP)": [
+          115
+        ],
+        "reference": [
+          118
+        ],
+        "applications.": [
+          119
+        ],
+        "To": [
+          120
+        ],
+        "provide": [
+          121
+        ],
+        "an": [
+          122
+        ],
+        "overview": [
+          123
+        ],
+        "methods": [
+          126
+        ],
+        "most": [
+          129
+        ],
+        "suitable": [
+          130
+        ],
+        "for": [
+          131,
+          193
+        ],
+        "domain,": [
+          140
+        ],
+        "this": [
+          141
+        ],
+        "paper": [
+          142
+        ],
+        "provides": [
+          143
+        ],
+        "review": [
+          145
+        ],
+        "literature": [
+          148
+        ],
+        "last": [
+          151
+        ],
+        "5": [
+          152
+        ],
+        "years,": [
+          153
+        ],
+        "illustrating": [
+          154
+        ],
+        "type": [
+          156
+        ],
+        "generated": [
+          158
+        ],
+        "explanations": [
+          159,
+          192
+        ],
+        "efforts": [
+          162
+        ],
+        "provided": [
+          163
+        ],
+        "evaluate": [
+          165
+        ],
+        "their": [
+          166
+        ],
+        "relevance": [
+          167
+        ],
+        "quality.": [
+          169
+        ],
+        "Specifically,": [
+          170
+        ],
+        "we": [
+          171,
+          198
+        ],
+        "identify": [
+          172
+        ],
+        "validation,": [
+          174
+        ],
+        "consistency": [
+          175
+        ],
+        "assessment,": [
+          176
+        ],
+        "objective": [
+          177
+        ],
+        "standardised": [
+          179
+        ],
+        "quality": [
+          180,
+          184
+        ],
+        "evaluation,": [
+          181
+        ],
+        "human-centered": [
+          183
+        ],
+        "assessment": [
+          185
+        ],
+        "as": [
+          186,
+          207,
+          209
+        ],
+        "key": [
+          187
+        ],
+        "features": [
+          188
+        ],
+        "ensure": [
+          190
+        ],
+        "effective": [
+          191
+        ],
+        "end": [
+          195
+        ],
+        "users.": [
+          196
+        ],
+        "Finally,": [
+          197
+        ],
+        "highlight": [
+          199
+        ],
+        "main": [
+          201
+        ],
+        "challenges": [
+          203
+        ],
+        "field": [
+          206
+        ],
+        "well": [
+          208
+        ],
+        "limitations": [
+          211
+        ],
+        "existing": [
+          213
+        ],
+        "methods.": [
+          215
+        ]
+      }
+    },
+    {
+      "id": "https://openalex.org/W4394014083",
+      "doi": "https://doi.org/10.1016/j.inffus.2024.102412",
+      "display_name": "Designing interpretable ML system to enhance trust in healthcare: A systematic review to proposed responsible clinician-AI-collaboration framework",
+      "publication_year": 2024,
+      "cited_by_count": 293,
+      "primary_location": {
+        "id": "doi:10.1016/j.inffus.2024.102412",
+        "doi": "https://doi.org/10.1016/j.inffus.2024.102412",
+        "is_oa": false,
+        "landing_page_url": "https://doi.org/10.1016/j.inffus.2024.102412",
+        "pdf_url": null,
+        "source": {
+          "id": "https://openalex.org/S7560371",
+          "display_name": "Information Fusion",
+          "issn_l": "1566-2535",
+          "issn": [
+            "1566-2535",
+            "1872-6305"
+          ],
+          "is_oa": false,
+          "is_in_doaj": false,
+          "is_core": true,
+          "listed_in": [
+            "anvur-scientific",
+            "cwts-core",
+            "dongbi-b",
+            "jufo-3",
+            "norway-1",
+            "poland-200",
+            "russia-white-list-1",
+            "vabb-shw"
+          ],
+          "host_organization": "https://openalex.org/P4310320990",
+          "host_organization_name": "Elsevier BV",
+          "host_organization_lineage": [
+            "https://openalex.org/P4310320990"
+          ],
+          "host_organization_lineage_names": [
+            "Elsevier BV"
+          ],
+          "type": "journal"
+        },
+        "license": null,
+        "license_id": null,
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "Information Fusion",
+        "raw_type": "journal-article"
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5036262374",
+            "display_name": "Elham Nasarian",
+            "orcid": "https://orcid.org/0009-0005-5225-1754",
+            "observed_orcids": [
+              "https://orcid.org/0009-0005-5225-1754"
+            ]
+          },
+          "institutions": [
+            {
+              "id": "https://openalex.org/I859038795",
+              "display_name": "Virginia Tech",
+              "ror": "https://ror.org/02smfhw86",
+              "country_code": "US",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I859038795"
+              ]
+            }
+          ],
+          "countries": [
+            "US"
+          ],
+          "is_corresponding": true,
+          "contributor_roles": [],
+          "raw_author_name": "Elham Nasarian",
+          "raw_affiliation_strings": [
+            "Grado Department of Industrial & Systems Engineering, Virginia Tech, Blacksburg, VA 24061, USA"
+          ],
+          "raw_orcid": "https://orcid.org/0009-0005-5225-1754",
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Grado Department of Industrial & Systems Engineering, Virginia Tech, Blacksburg, VA 24061, USA",
+              "institution_ids": [
+                "https://openalex.org/I859038795"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5083567791",
+            "display_name": "Roohallah Alizadehsani",
+            "orcid": "https://orcid.org/0000-0003-0898-5054",
+            "observed_orcids": [
+              "https://orcid.org/0000-0003-0898-5054"
+            ]
+          },
+          "institutions": [
+            {
+              "id": "https://openalex.org/I149704539",
+              "display_name": "Deakin University",
+              "ror": "https://ror.org/02czsnj07",
+              "country_code": "AU",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I149704539"
+              ]
+            }
+          ],
+          "countries": [
+            "AU"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Roohallah Alizadehsani",
+          "raw_affiliation_strings": [
+            "Institute for Intelligent Systems Research and Innovation (IISRI), Deakin University, VIC 3216, Australia"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Institute for Intelligent Systems Research and Innovation (IISRI), Deakin University, VIC 3216, Australia",
+              "institution_ids": [
+                "https://openalex.org/I149704539"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5074179735",
+            "display_name": "U. Rajendra Acharya",
+            "orcid": "https://orcid.org/0000-0003-2689-8552",
+            "observed_orcids": [
+              "https://orcid.org/0000-0003-2689-8552"
+            ]
+          },
+          "institutions": [
+            {
+              "id": "https://openalex.org/I185523456",
+              "display_name": "University of Southern Queensland",
+              "ror": "https://ror.org/04sjbnx57",
+              "country_code": "AU",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I185523456"
+              ]
+            }
+          ],
+          "countries": [
+            "AU"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "U.Rajendra Acharya",
+          "raw_affiliation_strings": [
+            "Center for Health Research, University of Southern Queensland, Springfield, Australia",
+            "School of Mathematics, Physics, and Computing, University of Southern Queensland, Springfield, Australia"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Center for Health Research, University of Southern Queensland, Springfield, Australia",
+              "institution_ids": [
+                "https://openalex.org/I185523456"
+              ]
+            },
+            {
+              "raw_affiliation_string": "School of Mathematics, Physics, and Computing, University of Southern Queensland, Springfield, Australia",
+              "institution_ids": [
+                "https://openalex.org/I185523456"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "last",
+          "author": {
+            "id": "https://openalex.org/A5002878668",
+            "display_name": "Kwok\u2010Leung Tsui",
+            "orcid": "https://orcid.org/0000-0002-0558-2279",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-0558-2279",
+              "https://orcid.org/0009-0008-1585-7804"
+            ]
+          },
+          "institutions": [
+            {
+              "id": "https://openalex.org/I859038795",
+              "display_name": "Virginia Tech",
+              "ror": "https://ror.org/02smfhw86",
+              "country_code": "US",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I859038795"
+              ]
+            }
+          ],
+          "countries": [
+            "US"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Kwok-Leung Tsui",
+          "raw_affiliation_strings": [
+            "Grado Department of Industrial & Systems Engineering, Virginia Tech, Blacksburg, VA 24061, USA"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Grado Department of Industrial & Systems Engineering, Virginia Tech, Blacksburg, VA 24061, USA",
+              "institution_ids": [
+                "https://openalex.org/I859038795"
+              ]
+            }
+          ]
+        }
+      ],
+      "ids": {
+        "openalex": "https://openalex.org/W4394014083",
+        "doi": "https://doi.org/10.1016/j.inffus.2024.102412",
+        "arxiv": "https://arxiv.org/abs/2311.11055"
+      },
+      "abstract_inverted_index": null
+    },
+    {
+      "id": "https://openalex.org/W3040868855",
+      "doi": "https://doi.org/10.1109/rbme.2020.3007816",
+      "display_name": "Machine Learning for Clinical Outcome Prediction",
+      "publication_year": 2020,
+      "cited_by_count": 293,
+      "primary_location": {
+        "id": "doi:10.1109/rbme.2020.3007816",
+        "doi": "https://doi.org/10.1109/rbme.2020.3007816",
+        "is_oa": true,
+        "landing_page_url": "https://doi.org/10.1109/rbme.2020.3007816",
+        "pdf_url": "https://ieeexplore.ieee.org/ielx7/4664312/9333686/09134853.pdf",
+        "source": {
+          "id": "https://openalex.org/S203619773",
+          "display_name": "IEEE Reviews in Biomedical Engineering",
+          "issn_l": "1941-1189",
+          "issn": [
+            "1941-1189",
+            "1937-3333"
+          ],
+          "is_oa": false,
+          "is_in_doaj": false,
+          "is_core": true,
+          "listed_in": [
+            "cwts-core",
+            "dongbi-c",
+            "jufo-1",
+            "ki-jl-1",
+            "medline",
+            "norway-1",
+            "poland-200",
+            "russia-white-list-1"
+          ],
+          "host_organization": "https://openalex.org/P4310319808",
+          "host_organization_name": "Institute of Electrical and Electronics Engineers",
+          "host_organization_lineage": [
+            "https://openalex.org/P4310319808"
+          ],
+          "host_organization_lineage_names": [
+            "Institute of Electrical and Electronics Engineers"
+          ],
+          "type": "journal"
+        },
+        "license": "cc-by",
+        "license_id": "https://openalex.org/licenses/cc-by",
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "IEEE Reviews in Biomedical Engineering",
+        "raw_type": "journal-article"
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5023660328",
+            "display_name": "Farah E. Shamout",
+            "orcid": "https://orcid.org/0000-0002-6076-725X",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-6076-725X"
+            ]
+          },
+          "institutions": [
+            {
+              "id": "https://openalex.org/I120250893",
+              "display_name": "New York University Abu Dhabi",
+              "ror": "https://ror.org/00e5k0821",
+              "country_code": "AE",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I120250893",
+                "https://openalex.org/I57206974"
+              ]
+            }
+          ],
+          "countries": [
+            "AE"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Farah Shamout",
+          "raw_affiliation_strings": [
+            "Engineering Division at NYU Abu Dhabi, Abu Dhabi, UAE"
+          ],
+          "raw_orcid": "https://orcid.org/0000-0002-6076-725X",
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Engineering Division at NYU Abu Dhabi, Abu Dhabi, UAE",
+              "institution_ids": [
+                "https://openalex.org/I120250893"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5055850985",
+            "display_name": "Tingting Zhu",
+            "orcid": "https://orcid.org/0000-0002-1552-5630",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-1552-5630"
+            ]
+          },
+          "institutions": [
+            {
+              "id": "https://openalex.org/I40120149",
+              "display_name": "University of Oxford",
+              "ror": "https://ror.org/052gg0110",
+              "country_code": "GB",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I40120149"
+              ]
+            }
+          ],
+          "countries": [
+            "GB"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Tingting Zhu",
+          "raw_affiliation_strings": [
+            "Department of Engineering Science, University of Oxford, Oxford, U.K"
+          ],
+          "raw_orcid": "https://orcid.org/0000-0002-1552-5630",
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Department of Engineering Science, University of Oxford, Oxford, U.K",
+              "institution_ids": [
+                "https://openalex.org/I40120149"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "last",
+          "author": {
+            "id": "https://openalex.org/A5040302008",
+            "display_name": "David Andrew Clifton",
+            "orcid": "https://orcid.org/0000-0002-9848-8555",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-9848-8555"
+            ]
+          },
+          "institutions": [
+            {
+              "id": "https://openalex.org/I40120149",
+              "display_name": "University of Oxford",
+              "ror": "https://ror.org/052gg0110",
+              "country_code": "GB",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I40120149"
+              ]
+            }
+          ],
+          "countries": [
+            "GB"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "David A. Clifton",
+          "raw_affiliation_strings": [
+            "Department of Engineering Science, University of Oxford, Oxford, U.K"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Department of Engineering Science, University of Oxford, Oxford, U.K",
+              "institution_ids": [
+                "https://openalex.org/I40120149"
+              ]
+            }
+          ]
+        }
+      ],
+      "ids": {
+        "openalex": "https://openalex.org/W3040868855",
+        "doi": "https://doi.org/10.1109/rbme.2020.3007816",
+        "mag": "3040868855",
+        "pmid": "https://pubmed.ncbi.nlm.nih.gov/32746368"
+      },
+      "abstract_inverted_index": {
+        "Clinical": [
+          0
+        ],
+        "decision-making": [
+          1
+        ],
+        "in": [
+          2,
+          22,
+          54,
+          64
+        ],
+        "healthcare": [
+          3
+        ],
+        "is": [
+          4
+        ],
+        "already": [
+          5
+        ],
+        "being": [
+          6
+        ],
+        "influenced": [
+          7
+        ],
+        "by": [
+          8,
+          13
+        ],
+        "predictions": [
+          9
+        ],
+        "or": [
+          10
+        ],
+        "recommendations": [
+          11
+        ],
+        "made": [
+          12
+        ],
+        "data-driven": [
+          14
+        ],
+        "machines.": [
+          15
+        ],
+        "Numerous": [
+          16
+        ],
+        "machine": [
+          17
+        ],
+        "learning": [
+          18
+        ],
+        "applications": [
+          19
+        ],
+        "have": [
+          20
+        ],
+        "appeared": [
+          21
+        ],
+        "the": [
+          23,
+          52,
+          65
+        ],
+        "latest": [
+          24
+        ],
+        "clinical": [
+          25
+        ],
+        "literature,": [
+          26
+        ],
+        "especially": [
+          27
+        ],
+        "for": [
+          28,
+          90
+        ],
+        "outcome": [
+          29,
+          68
+        ],
+        "prediction": [
+          30,
+          69
+        ],
+        "models,": [
+          31
+        ],
+        "with": [
+          32
+        ],
+        "outcomes": [
+          33
+        ],
+        "ranging": [
+          34
+        ],
+        "from": [
+          35,
+          75
+        ],
+        "mortality": [
+          36
+        ],
+        "and": [
+          37,
+          44,
+          61,
+          87
+        ],
+        "cardiac": [
+          38
+        ],
+        "arrest": [
+          39
+        ],
+        "to": [
+          40
+        ],
+        "acute": [
+          41
+        ],
+        "kidney": [
+          42
+        ],
+        "injury": [
+          43
+        ],
+        "arrhythmia.": [
+          45
+        ],
+        "In": [
+          46
+        ],
+        "this": [
+          47
+        ],
+        "review": [
+          48
+        ],
+        "article,": [
+          49
+        ],
+        "we": [
+          50
+        ],
+        "summarize": [
+          51
+        ],
+        "state-of-the-art": [
+          53
+        ],
+        "related": [
+          55
+        ],
+        "works": [
+          56
+        ],
+        "covering": [
+          57
+        ],
+        "data": [
+          58,
+          73
+        ],
+        "processing,": [
+          59
+        ],
+        "inference,": [
+          60
+        ],
+        "model": [
+          62
+        ],
+        "evaluation,": [
+          63
+        ],
+        "context": [
+          66
+        ],
+        "of": [
+          67,
+          83
+        ],
+        "models": [
+          70
+        ],
+        "developed": [
+          71
+        ],
+        "using": [
+          72
+        ],
+        "extracted": [
+          74
+        ],
+        "electronic": [
+          76
+        ],
+        "health": [
+          77
+        ],
+        "records.": [
+          78
+        ],
+        "We": [
+          79
+        ],
+        "also": [
+          80
+        ],
+        "discuss": [
+          81
+        ],
+        "limitations": [
+          82
+        ],
+        "prominent": [
+          84
+        ],
+        "modeling": [
+          85
+        ],
+        "assumptions": [
+          86
+        ],
+        "highlight": [
+          88
+        ],
+        "opportunities": [
+          89
+        ],
+        "future": [
+          91
+        ],
+        "research.": [
+          92
+        ]
+      }
+    },
+    {
+      "id": "https://openalex.org/W4221007892",
+      "doi": "https://doi.org/10.3390/healthcare10030547",
+      "display_name": "Diagnostic Features and Potential Applications of PPG Signal in Healthcare: A Systematic Review",
+      "publication_year": 2022,
+      "cited_by_count": 248,
+      "primary_location": {
+        "id": "doi:10.3390/healthcare10030547",
+        "doi": "https://doi.org/10.3390/healthcare10030547",
+        "is_oa": true,
+        "landing_page_url": "https://doi.org/10.3390/healthcare10030547",
+        "pdf_url": "https://www.mdpi.com/2227-9032/10/3/547/pdf?version=1647418956",
+        "source": {
+          "id": "https://openalex.org/S4210214101",
+          "display_name": "Healthcare",
+          "issn_l": "2227-9032",
+          "issn": [
+            "2227-9032"
+          ],
+          "is_oa": true,
+          "is_in_doaj": false,
+          "is_core": true,
+          "listed_in": [
+            "cwts-core",
+            "poland-40",
+            "russia-white-list-3",
+            "vabb-shw"
+          ],
+          "host_organization": "https://openalex.org/P4310310987",
+          "host_organization_name": "Multidisciplinary Digital Publishing Institute",
+          "host_organization_lineage": [
+            "https://openalex.org/P4310310987"
+          ],
+          "host_organization_lineage_names": [
+            "Multidisciplinary Digital Publishing Institute"
+          ],
+          "type": "journal"
+        },
+        "license": "cc-by",
+        "license_id": "https://openalex.org/licenses/cc-by",
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "Healthcare",
+        "raw_type": "journal-article"
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5065590445",
+            "display_name": "Malak Abdullah Almarshad",
+            "orcid": "https://orcid.org/0000-0001-8513-7521",
+            "observed_orcids": [
+              "https://orcid.org/0000-0001-8513-7521"
+            ]
+          },
+          "institutions": [
+            {
+              "id": "https://openalex.org/I240666556",
+              "display_name": "Imam Mohammad ibn Saud Islamic University",
+              "ror": "https://ror.org/05gxjyb39",
+              "country_code": "SA",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I240666556"
+              ]
+            },
+            {
+              "id": "https://openalex.org/I28022161",
+              "display_name": "King Saud University",
+              "ror": "https://ror.org/02f81g417",
+              "country_code": "SA",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I28022161"
+              ]
+            }
+          ],
+          "countries": [
+            "SA"
+          ],
+          "is_corresponding": true,
+          "contributor_roles": [],
+          "raw_author_name": "Malak Abdullah Almarshad",
+          "raw_affiliation_strings": [
+            "Computer Science Department, College of Computer and Information Sciences, Al-Imam Mohammad Ibn Saud Islamic University, Riyadh 11432, Saudi Arabia",
+            "Computer Science Department, College of Computer and Information Sciences, King Saud University, Riyadh 11543, Saudi Arabia"
+          ],
+          "raw_orcid": "https://orcid.org/0000-0001-8513-7521",
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Computer Science Department, College of Computer and Information Sciences, Al-Imam Mohammad Ibn Saud Islamic University, Riyadh 11432, Saudi Arabia",
+              "institution_ids": [
+                "https://openalex.org/I240666556"
+              ]
+            },
+            {
+              "raw_affiliation_string": "Computer Science Department, College of Computer and Information Sciences, King Saud University, Riyadh 11543, Saudi Arabia",
+              "institution_ids": [
+                "https://openalex.org/I28022161"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5064723245",
+            "display_name": "Md Saiful Islam",
+            "orcid": "https://orcid.org/0000-0002-2670-6007",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-2670-6007"
+            ]
+          },
+          "institutions": [
+            {
+              "id": "https://openalex.org/I28022161",
+              "display_name": "King Saud University",
+              "ror": "https://ror.org/02f81g417",
+              "country_code": "SA",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I28022161"
+              ]
+            }
+          ],
+          "countries": [
+            "SA"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Md Saiful Islam",
+          "raw_affiliation_strings": [
+            "Computer Science Department, College of Computer and Information Sciences, King Saud University, Riyadh 11543, Saudi Arabia"
+          ],
+          "raw_orcid": "https://orcid.org/0000-0002-2670-6007",
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Computer Science Department, College of Computer and Information Sciences, King Saud University, Riyadh 11543, Saudi Arabia",
+              "institution_ids": [
+                "https://openalex.org/I28022161"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5004401480",
+            "display_name": "Saad A. Al-Ahmadi",
+            "orcid": "https://orcid.org/0000-0001-9406-6809",
+            "observed_orcids": [
+              "https://orcid.org/0000-0001-9406-6809"
+            ]
+          },
+          "institutions": [
+            {
+              "id": "https://openalex.org/I28022161",
+              "display_name": "King Saud University",
+              "ror": "https://ror.org/02f81g417",
+              "country_code": "SA",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I28022161"
+              ]
+            }
+          ],
+          "countries": [
+            "SA"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Saad Al-Ahmadi",
+          "raw_affiliation_strings": [
+            "Computer Science Department, College of Computer and Information Sciences, King Saud University, Riyadh 11543, Saudi Arabia"
+          ],
+          "raw_orcid": "https://orcid.org/0000-0001-9406-6809",
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Computer Science Department, College of Computer and Information Sciences, King Saud University, Riyadh 11543, Saudi Arabia",
+              "institution_ids": [
+                "https://openalex.org/I28022161"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "last",
+          "author": {
+            "id": "https://openalex.org/A5023134575",
+            "display_name": "Ahmed Salem BaHammam",
+            "orcid": "https://orcid.org/0000-0002-1706-6167",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-1706-6167"
+            ]
+          },
+          "institutions": [
+            {
+              "id": "https://openalex.org/I28022161",
+              "display_name": "King Saud University",
+              "ror": "https://ror.org/02f81g417",
+              "country_code": "SA",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I28022161"
+              ]
+            }
+          ],
+          "countries": [
+            "SA"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Ahmed S. BaHammam",
+          "raw_affiliation_strings": [
+            "The University Sleep Disorders Center, Department of Medicine, College of Medicine, King Saud University, Riyadh 11324, Saudi Arabia"
+          ],
+          "raw_orcid": "https://orcid.org/0000-0002-1706-6167",
+          "affiliations": [
+            {
+              "raw_affiliation_string": "The University Sleep Disorders Center, Department of Medicine, College of Medicine, King Saud University, Riyadh 11324, Saudi Arabia",
+              "institution_ids": [
+                "https://openalex.org/I28022161"
+              ]
+            }
+          ]
+        }
+      ],
+      "ids": {
+        "openalex": "https://openalex.org/W4221007892",
+        "doi": "https://doi.org/10.3390/healthcare10030547",
+        "pmid": "https://pubmed.ncbi.nlm.nih.gov/35327025",
+        "pmcid": "https://www.ncbi.nlm.nih.gov/pmc/articles/8950880"
+      },
+      "abstract_inverted_index": {
+        "Recent": [
+          0
+        ],
+        "research": [
+          1,
+          80,
+          119
+        ],
+        "indicates": [
+          2
+        ],
+        "that": [
+          3,
+          61,
+          123,
+          154
+        ],
+        "Photoplethysmography": [
+          4
+        ],
+        "(PPG)": [
+          5
+        ],
+        "signals": [
+          6,
+          140
+        ],
+        "carry": [
+          7
+        ],
+        "more": [
+          8
+        ],
+        "information": [
+          9
+        ],
+        "than": [
+          10
+        ],
+        "oxygen": [
+          11
+        ],
+        "saturation": [
+          12
+        ],
+        "level": [
+          13
+        ],
+        "(SpO2)": [
+          14
+        ],
+        "and": [
+          15,
+          22,
+          42,
+          58,
+          73,
+          92,
+          107,
+          147,
+          171,
+          179,
+          186
+        ],
+        "can": [
+          16
+        ],
+        "be": [
+          17,
+          68
+        ],
+        "utilized": [
+          18
+        ],
+        "for": [
+          19,
+          89
+        ],
+        "affordable,": [
+          20
+        ],
+        "fast,": [
+          21
+        ],
+        "noninvasive": [
+          23
+        ],
+        "healthcare": [
+          24,
+          113
+        ],
+        "applications.": [
+          25
+        ],
+        "All": [
+          26
+        ],
+        "these": [
+          27
+        ],
+        "encourage": [
+          28
+        ],
+        "the": [
+          29,
+          49,
+          85,
+          112,
+          134,
+          156,
+          172
+        ],
+        "researchers": [
+          30
+        ],
+        "to": [
+          31,
+          38,
+          67,
+          103,
+          158
+        ],
+        "estimate": [
+          32
+        ],
+        "its": [
+          33
+        ],
+        "feasibility": [
+          34
+        ],
+        "as": [
+          35
+        ],
+        "an": [
+          36,
+          142
+        ],
+        "alternative": [
+          37
+        ],
+        "many": [
+          39,
+          71,
+          166
+        ],
+        "expansive,": [
+          40
+        ],
+        "time-wasting,": [
+          41
+        ],
+        "invasive": [
+          43
+        ],
+        "methods.": [
+          44
+        ],
+        "This": [
+          45
+        ],
+        "systematic": [
+          46
+        ],
+        "review": [
+          47
+        ],
+        "discusses": [
+          48
+        ],
+        "current": [
+          50
+        ],
+        "literature": [
+          51
+        ],
+        "on": [
+          52,
+          84,
+          141
+        ],
+        "diagnostic": [
+          53
+        ],
+        "features": [
+          54
+        ],
+        "of": [
+          55,
+          76,
+          111,
+          137,
+          145,
+          168
+        ],
+        "PPG": [
+          56,
+          139,
+          160
+        ],
+        "signal": [
+          57
+        ],
+        "their": [
+          59
+        ],
+        "applications": [
+          60
+        ],
+        "might": [
+          62
+        ],
+        "present": [
+          63
+        ],
+        "a": [
+          64
+        ],
+        "potential": [
+          65,
+          135
+        ],
+        "venue": [
+          66
+        ],
+        "adapted": [
+          69
+        ],
+        "into": [
+          70
+        ],
+        "health": [
+          72
+        ],
+        "fitness": [
+          74
+        ],
+        "aspects": [
+          75
+        ],
+        "human": [
+          77
+        ],
+        "life.": [
+          78
+        ],
+        "The": [
+          79,
+          150
+        ],
+        "methodology": [
+          81
+        ],
+        "is": [
+          82
+        ],
+        "based": [
+          83
+        ],
+        "Preferred": [
+          86
+        ],
+        "Reporting": [
+          87
+        ],
+        "Items": [
+          88
+        ],
+        "Systematic": [
+          90
+        ],
+        "Reviews": [
+          91
+        ],
+        "Meta-Analysis": [
+          93
+        ],
+        "(PRISMA)": [
+          94
+        ],
+        "guidelines": [
+          95
+        ],
+        "2020.": [
+          96
+        ],
+        "To": [
+          97
+        ],
+        "this": [
+          98
+        ],
+        "aim,": [
+          99
+        ],
+        "papers": [
+          100
+        ],
+        "from": [
+          101
+        ],
+        "1981": [
+          102
+        ],
+        "date": [
+          104
+        ],
+        "are": [
+          105,
+          124,
+          128,
+          189
+        ],
+        "reviewed": [
+          106
+        ],
+        "categorized": [
+          108
+        ],
+        "in": [
+          109,
+          126,
+          155,
+          165
+        ],
+        "terms": [
+          110
+        ],
+        "application": [
+          114
+        ],
+        "domain.": [
+          115
+        ],
+        "Along": [
+          116
+        ],
+        "with": [
+          117
+        ],
+        "consolidated": [
+          118
+        ],
+        "areas,": [
+          120
+        ],
+        "recent": [
+          121
+        ],
+        "topics": [
+          122
+        ],
+        "growing": [
+          125
+        ],
+        "popularity": [
+          127
+        ],
+        "also": [
+          129,
+          132
+        ],
+        "discovered.": [
+          130
+        ],
+        "We": [
+          131
+        ],
+        "highlight": [
+          133
+        ],
+        "impact": [
+          136
+        ],
+        "using": [
+          138
+        ],
+        "individual's": [
+          143
+        ],
+        "quality": [
+          144
+        ],
+        "life": [
+          146
+        ],
+        "public": [
+          148
+        ],
+        "health.": [
+          149
+        ],
+        "state-of-the-art": [
+          151
+        ],
+        "studies": [
+          152
+        ],
+        "suggest": [
+          153
+        ],
+        "years": [
+          157
+        ],
+        "come": [
+          159
+        ],
+        "wearables": [
+          161
+        ],
+        "will": [
+          162
+        ],
+        "become": [
+          163
+        ],
+        "pervasive": [
+          164
+        ],
+        "fields": [
+          167
+        ],
+        "medical": [
+          169
+        ],
+        "practices,": [
+          170
+        ],
+        "main": [
+          173
+        ],
+        "domains": [
+          174
+        ],
+        "include": [
+          175
+        ],
+        "cardiology,": [
+          176
+        ],
+        "respiratory,": [
+          177
+        ],
+        "neurology,": [
+          178
+        ],
+        "fitness.": [
+          180
+        ],
+        "Main": [
+          181
+        ],
+        "operation": [
+          182
+        ],
+        "challenges,": [
+          183
+        ],
+        "including": [
+          184
+        ],
+        "performance": [
+          185
+        ],
+        "robustness": [
+          187
+        ],
+        "obstacles,": [
+          188
+        ],
+        "identified.": [
+          190
+        ]
+      }
+    }
+  ],
+  "group_by": []
+}

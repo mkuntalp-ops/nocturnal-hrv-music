@@ -1,0 +1,2 @@
+patients,patients_any_window_with_tie,patients_median_tie_rate_gt_0,windows,windows_with_tie,mean_window_triplet_tie_rate,median_share_peaks_unrefined,q3_share_peaks_unrefined,patients_share_unrefined_gt_1pct,spearman_unrefined_vs_median_tie,patients_windows_reproduced
+563,173,82,6126,872,0.014380212329374475,0.004305452268190536,0.07949062543462446,246,0.5964202806039709,563

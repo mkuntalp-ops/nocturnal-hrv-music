@@ -1,0 +1,292 @@
+{
+  "definition": "docs/music_r1_ek_analizler_tanim.md",
+  "definition_sha256": "f657dcd9dc4b2108a8fd96782705710f3c4adbc512aea0a3b461c783a9aa155c",
+  "type": "post hoc descriptive sensitivity analyses (reviewer R1)",
+  "n": 508,
+  "n_events": 116,
+  "c1": [
+    {
+      "analysis": "v2_pfc",
+      "model": "M2_ClinLinProposed",
+      "vs": "M0_ClinLinear",
+      "pooled_delta_c": -0.00160648864682722,
+      "pair_weighted_delta_c": -0.0008855652858408195,
+      "mean_fold_delta_c": -0.0009133579918379154,
+      "folds_delta_c_gt_0": 1,
+      "consistent": true
+    },
+    {
+      "analysis": "v2_pfc",
+      "model": "M3_FullCombined",
+      "vs": "M1_ClinLinNonlin",
+      "pooled_delta_c": -0.0019199498462080244,
+      "pair_weighted_delta_c": -0.00039358457148484154,
+      "mean_fold_delta_c": -0.0003909219446911694,
+      "folds_delta_c_gt_0": 2,
+      "consistent": true
+    },
+    {
+      "analysis": "v3_otia",
+      "model": "M2_ClinLinProposed",
+      "vs": "M0_ClinLinear",
+      "pooled_delta_c": -0.0015477146719433676,
+      "pair_weighted_delta_c": 0.0004919807143559576,
+      "mean_fold_delta_c": 0.0004853356558559119,
+      "folds_delta_c_gt_0": 4,
+      "consistent": false
+    },
+    {
+      "analysis": "v3_otia",
+      "model": "M3_FullCombined",
+      "vs": "M1_ClinLinNonlin",
+      "pooled_delta_c": 0.0032913425934996132,
+      "pair_weighted_delta_c": 0.003935845714847961,
+      "mean_fold_delta_c": 0.003925385193763731,
+      "folds_delta_c_gt_0": 4,
+      "consistent": true
+    }
+  ],
+  "c2": [
+    {
+      "comparison": "M3_pfc vs M1",
+      "aggregation": "pooled",
+      "n_repeats": 20,
+      "median": -0.0009893619105460494,
+      "q1": -0.0019591324961307777,
+      "q3": -0.00022040240581469583,
+      "min": -0.005113335814901143,
+      "max": 0.0061908586877730265,
+      "frac_gt_0": 0.2,
+      "n_ge_benchmark": 0,
+      "consistent": true
+    },
+    {
+      "comparison": "M3_pfc vs M1",
+      "aggregation": "fold_mean",
+      "n_repeats": 20,
+      "median": -0.0014762263662987385,
+      "q1": -0.0021338406137076382,
+      "q3": -0.0006688835250381608,
+      "min": -0.004179921741694015,
+      "max": 0.0008051011199461389,
+      "frac_gt_0": 0.15,
+      "n_ge_benchmark": 0,
+      "consistent": true
+    },
+    {
+      "comparison": "M2_pfc vs M0",
+      "aggregation": "pooled",
+      "n_repeats": 20,
+      "median": -0.001332210097368891,
+      "q1": -0.0034529710244303735,
+      "q3": 0.0008179378171345453,
+      "min": -0.005250475089630391,
+      "max": 0.00544638833924338,
+      "frac_gt_0": 0.45,
+      "n_ge_benchmark": 0,
+      "consistent": true
+    },
+    {
+      "comparison": "M2_pfc vs M0",
+      "aggregation": "fold_mean",
+      "n_repeats": 20,
+      "median": -0.0004649888860110418,
+      "q1": -0.001664272932632882,
+      "q3": 0.0008853872982949873,
+      "min": -0.006087359679099458,
+      "max": 0.0033916162721429055,
+      "frac_gt_0": 0.35,
+      "n_ge_benchmark": 0,
+      "consistent": true
+    },
+    {
+      "comparison": "M3_otia vs M1",
+      "aggregation": "pooled",
+      "n_repeats": 20,
+      "median": 0.00272319416962169,
+      "q1": 0.0012734361224849278,
+      "q3": 0.0034529710244304013,
+      "min": -0.004682326665752412,
+      "max": 0.014791450345786883,
+      "frac_gt_0": 0.85,
+      "n_ge_benchmark": 1,
+      "consistent": false
+    },
+    {
+      "comparison": "M3_otia vs M1",
+      "aggregation": "fold_mean",
+      "n_repeats": 20,
+      "median": 0.0021163761036867013,
+      "q1": 1.3699572168679452e-05,
+      "q3": 0.0033349210000962193,
+      "min": -0.0031686901632678177,
+      "max": 0.006576506992882369,
+      "frac_gt_0": 0.75,
+      "n_ge_benchmark": 0,
+      "consistent": true
+    },
+    {
+      "comparison": "M2_otia vs M0",
+      "aggregation": "pooled",
+      "n_repeats": 20,
+      "median": 0.002497893932566664,
+      "q1": 0.0017828105714789155,
+      "q3": 0.003668475599004739,
+      "min": -0.0012734361224849833,
+      "max": 0.006641459161883079,
+      "frac_gt_0": 0.9,
+      "n_ge_benchmark": 0,
+      "consistent": true
+    },
+    {
+      "comparison": "M2_otia vs M0",
+      "aggregation": "fold_mean",
+      "n_repeats": 20,
+      "median": 0.001973808598919047,
+      "q1": 0.00046113865614538785,
+      "q3": 0.002960761087081376,
+      "min": -0.00211913247656359,
+      "max": 0.005488597702332121,
+      "frac_gt_0": 0.8,
+      "n_ge_benchmark": 0,
+      "consistent": true
+    }
+  ],
+  "c3": [
+    {
+      "comparison": "M3_pfc vs M1",
+      "n_ok": 200,
+      "n_failed": 0,
+      "median": -0.001602216514190291,
+      "pct_2.5": -0.009395911153367766,
+      "pct_97.5": 0.007213562057133321,
+      "upper_below_benchmark": true,
+      "unreliable": false
+    },
+    {
+      "comparison": "M2_pfc vs M0",
+      "n_ok": 200,
+      "n_failed": 0,
+      "median": -0.0013348224155980692,
+      "pct_2.5": -0.013331752090615046,
+      "pct_97.5": 0.011478363807950946,
+      "upper_below_benchmark": false,
+      "unreliable": false
+    },
+    {
+      "comparison": "M3_otia vs M1",
+      "n_ok": 200,
+      "n_failed": 0,
+      "median": 0.0015609370100172493,
+      "pct_2.5": -0.007862446790979574,
+      "pct_97.5": 0.014008123847999501,
+      "upper_below_benchmark": false,
+      "unreliable": false
+    },
+    {
+      "comparison": "M2_otia vs M0",
+      "n_ok": 200,
+      "n_failed": 0,
+      "median": 0.001151841756295624,
+      "pct_2.5": -0.01100698184335311,
+      "pct_97.5": 0.012862592292341372,
+      "upper_below_benchmark": false,
+      "unreliable": false
+    }
+  ],
+  "c4": [
+    {
+      "analysis": "v2_pfc",
+      "model": "M3_FullCombined",
+      "vs": "M1_ClinLinNonlin",
+      "tau_days": 1095.0,
+      "uno_c_base": 0.7098001405383034,
+      "uno_c_ext": 0.707382256351229,
+      "delta_uno_c": -0.0024178841870744483,
+      "ci_low": -0.005174292951788456,
+      "ci_high": -0.00012338946736886015,
+      "harrell_saved_delta_c": -0.0019199498462080244
+    },
+    {
+      "analysis": "v2_pfc",
+      "model": "M2_ClinLinProposed",
+      "vs": "M0_ClinLinear",
+      "tau_days": 1095.0,
+      "uno_c_base": 0.7116919508491436,
+      "uno_c_ext": 0.7097299888059339,
+      "delta_uno_c": -0.001961962043209753,
+      "ci_low": -0.0047908574076010015,
+      "ci_high": 0.0008470198428662754,
+      "harrell_saved_delta_c": -0.00160648864682722
+    },
+    {
+      "analysis": "v3_otia",
+      "model": "M3_FullCombined",
+      "vs": "M1_ClinLinNonlin",
+      "tau_days": 1095.0,
+      "uno_c_base": 0.7098001405383034,
+      "uno_c_ext": 0.7126797698391646,
+      "delta_uno_c": 0.002879629300861164,
+      "ci_low": -0.004425880949181715,
+      "ci_high": 0.009048699000211385,
+      "harrell_saved_delta_c": 0.0032913425934996132
+    },
+    {
+      "analysis": "v3_otia",
+      "model": "M2_ClinLinProposed",
+      "vs": "M0_ClinLinear",
+      "tau_days": 1095.0,
+      "uno_c_base": 0.7116919508491436,
+      "uno_c_ext": 0.7079563184575072,
+      "delta_uno_c": -0.0037356323916364342,
+      "ci_low": -0.016418255516400034,
+      "ci_high": 0.0063411878370272816,
+      "harrell_saved_delta_c": -0.0015477146719433676
+    }
+  ],
+  "followup": {
+    "n": 508,
+    "observed_median_days": 1839.0,
+    "reverse_km_median_days": 1875.0
+  },
+  "run": {
+    "finished_utc": "2026-11-25T19:21:58Z",
+    "wall_sec": 60.6,
+    "input_sha256": {
+      "manifest.csv": "94deabacdfbf070e0edd96234fb974edd63515ec525969836878606faa635e6b",
+      "windows.csv": "a5d6765e73a1ca0487093f4c2eaca7f6a0c6521a552ba05d80c380a5169237a2",
+      "subjects.csv": "938bb67e65407214662a85aa785f68732365923caa128fcb8d9430f89f9e7f8d",
+      "qc.csv": "7a8658398f0e5a746be6aa26f502ce7067ae6b71151b3fe966ee1a87aa24c853",
+      "oof_v2_pfc.csv": "3d09b9700626141165b476b420337ca6c482eb9a1c1a4549f0545459ac9bd39d",
+      "oof_v3_otia.csv": "685f7c492d06dcb8e019ecb9c2041cbd5a07d94b2ceff13180a7663dbd4bf621"
+    },
+    "script_sha256": "7c2ae2ecf24b454daa407b773117ce1f67926a19ab1f05dfc5ceb90f724c5bb2",
+    "python": "3.12.13",
+    "repeat_seeds": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20
+    ],
+    "n_boot_refit": 200,
+    "refit_seed": 20261126,
+    "tau_uno": 1095.0,
+    "n_boot_uno": 1000
+  }
+}

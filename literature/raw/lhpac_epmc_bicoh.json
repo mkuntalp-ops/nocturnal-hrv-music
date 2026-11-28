@@ -1,0 +1,3487 @@
+{
+  "hitCount": 71,
+  "nextCursorMark": "AoIIQC5DCig1NjU1MjM1Mg==",
+  "results": [
+    {
+      "id": "41471550",
+      "source": "MED",
+      "pmid": "41471550",
+      "pmcid": "PMC12736534",
+      "fullTextIdList": {
+        "fullTextId": [
+          "PMC12736534"
+        ]
+      },
+      "doi": "10.3390/s25247556",
+      "title": "Signal Quality Assessment and Reconstruction of PPG-Derived Signals for Heart Rate and Variability Estimation in In-Vehicle Applications: A Comparative Review and Empirical Validation.",
+      "authorString": "Gao R, Miller CS, Lin BTW, Schwarz CW, Jones MLH.",
+      "authorList": {
+        "author": [
+          {
+            "fullName": "Gao R",
+            "lastName": "Gao",
+            "firstName": "Ruimin",
+            "initials": "R",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0009-0007-0306-2433"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "School of Psychology, Georgia Institute of Technology, Atlanta, GA 30332, USA."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Miller CS",
+            "lastName": "Miller",
+            "firstName": "Carl S",
+            "initials": "CS",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Transportation Research Institute, College of Engineering, University of Michigan, Ann Arbor, MI 48109, USA."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Lin BTW",
+            "lastName": "Lin",
+            "firstName": "Brian T W",
+            "initials": "BTW",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Transportation Research Institute, College of Engineering, University of Michigan, Ann Arbor, MI 48109, USA."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Schwarz CW",
+            "lastName": "Schwarz",
+            "firstName": "Chris W",
+            "initials": "CW",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0003-0291-7157"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Driving Safety Research Institute, College of Engineering, University of Iowa, Iowa City, IA 52242, USA."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Jones MLH",
+            "lastName": "Jones",
+            "firstName": "Monica L H",
+            "initials": "MLH",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0001-8690-9829"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Transportation Research Institute, College of Engineering, University of Michigan, Ann Arbor, MI 48109, USA."
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "authorIdList": {
+        "authorId": [
+          {
+            "type": "ORCID",
+            "value": "0000-0001-8690-9829"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0003-0291-7157"
+          },
+          {
+            "type": "ORCID",
+            "value": "0009-0007-0306-2433"
+          }
+        ]
+      },
+      "dataLinksTagsList": {
+        "dataLinkstag": [
+          "supporting_data"
+        ]
+      },
+      "journalInfo": {
+        "issue": "24",
+        "volume": "25",
+        "journalIssueId": 4080443,
+        "dateOfPublication": "2025 Dec",
+        "monthOfPublication": 12,
+        "yearOfPublication": 2025,
+        "journal": {
+          "medlineAbbreviation": "Sensors (Basel)",
+          "title": "Sensors (Basel, Switzerland)",
+          "essn": "1424-8220",
+          "issn": "1424-8220",
+          "nlmid": "101204366",
+          "isoabbreviation": "Sensors (Basel)"
+        },
+        "printPublicationDate": "2025-12-01"
+      },
+      "pubYear": "2025",
+      "pageInfo": "7556",
+      "abstractText": "Electrocardiography (ECG) is widely recognized as the gold standard for measuring heart rate (HR) and heart rate variability (HRV). However, photoplethysmography (PPG) presents notable advantages in terms of wearability, affordability, and ease of integration into consumer devices, despite its susceptibility to motion artifacts and the absence of standardized processing protocols. In this study, we review current ECG and PPG signal processing methods and propose a signal quality assessment and reconstruction pipeline tailored for dynamic, in-vehicle environments. This pipeline was evaluated using data gathered from participants riding in an automated vehicle. Our findings demonstrate that while blood volume pulse (BVP) derived from PPG can provide reliable heart rate estimates and support extraction of certain HRV features, its utility in accurately capturing high-frequency HRV components remains constrained due to motion-induced noise and signal distortion. These results underscore the need for caution in interpreting PPG-derived HRV, particularly in mobile or ecologically valid contexts, and highlight the importance of establishing best practices and robust preprocessing methods to enhance the reliability of PPG sensing for field-based physiological monitoring.",
+      "affiliation": "School of Psychology, Georgia Institute of Technology, Atlanta, GA 30332, USA.",
+      "publicationStatus": "epublish",
+      "language": "eng",
+      "pubModel": "Electronic",
+      "pubTypeList": {
+        "pubType": [
+          "Comparative Study",
+          "research-article",
+          "Review",
+          "Journal Article"
+        ]
+      },
+      "grantsList": {
+        "grant": [
+          {
+            "agency": "Ford\u2013University of Michigan Alliance",
+            "grantId": "N/A",
+            "orderIn": 0
+          },
+          {
+            "agency": "Ford-University of Michigan Alliance",
+            "grantId": "N/A",
+            "orderIn": 0
+          }
+        ]
+      },
+      "meshHeadingList": {
+        "meshHeading": [
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Humans"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Electrocardiography",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "MT",
+                  "qualifierName": "methods"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "Y",
+            "descriptorName": "Photoplethysmography",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "MT",
+                  "qualifierName": "methods"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "Y",
+            "descriptorName": "Heart Rate",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "PH",
+                  "qualifierName": "physiology"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "Y",
+            "descriptorName": "Signal Processing, Computer-Assisted"
+          }
+        ]
+      },
+      "keywordList": {
+        "keyword": [
+          "motion artifacts",
+          "Wearable Sensors",
+          "Signal Reconstruction",
+          "Heart Rate Variability (Hrv)",
+          "Electrocardiography (Ecg)",
+          "Heart Rate (Hr)",
+          "Photoplethysmography (Ppg)",
+          "In-vehicle Monitoring",
+          "Signal Quality Assessment"
+        ]
+      },
+      "subsetList": {
+        "subset": [
+          {
+            "code": "IM",
+            "name": "Index Medicus"
+          }
+        ]
+      },
+      "fullTextUrlList": {
+        "fullTextUrl": [
+          {
+            "availability": "Subscription required",
+            "availabilityCode": "S",
+            "documentStyle": "doi",
+            "site": "DOI",
+            "url": "https://doi.org/10.3390/s25247556"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "html",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC12736534"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "pdf",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC12736534?pdf=render"
+          }
+        ]
+      },
+      "isOpenAccess": "Y",
+      "inEPMC": "Y",
+      "inPMC": "Y",
+      "citedByCount": 5,
+      "hasReferences": "Y",
+      "hasTextMinedTerms": "Y",
+      "hasDbCrossReferences": "N",
+      "hasPDF": "Y",
+      "hasBook": "N",
+      "hasSuppl": "N",
+      "hasLabsLinks": "N",
+      "hasData": "Y",
+      "license": "cc by",
+      "authMan": "N",
+      "epmcAuthMan": "N",
+      "nihAuthMan": "N",
+      "hasTMAccessionNumbers": "Y",
+      "tmAccessionTypeList": {
+        "accessionType": [
+          "doi"
+        ]
+      },
+      "dateOfCompletion": "2025-12-31",
+      "dateOfCreation": "2025-12-31",
+      "dateOfRevision": "2026-01-06",
+      "electronicPublicationDate": "2025-12-12",
+      "firstPublicationDate": "2025-12-12",
+      "firstIndexDate": "2026-01-02",
+      "fullTextReceivedDate": "2025-12-25",
+      "hasEvaluations": "N"
+    },
+    {
+      "id": "41225343",
+      "source": "MED",
+      "pmid": "41225343",
+      "pmcid": "PMC12613358",
+      "fullTextIdList": {
+        "fullTextId": [
+          "PMC12613358"
+        ]
+      },
+      "doi": "10.1186/s12868-025-00982-4",
+      "title": "Changes in EEG and ECG signal connectivity during tilt table testing in healthy young adults without syncope.",
+      "authorString": "Runnova A, Zhuravlev M, Novikov M, Borodusova A, Kiselev AR.",
+      "authorList": {
+        "author": [
+          {
+            "fullName": "Runnova A",
+            "lastName": "Runnova",
+            "firstName": "Anastasiya",
+            "initials": "A",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "National Medical Research Center for Therapy and Preventive Medicine, Moscow, Russia."
+                },
+                {
+                  "affiliation": "Saratov State Medical University, Saratov, Russia."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Zhuravlev M",
+            "lastName": "Zhuravlev",
+            "firstName": "Maxim",
+            "initials": "M",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "National Medical Research Center for Therapy and Preventive Medicine, Moscow, Russia."
+                },
+                {
+                  "affiliation": "Institute of Physics, Saratov State University, Saratov, Russia."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Novikov M",
+            "lastName": "Novikov",
+            "firstName": "Mikhail",
+            "initials": "M",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "National Medical Research Center for Therapy and Preventive Medicine, Moscow, Russia."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Borodusova A",
+            "lastName": "Borodusova",
+            "firstName": "Aina",
+            "initials": "A",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Saratov State Medical University, Saratov, Russia."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Kiselev AR",
+            "lastName": "Kiselev",
+            "firstName": "Anton R",
+            "initials": "AR",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0003-3967-3950"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "National Medical Research Center for Therapy and Preventive Medicine, Moscow, Russia. antonkis@list.ru."
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "authorIdList": {
+        "authorId": [
+          {
+            "type": "ORCID",
+            "value": "0000-0003-3967-3950"
+          }
+        ]
+      },
+      "dataLinksTagsList": {
+        "dataLinkstag": [
+          "supporting_data"
+        ]
+      },
+      "journalInfo": {
+        "issue": "1",
+        "volume": "26",
+        "journalIssueId": 4047561,
+        "dateOfPublication": "2025 Nov",
+        "monthOfPublication": 11,
+        "yearOfPublication": 2025,
+        "journal": {
+          "medlineAbbreviation": "BMC Neurosci",
+          "title": "BMC neuroscience",
+          "essn": "1471-2202",
+          "issn": "1471-2202",
+          "nlmid": "100966986",
+          "isoabbreviation": "BMC Neurosci"
+        },
+        "printPublicationDate": "2025-11-01"
+      },
+      "pubYear": "2025",
+      "pageInfo": "64",
+      "abstractText": "<h4>Introduction</h4>Tilt table testing (TTT) has been used for over fifty years in clinical and basic medicine to study the adaptation of heart rate and blood pressure to changes in body position. In the area of \u200b\u200bstudying local features of electroencephalogram (EEG) and electrocardiogram (ECG) signal synchronization, there is a lack of research devoted to the precise quantitative mathematical analysis of electrophysiological signals recorded during TTT. Furthermore, most studies related to brain activity analysis focus on the development of syncope.<h4>Methods</h4>This study analyzed electrophysiological signals (EEG and ECG) in 19 healthy men. The TTT procedure was performed in a gentle mode with a slight elevation (45\u00b0) of the volunteers after 15\u00a0min of horizontal positioning. This procedure eliminated the risk of syncope. Time-frequency analysis of the EEG was performed using a continuous wavelet transform. Synchronization of electrophysiological signals in the brain and cardiac activity was assessed using wavelet bicoherence, assessed pairwise between ECG and EEG signals.<h4>Results</h4>EEG activity in the brain remained unchanged before and after verticalization of the volunteers. Heart rate increased, on average, from 1.0 to 1.05\u00a0Hz in the horizontal position to 1.3-1.4\u00a0Hz in the vertical position (p\u2009<\u20090.005). Significant changes in synchronization were demonstrated before and after verticalization of the volunteers. Most interesting is the increase in ECG and EEG synchronization in the low-frequency range [0.25; 0.75] Hz in response to the tilt table test. Such changes in synchronization can be interpreted in the context of the activation of the human body's adaptive responses during this test.<h4>Conclusion</h4>This study results provide a basis for understanding the physiological relationship between the cardiovascular system and brain activity during the standing position test (SPT) without syncope. These results suggest that low-frequency (below the baseline heart rate) components of P-QRS-T complex variability may be a promising approach for studying neurocardiac interactions.",
+      "affiliation": "National Medical Research Center for Therapy and Preventive Medicine, Moscow, Russia.",
+      "publicationStatus": "epublish",
+      "language": "eng",
+      "pubModel": "Electronic",
+      "pubTypeList": {
+        "pubType": [
+          "Research Support, Non-U.S. Gov't",
+          "research-article",
+          "Journal Article"
+        ]
+      },
+      "grantsList": {
+        "grant": [
+          {
+            "agency": "Russian Science Foundation",
+            "grantId": "24-24-00333",
+            "orderIn": 0
+          }
+        ]
+      },
+      "meshHeadingList": {
+        "meshHeading": [
+          {
+            "majorTopic_YN": "Y",
+            "descriptorName": "Brain",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "PH",
+                  "qualifierName": "physiology"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Humans"
+          },
+          {
+            "majorTopic_YN": "Y",
+            "descriptorName": "Electrocardiography"
+          },
+          {
+            "majorTopic_YN": "Y",
+            "descriptorName": "Tilt-Table Test"
+          },
+          {
+            "majorTopic_YN": "Y",
+            "descriptorName": "Electroencephalography"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Heart Rate",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "PH",
+                  "qualifierName": "physiology"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Posture",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "PH",
+                  "qualifierName": "physiology"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Adult"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Male"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Young Adult"
+          }
+        ]
+      },
+      "keywordList": {
+        "keyword": [
+          "Electroencephalography (EEG)",
+          "Tilt Table Test",
+          "Electrocardiography (Ecg)",
+          "Wavelet Bicoherence",
+          "Neurocardiac Interaction"
+        ]
+      },
+      "subsetList": {
+        "subset": [
+          {
+            "code": "IM",
+            "name": "Index Medicus"
+          }
+        ]
+      },
+      "fullTextUrlList": {
+        "fullTextUrl": [
+          {
+            "availability": "Subscription required",
+            "availabilityCode": "S",
+            "documentStyle": "doi",
+            "site": "DOI",
+            "url": "https://doi.org/10.1186/s12868-025-00982-4"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "html",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC12613358"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "pdf",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC12613358?pdf=render"
+          }
+        ]
+      },
+      "isOpenAccess": "Y",
+      "inEPMC": "Y",
+      "inPMC": "Y",
+      "citedByCount": 1,
+      "hasReferences": "Y",
+      "hasTextMinedTerms": "Y",
+      "hasDbCrossReferences": "N",
+      "hasPDF": "Y",
+      "hasBook": "N",
+      "hasSuppl": "N",
+      "hasLabsLinks": "N",
+      "hasData": "Y",
+      "license": "cc by-nc-nd",
+      "authMan": "N",
+      "epmcAuthMan": "N",
+      "nihAuthMan": "N",
+      "hasTMAccessionNumbers": "Y",
+      "tmAccessionTypeList": {
+        "accessionType": [
+          "doi"
+        ]
+      },
+      "dateOfCompletion": "2025-11-13",
+      "dateOfCreation": "2025-11-12",
+      "dateOfRevision": "2026-03-13",
+      "electronicPublicationDate": "2025-11-12",
+      "firstPublicationDate": "2025-11-12",
+      "firstIndexDate": "2025-11-14",
+      "fullTextReceivedDate": "2025-12-22",
+      "hasEvaluations": "N"
+    },
+    {
+      "id": "42193384",
+      "source": "MED",
+      "pmid": "42193384",
+      "pmcid": "PMC13204813",
+      "fullTextIdList": {
+        "fullTextId": [
+          "PMC13204813"
+        ]
+      },
+      "doi": "10.3390/biomedicines14051058",
+      "title": "Artificial Intelligence for Prediction and Detection of Atrial Fibrillation from Sinus-Rhythm Electrocardiograms and Ambulatory Monitoring.",
+      "authorString": "Pantelidis P, Vythoulkas-Biotis N, Samaras A, Theofilis P, Lucia R, Dilaveris P, Papaioannou TG, Oikonomou E, Siasos G.",
+      "authorList": {
+        "author": [
+          {
+            "fullName": "Pantelidis P",
+            "lastName": "Pantelidis",
+            "firstName": "Panteleimon",
+            "initials": "P",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0001-5394-832X"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "3rd Department of Cardiology, National and Kapodistrian University of Athens, 11527 Athens, Greece."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Vythoulkas-Biotis N",
+            "lastName": "Vythoulkas-Biotis",
+            "firstName": "Nikolaos",
+            "initials": "N",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0009-0002-4217-3922"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "3rd Department of Cardiology, National and Kapodistrian University of Athens, 11527 Athens, Greece."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Samaras A",
+            "lastName": "Samaras",
+            "firstName": "Athanasios",
+            "initials": "A",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0002-3404-2749"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Medical School, Aristotle University of Thessaloniki, 54124 Thessaloniki, Greece."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Theofilis P",
+            "lastName": "Theofilis",
+            "firstName": "Panagiotis",
+            "initials": "P",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0001-9260-6306"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "1st Department of Cardiology, National and Kapodistrian University of Athens, 11527 Athens, Greece."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Lucia R",
+            "lastName": "Lucia",
+            "firstName": "Raffaele De",
+            "initials": "R",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "2nd Division of Cardiology, Cardiac Thoracic and Vascular Department, Azienda Ospedaliero Universitaria Pisana, 56124 Pisa, Italy."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Dilaveris P",
+            "lastName": "Dilaveris",
+            "firstName": "Polychronis",
+            "initials": "P",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0003-0399-4111"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "3rd Department of Cardiology, National and Kapodistrian University of Athens, 11527 Athens, Greece."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Papaioannou TG",
+            "lastName": "Papaioannou",
+            "firstName": "Theodore G",
+            "initials": "TG",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Biomedical Engineering, Medical School, National and Kapodistrian University of Athens, 11527 Athens, Greece."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Oikonomou E",
+            "lastName": "Oikonomou",
+            "firstName": "Evangelos",
+            "initials": "E",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0001-8079-0599"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "3rd Department of Cardiology, National and Kapodistrian University of Athens, 11527 Athens, Greece."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Siasos G",
+            "lastName": "Siasos",
+            "firstName": "Gerasimos",
+            "initials": "G",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "3rd Department of Cardiology, National and Kapodistrian University of Athens, 11527 Athens, Greece."
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "authorIdList": {
+        "authorId": [
+          {
+            "type": "ORCID",
+            "value": "0000-0001-5394-832X"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0001-8079-0599"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0001-9260-6306"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0002-3404-2749"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0003-0399-4111"
+          },
+          {
+            "type": "ORCID",
+            "value": "0009-0002-4217-3922"
+          }
+        ]
+      },
+      "dataLinksTagsList": {
+        "dataLinkstag": [
+          "supporting_data"
+        ]
+      },
+      "journalInfo": {
+        "issue": "5",
+        "volume": "14",
+        "journalIssueId": 4197026,
+        "dateOfPublication": "2026 May",
+        "monthOfPublication": 5,
+        "yearOfPublication": 2026,
+        "journal": {
+          "medlineAbbreviation": "Biomedicines",
+          "title": "Biomedicines",
+          "essn": "2227-9059",
+          "issn": "2227-9059",
+          "nlmid": "101691304",
+          "isoabbreviation": "Biomedicines"
+        },
+        "printPublicationDate": "2026-05-01"
+      },
+      "pubYear": "2026",
+      "pageInfo": "1058",
+      "abstractText": "Atrial fibrillation (AF) is a highly prevalent arrhythmia associated with stroke, heart failure and excess mortality. Yet, \"silent\" AF episodes remain undetected, leading to underestimation of disease burden. Additionally, paroxysms occur in an \"unpredictable\" way, and available clinical scores only stratify long-term AF risk with moderate discrimination, lacking the ability to evaluate near-term events. Artificial intelligence (AI) applied to sinus rhythm from short or continuous electrocardiogram (ECG) recordings shows that such predictive information is hidden in \"plain sight.\" This complementary approach seeks to uncover latent AF substrate and forecast imminent AF episodes. Deep-learning models trained on 10-s, 12-lead ECGs can identify individuals with prevalent or long- or near-term AF with areas under the curve (AUCs) up to 0.90, outperforming established clinical scores. Image-based AI-ECG models extend these capabilities to paper or scanned ECGs. Furthermore, AI algorithms applied to 24-h Holter and multi-day patch recordings achieve AUCs \u22650.80 for detecting occult AF or predicting it within 14 days, consistently surpassing risk scores like C<sub>2</sub>HEST and HATCH. Short-term models utilizing heart-rate variability features further demonstrate that AF can be anticipated minutes to hours before onset, with accuracies around 90% in curated datasets. However, most AI-AF studies remain retrospective, single-system and focused on diagnostic yield rather than clinical outcomes like stroke or mortality. Moreover, few pragmatic trials have evaluated AI-guided AF screening and its translation into clinical benefit. Robust prospective trials and standardized evaluation frameworks are needed before AI-guided AF prediction can be routinely integrated into clinical decision-making.",
+      "affiliation": "3rd Department of Cardiology, National and Kapodistrian University of Athens, 11527 Athens, Greece.",
+      "publicationStatus": "epublish",
+      "language": "eng",
+      "pubModel": "Electronic",
+      "pubTypeList": {
+        "pubType": [
+          "review-article",
+          "Review",
+          "Journal Article"
+        ]
+      },
+      "keywordList": {
+        "keyword": [
+          "Artificial intelligence",
+          "Electrocardiogram",
+          "Monitoring",
+          "Predictive modeling",
+          "Atrial fibrillation",
+          "Arrhythmias",
+          "Machine Learning",
+          "Sinus Rhythm",
+          "Deep Learning"
+        ]
+      },
+      "fullTextUrlList": {
+        "fullTextUrl": [
+          {
+            "availability": "Subscription required",
+            "availabilityCode": "S",
+            "documentStyle": "doi",
+            "site": "DOI",
+            "url": "https://doi.org/10.3390/biomedicines14051058"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "html",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC13204813"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "pdf",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC13204813?pdf=render"
+          }
+        ]
+      },
+      "isOpenAccess": "Y",
+      "inEPMC": "Y",
+      "inPMC": "Y",
+      "citedByCount": 0,
+      "hasReferences": "Y",
+      "hasTextMinedTerms": "Y",
+      "hasDbCrossReferences": "N",
+      "hasPDF": "Y",
+      "hasBook": "N",
+      "hasSuppl": "Y",
+      "hasLabsLinks": "N",
+      "hasData": "Y",
+      "license": "cc by",
+      "authMan": "N",
+      "epmcAuthMan": "N",
+      "nihAuthMan": "N",
+      "hasTMAccessionNumbers": "Y",
+      "tmAccessionTypeList": {
+        "accessionType": [
+          "doi"
+        ]
+      },
+      "dateOfCompletion": "2026-05-27",
+      "dateOfCreation": "2026-05-27",
+      "dateOfRevision": "2026-08-13",
+      "electronicPublicationDate": "2026-05-07",
+      "firstPublicationDate": "2026-05-07",
+      "firstIndexDate": "2026-05-28",
+      "fullTextReceivedDate": "2026-05-27",
+      "hasEvaluations": "N"
+    },
+    {
+      "id": "42338487",
+      "source": "MED",
+      "pmid": "42338487",
+      "pmcid": "PMC13283978",
+      "fullTextIdList": {
+        "fullTextId": [
+          "PMC13283978"
+        ]
+      },
+      "doi": "10.3389/fninf.2026.1740746",
+      "title": "Predicting vasovagal syncope during head-up tilt test: three machine learning approaches.",
+      "authorString": "Klemenc M, Pellarini D, Papi\u010d A, Poli\u010dar PG, \u0160tepec D, Bosni\u0107 Z.",
+      "authorList": {
+        "author": [
+          {
+            "fullName": "Klemenc M",
+            "lastName": "Klemenc",
+            "firstName": "Matja\u017e",
+            "initials": "M",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Cardiology, General Hospital of Nova Gorica, \u0160empeter Pri Gorici, Slovenia."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Pellarini D",
+            "lastName": "Pellarini",
+            "firstName": "Daniel",
+            "initials": "D",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "University of Ljubljana, Faculty of Computer and Information Science, Ljubljana, Slovenia."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Papi\u010d A",
+            "lastName": "Papi\u010d",
+            "firstName": "Ale\u0161",
+            "initials": "A",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "University of Ljubljana, Faculty of Computer and Information Science, Ljubljana, Slovenia."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Poli\u010dar PG",
+            "lastName": "Poli\u010dar",
+            "firstName": "Pavlin G",
+            "initials": "PG",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "University of Ljubljana, Faculty of Computer and Information Science, Ljubljana, Slovenia."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "\u0160tepec D",
+            "lastName": "\u0160tepec",
+            "firstName": "Dejan",
+            "initials": "D",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "University of Ljubljana, Faculty of Computer and Information Science, Ljubljana, Slovenia."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Bosni\u0107 Z",
+            "lastName": "Bosni\u0107",
+            "firstName": "Zoran",
+            "initials": "Z",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "University of Ljubljana, Faculty of Computer and Information Science, Ljubljana, Slovenia."
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "journalInfo": {
+        "volume": "20",
+        "journalIssueId": 4120103,
+        "dateOfPublication": "2026 ",
+        "monthOfPublication": 0,
+        "yearOfPublication": 2026,
+        "journal": {
+          "medlineAbbreviation": "Front Neuroinform",
+          "title": "Frontiers in neuroinformatics",
+          "essn": "1662-5196",
+          "issn": "1662-5196",
+          "nlmid": "101477957",
+          "isoabbreviation": "Front Neuroinform"
+        },
+        "printPublicationDate": "2026-01-01"
+      },
+      "pubYear": "2026",
+      "pageInfo": "1740746",
+      "abstractText": "<h4>Introduction</h4>Syncope prediction during head-up tilt testing (HUTT) remains challenging due to the complex interplay between autonomic and cardiovascular responses. This study investigates three computational approaches to forecast HUTT outcomes using continuous electrocardiogram (ECG) and blood pressure recordings from 105 patients with a history of syncope who underwent HUTT following a modified Italian protocol.<h4>Methods</h4>Beat-to-beat heart rate and blood pressure signals were analyzed using: (1) gradient boosting models applied to frequency-domain features of heart rate variability (HRV); (2) an analytical modeling approach employing k-nearest neighbors (kNN) regression on transformed physiological signals; and (3) an incremental neural network model.<h4>Results and discussion</h4>Among these, the kNN regression approach provided the most consistent short-term forecasting of syncope probability, maintaining mean absolute errors below 0.13 for predictions up to 300 s before syncope onset. Gradient boosting models achieved promising classification performance with ROC AUC values up to 0.70, while the incremental network yielded moderate results. These findings demonstrate that data-driven analysis of early physiological changes can enable short-term forecasting of vasovagal syncope during HUTT, supporting the development of predictive tools for clinical risk assessment and personalized syncope management.",
+      "affiliation": "Department of Cardiology, General Hospital of Nova Gorica, \u0160empeter Pri Gorici, Slovenia.",
+      "publicationStatus": "epublish",
+      "language": "eng",
+      "pubModel": "Electronic-eCollection",
+      "pubTypeList": {
+        "pubType": [
+          "research-article",
+          "Journal Article"
+        ]
+      },
+      "keywordList": {
+        "keyword": [
+          "Vasovagal syncope",
+          "heart rate variability",
+          "Machine Learning",
+          "Head-up Tilt Test",
+          "Analytical Modeling"
+        ]
+      },
+      "fullTextUrlList": {
+        "fullTextUrl": [
+          {
+            "availability": "Subscription required",
+            "availabilityCode": "S",
+            "documentStyle": "doi",
+            "site": "DOI",
+            "url": "https://doi.org/10.3389/fninf.2026.1740746"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "html",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC13283978"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "pdf",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC13283978?pdf=render"
+          }
+        ]
+      },
+      "isOpenAccess": "Y",
+      "inEPMC": "Y",
+      "inPMC": "Y",
+      "citedByCount": 0,
+      "hasReferences": "Y",
+      "hasTextMinedTerms": "Y",
+      "hasDbCrossReferences": "N",
+      "hasPDF": "Y",
+      "hasBook": "N",
+      "hasSuppl": "N",
+      "hasLabsLinks": "N",
+      "hasData": "N",
+      "license": "cc by",
+      "authMan": "N",
+      "epmcAuthMan": "N",
+      "nihAuthMan": "N",
+      "hasTMAccessionNumbers": "N",
+      "dateOfCompletion": "2026-06-24",
+      "dateOfCreation": "2026-06-24",
+      "dateOfRevision": "2026-08-13",
+      "electronicPublicationDate": "2026-06-08",
+      "firstPublicationDate": "2026-06-08",
+      "firstIndexDate": "2026-06-24",
+      "fullTextReceivedDate": "2026-06-26",
+      "hasEvaluations": "N"
+    },
+    {
+      "id": "42009787",
+      "source": "MED",
+      "pmid": "42009787",
+      "pmcid": "PMC13324571",
+      "fullTextIdList": {
+        "fullTextId": [
+          "PMC13324571"
+        ]
+      },
+      "doi": "10.1038/s41598-026-48463-w",
+      "title": "Low-latency HRV analysis from ultra-short ECG windows using a modular deep-learning framework.",
+      "authorString": "Dobrosolski J, Szyma\u0144ski J, Koz\u0142owski D.",
+      "authorList": {
+        "author": [
+          {
+            "fullName": "Dobrosolski J",
+            "lastName": "Dobrosolski",
+            "firstName": "Jan",
+            "initials": "J",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0009-0002-8893-3800"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Faculty of Electronics, Telecommunications and Informatics, Gdansk University of Technology, Narutowicza 11/12, Gda\u0144sk, 80-233, Poland. jan.dobrosolski@pg.edu.pl."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Szyma\u0144ski J",
+            "lastName": "Szyma\u0144ski",
+            "firstName": "Julian",
+            "initials": "J",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Faculty of Electronics, Telecommunications and Informatics, Gdansk University of Technology, Narutowicza 11/12, Gda\u0144sk, 80-233, Poland."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Koz\u0142owski D",
+            "lastName": "Koz\u0142owski",
+            "firstName": "Dariusz",
+            "initials": "D",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Faculty of Medicine, Department of Cardiology and Electrotherapy, Medical University of Gda\u0144sk, Smoluchowskiego 17, Gda\u0144sk, 80-214, Poland."
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "authorIdList": {
+        "authorId": [
+          {
+            "type": "ORCID",
+            "value": "0009-0002-8893-3800"
+          }
+        ]
+      },
+      "dataLinksTagsList": {
+        "dataLinkstag": [
+          "supporting_data"
+        ]
+      },
+      "journalInfo": {
+        "issue": "1",
+        "volume": "16",
+        "journalIssueId": 4168316,
+        "dateOfPublication": "2026 Apr",
+        "monthOfPublication": 4,
+        "yearOfPublication": 2026,
+        "journal": {
+          "medlineAbbreviation": "Sci Rep",
+          "title": "Scientific reports",
+          "essn": "2045-2322",
+          "issn": "2045-2322",
+          "nlmid": "101563288",
+          "isoabbreviation": "Sci Rep"
+        },
+        "printPublicationDate": "2026-04-01"
+      },
+      "pubYear": "2026",
+      "pageInfo": "20072",
+      "abstractText": "We present a universal modular deep-learning framework and demonstrate its application to low-latency, streaming-compatible heart rate variability (HRV) analysis using RMSSD as an exemplar metric. A convolutional autoencoder is first pretrained and then reused as a frozen encoder that maps raw ECG windows to a compact latent sequence. Task-specific heads, each comprising a BiLSTM adapter, a shallow Conv1D refinement, and temporal attention pooling operate on this shared representation. A discriminator head screens low-quality windows, while a regression head estimates RMSSD; a gated inference block routes outputs so RMSSD is produced only when the discriminator exceeds a threshold, replicating a robust \"mask-then-estimate\" pipeline in a single deployable graph. Using LUDB and PTB-XL with segmentation-assisted peak extraction for PTB-XL, plus an out-of-distribution Apple Watch subset, we enforce rigorous quality assurance to derive validity labels and RMSSD targets. Compared to two strong classical baselines (HeartPy and NeuroKit2), our discriminator improves combined-set accuracy to 92.12% (vs. 80.54% / 85.58%) with F1 of 95.43% (vs. 88.82% / 91.99%). On RMSSD estimation, the proposed model reduces combined MAE to 10.56\u00a0ms (from 45.12\u00a0ms / 27.93\u00a0ms) and sharply curtails tail errors (P95: 47.00\u00a0ms vs. 313.35\u00a0ms / 167.84\u00a0ms), indicating substantially improved robustness under pathological and noisy ECG. On a small out-of-distribution Apple Watch subset used as a sanity-check for acquisition shift, where the model attains the lowest MAE (7.57\u00a0ms vs. 13.96\u00a0ms / 9.61\u00a0ms) under a selective gating regime. The end-to-end model is compact (2.62\u00a0M parameters; 10.07\u00a0MB on disk) and real-time capable, achieving 15.0\u00a0ms mean latency at batch size 1 (66.5 windows/s) and scaling to \u223c4.49k windows/s at batch size 1024 on a single consumer-grade GPU.",
+      "affiliation": "Faculty of Electronics, Telecommunications and Informatics, Gdansk University of Technology, Narutowicza 11/12, Gda\u0144sk, 80-233, Poland. jan.dobrosolski@pg.edu.pl.",
+      "publicationStatus": "epublish",
+      "language": "eng",
+      "pubModel": "Electronic",
+      "pubTypeList": {
+        "pubType": [
+          "research-article",
+          "Journal Article"
+        ]
+      },
+      "meshHeadingList": {
+        "meshHeading": [
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Humans"
+          },
+          {
+            "majorTopic_YN": "Y",
+            "descriptorName": "Electrocardiography",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "MT",
+                  "qualifierName": "methods"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "Y",
+            "descriptorName": "Heart Rate",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "PH",
+                  "qualifierName": "physiology"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Algorithms"
+          },
+          {
+            "majorTopic_YN": "Y",
+            "descriptorName": "Signal Processing, Computer-Assisted"
+          },
+          {
+            "majorTopic_YN": "Y",
+            "descriptorName": "Deep Learning"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Autoencoder"
+          }
+        ]
+      },
+      "keywordList": {
+        "keyword": [
+          "signal analysis",
+          "ECG",
+          "HRV",
+          "Rmssd",
+          "Deep Learning",
+          "Low-Latency Inference"
+        ]
+      },
+      "subsetList": {
+        "subset": [
+          {
+            "code": "IM",
+            "name": "Index Medicus"
+          }
+        ]
+      },
+      "fullTextUrlList": {
+        "fullTextUrl": [
+          {
+            "availability": "Subscription required",
+            "availabilityCode": "S",
+            "documentStyle": "doi",
+            "site": "DOI",
+            "url": "https://doi.org/10.1038/s41598-026-48463-w"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "html",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC13324571"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "pdf",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC13324571?pdf=render"
+          }
+        ]
+      },
+      "isOpenAccess": "Y",
+      "inEPMC": "Y",
+      "inPMC": "Y",
+      "citedByCount": 0,
+      "hasReferences": "Y",
+      "hasTextMinedTerms": "Y",
+      "hasDbCrossReferences": "N",
+      "hasPDF": "Y",
+      "hasBook": "N",
+      "hasSuppl": "N",
+      "hasLabsLinks": "N",
+      "hasData": "Y",
+      "license": "cc by-nc-nd",
+      "authMan": "N",
+      "epmcAuthMan": "N",
+      "nihAuthMan": "N",
+      "hasTMAccessionNumbers": "Y",
+      "tmAccessionTypeList": {
+        "accessionType": [
+          "doi"
+        ]
+      },
+      "dateOfCompletion": "2026-07-01",
+      "dateOfCreation": "2026-04-20",
+      "dateOfRevision": "2026-08-13",
+      "electronicPublicationDate": "2026-04-20",
+      "firstPublicationDate": "2026-04-20",
+      "firstIndexDate": "2026-04-21",
+      "fullTextReceivedDate": "2026-08-19",
+      "hasEvaluations": "N"
+    },
+    {
+      "id": "38952812",
+      "source": "MED",
+      "pmid": "38952812",
+      "pmcid": "PMC11168720",
+      "fullTextIdList": {
+        "fullTextId": [
+          "PMC11168720"
+        ]
+      },
+      "doi": "10.1162/netn_a_00367",
+      "title": "Impaired brain-heart axis in focal epilepsy: Alterations in information flow and implications for seizure dynamics.",
+      "authorString": "Frassineti L, Catrambone V, Lanat\u00e0 A, Valenza G.",
+      "authorList": {
+        "author": [
+          {
+            "fullName": "Frassineti L",
+            "lastName": "Frassineti",
+            "firstName": "Lorenzo",
+            "initials": "L",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Information Engineering, Universit\u00e0 degli Studi di Firenze, Firenze, Italy."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Catrambone V",
+            "lastName": "Catrambone",
+            "firstName": "Vincenzo",
+            "initials": "V",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Information Engineering and Bioengineering & Robotics Research Center E. Piaggio, University of Pisa, Pisa, Italy."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Lanat\u00e0 A",
+            "lastName": "Lanat\u00e0",
+            "firstName": "Antonio",
+            "initials": "A",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0002-6540-5952"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Information Engineering, Universit\u00e0 degli Studi di Firenze, Firenze, Italy."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Valenza G",
+            "lastName": "Valenza",
+            "firstName": "Gaetano",
+            "initials": "G",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0001-6574-1879"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Information Engineering and Bioengineering & Robotics Research Center E. Piaggio, University of Pisa, Pisa, Italy."
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "authorIdList": {
+        "authorId": [
+          {
+            "type": "ORCID",
+            "value": "0000-0001-6574-1879"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0002-6540-5952"
+          }
+        ]
+      },
+      "dataLinksTagsList": {
+        "dataLinkstag": [
+          "altmetrics",
+          "supporting_data"
+        ]
+      },
+      "journalInfo": {
+        "issue": "2",
+        "volume": "8",
+        "journalIssueId": 3793368,
+        "dateOfPublication": "2024 ",
+        "monthOfPublication": 0,
+        "yearOfPublication": 2024,
+        "journal": {
+          "medlineAbbreviation": "Netw Neurosci",
+          "title": "Network neuroscience (Cambridge, Mass.)",
+          "essn": "2472-1751",
+          "issn": "2472-1751",
+          "nlmid": "101719149",
+          "isoabbreviation": "Netw Neurosci"
+        },
+        "printPublicationDate": "2024-01-01"
+      },
+      "pubYear": "2024",
+      "pageInfo": "541-556",
+      "abstractText": "This study delves into functional brain-heart interplay (BHI) dynamics during interictal periods before and after seizure events in focal epilepsy. Our analysis focuses on elucidating the causal interaction between cortical and autonomic nervous system (ANS) oscillations, employing electroencephalography and heart rate variability series. The dataset for this investigation comprises 47 seizure events from 14 independent subjects, obtained from the publicly available Siena Dataset. Our findings reveal an impaired brain-heart axis especially in the heart-to-brain functional direction. This is particularly evident in bottom-up oscillations originating from sympathovagal activity during the transition between preictal and postictal periods. These results indicate a pivotal role of the ANS in epilepsy dynamics. Notably, the brain-to-heart information flow targeting cardiac oscillations in the low-frequency band does not display significant changes. However, there are noteworthy changes in cortical oscillations, primarily originating in central regions, influencing heartbeat oscillations in the high-frequency band. Our study conceptualizes seizures as a state of hyperexcitability and a network disease affecting both cortical and peripheral neural dynamics. Our results pave the way for a deeper understanding of BHI in epilepsy, which holds promise for the development of advanced diagnostic and therapeutic approaches also based on bodily neural activity for individuals living with epilepsy.",
+      "affiliation": "Department of Information Engineering, Universit\u00e0 degli Studi di Firenze, Firenze, Italy.",
+      "publicationStatus": "epublish",
+      "language": "eng",
+      "pubModel": "Electronic-eCollection",
+      "pubTypeList": {
+        "pubType": [
+          "research-article",
+          "Journal Article"
+        ]
+      },
+      "grantsList": {
+        "grant": [
+          {
+            "agency": "European Commission",
+            "grantId": "Horizon 2020 project EXPERIENCE No. 101017727",
+            "orderIn": 0
+          },
+          {
+            "agency": "Italian Ministry of Education and Research",
+            "grantId": "FoReLab project",
+            "orderIn": 0
+          },
+          {
+            "agency": "PNRR project THE",
+            "grantId": "ECS00000017 - CUP I53C22000780001",
+            "orderIn": 0
+          }
+        ]
+      },
+      "keywordList": {
+        "keyword": [
+          "Epilepsy",
+          "EEG",
+          "heart rate variability",
+          "Central Autonomic Network",
+          "Brain-heart Axis",
+          "Sdg Model"
+        ]
+      },
+      "fullTextUrlList": {
+        "fullTextUrl": [
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "doi",
+            "site": "Unpaywall",
+            "url": "https://doi.org/10.1162/netn_a_00367"
+          },
+          {
+            "availability": "Free",
+            "availabilityCode": "F",
+            "documentStyle": "html",
+            "site": "PubMedCentral",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11168720"
+          },
+          {
+            "availability": "Subscription required",
+            "availabilityCode": "S",
+            "documentStyle": "doi",
+            "site": "DOI",
+            "url": "https://doi.org/10.1162/netn_a_00367"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "html",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC11168720"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "pdf",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC11168720?pdf=render"
+          }
+        ]
+      },
+      "isOpenAccess": "Y",
+      "inEPMC": "Y",
+      "inPMC": "Y",
+      "citedByCount": 6,
+      "hasReferences": "Y",
+      "hasTextMinedTerms": "Y",
+      "hasDbCrossReferences": "N",
+      "hasPDF": "Y",
+      "hasBook": "N",
+      "hasSuppl": "Y",
+      "hasLabsLinks": "Y",
+      "hasData": "Y",
+      "license": "cc by",
+      "authMan": "N",
+      "epmcAuthMan": "N",
+      "nihAuthMan": "N",
+      "hasTMAccessionNumbers": "Y",
+      "tmAccessionTypeList": {
+        "accessionType": [
+          "doi"
+        ]
+      },
+      "dateOfCreation": "2024-07-02",
+      "dateOfRevision": "2024-07-03",
+      "electronicPublicationDate": "2024-07-01",
+      "firstPublicationDate": "2024-07-01",
+      "firstIndexDate": "2024-07-02",
+      "fullTextReceivedDate": "2025-11-27",
+      "embargoDate": "2024-07-01",
+      "hasEvaluations": "N"
+    },
+    {
+      "id": "37055770",
+      "source": "MED",
+      "pmid": "37055770",
+      "pmcid": "PMC10103447",
+      "fullTextIdList": {
+        "fullTextId": [
+          "PMC10103447"
+        ]
+      },
+      "doi": "10.1186/s12938-023-01100-3",
+      "title": "Nonlinear analysis of heart rate variability signals in meditative state: a review and perspective.",
+      "authorString": "Deka B, Deka D.",
+      "authorList": {
+        "author": [
+          {
+            "fullName": "Deka B",
+            "lastName": "Deka",
+            "firstName": "Bhabesh",
+            "initials": "B",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of ECE, School of Engineering, Tezpur University, Assam, India. bdeka@tezu.ernet.in."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Deka D",
+            "lastName": "Deka",
+            "firstName": "Dipen",
+            "initials": "D",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of ECE, School of Engineering, Tezpur University, Assam, India."
+                },
+                {
+                  "affiliation": "Department of Instrumentation Engineering, Central Institute of Technology, Kokrajhar, India."
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "dataLinksTagsList": {
+        "dataLinkstag": [
+          "altmetrics",
+          "supporting_data"
+        ]
+      },
+      "journalInfo": {
+        "issue": "1",
+        "volume": "22",
+        "journalIssueId": 3535898,
+        "dateOfPublication": "2023 Apr",
+        "monthOfPublication": 4,
+        "yearOfPublication": 2023,
+        "journal": {
+          "medlineAbbreviation": "Biomed Eng Online",
+          "title": "Biomedical engineering online",
+          "essn": "1475-925X",
+          "issn": "1475-925X",
+          "nlmid": "101147518",
+          "isoabbreviation": "Biomed Eng Online"
+        },
+        "printPublicationDate": "2023-04-01"
+      },
+      "pubYear": "2023",
+      "pageInfo": "35",
+      "abstractText": "<h4>Introduction</h4>In recent times, an upsurge in the investigation related to the effects of meditation in reconditioning various cardiovascular and psychological disorders is seen. In majority of these studies, heart rate variability (HRV) signal is used, probably for its ease of acquisition and low cost. Although understanding the dynamical complexity of HRV is not an easy task, the advances in nonlinear analysis has significantly helped in analyzing the impact of meditation of heart regulations. In this review, we intend to present the various nonlinear approaches, scientific findings and their limitations to develop deeper insights to carry out further research on this topic.<h4>Results</h4>Literature have shown that research focus on nonlinear domain is mainly concentrated on assessing predictability, fractality, and entropy-based dynamical complexity of HRV signal. Although there were some conflicting results, most of the studies observed a reduced dynamical complexity, reduced fractal dimension, and decimated long-range correlation behavior during meditation. However, techniques, such as multiscale entropy (MSE) and multifractal analysis (MFA) of HRV can be more effective in analyzing non-stationary HRV signal, which were hardly used in the existing research works on meditation.<h4>Conclusions</h4>After going through the literature, it is realized that there is a requirement of a more rigorous research to get consistent and new findings about the changes in HRV dynamics due to the practice of meditation. The lack of adequate standard open access database is a concern in drawing statistically reliable results. Albeit, data augmentation technique is an alternative option to deal with this problem, data from adequate number of subjects can be more effective. Multiscale entropy analysis is scantily employed in studying the effect of meditation, which probably need more attention along with multifractal analysis.<h4>Methods</h4>Scientific databases, namely PubMed, Google Scholar, Web of Science, Scopus were searched to obtain the literature on \"HRV analysis during meditation by nonlinear methods\". Following an exclusion criteria, 26 articles were selected to carry out this scientific analysis.",
+      "affiliation": "Department of ECE, School of Engineering, Tezpur University, Assam, India. bdeka@tezu.ernet.in.",
+      "publicationStatus": "epublish",
+      "language": "eng",
+      "pubModel": "Electronic",
+      "pubTypeList": {
+        "pubType": [
+          "review-article",
+          "Review",
+          "Journal Article"
+        ]
+      },
+      "meshHeadingList": {
+        "meshHeading": [
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Heart"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Humans"
+          },
+          {
+            "majorTopic_YN": "Y",
+            "descriptorName": "Meditation"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Heart Rate",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "PH",
+                  "qualifierName": "physiology"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Nonlinear Dynamics"
+          },
+          {
+            "majorTopic_YN": "Y",
+            "descriptorName": "Heart Failure"
+          }
+        ]
+      },
+      "keywordList": {
+        "keyword": [
+          "Entropy",
+          "heart rate variability",
+          "Meditation",
+          "Long-range Correlation",
+          "Dynamical Complexity",
+          "Phase-space Representation"
+        ]
+      },
+      "subsetList": {
+        "subset": [
+          {
+            "code": "IM",
+            "name": "Index Medicus"
+          }
+        ]
+      },
+      "fullTextUrlList": {
+        "fullTextUrl": [
+          {
+            "availability": "Subscription required",
+            "availabilityCode": "S",
+            "documentStyle": "doi",
+            "site": "DOI",
+            "url": "https://doi.org/10.1186/s12938-023-01100-3"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "html",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC10103447"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "pdf",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC10103447?pdf=render"
+          }
+        ]
+      },
+      "isOpenAccess": "Y",
+      "inEPMC": "Y",
+      "inPMC": "Y",
+      "citedByCount": 11,
+      "hasReferences": "Y",
+      "hasTextMinedTerms": "Y",
+      "hasDbCrossReferences": "N",
+      "hasPDF": "Y",
+      "hasBook": "N",
+      "hasSuppl": "N",
+      "hasLabsLinks": "Y",
+      "hasData": "Y",
+      "license": "cc by",
+      "authMan": "N",
+      "epmcAuthMan": "N",
+      "nihAuthMan": "N",
+      "hasTMAccessionNumbers": "Y",
+      "tmAccessionTypeList": {
+        "accessionType": [
+          "doi"
+        ]
+      },
+      "dateOfCompletion": "2023-04-17",
+      "dateOfCreation": "2023-04-13",
+      "dateOfRevision": "2023-04-17",
+      "electronicPublicationDate": "2023-04-13",
+      "firstPublicationDate": "2023-04-13",
+      "firstIndexDate": "2023-04-14",
+      "fullTextReceivedDate": "2025-02-04",
+      "hasEvaluations": "N"
+    },
+    {
+      "id": "41663932",
+      "source": "MED",
+      "pmid": "41663932",
+      "pmcid": "PMC12983661",
+      "fullTextIdList": {
+        "fullTextId": [
+          "PMC12983661"
+        ]
+      },
+      "doi": "10.1186/s12874-026-02773-9",
+      "title": "Dynamic prediction of paroxysmal atrial fibrillation onset using longitudinal sample entropy in joint models.",
+      "authorString": "Ngo N, Campos Reis de Souza A, Giorgi R.",
+      "authorList": {
+        "author": [
+          {
+            "fullName": "Ngo N",
+            "lastName": "Ngo",
+            "firstName": "Nicolas",
+            "initials": "N",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Aix Marseille Univ, Inserm, IRD, SESSTIM, ISSPAM, Marseille, France. nicolas.ngo@univ-amu.fr."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Campos Reis de Souza A",
+            "lastName": "Campos Reis de Souza",
+            "firstName": "Aline",
+            "initials": "A",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Departamento de Estat\u00edstica, Universidade Estadual de Maring\u00e1, Maring\u00e1, Paran\u00e1, Brazil."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Giorgi R",
+            "lastName": "Giorgi",
+            "firstName": "Roch",
+            "initials": "R",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Aix Marseille Univ, APHM, Inserm, IRD, SESSTIM, ISSPAM, Hop Sainte Marguerite, BioSTIC, Marseille, France."
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "dataLinksTagsList": {
+        "dataLinkstag": [
+          "supporting_data"
+        ]
+      },
+      "journalInfo": {
+        "issue": "1",
+        "volume": "26",
+        "journalIssueId": 4118012,
+        "dateOfPublication": "2026 Feb",
+        "monthOfPublication": 2,
+        "yearOfPublication": 2026,
+        "journal": {
+          "medlineAbbreviation": "BMC Med Res Methodol",
+          "title": "BMC medical research methodology",
+          "essn": "1471-2288",
+          "issn": "1471-2288",
+          "nlmid": "100968545",
+          "isoabbreviation": "BMC Med Res Methodol"
+        },
+        "printPublicationDate": "2026-02-01"
+      },
+      "pubYear": "2026",
+      "pageInfo": "57",
+      "abstractText": "<h4>Background</h4>Atrial fibrillation (AF) is the most common cardiac arrhythmia and is associated with a five-fold increased risk of stroke. Early prediction of AF onset could improve care for at-risk patients. Existing predictive models often rely on clinical risk scores or machine learning approaches using, for instance, heart rate variability (HRV) features. Among these, sample entropy (SampEn), a quantitative measure of signal complexity, has shown promise as a predictor of AF onset. In this study, we proposed a joint modeling approach that incorporates both baseline covariate and the longitudinal trajectory of SampEn to estimate the risk of AF onset within the next 12 hours.<h4>Methods</h4>We developed several joint models using varying model structural complexity, particularly in modeling the longitudinal process. We evaluated models performance using bootstrap replications on the publicly available IRIDIA-AF dataset. We used time-dependent area under the curve (AUC), sensitivity, and specificity, together with other calibration and accuracy measures to assess predictive performance. Additionally, we illustrated individual prediction profiles for selected patient records.<h4>Results</h4>The best-performing model, which used natural cubic splines in the longitudinal submodel, achieved an AUC of 64.4% and a sensitivity of 77.63%. A simpler model using a linear longitudinal trajectory achieved the highest specificity of 77.94%.<h4>Conclusions</h4>These results demonstrate the potential of joint models for short-term AF risk prediction, providing not only binary classification but also dynamic, individualized risk estimates over time. They enable updated predictions and personalized monitoring of patient risk as new longitudinal data become available.",
+      "affiliation": "Aix Marseille Univ, Inserm, IRD, SESSTIM, ISSPAM, Marseille, France. nicolas.ngo@univ-amu.fr.",
+      "publicationStatus": "epublish",
+      "language": "eng",
+      "pubModel": "Electronic",
+      "pubTypeList": {
+        "pubType": [
+          "research-article",
+          "Journal Article"
+        ]
+      },
+      "meshHeadingList": {
+        "meshHeading": [
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Humans"
+          },
+          {
+            "majorTopic_YN": "Y",
+            "descriptorName": "Atrial Fibrillation",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "DI",
+                  "qualifierName": "diagnosis"
+                },
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "PP",
+                  "qualifierName": "physiopathology"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Electrocardiography",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "MT",
+                  "qualifierName": "methods"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Area Under Curve"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Risk Assessment",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "MT",
+                  "qualifierName": "methods"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Sensitivity and Specificity"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Longitudinal Studies"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Heart Rate",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "PH",
+                  "qualifierName": "physiology"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Algorithms"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Entropy"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Female"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Male"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Machine Learning"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Predictive Learning Models"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Prediction Algorithms"
+          }
+        ]
+      },
+      "keywordList": {
+        "keyword": [
+          "Prediction",
+          "Entropy",
+          "Atrial fibrillation",
+          "Joint Models",
+          "Electrocardiogram Analysis"
+        ]
+      },
+      "subsetList": {
+        "subset": [
+          {
+            "code": "IM",
+            "name": "Index Medicus"
+          }
+        ]
+      },
+      "fullTextUrlList": {
+        "fullTextUrl": [
+          {
+            "availability": "Subscription required",
+            "availabilityCode": "S",
+            "documentStyle": "doi",
+            "site": "DOI",
+            "url": "https://doi.org/10.1186/s12874-026-02773-9"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "html",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC12983661"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "pdf",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC12983661?pdf=render"
+          }
+        ]
+      },
+      "isOpenAccess": "Y",
+      "inEPMC": "Y",
+      "inPMC": "Y",
+      "citedByCount": 0,
+      "hasReferences": "Y",
+      "hasTextMinedTerms": "Y",
+      "hasDbCrossReferences": "N",
+      "hasPDF": "Y",
+      "hasBook": "N",
+      "hasSuppl": "N",
+      "hasLabsLinks": "N",
+      "hasData": "Y",
+      "license": "cc by-nc-nd",
+      "authMan": "N",
+      "epmcAuthMan": "N",
+      "nihAuthMan": "N",
+      "hasTMAccessionNumbers": "Y",
+      "tmAccessionTypeList": {
+        "accessionType": [
+          "doi"
+        ]
+      },
+      "dateOfCompletion": "2026-07-07",
+      "dateOfCreation": "2026-02-09",
+      "dateOfRevision": "2026-08-13",
+      "electronicPublicationDate": "2026-02-09",
+      "firstPublicationDate": "2026-02-09",
+      "firstIndexDate": "2026-02-10",
+      "fullTextReceivedDate": "2026-03-14",
+      "hasEvaluations": "N"
+    },
+    {
+      "id": "40124033",
+      "source": "MED",
+      "pmid": "40124033",
+      "pmcid": "PMC11923683",
+      "fullTextIdList": {
+        "fullTextId": [
+          "PMC11923683"
+        ]
+      },
+      "doi": "10.1021/acsomega.4c10571",
+      "title": "On the Response of Proteinoid Ensembles to Fibonacci Sequences.",
+      "authorString": "Mougkogiannis P, Adamatzky A.",
+      "authorList": {
+        "author": [
+          {
+            "fullName": "Mougkogiannis P",
+            "lastName": "Mougkogiannis",
+            "firstName": "Panagiotis",
+            "initials": "P",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0003-1710-4917"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Unconventional Computing Laboratory, University of the West of England, Bristol BS16 1QY, U.K."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Adamatzky A",
+            "lastName": "Adamatzky",
+            "firstName": "Andrew",
+            "initials": "A",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0003-1073-2662"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Unconventional Computing Laboratory, University of the West of England, Bristol BS16 1QY, U.K."
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "authorIdList": {
+        "authorId": [
+          {
+            "type": "ORCID",
+            "value": "0000-0003-1073-2662"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0003-1710-4917"
+          }
+        ]
+      },
+      "dataLinksTagsList": {
+        "dataLinkstag": [
+          "altmetrics",
+          "supporting_data"
+        ]
+      },
+      "journalInfo": {
+        "issue": "10",
+        "volume": "10",
+        "journalIssueId": 3917805,
+        "dateOfPublication": "2025 Mar",
+        "monthOfPublication": 3,
+        "yearOfPublication": 2025,
+        "journal": {
+          "medlineAbbreviation": "ACS Omega",
+          "title": "ACS omega",
+          "essn": "2470-1343",
+          "issn": "2470-1343",
+          "nlmid": "101691658",
+          "isoabbreviation": "ACS Omega"
+        },
+        "printPublicationDate": "2025-03-01"
+      },
+      "pubYear": "2025",
+      "pageInfo": "10401-10424",
+      "abstractText": "This work investigates the integration of Fibonacci patterns and Golden Ratio principles into proteinoid-based systems, connecting fundamental mathematical concepts with contemporary biomimetic approaches. Proteinoids are thermal proteins that can self-assemble and have enzyme-like capabilities. They provide a distinct platform for biomimetic information processing. Our study examines the impact of integrating Fibonacci sequences and the Golden Ratio (\u03d5 = 1.618) into the design and synthesis of proteinoids on their structural organization and response characteristics. We developed two categories of stimuli: auditory signals generated using frequencies derived from the Fibonacci sequence, and electrical patterns that correspond to the proportions of the Golden Ratio. The proteinoid microsphere assemblies were subjected to these stimuli, and their electrical and structural responses were recorded and analyzed. The results indicate that proteinoid systems reveal unique reactivity to acoustic stimuli based on the Fibonacci sequence, exhibiting heightened sensitivity to particular combinations of frequencies and demonstrating nonlinear amplification effects. The proteinoid assemblies exhibited distinctive temporal dynamics and emergent oscillatory behaviors when exposed to voltage patterns inspired by the Golden Ratio, which were not detected with ordinary input signals. These findings provide opportunities for developing advanced bioinspired information transfer and security systems and might improve our understanding of information processing in early chemical systems.",
+      "affiliation": "Unconventional Computing Laboratory, University of the West of England, Bristol BS16 1QY, U.K.",
+      "publicationStatus": "epublish",
+      "language": "eng",
+      "pubModel": "Electronic-eCollection",
+      "pubTypeList": {
+        "pubType": [
+          "research-article",
+          "Journal Article"
+        ]
+      },
+      "grantsList": {
+        "grant": [
+          {
+            "agency": "EPSRC",
+            "grantId": "EP/W010887/1 ???Computing with proteinoids???.",
+            "orderIn": 0
+          }
+        ]
+      },
+      "fullTextUrlList": {
+        "fullTextUrl": [
+          {
+            "availability": "Subscription required",
+            "availabilityCode": "S",
+            "documentStyle": "doi",
+            "site": "DOI",
+            "url": "https://doi.org/10.1021/acsomega.4c10571"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "html",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC11923683"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "pdf",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC11923683?pdf=render"
+          }
+        ]
+      },
+      "commentCorrectionList": {
+        "commentCorrection": [
+          {
+            "source": "MED",
+            "id": "40415828",
+            "reference": "ACS Omega. 2025 May 07;10(19):20055. doi: 10.1021/acsomega.5c03031.",
+            "type": "Erratum in",
+            "orderIn": 1
+          }
+        ]
+      },
+      "isOpenAccess": "Y",
+      "inEPMC": "Y",
+      "inPMC": "Y",
+      "citedByCount": 3,
+      "hasReferences": "Y",
+      "hasTextMinedTerms": "Y",
+      "hasDbCrossReferences": "N",
+      "hasPDF": "Y",
+      "hasBook": "N",
+      "hasSuppl": "Y",
+      "hasLabsLinks": "Y",
+      "hasData": "Y",
+      "license": "cc by",
+      "authMan": "N",
+      "epmcAuthMan": "N",
+      "nihAuthMan": "N",
+      "hasTMAccessionNumbers": "Y",
+      "tmAccessionTypeList": {
+        "accessionType": [
+          "doi"
+        ]
+      },
+      "dateOfCreation": "2025-03-24",
+      "dateOfRevision": "2025-05-26",
+      "electronicPublicationDate": "2025-03-05",
+      "firstPublicationDate": "2025-03-05",
+      "firstIndexDate": "2025-03-26",
+      "fullTextReceivedDate": "2025-11-27",
+      "hasEvaluations": "N"
+    },
+    {
+      "id": "37744026",
+      "source": "MED",
+      "pmid": "37744026",
+      "pmcid": "PMC10511396",
+      "fullTextIdList": {
+        "fullTextId": [
+          "PMC10511396"
+        ]
+      },
+      "doi": "10.1007/s13755-023-00244-9",
+      "title": "Differential diagnosis between dilated cardiomyopathy and ischemic cardiomyopathy based on variational mode decomposition and high order spectra analysis.",
+      "authorString": "Han Y, Zhao Y, Lin Z, Liang Z, Chen S, Zhang J.",
+      "authorList": {
+        "author": [
+          {
+            "fullName": "Han Y",
+            "lastName": "Han",
+            "firstName": "Yuduan",
+            "initials": "Y",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Medical Statistics, School of Public Health, Sun Yat-sen University, Guangzhou, China."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Zhao Y",
+            "lastName": "Zhao",
+            "firstName": "Yunyue",
+            "initials": "Y",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Cardiology, The Third Affiliated Hospital of Sun Yat-sen University, Guangzhou, China."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Lin Z",
+            "lastName": "Lin",
+            "firstName": "Zhuochen",
+            "initials": "Z",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Medical Records, The First Affiliated Hospital of Sun Yat-sen University, Guangzhou, China."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Liang Z",
+            "lastName": "Liang",
+            "firstName": "Zichao",
+            "initials": "Z",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Medical Statistics, School of Public Health, Sun Yat-sen University, Guangzhou, China."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Chen S",
+            "lastName": "Chen",
+            "firstName": "Siyang",
+            "initials": "S",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Medical Statistics, School of Public Health, Sun Yat-sen University, Guangzhou, China."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Zhang J",
+            "lastName": "Zhang",
+            "firstName": "Jinxin",
+            "initials": "J",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0002-1123-5556"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Medical Statistics, School of Public Health, Sun Yat-sen University, Guangzhou, China."
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "authorIdList": {
+        "authorId": [
+          {
+            "type": "ORCID",
+            "value": "0000-0002-1123-5556"
+          }
+        ]
+      },
+      "journalInfo": {
+        "issue": "1",
+        "volume": "11",
+        "journalIssueId": 3481611,
+        "dateOfPublication": "2023 Dec",
+        "monthOfPublication": 12,
+        "yearOfPublication": 2023,
+        "journal": {
+          "medlineAbbreviation": "Health Inf Sci Syst",
+          "title": "Health information science and systems",
+          "essn": "2047-2501",
+          "issn": "2047-2501",
+          "nlmid": "101638060",
+          "isoabbreviation": "Health Inf Sci Syst"
+        },
+        "printPublicationDate": "2023-12-01"
+      },
+      "pubYear": "2023",
+      "pageInfo": "43",
+      "abstractText": "The clinical manifestations of ischemic cardiomyopathy (ICM) bear resemblance to dilated cardiomyopathy (DCM). The definitive diagnosis of DCM necessitates the identification of invasive, costly, and contraindicated coronary angiography. Many diagnostic studies of cardiovascular disease have tried modal decomposition based on electrocardiogram (ECG) signals. However, these studies ignored the connection between modes and other fields, thus limiting the interpretability of modes to ECG signals and the classification performance of models. This study proposes a classification algorithm based on variational mode decomposition (VMD) and high order spectra, which decomposes the preprocessed ECG signal and extracts its first five modes obtained through VMD. After that, these modes are estimated for their corresponding bispectrums, and the feature vector is composed of fifteen features including bispectral, frequency, and nonlinear features based on this. Finally, a dataset containing 75 subjects (38 DCM, 37 ICM) is classified and compared using random forest (RF), decision tree, support vector machine, and K-nearest neighbor. The results show that, in comparison to previous approaches, the technique proposed provides a better categorization for DCM and ICM of ECG signals, which delivers 98.21% classification accuracy, 98.22% sensitivity, and 98.19% specificity. And mode 3 always has the best performance among single mode. The proposed computerized framework significantly improves automatic diagnostic performance, which can help relieve the working pressure on doctors, possible economic burden and health threaten.",
+      "affiliation": "Department of Medical Statistics, School of Public Health, Sun Yat-sen University, Guangzhou, China.",
+      "publicationStatus": "epublish",
+      "language": "eng",
+      "pubModel": "Electronic-eCollection",
+      "pubTypeList": {
+        "pubType": [
+          "research-article",
+          "Journal Article"
+        ]
+      },
+      "grantsList": {
+        "grant": [
+          {
+            "agency": "Natural Science Foundation of Guangdong Province",
+            "grantId": "2022A1515011237",
+            "orderIn": 0
+          },
+          {
+            "agency": "Natural Science Foundation of Guangdong Province",
+            "grantId": "2023A1515011951",
+            "orderIn": 0
+          }
+        ]
+      },
+      "keywordList": {
+        "keyword": [
+          "Classification",
+          "Electrocardiogram",
+          "Dilated cardiomyopathy",
+          "Ischemic Cardiomyopathy",
+          "Bispectrum",
+          "Variational Mode Decomposition"
+        ]
+      },
+      "fullTextUrlList": {
+        "fullTextUrl": [
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "pdf",
+            "site": "Unpaywall",
+            "url": "https://link.springer.com/content/pdf/10.1007/s13755-023-00244-9.pdf"
+          },
+          {
+            "availability": "Subscription required",
+            "availabilityCode": "S",
+            "documentStyle": "doi",
+            "site": "DOI",
+            "url": "https://doi.org/10.1007/s13755-023-00244-9"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "html",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC10511396"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "pdf",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC10511396?pdf=render"
+          }
+        ]
+      },
+      "isOpenAccess": "Y",
+      "inEPMC": "Y",
+      "inPMC": "Y",
+      "citedByCount": 1,
+      "hasReferences": "Y",
+      "hasTextMinedTerms": "Y",
+      "hasDbCrossReferences": "N",
+      "hasPDF": "Y",
+      "hasBook": "N",
+      "hasSuppl": "N",
+      "hasLabsLinks": "N",
+      "hasData": "N",
+      "license": "cc by",
+      "authMan": "N",
+      "epmcAuthMan": "N",
+      "nihAuthMan": "N",
+      "hasTMAccessionNumbers": "N",
+      "dateOfCreation": "2023-09-25",
+      "dateOfRevision": "2023-12-17",
+      "electronicPublicationDate": "2023-09-20",
+      "firstPublicationDate": "2023-09-20",
+      "firstIndexDate": "2023-09-26",
+      "fullTextReceivedDate": "2023-09-23",
+      "hasEvaluations": "N"
+    },
+    {
+      "id": "39000950",
+      "source": "MED",
+      "pmid": "39000950",
+      "pmcid": "PMC11243991",
+      "fullTextIdList": {
+        "fullTextId": [
+          "PMC11243991"
+        ]
+      },
+      "doi": "10.3390/s24134171",
+      "title": "Higher-Order Spectral Analysis Combined with a Convolution Neural Network for Atrial Fibrillation Detection-Preliminary Study.",
+      "authorString": "Mika B, Komorowski D.",
+      "authorList": {
+        "author": [
+          {
+            "fullName": "Mika B",
+            "lastName": "Mika",
+            "firstName": "Barbara",
+            "initials": "B",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0001-7094-2405"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Faculty of Biomedical Engineering, Department of Medical Informatics and Artificial Intelligence, Silesian University of Technology, Roosevelt 40, 41-800 Zabrze, Poland."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Komorowski D",
+            "lastName": "Komorowski",
+            "firstName": "Dariusz",
+            "initials": "D",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0003-4430-6047"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Faculty of Biomedical Engineering, Department of Medical Informatics and Artificial Intelligence, Silesian University of Technology, Roosevelt 40, 41-800 Zabrze, Poland."
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "authorIdList": {
+        "authorId": [
+          {
+            "type": "ORCID",
+            "value": "0000-0001-7094-2405"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0003-4430-6047"
+          }
+        ]
+      },
+      "dataLinksTagsList": {
+        "dataLinkstag": [
+          "supporting_data"
+        ]
+      },
+      "journalInfo": {
+        "issue": "13",
+        "volume": "24",
+        "journalIssueId": 3799704,
+        "dateOfPublication": "2024 Jun",
+        "monthOfPublication": 6,
+        "yearOfPublication": 2024,
+        "journal": {
+          "medlineAbbreviation": "Sensors (Basel)",
+          "title": "Sensors (Basel, Switzerland)",
+          "essn": "1424-8220",
+          "issn": "1424-8220",
+          "nlmid": "101204366",
+          "isoabbreviation": "Sensors (Basel)"
+        },
+        "printPublicationDate": "2024-06-01"
+      },
+      "pubYear": "2024",
+      "pageInfo": "4171",
+      "abstractText": "The global burden of atrial fibrillation (AFIB) is constantly increasing, and its early detection is still a challenge for public health and motivates researchers to improve methods for automatic AFIB prediction and management. This work proposes higher-order spectra analysis, especially the bispectrum of electrocardiogram (ECG) signals combined with the convolution neural network (CNN) for AFIB detection. Like other biomedical signals, ECG is non-stationary, non-linear, and non-Gaussian in nature, so the spectra of higher-order cumulants, in this case, bispectra, preserve valuable features. The two-dimensional (2D) bispectrum images were applied as input for the two CNN architectures with the output AFIB vs. no-AFIB: the pre-trained modified GoogLeNet and the proposed CNN called AFIB-NET. The MIT-BIH Atrial Fibrillation Database (AFDB) was used to evaluate the performance of the proposed methodology. AFIB-NET detected atrial fibrillation with a sensitivity of 95.3%, a specificity of 93.7%, and an area under the receiver operating characteristic (ROC) of 98.3%, while for GoogLeNet results for sensitivity and specificity were equal to 96.7%, 82%, respectively, and the area under ROC was equal to 96.7%. According to preliminary studies, bispectrum images as input to 2D CNN can be successfully used for AFIB rhythm detection.",
+      "affiliation": "Faculty of Biomedical Engineering, Department of Medical Informatics and Artificial Intelligence, Silesian University of Technology, Roosevelt 40, 41-800 Zabrze, Poland.",
+      "publicationStatus": "epublish",
+      "language": "eng",
+      "pubModel": "Electronic",
+      "pubTypeList": {
+        "pubType": [
+          "research-article",
+          "Journal Article"
+        ]
+      },
+      "meshHeadingList": {
+        "meshHeading": [
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Humans"
+          },
+          {
+            "majorTopic_YN": "Y",
+            "descriptorName": "Atrial Fibrillation",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "DG",
+                  "qualifierName": "diagnostic imaging"
+                },
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "DI",
+                  "qualifierName": "diagnosis"
+                },
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "PP",
+                  "qualifierName": "physiopathology"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "Y",
+            "descriptorName": "Electrocardiography",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "MT",
+                  "qualifierName": "methods"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "ROC Curve"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Algorithms"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Signal Processing, Computer-Assisted"
+          },
+          {
+            "majorTopic_YN": "Y",
+            "descriptorName": "Neural Networks, Computer"
+          }
+        ]
+      },
+      "keywordList": {
+        "keyword": [
+          "Atrial fibrillation",
+          "ECG",
+          "Bispectrum",
+          "Cnn",
+          "Higher-order Statistics",
+          "Mit-bih Atrial Fibrillation Database"
+        ]
+      },
+      "subsetList": {
+        "subset": [
+          {
+            "code": "IM",
+            "name": "Index Medicus"
+          }
+        ]
+      },
+      "fullTextUrlList": {
+        "fullTextUrl": [
+          {
+            "availability": "Subscription required",
+            "availabilityCode": "S",
+            "documentStyle": "doi",
+            "site": "DOI",
+            "url": "https://doi.org/10.3390/s24134171"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "html",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC11243991"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "pdf",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC11243991?pdf=render"
+          }
+        ]
+      },
+      "isOpenAccess": "Y",
+      "inEPMC": "Y",
+      "inPMC": "Y",
+      "citedByCount": 4,
+      "hasReferences": "Y",
+      "hasTextMinedTerms": "Y",
+      "hasDbCrossReferences": "N",
+      "hasPDF": "Y",
+      "hasBook": "N",
+      "hasSuppl": "N",
+      "hasLabsLinks": "N",
+      "hasData": "Y",
+      "license": "cc by",
+      "authMan": "N",
+      "epmcAuthMan": "N",
+      "nihAuthMan": "N",
+      "hasTMAccessionNumbers": "Y",
+      "tmAccessionTypeList": {
+        "accessionType": [
+          "doi"
+        ]
+      },
+      "dateOfCompletion": "2024-07-13",
+      "dateOfCreation": "2024-07-13",
+      "dateOfRevision": "2024-07-15",
+      "electronicPublicationDate": "2024-06-27",
+      "firstPublicationDate": "2024-06-27",
+      "firstIndexDate": "2024-07-14",
+      "fullTextReceivedDate": "2025-02-04",
+      "hasEvaluations": "N"
+    },
+    {
+      "id": "39329645",
+      "source": "MED",
+      "pmid": "39329645",
+      "pmcid": "PMC11428596",
+      "fullTextIdList": {
+        "fullTextId": [
+          "PMC11428596"
+        ]
+      },
+      "doi": "10.3390/bioengineering11090903",
+      "title": "Achieving Real-Time Prediction of Paroxysmal Atrial Fibrillation Onset by Convolutional Neural Network and Sliding Window on R-R Interval Sequences.",
+      "authorString": "Chen W, Zheng P, Bu Y, Xu Y, Lai D.",
+      "authorList": {
+        "author": [
+          {
+            "fullName": "Chen W",
+            "lastName": "Chen",
+            "firstName": "Wenjing",
+            "initials": "W",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "West China Hospital, Sichuan University, Chengdu 610041, China."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Zheng P",
+            "lastName": "Zheng",
+            "firstName": "Peirong",
+            "initials": "P",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0009-0006-2694-9451"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "School of Electronic Science and Engineering, University of Electronic Science and Technology of China, Chengdu 611731, China."
+                },
+                {
+                  "affiliation": "Department of Computing, The Hong Kong Polytechnic University, Hong Kong SAR, China."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Bu Y",
+            "lastName": "Bu",
+            "firstName": "Yuxiang",
+            "initials": "Y",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "School of Electronic Science and Engineering, University of Electronic Science and Technology of China, Chengdu 611731, China."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Xu Y",
+            "lastName": "Xu",
+            "firstName": "Yuanning",
+            "initials": "Y",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "West China Hospital, Sichuan University, Chengdu 610041, China."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Lai D",
+            "lastName": "Lai",
+            "firstName": "Dakun",
+            "initials": "D",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "School of Electronic Science and Engineering, University of Electronic Science and Technology of China, Chengdu 611731, China."
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "authorIdList": {
+        "authorId": [
+          {
+            "type": "ORCID",
+            "value": "0009-0006-2694-9451"
+          }
+        ]
+      },
+      "journalInfo": {
+        "issue": "9",
+        "volume": "11",
+        "journalIssueId": 3832635,
+        "dateOfPublication": "2024 Sep",
+        "monthOfPublication": 9,
+        "yearOfPublication": 2024,
+        "journal": {
+          "medlineAbbreviation": "Bioengineering (Basel)",
+          "title": "Bioengineering (Basel, Switzerland)",
+          "essn": "2306-5354",
+          "issn": "2306-5354",
+          "nlmid": "101676056",
+          "isoabbreviation": "Bioengineering (Basel)"
+        },
+        "printPublicationDate": "2024-09-01"
+      },
+      "pubYear": "2024",
+      "pageInfo": "903",
+      "abstractText": "Early diagnosis of paroxysmal atrial fibrillation (PAF) could prompt patients to receive timely interventions in clinical practice. Various PAF onset prediction algorithms might benefit from accurate heart rate variability (HRV) analysis and machine learning classification but are challenged by real-time monitoring scenarios. The aim of this study is to present an end-to-end deep learning-based PAFNet model that integrates a sliding window technique on raw R-R intervals of electrocardiogram (ECG) segments to achieve a real-time prediction of PAF onset. This integration enables the deep convolutional neural network (CNN) to be customized as a light-weight architecture that accommodates the size of sliding windows simply by altering the input layer, and specifically its effectiveness in making a new prediction with each new heartbeat. Catering to the potential influence of input sizes, three CNN models were trained using 50, 100, and 200 R-R intervals, respectively. For each model, the performance of the automated algorithms was evaluated for PAF prediction using a ten-fold cross-validation. As a results, a total of 56,381 PAFN-type and 56,900 N-type R-R interval segments were collected from publicly accessible ECG databases, and a promising prediction performance of the automated algorithm with 100 R-R intervals was achieved, with a sensitivity of 97.12%, a specificity of 97.77%, and an accuracy of 97.45%, respectively. Importantly, the automated algorithm with a sliding window step of 1 could process one sample in only 23.1 milliseconds and identify the onset of PAF at least 45 min in advance. The present results suggest that the sliding window technique on raw R-R interval sequences, along with deep learning-based algorithms, may offer the possibility of providing an accurate, real-time, end-to-end clinical tool for mass monitoring of PAF.",
+      "affiliation": "West China Hospital, Sichuan University, Chengdu 610041, China.",
+      "publicationStatus": "epublish",
+      "language": "eng",
+      "pubModel": "Electronic",
+      "pubTypeList": {
+        "pubType": [
+          "research-article",
+          "Journal Article"
+        ]
+      },
+      "grantsList": {
+        "grant": [
+          {
+            "agency": "National Natural Science Foundation of China",
+            "grantId": "61771100",
+            "orderIn": 0
+          }
+        ]
+      },
+      "keywordList": {
+        "keyword": [
+          "Electrocardiogram",
+          "Monitoring",
+          "Algorithm",
+          "Arrhythmias",
+          "Paroxysmal atrial fibrillation",
+          "heart rate variability",
+          "real time",
+          "Deep Learning",
+          "Onset Prediction"
+        ]
+      },
+      "fullTextUrlList": {
+        "fullTextUrl": [
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "doi",
+            "site": "Unpaywall",
+            "url": "https://doi.org/10.3390/bioengineering11090903"
+          },
+          {
+            "availability": "Subscription required",
+            "availabilityCode": "S",
+            "documentStyle": "doi",
+            "site": "DOI",
+            "url": "https://doi.org/10.3390/bioengineering11090903"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "html",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC11428596"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "pdf",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC11428596?pdf=render"
+          }
+        ]
+      },
+      "commentCorrectionList": {
+        "commentCorrection": [
+          {
+            "source": "PPR",
+            "id": "PPR896240",
+            "type": "Preprint in",
+            "note": "CrossRef Pre-print loader",
+            "orderIn": 10002
+          }
+        ]
+      },
+      "isOpenAccess": "Y",
+      "inEPMC": "Y",
+      "inPMC": "Y",
+      "citedByCount": 5,
+      "hasReferences": "Y",
+      "hasTextMinedTerms": "Y",
+      "hasDbCrossReferences": "N",
+      "hasPDF": "Y",
+      "hasBook": "N",
+      "hasSuppl": "N",
+      "hasLabsLinks": "N",
+      "hasData": "N",
+      "license": "cc by",
+      "authMan": "N",
+      "epmcAuthMan": "N",
+      "nihAuthMan": "N",
+      "hasTMAccessionNumbers": "N",
+      "dateOfCreation": "2024-09-27",
+      "dateOfRevision": "2024-09-29",
+      "electronicPublicationDate": "2024-09-10",
+      "firstPublicationDate": "2024-09-10",
+      "firstIndexDate": "2024-09-27",
+      "fullTextReceivedDate": "2025-02-05",
+      "hasEvaluations": "N"
+    },
+    {
+      "id": "34441156",
+      "source": "MED",
+      "pmid": "34441156",
+      "pmcid": "PMC8394544",
+      "fullTextIdList": {
+        "fullTextId": [
+          "PMC8394544"
+        ]
+      },
+      "doi": "10.3390/e23081016",
+      "title": "Bispectral Analysis of Heart Rate Variability to Characterize and Help Diagnose Pediatric Sleep Apnea.",
+      "authorString": "Mart\u00edn-Montero A, Guti\u00e9rrez-Tobal GC, Gozal D, Barroso-Garc\u00eda V, \u00c1lvarez D, Del Campo F, Kheirandish-Gozal L, Hornero R.",
+      "authorList": {
+        "author": [
+          {
+            "fullName": "Mart\u00edn-Montero A",
+            "lastName": "Mart\u00edn-Montero",
+            "firstName": "Adri\u00e1n",
+            "initials": "A",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0002-8628-4563"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Biomedical Engineering Group, University of Valladolid, 47002 Valladolid, Spain."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Guti\u00e9rrez-Tobal GC",
+            "lastName": "Guti\u00e9rrez-Tobal",
+            "firstName": "Gonzalo C",
+            "initials": "GC",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0002-1237-3424"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Biomedical Engineering Group, University of Valladolid, 47002 Valladolid, Spain."
+                },
+                {
+                  "affiliation": "CIBER-BBN, Centro de Investigaci\u00f3n Biom\u00e9dica en Red en Bioingenier\u00eda, Biomateriales y Nanomedicina, 28029 Madrid, Spain."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Gozal D",
+            "lastName": "Gozal",
+            "firstName": "David",
+            "initials": "D",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0001-8195-6036"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Child Health and the Child Health Research Institute, The University of Missouri School of Medicine, Columbia, MO 65212, USA."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Barroso-Garc\u00eda V",
+            "lastName": "Barroso-Garc\u00eda",
+            "firstName": "Ver\u00f3nica",
+            "initials": "V",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0001-5648-206X"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Biomedical Engineering Group, University of Valladolid, 47002 Valladolid, Spain."
+                },
+                {
+                  "affiliation": "CIBER-BBN, Centro de Investigaci\u00f3n Biom\u00e9dica en Red en Bioingenier\u00eda, Biomateriales y Nanomedicina, 28029 Madrid, Spain."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "\u00c1lvarez D",
+            "lastName": "\u00c1lvarez",
+            "firstName": "Daniel",
+            "initials": "D",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0003-1027-2395"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Biomedical Engineering Group, University of Valladolid, 47002 Valladolid, Spain."
+                },
+                {
+                  "affiliation": "CIBER-BBN, Centro de Investigaci\u00f3n Biom\u00e9dica en Red en Bioingenier\u00eda, Biomateriales y Nanomedicina, 28029 Madrid, Spain."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Del Campo F",
+            "lastName": "Del Campo",
+            "firstName": "F\u00e9lix",
+            "initials": "F",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Biomedical Engineering Group, University of Valladolid, 47002 Valladolid, Spain."
+                },
+                {
+                  "affiliation": "CIBER-BBN, Centro de Investigaci\u00f3n Biom\u00e9dica en Red en Bioingenier\u00eda, Biomateriales y Nanomedicina, 28029 Madrid, Spain."
+                },
+                {
+                  "affiliation": "Sleep-Ventilation Unit, Pneumology Service, R\u00edo Hortega University Hospital, 47012 Valladolid, Spain."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Kheirandish-Gozal L",
+            "lastName": "Kheirandish-Gozal",
+            "firstName": "Leila",
+            "initials": "L",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Child Health and the Child Health Research Institute, The University of Missouri School of Medicine, Columbia, MO 65212, USA."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Hornero R",
+            "lastName": "Hornero",
+            "firstName": "Roberto",
+            "initials": "R",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0001-9915-2570"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Biomedical Engineering Group, University of Valladolid, 47002 Valladolid, Spain."
+                },
+                {
+                  "affiliation": "CIBER-BBN, Centro de Investigaci\u00f3n Biom\u00e9dica en Red en Bioingenier\u00eda, Biomateriales y Nanomedicina, 28029 Madrid, Spain."
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "authorIdList": {
+        "authorId": [
+          {
+            "type": "ORCID",
+            "value": "0000-0001-5648-206X"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0001-8195-6036"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0001-9915-2570"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0002-1237-3424"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0002-8628-4563"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0003-1027-2395"
+          }
+        ]
+      },
+      "dataLinksTagsList": {
+        "dataLinkstag": [
+          "supporting_data"
+        ]
+      },
+      "journalInfo": {
+        "issue": "8",
+        "volume": "23",
+        "journalIssueId": 3223594,
+        "dateOfPublication": "2021 Aug",
+        "monthOfPublication": 8,
+        "yearOfPublication": 2021,
+        "journal": {
+          "medlineAbbreviation": "Entropy (Basel)",
+          "title": "Entropy (Basel, Switzerland)",
+          "essn": "1099-4300",
+          "issn": "1099-4300",
+          "nlmid": "101243874",
+          "isoabbreviation": "Entropy (Basel)"
+        },
+        "printPublicationDate": "2021-08-01"
+      },
+      "pubYear": "2021",
+      "pageInfo": "1016",
+      "abstractText": "Pediatric obstructive sleep apnea (OSA) is a breathing disorder that alters heart rate variability (HRV) dynamics during sleep. HRV in children is commonly assessed through conventional spectral analysis. However, bispectral analysis provides both linearity and stationarity information and has not been applied to the assessment of HRV in pediatric OSA. Here, this work aimed to assess HRV using bispectral analysis in children with OSA for signal characterization and diagnostic purposes in two large pediatric databases (0-13 years). The first database (training set) was composed of 981 overnight ECG recordings obtained during polysomnography. The second database (test set) was a subset of the Childhood Adenotonsillectomy Trial database (757 children). We characterized three bispectral regions based on the classic HRV frequency ranges (very low frequency: 0-0.04 Hz; low frequency: 0.04-0.15 Hz; and high frequency: 0.15-0.40 Hz), as well as three OSA-specific frequency ranges obtained in recent studies (BW1: 0.001-0.005 Hz; BW2: 0.028-0.074 Hz; BWRes: a subject-adaptive respiratory region). In each region, up to 14 bispectral features were computed. The fast correlation-based filter was applied to the features obtained from the classic and OSA-specific regions, showing complementary information regarding OSA alterations in HRV. This information was then used to train multi-layer perceptron (MLP) neural networks aimed at automatically detecting pediatric OSA using three clinically defined severity classifiers. Both classic and OSA-specific MLP models showed high and similar accuracy (Acc) and areas under the receiver operating characteristic curve (AUCs) for moderate (classic regions: Acc = 81.0%, AUC = 0.774; OSA-specific regions: Acc = 81.0%, AUC = 0.791) and severe (classic regions: Acc = 91.7%, AUC = 0.847; OSA-specific regions: Acc = 89.3%, AUC = 0.841) OSA levels. Thus, the current findings highlight the usefulness of bispectral analysis on HRV to characterize and diagnose pediatric OSA.",
+      "affiliation": "Biomedical Engineering Group, University of Valladolid, 47002 Valladolid, Spain.",
+      "publicationStatus": "epublish",
+      "language": "eng",
+      "pubModel": "Electronic",
+      "pubTypeList": {
+        "pubType": [
+          "research-article",
+          "Journal Article"
+        ]
+      },
+      "grantsList": {
+        "grant": [
+          {
+            "agency": "European Regional Development Fund",
+            "grantId": "RTC-2017-6516-1",
+            "orderIn": 0
+          },
+          {
+            "agency": "European Regional Development Fund",
+            "grantId": "DPI2017-84280-R",
+            "orderIn": 0
+          },
+          {
+            "agency": "NHLBI NIH HHS",
+            "acronym": "HL",
+            "grantId": "R24 HL114473",
+            "orderIn": 0
+          },
+          {
+            "agency": "NCRR NIH HHS",
+            "acronym": "RR",
+            "grantId": "UL1 RR024134",
+            "orderIn": 0
+          },
+          {
+            "agency": "NIH HHS",
+            "acronym": "NH",
+            "grantId": "AG061824",
+            "orderIn": 0
+          },
+          {
+            "agency": "Ministerio de Ciencia e Innovaci\u00f3n",
+            "grantId": "RYC2019-028566-I",
+            "orderIn": 0
+          },
+          {
+            "agency": "National Institutes of Health",
+            "grantId": "AG061824",
+            "orderIn": 0
+          },
+          {
+            "agency": "NCRR NIH HHS",
+            "acronym": "RR",
+            "grantId": "UL1 RR024989",
+            "orderIn": 0
+          },
+          {
+            "agency": "NIH HHS",
+            "acronym": "NH",
+            "grantId": "HL140548",
+            "orderIn": 0
+          },
+          {
+            "agency": "National Institutes of Health",
+            "grantId": "HL140548",
+            "orderIn": 0
+          },
+          {
+            "agency": "Ministerio de Ciencia, Innovaci\u00f3n y Universidades",
+            "grantId": "PRE2018-085219",
+            "orderIn": 0
+          },
+          {
+            "agency": "National Institutes of Health",
+            "grantId": "HL130984",
+            "orderIn": 0
+          },
+          {
+            "agency": "NIH HHS",
+            "acronym": "NH",
+            "grantId": "HL130984",
+            "orderIn": 0
+          },
+          {
+            "agency": "NHLBI NIH HHS",
+            "acronym": "HL",
+            "grantId": "U01 HL083075",
+            "orderIn": 0
+          },
+          {
+            "agency": "NHLBI NIH HHS",
+            "acronym": "HL",
+            "grantId": "U01 HL083129",
+            "orderIn": 0
+          }
+        ]
+      },
+      "keywordList": {
+        "keyword": [
+          "obstructive sleep apnea",
+          "heart rate variability",
+          "Pediatrics",
+          "Bispectral Analysis",
+          "Multi-layer Perceptron Neural Network"
+        ]
+      },
+      "fullTextUrlList": {
+        "fullTextUrl": [
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "html",
+            "site": "Unpaywall",
+            "url": "https://uvadoc.uva.es/handle/10324/59564"
+          },
+          {
+            "availability": "Subscription required",
+            "availabilityCode": "S",
+            "documentStyle": "doi",
+            "site": "DOI",
+            "url": "https://doi.org/10.3390/e23081016"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "html",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC8394544"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "pdf",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC8394544?pdf=render"
+          }
+        ]
+      },
+      "commentCorrectionList": {
+        "commentCorrection": [
+          {
+            "source": "MED",
+            "id": "34828253",
+            "reference": "Entropy (Basel). 2021 Oct 20;23(11):1375. doi: 10.3390/e23111375",
+            "type": "Erratum in",
+            "orderIn": 1
+          }
+        ]
+      },
+      "isOpenAccess": "Y",
+      "inEPMC": "Y",
+      "inPMC": "Y",
+      "citedByCount": 15,
+      "hasReferences": "Y",
+      "hasTextMinedTerms": "Y",
+      "hasDbCrossReferences": "N",
+      "hasPDF": "Y",
+      "hasBook": "N",
+      "hasSuppl": "N",
+      "hasLabsLinks": "Y",
+      "hasData": "Y",
+      "license": "cc by",
+      "authMan": "N",
+      "epmcAuthMan": "N",
+      "nihAuthMan": "N",
+      "hasTMAccessionNumbers": "Y",
+      "tmAccessionTypeList": {
+        "accessionType": [
+          "nct",
+          "doi"
+        ]
+      },
+      "dateOfCreation": "2021-08-27",
+      "dateOfRevision": "2024-09-23",
+      "electronicPublicationDate": "2021-08-06",
+      "firstPublicationDate": "2021-08-06",
+      "firstIndexDate": "2021-08-28",
+      "fullTextReceivedDate": "2025-02-05",
+      "hasEvaluations": "N"
+    },
+    {
+      "id": "42682554",
+      "source": "MED",
+      "pmid": "42682554",
+      "pmcid": "PMC13529997",
+      "fullTextIdList": {
+        "fullTextId": [
+          "PMC13529997"
+        ]
+      },
+      "doi": "10.3389/fmedt.2026.1883548",
+      "title": "HSD-Net: a dual-branch CNN-BiLSTM network with hybrid cepstral fusion for heart sound classification.",
+      "authorString": "Hua C, Tian Y, Li L, Zhou X.",
+      "authorList": {
+        "author": [
+          {
+            "fullName": "Hua C",
+            "lastName": "Hua",
+            "firstName": "Caijian",
+            "initials": "C",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "School of Computer Science and Engineering, Sichuan University of Science and Engineering, Yibin, China."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Tian Y",
+            "lastName": "Tian",
+            "firstName": "Ye",
+            "initials": "Y",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "School of Computer Science and Engineering, Sichuan University of Science and Engineering, Yibin, China."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Li L",
+            "lastName": "Li",
+            "firstName": "Liuying",
+            "initials": "L",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Traditional Chinese Medicine Department, Zigong First People's Hospital, Zigong, China."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Zhou X",
+            "lastName": "Zhou",
+            "firstName": "Xia",
+            "initials": "X",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Traditional Chinese Medicine Department, Zigong First People's Hospital, Zigong, China."
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "journalInfo": {
+        "volume": "8",
+        "journalIssueId": 4119072,
+        "dateOfPublication": "2026 ",
+        "monthOfPublication": 0,
+        "yearOfPublication": 2026,
+        "journal": {
+          "medlineAbbreviation": "Front Med Technol",
+          "title": "Frontiers in medical technology",
+          "essn": "2673-3129",
+          "issn": "2673-3129",
+          "nlmid": "101772626",
+          "isoabbreviation": "Front Med Technol"
+        },
+        "printPublicationDate": "2026-01-01"
+      },
+      "pubYear": "2026",
+      "pageInfo": "1883548",
+      "abstractText": "<h4>Introduction</h4>Cardiovascular diseases (CVDs) represent a major global health threat, making early detection crucial. While cardiac auscultation is cost-effective, its reliance on clinical expertise leads to significant variability in diagnostic accuracy. Existing automated heart sound classification methods suffer from inadequate feature representation and limited model performance due to constraints imposed by the randomness, nonstationarity, and complex acoustic environment of phonocardiogram (PCG) signals.<h4>Methods</h4>In this paper, an improved dual-branch CNN-BiLSTM network with hybrid cepstral fusion, named HSD-Net, is proposed for automated heart sound classification. To overcome feature representation limitations, we introduce a hybrid cepstral fusion feature set that combines Mel-Frequency Cepstral Coefficients (MFCC) and Inverse Mel-Frequency Cepstral Coefficients (IMFCC) with their first-order delta coefficients, capturing complementary low-frequency and high-frequency acoustic information. This feature set is processed by a dedicated dual-branch architecture: a convolutional neural network (CNN) branch extracts localized spectrotemporal patterns, while a bidirectional Long Short-Term Memory (BiLSTM) branch models long-range temporal dependencies. A Squeeze-and-Excitation (SE) attention mechanism is integrated to adaptively recalibrate feature importance.<h4>Results</h4>Extensive evaluations on two public datasets demonstrate that the proposed HSD-Net achieves superior performance compared with existing methods. On the PhysioNet/Computing in Cardiology Challenge 2016 dataset, the model achieved an accuracy of 96.25%, a sensitivity of 95.85%, and a specificity of 96.50%. On the additional five-class Yaseen dataset, the model achieved an average accuracy of 99.32% in valvular heart disease classification. Ablation studies quantitatively confirmed that both the hybrid features and the dual-branch architecture contribute significantly to the overall performance.<h4>Discussion</h4>The proposed HSD-Net provides an effective framework for automated heart sound analysis. This work offers a reliable technical foundation for developing clinical decision-support systems, with significant potential for application in early screening and telemedicine.",
+      "affiliation": "School of Computer Science and Engineering, Sichuan University of Science and Engineering, Yibin, China.",
+      "publicationStatus": "epublish",
+      "language": "eng",
+      "pubModel": "Electronic-eCollection",
+      "pubTypeList": {
+        "pubType": [
+          "research-article",
+          "Journal Article"
+        ]
+      },
+      "keywordList": {
+        "keyword": [
+          "Heart Sound Classification",
+          "Squeeze-and-excitation Attention",
+          "Cnn-bilstm Fusion Network",
+          "Cardiovascular Diseases Screening",
+          "Hybrid Cepstral Fusion"
+        ]
+      },
+      "fullTextUrlList": {
+        "fullTextUrl": [
+          {
+            "availability": "Subscription required",
+            "availabilityCode": "S",
+            "documentStyle": "doi",
+            "site": "DOI",
+            "url": "https://doi.org/10.3389/fmedt.2026.1883548"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "html",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC13529997"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "pdf",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC13529997?pdf=render"
+          }
+        ]
+      },
+      "isOpenAccess": "Y",
+      "inEPMC": "Y",
+      "inPMC": "Y",
+      "citedByCount": 0,
+      "hasReferences": "Y",
+      "hasTextMinedTerms": "Y",
+      "hasDbCrossReferences": "N",
+      "hasPDF": "Y",
+      "hasBook": "N",
+      "hasSuppl": "N",
+      "hasLabsLinks": "N",
+      "hasData": "N",
+      "license": "cc by",
+      "authMan": "N",
+      "epmcAuthMan": "N",
+      "nihAuthMan": "N",
+      "hasTMAccessionNumbers": "N",
+      "dateOfCompletion": "2026-09-02",
+      "dateOfCreation": "2026-09-02",
+      "dateOfRevision": "2026-09-03",
+      "electronicPublicationDate": "2026-08-18",
+      "firstPublicationDate": "2026-08-18",
+      "firstIndexDate": "2026-09-03",
+      "fullTextReceivedDate": "2026-09-11",
+      "hasEvaluations": "N"
+    },
+    {
+      "id": "42829745",
+      "source": "MED",
+      "pmid": "42829745",
+      "pmcid": "PMC13633790",
+      "fullTextIdList": {
+        "fullTextId": [
+          "PMC13633790"
+        ]
+      },
+      "doi": "10.4103/jehp.jehp_2092_25",
+      "title": "A neuroeducational approach to STEM education: Integrating real-time cognitive analysis and cognitive load theory to optimize teaching and learning at universities.",
+      "authorString": "Mendes A.",
+      "authorList": {
+        "author": [
+          {
+            "fullName": "Mendes A",
+            "lastName": "Mendes",
+            "firstName": "Amanda",
+            "initials": "A",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Assistant Professor and Academic Projects Manager, University of Doha for Science and Technology (UDST), Doha, Qatar."
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "journalInfo": {
+        "volume": "15",
+        "journalIssueId": 4143283,
+        "dateOfPublication": "2026 ",
+        "monthOfPublication": 0,
+        "yearOfPublication": 2026,
+        "journal": {
+          "medlineAbbreviation": "J Educ Health Promot",
+          "title": "Journal of education and health promotion",
+          "essn": "2319-6440",
+          "issn": "2277-9531",
+          "nlmid": "101593794",
+          "isoabbreviation": "J Educ Health Promot"
+        },
+        "printPublicationDate": "2026-01-01"
+      },
+      "pubYear": "2026",
+      "pageInfo": "363",
+      "abstractText": "<h4>Background</h4>The relevance of science, technology, engineering, and mathematics (STEM) education to effectively meet challenging academic requirements has become imperative for university entrants. With emerging advancements within the domain of learning neuroscience and analytics, it has become possible to analyze and track the real-time mental states of learners. This has opened several avenues to apply the theoretical perspectives of Cognitive Load Theory (CLT). Though applications of neuro-technological interventions for learning have become widely sought, their effective implementation within STEM education has not been comprehensive at the university level. The innovations brought about within this study include its conceptual fusion for STEM education based upon real-time mental state analysis and CLT. The goal of this research is to integrate the current research findings on real-time cognitive analysis practices used in STEM education in universities and analyze how cognitive load can be monitored dynamically and discuss teaching practices according to principles of CLT to improve effectiveness and inclusiveness for better cognitive load management throughout learning.<h4>Materials and methods</h4>A systematic narrative review with cross-case synthesis was conducted using peer-reviewed empirical studies published between 2018 and 2025. The relevant articles were identified through the searching of databases such as Scopus, Web of Science, ERIC, and PsycINFO. Studies focusing on higher education STEM contexts were included if they employed neuroeducational tools (e.g., electroencephalography, functional near-infrared spectroscopy, eye tracking, or artificial intelligence-driven analytics) or incorporated instructional designs informed by Cognitive Load Theory (CLT). A standardized framework for extracting data was used, and data were thematically analyzed to identify patterns across the studies regarding cognitive load measurement, adaptive instructional strategies, learning outcomes, teacher experiences, and ethical considerations.<h4>Results</h4>From the synthesis, real-time cognitive feedback is perceived to have positively influenced teaching effectiveness by allowing the instructor to dynamically adjust pacing, scaffolding, and learning activities (<i>d</i> = 0.68-0.72, <i>P</i> < 0.01). Multimodal cognitive analytics were also associated with more precise estimates of cognitive load, supporting the development of adaptive learning strategies. It is also apparent that cognitively based personalization is effective in reducing the cognitive load and improving motivation and knowledge acquisition for both diverse and neurodiverse students.<h4>Conclusion</h4>The synergistic combination of real-time cognitive analysis and CLT has the potential for making progressive inroads for inclusive and adaptive STEM education in universities. This conceptual combination is in good harmony with the benchmarks for health and educational policy that regard evidence-based instruction, the welfare of the learner, and equity in higher educational settings as cornerstones. Longitudinal study, ethical regulation, and implementation strategies for neuroeducational data in universities need more emphasis in future studies.",
+      "affiliation": "Assistant Professor and Academic Projects Manager, University of Doha for Science and Technology (UDST), Doha, Qatar.",
+      "publicationStatus": "epublish",
+      "language": "eng",
+      "pubModel": "Electronic-eCollection",
+      "pubTypeList": {
+        "pubType": [
+          "research-article",
+          "Journal Article"
+        ]
+      },
+      "keywordList": {
+        "keyword": [
+          "Adaptive Learning",
+          "Cognitive Load",
+          "Stem Education",
+          "Cognitive Analysis",
+          "Neuro-education"
+        ]
+      },
+      "fullTextUrlList": {
+        "fullTextUrl": [
+          {
+            "availability": "Subscription required",
+            "availabilityCode": "S",
+            "documentStyle": "doi",
+            "site": "DOI",
+            "url": "https://doi.org/10.4103/jehp.jehp_2092_25"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "html",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC13633790"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "pdf",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC13633790?pdf=render"
+          }
+        ]
+      },
+      "isOpenAccess": "Y",
+      "inEPMC": "Y",
+      "inPMC": "Y",
+      "citedByCount": 0,
+      "hasReferences": "Y",
+      "hasTextMinedTerms": "Y",
+      "hasDbCrossReferences": "N",
+      "hasPDF": "Y",
+      "hasBook": "N",
+      "hasSuppl": "N",
+      "hasLabsLinks": "N",
+      "hasData": "N",
+      "license": "cc by-nc-nd",
+      "authMan": "N",
+      "epmcAuthMan": "N",
+      "nihAuthMan": "N",
+      "hasTMAccessionNumbers": "N",
+      "dateOfCompletion": "2026-10-04",
+      "dateOfCreation": "2026-10-04",
+      "dateOfRevision": "2026-10-05",
+      "electronicPublicationDate": "2026-08-31",
+      "firstPublicationDate": "2026-08-31",
+      "firstIndexDate": "2026-10-04",
+      "fullTextReceivedDate": "2026-10-06",
+      "hasEvaluations": "N"
+    }
+  ]
+}

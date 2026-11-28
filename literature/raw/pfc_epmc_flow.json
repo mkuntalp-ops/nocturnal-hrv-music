@@ -1,0 +1,4175 @@
+{
+  "hitCount": 166,
+  "nextCursorMark": "AoIIQOgqbyg1MzA0NTEzOQ==",
+  "results": [
+    {
+      "id": "42741646",
+      "source": "MED",
+      "pmid": "42741646",
+      "pmcid": "PMC13573242",
+      "fullTextIdList": {
+        "fullTextId": [
+          "PMC13573242"
+        ]
+      },
+      "doi": "10.3389/fphys.2026.1878610",
+      "title": "Dose-dependent exercise promotes the transition from atrial protection to arrhythmogenic vulnerability: the intermediary role of calcium handling instability in substrate remodeling.",
+      "authorString": "Suo S, Zhou X, Luo Y, Zhang Z, Pan J, Sun H, Liu H.",
+      "authorList": {
+        "author": [
+          {
+            "fullName": "Suo S",
+            "lastName": "Suo",
+            "firstName": "Shuwei",
+            "initials": "S",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Cardiology, The Third People's Hospital of Chengdu (Affiliated Hospital of Southwest Jiaotong University), College of medicine, Southwest Jiaotong University, Chengdu, Sichuan,\u00a0China."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Zhou X",
+            "lastName": "Zhou",
+            "firstName": "Xiaolin",
+            "initials": "X",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Cardiology, The Third People's Hospital of Chengdu (Affiliated Hospital of Southwest Jiaotong University), College of medicine, Southwest Jiaotong University, Chengdu, Sichuan,\u00a0China."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Luo Y",
+            "lastName": "Luo",
+            "firstName": "Yan",
+            "initials": "Y",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Cardiology, The Third People's Hospital of Chengdu (Affiliated Hospital of Southwest Jiaotong University), College of medicine, Southwest Jiaotong University, Chengdu, Sichuan,\u00a0China."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Zhang Z",
+            "lastName": "Zhang",
+            "firstName": "Zhen",
+            "initials": "Z",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Cardiology, The Third People's Hospital of Chengdu (Affiliated Hospital of Southwest Jiaotong University), College of medicine, Southwest Jiaotong University, Chengdu, Sichuan,\u00a0China."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Pan J",
+            "lastName": "Pan",
+            "firstName": "Junli",
+            "initials": "J",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Cardiology, The Third People's Hospital of Chengdu (Affiliated Hospital of Southwest Jiaotong University), College of medicine, Southwest Jiaotong University, Chengdu, Sichuan,\u00a0China."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Sun H",
+            "lastName": "Sun",
+            "firstName": "Huaxin",
+            "initials": "H",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Cardiology, The Third People's Hospital of Chengdu (Affiliated Hospital of Southwest Jiaotong University), College of medicine, Southwest Jiaotong University, Chengdu, Sichuan,\u00a0China."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Liu H",
+            "lastName": "Liu",
+            "firstName": "Hanxiong",
+            "initials": "H",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Cardiology, The Third People's Hospital of Chengdu (Affiliated Hospital of Southwest Jiaotong University), College of medicine, Southwest Jiaotong University, Chengdu, Sichuan,\u00a0China."
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "dataLinksTagsList": {
+        "dataLinkstag": [
+          "altmetrics",
+          "supporting_data"
+        ]
+      },
+      "journalInfo": {
+        "volume": "17",
+        "journalIssueId": 4103352,
+        "dateOfPublication": "2026 ",
+        "monthOfPublication": 0,
+        "yearOfPublication": 2026,
+        "journal": {
+          "medlineAbbreviation": "Front Physiol",
+          "title": "Frontiers in physiology",
+          "essn": "1664-042X",
+          "issn": "1664-042X",
+          "nlmid": "101549006",
+          "isoabbreviation": "Front Physiol"
+        },
+        "printPublicationDate": "2026-01-01"
+      },
+      "pubYear": "2026",
+      "pageInfo": "1878610",
+      "abstractText": "<h4>Background</h4>Endurance athletes carry an elevated risk of atrial fibrillation (AF), yet the exercise dose threshold at which physiological cardiac adaptation gives way to maladaptive remodeling, and the potential involvement of calcium (Ca<sup>2+</sup>) handling in this transition, remain poorly delineated.<h4>Methods and results</h4>C57BL/6 mice were stratified into sedentary control, low-, moderate-, and high-dose forced treadmill groups for 10 weeks. A modified eight-parameter behavioral panel confirmed progressively compromised exercise tolerance in the high-dose group. Surface ECG revealed significant P-wave morphological alterations and PR interval shortening, while HRV analysis demonstrated sympathovagal co-activation confined to the high-dose group. Echocardiography identified adverse atrial geometric remodeling, and histopathology demonstrated extensive fibrosis with inflammatory infiltration. Programmed electrical stimulation uncovered a striking dose-response gradient: AF inducibility reached 62.5% in the high-dose group versus 0% in the moderate-dose group. RNA sequencing identified 758 - 2,237 DEGs across the three comparisons, of which 13.6 - 17.2% were annotated to Ca<sup>2+</sup>-regulatory processes. KEGG and cluster analyses revealed enrichment of Ca<sup>2+</sup> signaling genes in both up- and down-regulated gene modules, while protein-protein interaction (PPI) network analysis suggested that inter-group transcriptional differences were largely related to calcium handling, cardiac contraction, myocardial remodeling, adrenergic signaling, autonomic regulation, and ECM remodeling. Optical mapping delineated dose-dependent remodeling of atrial Ca<sup>2+</sup> transient dynamics, accompanied by concordant action potential duration alterations.<h4>Conclusion</h4>High-dose exercise is associated with progressive maladaptive atrial remodeling encompassing structural, electrical, and Ca<sup>2+</sup> handling alterations. Impaired Ca<sup>2+</sup> release-reuptake balance and transcriptional alterations in Ca<sup>2+</sup> signaling pathways are potentially linked to a pro-arrhythmic substrate, suggesting that Ca<sup>2+</sup> handling instability may serve as a plausible intermediary between high-dose exercise and increased arrhythmogenic vulnerability.",
+      "affiliation": "Department of Cardiology, The Third People's Hospital of Chengdu (Affiliated Hospital of Southwest Jiaotong University), College of medicine, Southwest Jiaotong University, Chengdu, Sichuan,\u00a0China.",
+      "publicationStatus": "epublish",
+      "language": "eng",
+      "pubModel": "Electronic-eCollection",
+      "pubTypeList": {
+        "pubType": [
+          "research-article",
+          "Journal Article"
+        ]
+      },
+      "keywordList": {
+        "keyword": [
+          "Endurance exercise",
+          "Atrial fibrillation",
+          "heart rate variability",
+          "Optical Mapping",
+          "Calcium Handling"
+        ]
+      },
+      "fullTextUrlList": {
+        "fullTextUrl": [
+          {
+            "availability": "Subscription required",
+            "availabilityCode": "S",
+            "documentStyle": "doi",
+            "site": "DOI",
+            "url": "https://doi.org/10.3389/fphys.2026.1878610"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "html",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC13573242"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "pdf",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC13573242?pdf=render"
+          }
+        ]
+      },
+      "isOpenAccess": "Y",
+      "inEPMC": "Y",
+      "inPMC": "Y",
+      "citedByCount": 0,
+      "hasReferences": "Y",
+      "hasTextMinedTerms": "Y",
+      "hasDbCrossReferences": "N",
+      "hasPDF": "Y",
+      "hasBook": "N",
+      "hasSuppl": "Y",
+      "hasLabsLinks": "Y",
+      "hasData": "Y",
+      "license": "cc by",
+      "authMan": "N",
+      "epmcAuthMan": "N",
+      "nihAuthMan": "N",
+      "hasTMAccessionNumbers": "Y",
+      "tmAccessionTypeList": {
+        "accessionType": [
+          "doi"
+        ]
+      },
+      "dateOfCompletion": "2026-09-15",
+      "dateOfCreation": "2026-09-15",
+      "dateOfRevision": "2026-09-16",
+      "electronicPublicationDate": "2026-08-31",
+      "firstPublicationDate": "2026-08-31",
+      "firstIndexDate": "2026-09-16",
+      "fullTextReceivedDate": "2026-09-15",
+      "hasEvaluations": "N"
+    },
+    {
+      "id": "42164178",
+      "source": "MED",
+      "pmid": "42164178",
+      "pmcid": "PMC13185999",
+      "fullTextIdList": {
+        "fullTextId": [
+          "PMC13185999"
+        ]
+      },
+      "doi": "10.1016/j.resplu.2026.101322",
+      "title": "Prognostic value of heart rate variability for neurological outcomes in cardiac arrest patients: machine learning-based analysis of the International Cardiac Arrest Research (I-CARE) database.",
+      "authorString": "Liu A, Chen X, Xu X, Li C, Zhou B.",
+      "authorList": {
+        "author": [
+          {
+            "fullName": "Liu A",
+            "lastName": "Liu",
+            "firstName": "Aman",
+            "initials": "A",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Beijing Tsinghua Changgung Hospital, School of Clinical Medicine, Tsinghua University, Beijing 102218, China."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Chen X",
+            "lastName": "Chen",
+            "firstName": "Xiao",
+            "initials": "X",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Beijing Tsinghua Changgung Hospital, School of Clinical Medicine, Tsinghua University, Beijing 102218, China."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Xu X",
+            "lastName": "Xu",
+            "firstName": "Xiaomeng",
+            "initials": "X",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Institute of Education, Tsinghua University, Beijing 100084, China."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Li C",
+            "lastName": "Li",
+            "firstName": "Chong",
+            "initials": "C",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Beijing Tsinghua Changgung Hospital, School of Clinical Medicine, Tsinghua University, Beijing 102218, China."
+                },
+                {
+                  "affiliation": "School of Biomedical Engineering, Tsinghua University, Beijing 100084, China."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Zhou B",
+            "lastName": "Zhou",
+            "firstName": "Boda",
+            "initials": "B",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0001-8207-7367"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Beijing Tsinghua Changgung Hospital, School of Clinical Medicine, Tsinghua University, Beijing 102218, China."
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "authorIdList": {
+        "authorId": [
+          {
+            "type": "ORCID",
+            "value": "0000-0001-8207-7367"
+          }
+        ]
+      },
+      "dataLinksTagsList": {
+        "dataLinkstag": [
+          "supporting_data"
+        ]
+      },
+      "journalInfo": {
+        "volume": "29",
+        "journalIssueId": 4164325,
+        "dateOfPublication": "2026 May",
+        "monthOfPublication": 5,
+        "yearOfPublication": 2026,
+        "journal": {
+          "medlineAbbreviation": "Resusc Plus",
+          "title": "Resuscitation plus",
+          "essn": "2666-5204",
+          "issn": "2666-5204",
+          "nlmid": "101774410",
+          "isoabbreviation": "Resusc Plus"
+        },
+        "printPublicationDate": "2026-05-01"
+      },
+      "pubYear": "2026",
+      "pageInfo": "101322",
+      "abstractText": "<h4>Objective</h4>To predict neurological outcome of cardiac arrest patients who are in a comatose state, incorporating Heart Rate Variability (HRV) from electrocardiogram (ECG) signals to enhance prognostic value.<h4>Methods</h4>The International Cardiac Arrest Research (I-CARE) database which includes clinical information and continuous ECG data for 1020 patients aged 16 or older who were comatose after return of spontaneous circulation following cardiac arrest. We collected 86 HRV indicators from patients' ECG readings, in addition to clinical parameters, to predict neurological outcome [categorized into good (Cerebral Performance Category (CPC) score 1-2) and poor (CPC score 3-5)]. Six machine learning models were constructed to predict neurological outcome, including logistic regression (LR), Random Forest (RF), Adaptive Boosting (Adaboost), Gradient Boost (GB), eXtreme Gradient Boosting (XGB), and Light GBM (LGB). A rigorous 5 repetitions of 10-fold cross-validation was implemented as the internal validation strategy on the training set to mitigate overfitting, and an ensemble model integrating these six validated algorithms was further explored. Twenty most important variables were identified using the Shapley method. The correlation between neurological outcomes and different HRV metrics were analyzed. Recursive feature elimination was applied to develop a clinical scoring system modified by HRV indicators.<h4>Results</h4>A total of 406 individuals with complete ECG & HRV data were included. We used 70% data as training set, with the rest 30% as test set. 5\u00a0\u00d7\u00a010-fold cross-validation confirmed the robustness of all models, with the XGB model exhibiting a mean cross-validated AUROC of 0.7815 (95% CI: 0.657-0.886). The study demonstrated that the ensembled model, utilizing both clinical and HRV features, outperformed the model based solely on clinical parameters in eXtreme Gradient Boosting, Light GBM and Random Forest algorithms. The ensemble model exhibited the best performance in Light GBM algorithm (AUROC\u00a0=\u00a00.831; 95% CI 0.813-0.850), while HRV along exhibited an AUROC 0.809 (95% CI 0.792-0.825) in predicting neurological outcome in Gradient Boost algorithm. As to parameter analysis, Shapley's method identified Perinatal Index, Triangular Index, Mean Circular Variance of NN Intervals as key HRV features in predicting neurological outcomes.<h4>Conclusions</h4>The integration of HRV features into machine learning models, combined with a rigorous internal cross-validation strategy, significantly enhanced prediction of neurological outcome in cardiac arrest. HRV features, alone or in combination with other clinical parameters, offered high interpretability and significant prognostic value in cardiac arrest. Future external validation in multicenter independent cohorts will further confirm the generalizability of these findings for clinical translation.",
+      "affiliation": "Beijing Tsinghua Changgung Hospital, School of Clinical Medicine, Tsinghua University, Beijing 102218, China.",
+      "publicationStatus": "epublish",
+      "language": "eng",
+      "pubModel": "Electronic-eCollection",
+      "pubTypeList": {
+        "pubType": [
+          "research-article",
+          "Journal Article"
+        ]
+      },
+      "grantsList": {
+        "grant": [
+          {
+            "agency": "Beijing Municipal Administration of Hospitals",
+            "grantId": "ZLRK202518",
+            "orderIn": 0
+          },
+          {
+            "agency": "Beijing Municipal Administration of Hospitals Clinical Medicine Development of Special Funding Support",
+            "orderIn": 0
+          },
+          {
+            "agency": "Beijing Municipal Health Commission",
+            "grantId": "2024-3-034",
+            "orderIn": 0
+          },
+          {
+            "agency": "Tsinghua University",
+            "grantId": "2611T0812",
+            "orderIn": 0
+          }
+        ]
+      },
+      "keywordList": {
+        "keyword": [
+          "HRV",
+          "Cardiac arrest",
+          "Machine Learning",
+          "Neurological Prognosis"
+        ]
+      },
+      "fullTextUrlList": {
+        "fullTextUrl": [
+          {
+            "availability": "Subscription required",
+            "availabilityCode": "S",
+            "documentStyle": "doi",
+            "site": "DOI",
+            "url": "https://doi.org/10.1016/j.resplu.2026.101322"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "html",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC13185999"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "pdf",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC13185999?pdf=render"
+          }
+        ]
+      },
+      "isOpenAccess": "Y",
+      "inEPMC": "Y",
+      "inPMC": "Y",
+      "citedByCount": 0,
+      "hasReferences": "Y",
+      "hasTextMinedTerms": "Y",
+      "hasDbCrossReferences": "N",
+      "hasPDF": "Y",
+      "hasBook": "N",
+      "hasSuppl": "Y",
+      "hasLabsLinks": "N",
+      "hasData": "Y",
+      "license": "cc by-nc-nd",
+      "authMan": "N",
+      "epmcAuthMan": "N",
+      "nihAuthMan": "N",
+      "hasTMAccessionNumbers": "Y",
+      "tmAccessionTypeList": {
+        "accessionType": [
+          "doi"
+        ]
+      },
+      "dateOfCompletion": "2026-05-21",
+      "dateOfCreation": "2026-05-21",
+      "dateOfRevision": "2026-08-13",
+      "electronicPublicationDate": "2026-04-11",
+      "firstPublicationDate": "2026-04-11",
+      "firstIndexDate": "2026-05-21",
+      "fullTextReceivedDate": "2026-05-21",
+      "hasEvaluations": "N"
+    },
+    {
+      "id": "41965685",
+      "source": "MED",
+      "pmid": "41965685",
+      "pmcid": "PMC13261821",
+      "fullTextIdList": {
+        "fullTextId": [
+          "PMC13261821"
+        ]
+      },
+      "doi": "10.1186/s12984-026-01971-2",
+      "title": "Predicting neurological recovery following cardiac arrest based on dynamic brain-heart coupling.",
+      "authorString": "Niu Y, Tan R, Chen X, Fan J, Liu Z, Meng X, Liu Y, Lu L, Zhao Z, Fan H.",
+      "authorList": {
+        "author": [
+          {
+            "fullName": "Niu Y",
+            "lastName": "Niu",
+            "firstName": "Yanxiang",
+            "initials": "Y",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "School of Disaster and Emergency Medicine, Tianjin University, Tianjin, China."
+                },
+                {
+                  "affiliation": "Wenzhou Safety (Emergency) Institute, Tianjin University, Wenzhou, 325000, China."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Tan R",
+            "lastName": "Tan",
+            "firstName": "Ruxin",
+            "initials": "R",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "School of Disaster and Emergency Medicine, Tianjin University, Tianjin, China."
+                },
+                {
+                  "affiliation": "Wenzhou Safety (Emergency) Institute, Tianjin University, Wenzhou, 325000, China."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Chen X",
+            "lastName": "Chen",
+            "firstName": "Xin",
+            "initials": "X",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0009-0000-2718-7504"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "School of Disaster and Emergency Medicine, Tianjin University, Tianjin, China."
+                },
+                {
+                  "affiliation": "College of Intelligence and Computing, Tianjin University, Tianjin, China."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Fan J",
+            "lastName": "Fan",
+            "firstName": "Jianqi",
+            "initials": "J",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "School of Disaster and Emergency Medicine, Tianjin University, Tianjin, China."
+                },
+                {
+                  "affiliation": "Wenzhou Safety (Emergency) Institute, Tianjin University, Wenzhou, 325000, China."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Liu Z",
+            "lastName": "Liu",
+            "firstName": "Ziquan",
+            "initials": "Z",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "School of Disaster and Emergency Medicine, Tianjin University, Tianjin, China."
+                },
+                {
+                  "affiliation": "Wenzhou Safety (Emergency) Institute, Tianjin University, Wenzhou, 325000, China."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Meng X",
+            "lastName": "Meng",
+            "firstName": "Xiangyan",
+            "initials": "X",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "School of Disaster and Emergency Medicine, Tianjin University, Tianjin, China."
+                },
+                {
+                  "affiliation": "Wenzhou Safety (Emergency) Institute, Tianjin University, Wenzhou, 325000, China."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Liu Y",
+            "lastName": "Liu",
+            "firstName": "Yanqing",
+            "initials": "Y",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "School of Disaster and Emergency Medicine, Tianjin University, Tianjin, China."
+                },
+                {
+                  "affiliation": "Wenzhou Safety (Emergency) Institute, Tianjin University, Wenzhou, 325000, China."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Lu L",
+            "lastName": "Lu",
+            "firstName": "Lu",
+            "initials": "L",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "School of Disaster and Emergency Medicine, Tianjin University, Tianjin, China. lulu_998543@tju.edu.cn."
+                },
+                {
+                  "affiliation": "Wenzhou Safety (Emergency) Institute, Tianjin University, Wenzhou, 325000, China. lulu_998543@tju.edu.cn."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Zhao Z",
+            "lastName": "Zhao",
+            "firstName": "Zongya",
+            "initials": "Z",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "School of Mathematical Medicine, School of Medical Engineering, Xinxiang Medical University, Xinxiang, China. zhaozongya_paper@126.com."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Fan H",
+            "lastName": "Fan",
+            "firstName": "Haojun",
+            "initials": "H",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "School of Disaster and Emergency Medicine, Tianjin University, Tianjin, China. haojunfan86@163.com."
+                },
+                {
+                  "affiliation": "Wenzhou Safety (Emergency) Institute, Tianjin University, Wenzhou, 325000, China. haojunfan86@163.com."
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "authorIdList": {
+        "authorId": [
+          {
+            "type": "ORCID",
+            "value": "0009-0000-2718-7504"
+          }
+        ]
+      },
+      "dataLinksTagsList": {
+        "dataLinkstag": [
+          "altmetrics"
+        ]
+      },
+      "journalInfo": {
+        "issue": "1",
+        "volume": "23",
+        "journalIssueId": 4173569,
+        "dateOfPublication": "2026 Apr",
+        "monthOfPublication": 4,
+        "yearOfPublication": 2026,
+        "journal": {
+          "medlineAbbreviation": "J Neuroeng Rehabil",
+          "title": "Journal of neuroengineering and rehabilitation",
+          "essn": "1743-0003",
+          "issn": "1743-0003",
+          "nlmid": "101232233",
+          "isoabbreviation": "J Neuroeng Rehabil"
+        },
+        "printPublicationDate": "2026-04-01"
+      },
+      "pubYear": "2026",
+      "pageInfo": "185",
+      "abstractText": "BACKGROUND: Cardiac arrest (CA) often results in severe neurological injury, with both the central (CNS) and autonomic nervous systems (ANS) playing critical roles in recovery. Brain\u2013heart coupling (BHC) and heartbeat-evoked potentials (HEP) reflect CNS and ANS interactions, yet their temporal evolution after return of spontaneous circulation (ROSC) and prognostic relevance remain unclear. OBJECTIVE: This study aims to examine frequency-specific variations in BHC and HEP within the first 96\u00a0h after ROSC in cardiac arrest patients and evaluate their prognostic value for neurological recovery. METHODS: We analyzed physiological data from 277 CA patients, focusing on BHC and HEP metrics. Unlike previous studies, hourly analyses were performed for each patient in order to investigate the temporal evolution of BHC and HEP following cardiac arrest. EEG and ECG data were preprocessed, and the Poincar\u00e9 Sympathetic-Vagal Synthetic Data Generation (PSV-SDG) model was used to compute the strength. Refined Composite Multiscale Entropy (RCMSE) was applied to assess BHC complexity. Additionally, HEP was further examined for spatiotemporal features. Logistic regression (LR) and support vector machine (SVM) models were applied to predict 3-month outcome using BHC and HEP features at multiple post-CA time points to assess their prognostic value over time. RESULTS: We found that patients with good outcome demonstrated significantly higher BHC strength and complexity, particularly in the delta and theta bands, with notable increases between 38\u201347\u00a0h post-ROSC. HEP analysis showed enhanced positive peaks and widespread cortical activation in this group, suggesting more robust cortical-autonomic integration. In contrast, the poor outcome group exhibited weaker, more localized BHC and unstable HEP responses. Machine learning models combining BHC and HEP features achieved strong prognostic performance, with the highest AUC of 0.98 observed at 70\u00a0h post-ROSC, identifying it as the most informative time point for outcome prediction. CONCLUSION: This study demonstrates that BHC and HEP metrics offer important insights into post-CA recovery. Notably, measures obtained at 70\u00a0h post-ROSC provided the greatest prognostic value, highlighting their potential to inform early clinical decision-making in critical care.",
+      "affiliation": "School of Disaster and Emergency Medicine, Tianjin University, Tianjin, China.",
+      "publicationStatus": "epublish",
+      "language": "eng",
+      "pubModel": "Electronic",
+      "pubTypeList": {
+        "pubType": [
+          "research-article",
+          "Journal Article"
+        ]
+      },
+      "meshHeadingList": {
+        "meshHeading": [
+          {
+            "majorTopic_YN": "Y",
+            "descriptorName": "Heart",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "PP",
+                  "qualifierName": "physiopathology"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "Y",
+            "descriptorName": "Brain",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "PP",
+                  "qualifierName": "physiopathology"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Autonomic Nervous System",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "PP",
+                  "qualifierName": "physiopathology"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Humans"
+          },
+          {
+            "majorTopic_YN": "Y",
+            "descriptorName": "Heart Arrest",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "CO",
+                  "qualifierName": "complications"
+                },
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "PP",
+                  "qualifierName": "physiopathology"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Electrocardiography"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Electroencephalography"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Prognosis"
+          },
+          {
+            "majorTopic_YN": "Y",
+            "descriptorName": "Recovery of Function",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "PH",
+                  "qualifierName": "physiology"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Evoked Potentials",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "PH",
+                  "qualifierName": "physiology"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "Y",
+            "descriptorName": "Heart Rate",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "PH",
+                  "qualifierName": "physiology"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Aged"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Middle Aged"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Female"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Male"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Support Vector Machine"
+          }
+        ]
+      },
+      "keywordList": {
+        "keyword": [
+          "Brain",
+          "Evoked potentials",
+          "Cardiac arrest",
+          "Heartbeat",
+          "Heart Coupling",
+          "Poincar\u00e9 Sympathetic",
+          "Refined Composite Multiscale Entropy (Rcmse)",
+          "Vagal Synthetic Data Generation (Psv-sdg)"
+        ]
+      },
+      "subsetList": {
+        "subset": [
+          {
+            "code": "IM",
+            "name": "Index Medicus"
+          }
+        ]
+      },
+      "fullTextUrlList": {
+        "fullTextUrl": [
+          {
+            "availability": "Subscription required",
+            "availabilityCode": "S",
+            "documentStyle": "doi",
+            "site": "DOI",
+            "url": "https://doi.org/10.1186/s12984-026-01971-2"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "html",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC13261821"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "pdf",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC13261821?pdf=render"
+          }
+        ]
+      },
+      "isOpenAccess": "Y",
+      "inEPMC": "Y",
+      "inPMC": "Y",
+      "citedByCount": 0,
+      "hasReferences": "Y",
+      "hasTextMinedTerms": "Y",
+      "hasDbCrossReferences": "N",
+      "hasPDF": "Y",
+      "hasBook": "N",
+      "hasSuppl": "Y",
+      "hasLabsLinks": "Y",
+      "hasData": "Y",
+      "license": "cc by-nc-nd",
+      "authMan": "N",
+      "epmcAuthMan": "N",
+      "nihAuthMan": "N",
+      "hasTMAccessionNumbers": "N",
+      "dateOfCompletion": "2026-06-28",
+      "dateOfCreation": "2026-04-11",
+      "dateOfRevision": "2026-08-13",
+      "electronicPublicationDate": "2026-04-11",
+      "firstPublicationDate": "2026-04-11",
+      "firstIndexDate": "2026-04-13",
+      "fullTextReceivedDate": "2026-06-13",
+      "hasEvaluations": "N"
+    },
+    {
+      "id": "41901038",
+      "source": "MED",
+      "pmid": "41901038",
+      "pmcid": "PMC13027480",
+      "fullTextIdList": {
+        "fullTextId": [
+          "PMC13027480"
+        ]
+      },
+      "doi": "10.3390/life16030520",
+      "title": "From Beat to Risk: How Heart Rate Variability Predicts Arrhythmias in Type 2 Diabetes.",
+      "authorString": "Bobu AM, Duca \u0218T, Cucu AI, Avieri\u021bei DA, Ponor CG, Cepoi MR, Cucut\u0103 S, Dmour BA, Costea CF, Botnariu G, Costache-Enache II.",
+      "authorList": {
+        "author": [
+          {
+            "fullName": "Bobu AM",
+            "lastName": "Bobu",
+            "firstName": "Amelian Madalin",
+            "initials": "AM",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0009-0002-2874-9227"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Faculty of Medicine, Grigore T. Popa University of Medicine and Pharmacy Ia\u0219i, 700115 Iasi, Romania."
+                },
+                {
+                  "affiliation": "Cardiology Clinic, \"St. Spiridon\" County Emergency Clinical Hospital, 700111 Iasi, Romania."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Duca \u0218T",
+            "lastName": "Duca",
+            "firstName": "\u0218tefania-Teodora",
+            "initials": "\u0218T",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Faculty of Medicine, Grigore T. Popa University of Medicine and Pharmacy Ia\u0219i, 700115 Iasi, Romania."
+                },
+                {
+                  "affiliation": "Cardiology Clinic, \"St. Spiridon\" County Emergency Clinical Hospital, 700111 Iasi, Romania."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Cucu AI",
+            "lastName": "Cucu",
+            "firstName": "Andrei Ionut",
+            "initials": "AI",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0003-1441-1751"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Faculty of Medicine and Biological Sciences, University Stefan cel Mare of Suceava, 720229 Suceava, Romania."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Avieri\u021bei DA",
+            "lastName": "Avieri\u021bei",
+            "firstName": "Diana Alina",
+            "initials": "DA",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Cardiology Clinic, \"St. Spiridon\" County Emergency Clinical Hospital, 700111 Iasi, Romania."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Ponor CG",
+            "lastName": "Ponor",
+            "firstName": "Cosmina-Georgiana",
+            "initials": "CG",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Faculty of Medicine, Grigore T. Popa University of Medicine and Pharmacy Ia\u0219i, 700115 Iasi, Romania."
+                },
+                {
+                  "affiliation": "Cardiology Clinic, \"St. Spiridon\" County Emergency Clinical Hospital, 700111 Iasi, Romania."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Cepoi MR",
+            "lastName": "Cepoi",
+            "firstName": "Maria-Ruxandra",
+            "initials": "MR",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Faculty of Medicine, Grigore T. Popa University of Medicine and Pharmacy Ia\u0219i, 700115 Iasi, Romania."
+                },
+                {
+                  "affiliation": "Cardiology Clinic, \"St. Spiridon\" County Emergency Clinical Hospital, 700111 Iasi, Romania."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Cucut\u0103 S",
+            "lastName": "Cucut\u0103",
+            "firstName": "Sandu",
+            "initials": "S",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Faculty of Medicine, Grigore T. Popa University of Medicine and Pharmacy Ia\u0219i, 700115 Iasi, Romania."
+                },
+                {
+                  "affiliation": "Cardiology Clinic, \"St. Spiridon\" County Emergency Clinical Hospital, 700111 Iasi, Romania."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Dmour BA",
+            "lastName": "Dmour",
+            "firstName": "Bianca-Ana",
+            "initials": "BA",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0003-4679-6895"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Faculty of Medicine, Grigore T. Popa University of Medicine and Pharmacy Ia\u0219i, 700115 Iasi, Romania."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Costea CF",
+            "lastName": "Costea",
+            "firstName": "Claudia Florida",
+            "initials": "CF",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0002-2488-2154"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Faculty of Medicine, Grigore T. Popa University of Medicine and Pharmacy Ia\u0219i, 700115 Iasi, Romania."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Botnariu G",
+            "lastName": "Botnariu",
+            "firstName": "Gina",
+            "initials": "G",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0001-8964-1127"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Faculty of Medicine, Grigore T. Popa University of Medicine and Pharmacy Ia\u0219i, 700115 Iasi, Romania."
+                },
+                {
+                  "affiliation": "Department of Diabetes and Metabolic Diseases, Clinical Emergency Hospital St. Spiridon, 700111 Iasi, Romania."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Costache-Enache II",
+            "lastName": "Costache-Enache",
+            "firstName": "Irina-Iuliana",
+            "initials": "II",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Faculty of Medicine, Grigore T. Popa University of Medicine and Pharmacy Ia\u0219i, 700115 Iasi, Romania."
+                },
+                {
+                  "affiliation": "Cardiology Clinic, \"St. Spiridon\" County Emergency Clinical Hospital, 700111 Iasi, Romania."
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "authorIdList": {
+        "authorId": [
+          {
+            "type": "ORCID",
+            "value": "0000-0001-8964-1127"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0002-2488-2154"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0003-1441-1751"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0003-4679-6895"
+          },
+          {
+            "type": "ORCID",
+            "value": "0009-0002-2874-9227"
+          }
+        ]
+      },
+      "dataLinksTagsList": {
+        "dataLinkstag": [
+          "supporting_data"
+        ]
+      },
+      "journalInfo": {
+        "issue": "3",
+        "volume": "16",
+        "journalIssueId": 4161773,
+        "dateOfPublication": "2026 Mar",
+        "monthOfPublication": 3,
+        "yearOfPublication": 2026,
+        "journal": {
+          "medlineAbbreviation": "Life (Basel)",
+          "title": "Life (Basel, Switzerland)",
+          "essn": "2075-1729",
+          "issn": "2075-1729",
+          "nlmid": "101580444",
+          "isoabbreviation": "Life (Basel)"
+        },
+        "printPublicationDate": "2026-03-01"
+      },
+      "pubYear": "2026",
+      "pageInfo": "520",
+      "abstractText": "Type 2 diabetes mellitus is associated with major cardiovascular complications, including cardiac autonomic neuropathy, which contributes to sympathetic-parasympathetic imbalance and increases susceptibility to arrhythmias and sudden cardiac death. Heart rate variability, assessed through R-R intervals on electrocardiography and 24 h Holter monitoring, represents a sensitive, non-invasive marker of autonomic dysfunction and arrhythmogenic risk. In patients with type 2 diabetes mellitus, chronic hyperglycaemia, oxidative stress, and metabolic inflammation lead to early impairment of the autonomic nervous system, manifested by consistent reductions in SDNN, RMSSD, pNN50, total power, and the high-frequency component, indicating diminished parasympathetic tone and sympathetic predominance. Nonlinear HRV indices demonstrate a loss of complexity and fractal organisation, providing additional prognostic value beyond conventional time- and frequency-domain analyses. Reduced HRV correlates with the severity of cardiac autonomic neuropathy, duration of diabetes, and poor glycaemic control, identifying patients with increased arrhythmogenic vulnerability. HRV analysis enables prediction of arrhythmic risk, facilitating the identification of high-risk individuals and guiding personalised interventions. The integration of HRV assessment into routine clinical practice may improve the early detection of subclinical autonomic neuropathy and optimise cardiovascular risk stratification and management in patients with type 2 diabetes mellitus.",
+      "affiliation": "Faculty of Medicine, Grigore T. Popa University of Medicine and Pharmacy Ia\u0219i, 700115 Iasi, Romania.",
+      "publicationStatus": "epublish",
+      "language": "eng",
+      "pubModel": "Electronic",
+      "pubTypeList": {
+        "pubType": [
+          "review-article",
+          "Review",
+          "Journal Article"
+        ]
+      },
+      "grantsList": {
+        "grant": [
+          {
+            "agency": "The Health Programme (PS) 2021-2027, Policy Objective 4, Priority 3, Project title 'Support for Enhancing Performance and Innovation in Excellent Medical Doctoral Research'",
+            "grantId": "SMIS code 351058",
+            "orderIn": 0
+          }
+        ]
+      },
+      "keywordList": {
+        "keyword": [
+          "Type 2 diabetes mellitus",
+          "Arrhythmias",
+          "heart rate variability",
+          "Cardiac Autonomic Neuropathy",
+          "Rr Interval Variability",
+          "Arrhythmic Predictability"
+        ]
+      },
+      "fullTextUrlList": {
+        "fullTextUrl": [
+          {
+            "availability": "Subscription required",
+            "availabilityCode": "S",
+            "documentStyle": "doi",
+            "site": "DOI",
+            "url": "https://doi.org/10.3390/life16030520"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "html",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC13027480"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "pdf",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC13027480?pdf=render"
+          }
+        ]
+      },
+      "isOpenAccess": "Y",
+      "inEPMC": "Y",
+      "inPMC": "Y",
+      "citedByCount": 1,
+      "hasReferences": "Y",
+      "hasTextMinedTerms": "Y",
+      "hasDbCrossReferences": "N",
+      "hasPDF": "Y",
+      "hasBook": "N",
+      "hasSuppl": "N",
+      "hasLabsLinks": "N",
+      "hasData": "Y",
+      "license": "cc by",
+      "authMan": "N",
+      "epmcAuthMan": "N",
+      "nihAuthMan": "N",
+      "hasTMAccessionNumbers": "Y",
+      "tmAccessionTypeList": {
+        "accessionType": [
+          "doi"
+        ]
+      },
+      "dateOfCompletion": "2026-03-28",
+      "dateOfCreation": "2026-03-28",
+      "dateOfRevision": "2026-08-13",
+      "electronicPublicationDate": "2026-03-21",
+      "firstPublicationDate": "2026-03-21",
+      "firstIndexDate": "2026-03-29",
+      "fullTextReceivedDate": "2026-03-28",
+      "hasEvaluations": "N"
+    },
+    {
+      "id": "41249516",
+      "source": "MED",
+      "pmid": "41249516",
+      "pmcid": "PMC12624026",
+      "fullTextIdList": {
+        "fullTextId": [
+          "PMC12624026"
+        ]
+      },
+      "doi": "10.1038/s42003-025-08969-x",
+      "title": "Cardiac-vagal rhythm echoes on the heartbeat's mechanosensory imprint in the brain.",
+      "authorString": "Candia-Rivera D, Chavez M.",
+      "authorList": {
+        "author": [
+          {
+            "fullName": "Candia-Rivera D",
+            "lastName": "Candia-Rivera",
+            "firstName": "Diego",
+            "initials": "D",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0002-4043-217X"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Sorbonne Universit\u00e9, Institut du Cerveau-Paris Brain Institute-ICM, CNRS, Inria, Inserm, AP-HP, H\u00f4pital de la Piti\u00e9 Salp\u00eatri\u00e8re, Paris, France. diego.candia.r@ug.uchile.cl."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Chavez M",
+            "lastName": "Chavez",
+            "firstName": "Mario",
+            "initials": "M",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0003-0390-4833"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Sorbonne Universit\u00e9, Institut du Cerveau-Paris Brain Institute-ICM, CNRS, Inria, Inserm, AP-HP, H\u00f4pital de la Piti\u00e9 Salp\u00eatri\u00e8re, Paris, France."
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "authorIdList": {
+        "authorId": [
+          {
+            "type": "ORCID",
+            "value": "0000-0002-4043-217X"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0003-0390-4833"
+          }
+        ]
+      },
+      "dataLinksTagsList": {
+        "dataLinkstag": [
+          "altmetrics",
+          "supporting_data"
+        ]
+      },
+      "journalInfo": {
+        "issue": "1",
+        "volume": "8",
+        "journalIssueId": 4041936,
+        "dateOfPublication": "2025 Nov",
+        "monthOfPublication": 11,
+        "yearOfPublication": 2025,
+        "journal": {
+          "medlineAbbreviation": "Commun Biol",
+          "title": "Communications biology",
+          "essn": "2399-3642",
+          "issn": "2399-3642",
+          "nlmid": "101719179",
+          "isoabbreviation": "Commun Biol"
+        },
+        "printPublicationDate": "2025-11-01"
+      },
+      "pubYear": "2025",
+      "pageInfo": "1578",
+      "abstractText": "The heart, a highly reactive and innervated organ, plays a crucial role in brain-viscera communications. Recent research has highlighted the role of mechanosensation in the brain, where ion channels in neurons' membranes respond to heartbeat-induced pressure changes, triggering specific neural responses. Cardiac mechano-electric coupling ensures cardiac output to match venous return through beat-by-beat feedback. However, the effect of ongoing cardiac rhythms on the brain-sensed strength of each heartbeat is not well understood. This is crucial for exploring brain-heart communication pathways and for understanding the mutual influence between brain and cardiac oscillations. This study explores how cardiac rhythms influence heartbeat strength (HBS) as detected by the brain in humans. As a proxy for brain-sensed HBS, we used ballistocardiographs, which capture HBS from the back of the head while participants are in horizontal position. By modeling HBS, we demonstrate that fast fluctuations in heart rate variability significantly influences the final HBS. This suggests a direct relationship between vagal tone and subsequent neural responses to heartbeats, highlighting the necessity of studying visceral oscillations in the context of mechanosensation and inter-organ communication research.",
+      "affiliation": "Sorbonne Universit\u00e9, Institut du Cerveau-Paris Brain Institute-ICM, CNRS, Inria, Inserm, AP-HP, H\u00f4pital de la Piti\u00e9 Salp\u00eatri\u00e8re, Paris, France. diego.candia.r@ug.uchile.cl.",
+      "publicationStatus": "epublish",
+      "language": "eng",
+      "pubModel": "Electronic",
+      "pubTypeList": {
+        "pubType": [
+          "research-article",
+          "Journal Article"
+        ]
+      },
+      "grantsList": {
+        "grant": [
+          {
+            "agency": "European Commission",
+            "grantId": "101151118",
+            "orderIn": 0
+          },
+          {
+            "agency": "European Commission (EC)",
+            "grantId": "101151118",
+            "orderIn": 0
+          }
+        ]
+      },
+      "meshHeadingList": {
+        "meshHeading": [
+          {
+            "majorTopic_YN": "Y",
+            "descriptorName": "Heart",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "IR",
+                  "qualifierName": "innervation"
+                },
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "PH",
+                  "qualifierName": "physiology"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "Y",
+            "descriptorName": "Brain",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "PH",
+                  "qualifierName": "physiology"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "Y",
+            "descriptorName": "Vagus Nerve",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "PH",
+                  "qualifierName": "physiology"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Humans"
+          },
+          {
+            "majorTopic_YN": "Y",
+            "descriptorName": "Heart Rate",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "PH",
+                  "qualifierName": "physiology"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Adult"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Female"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Male"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Young Adult"
+          }
+        ]
+      },
+      "subsetList": {
+        "subset": [
+          {
+            "code": "IM",
+            "name": "Index Medicus"
+          }
+        ]
+      },
+      "fullTextUrlList": {
+        "fullTextUrl": [
+          {
+            "availability": "Subscription required",
+            "availabilityCode": "S",
+            "documentStyle": "doi",
+            "site": "DOI",
+            "url": "https://doi.org/10.1038/s42003-025-08969-x"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "html",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC12624026"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "pdf",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC12624026?pdf=render"
+          }
+        ]
+      },
+      "isOpenAccess": "Y",
+      "inEPMC": "Y",
+      "inPMC": "Y",
+      "citedByCount": 2,
+      "hasReferences": "Y",
+      "hasTextMinedTerms": "Y",
+      "hasDbCrossReferences": "N",
+      "hasPDF": "Y",
+      "hasBook": "N",
+      "hasSuppl": "Y",
+      "hasLabsLinks": "Y",
+      "hasData": "Y",
+      "license": "cc by",
+      "authMan": "N",
+      "epmcAuthMan": "N",
+      "nihAuthMan": "N",
+      "hasTMAccessionNumbers": "Y",
+      "tmAccessionTypeList": {
+        "accessionType": [
+          "doi"
+        ]
+      },
+      "dateOfCompletion": "2025-11-18",
+      "dateOfCreation": "2025-11-17",
+      "dateOfRevision": "2025-11-20",
+      "electronicPublicationDate": "2025-11-17",
+      "firstPublicationDate": "2025-11-17",
+      "firstIndexDate": "2025-11-18",
+      "fullTextReceivedDate": "2025-12-22",
+      "hasEvaluations": "N"
+    },
+    {
+      "id": "41250705",
+      "source": "MED",
+      "pmid": "41250705",
+      "pmcid": "PMC12619949",
+      "fullTextIdList": {
+        "fullTextId": [
+          "PMC12619949"
+        ]
+      },
+      "doi": "10.7759/cureus.94794",
+      "title": "Serum Levels of Alpha7 Nicotinic Acetylcholine Receptor and Their Association With Cardiovascular Autonomic Function Tests in Healthy Young Adults.",
+      "authorString": "Karthik S, Elakiya M, Balamurugesan K.",
+      "authorList": {
+        "author": [
+          {
+            "fullName": "Karthik S",
+            "lastName": "Karthik",
+            "firstName": "Shanmugavel",
+            "initials": "S",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Physiology, Jawaharlal Institute of Postgraduate Medical Education and Research (JIPMER), Puducherry, IND."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Elakiya M",
+            "lastName": "Elakiya",
+            "firstName": "Mohan",
+            "initials": "M",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Physiology, Jawaharlal Institute of Postgraduate Medical Education and Research (JIPMER), Puducherry, IND."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Balamurugesan K",
+            "lastName": "Balamurugesan",
+            "firstName": "Kandan",
+            "initials": "K",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Medicine, Jawaharlal Institute of Postgraduate Medical Education and Research (JIPMER), Puducherry, IND."
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "journalInfo": {
+        "issue": "10",
+        "volume": "17",
+        "journalIssueId": 4026302,
+        "dateOfPublication": "2025 Oct",
+        "monthOfPublication": 10,
+        "yearOfPublication": 2025,
+        "journal": {
+          "medlineAbbreviation": "Cureus",
+          "title": "Cureus",
+          "essn": "2168-8184",
+          "issn": "2168-8184",
+          "nlmid": "101596737",
+          "isoabbreviation": "Cureus"
+        },
+        "printPublicationDate": "2025-10-01"
+      },
+      "pubYear": "2025",
+      "pageInfo": "e94794",
+      "abstractText": "<h4>Introduction</h4>\u00a0The autonomic nervous system controls various physiological functions through sympathetic and parasympathetic pathways, mediated by adrenergic and cholinergic receptors. Among these, the alpha7 nicotinic acetylcholine receptor (alpha7 nAChR) plays a key modulatory role in neuronal and nonneuronal systems. This study aimed to investigate the relationship between serum alpha7 nAChR levels and cardiovascular autonomic function in healthy young adults with a normal body mass index, focusing on gender differences.<h4>Methods</h4>Thirty-three participants (both male and female participants) underwent cardiovascular autonomic assessments, including resting heart rate variability (HRV), the expiration-to-inspiration (E:I) ratio from deep breathing, and diastolic blood pressure response during isometric handgrip. Serum alpha7 nAChR levels were measured using Enzyme-Linked Immunosorbent Assay.<h4>Results</h4>\u00a0Although male\u00a0participants showed higher mean alpha7 nAChR levels than female participants, this difference was not statistically significant. No significant correlation was observed between alpha7 nAChR levels and resting HRV\u00a0parameters. However, alpha7 nAChR levels showed a significant positive correlation with the E:I ratio during deep breathing in male participants.<h4>Conclusions</h4>Although overall alpha7 nAChR levels showed no significant difference between male and female participants, their association with parasympathetic reactivity in male participants\u00a0suggests a possible sex difference in autonomic regulation that merits further exploration.",
+      "affiliation": "Department of Physiology, Jawaharlal Institute of Postgraduate Medical Education and Research (JIPMER), Puducherry, IND.",
+      "publicationStatus": "epublish",
+      "language": "eng",
+      "pubModel": "Electronic-eCollection",
+      "pubTypeList": {
+        "pubType": [
+          "research-article",
+          "Journal Article"
+        ]
+      },
+      "keywordList": {
+        "keyword": [
+          "heart rate variability",
+          "Sex characteristics",
+          "Alpha7 Nicotinic Acetylcholine Receptor",
+          "Isometric Handgrip",
+          "Deep Breathing"
+        ]
+      },
+      "fullTextUrlList": {
+        "fullTextUrl": [
+          {
+            "availability": "Subscription required",
+            "availabilityCode": "S",
+            "documentStyle": "doi",
+            "site": "DOI",
+            "url": "https://doi.org/10.7759/cureus.94794"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "html",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC12619949"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "pdf",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC12619949?pdf=render"
+          }
+        ]
+      },
+      "isOpenAccess": "Y",
+      "inEPMC": "Y",
+      "inPMC": "Y",
+      "citedByCount": 0,
+      "hasReferences": "Y",
+      "hasTextMinedTerms": "Y",
+      "hasDbCrossReferences": "N",
+      "hasPDF": "Y",
+      "hasBook": "N",
+      "hasSuppl": "N",
+      "hasLabsLinks": "N",
+      "hasData": "N",
+      "license": "cc by",
+      "authMan": "N",
+      "epmcAuthMan": "N",
+      "nihAuthMan": "N",
+      "hasTMAccessionNumbers": "N",
+      "dateOfCompletion": "2025-11-18",
+      "dateOfCreation": "2025-11-18",
+      "dateOfRevision": "2025-11-20",
+      "electronicPublicationDate": "2025-10-17",
+      "firstPublicationDate": "2025-10-17",
+      "firstIndexDate": "2025-11-18",
+      "fullTextReceivedDate": "2025-12-22",
+      "hasEvaluations": "N"
+    },
+    {
+      "id": "40870263",
+      "source": "MED",
+      "pmid": "40870263",
+      "pmcid": "PMC12385741",
+      "fullTextIdList": {
+        "fullTextId": [
+          "PMC12385741"
+        ]
+      },
+      "doi": "10.3390/e27080792",
+      "title": "Principal Connection Between Typical Heart Rate Variability Parameters as Revealed by a Comparative Analysis of Their Heart Rate and Age Dependence.",
+      "authorString": "B\u00faz\u00e1s A, Sonkodi B, D\u00e9r A.",
+      "authorList": {
+        "author": [
+          {
+            "fullName": "B\u00faz\u00e1s A",
+            "lastName": "B\u00faz\u00e1s",
+            "firstName": "Andr\u00e1s",
+            "initials": "A",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Institute of Biophysics, HUN-REN Biological Research Center, 6701 Szeged, Hungary."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Sonkodi B",
+            "lastName": "Sonkodi",
+            "firstName": "Bal\u00e1zs",
+            "initials": "B",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0003-1267-1306"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Health and Sports Medicine, Hungarian University of Sports Sciences, 1123 Budapest, Hungary."
+                },
+                {
+                  "affiliation": "Department of Sports Medicine, Semmelweis University, 1122 Budapest, Hungary."
+                },
+                {
+                  "affiliation": "Faculty of Health Sciences, Institute of Physiotherapy and Sport Science, University of P\u00e9cs, 7624 P\u00e9cs, Hungary."
+                },
+                {
+                  "affiliation": "Szent\u00e1gothai Research Centre Physical Activity Research Group, 7624 P\u00e9cs, Hungary."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "D\u00e9r A",
+            "lastName": "D\u00e9r",
+            "firstName": "Andr\u00e1s",
+            "initials": "A",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0001-6112-884X"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Institute of Biophysics, HUN-REN Biological Research Center, 6701 Szeged, Hungary."
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "authorIdList": {
+        "authorId": [
+          {
+            "type": "ORCID",
+            "value": "0000-0001-6112-884X"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0003-1267-1306"
+          }
+        ]
+      },
+      "dataLinksTagsList": {
+        "dataLinkstag": [
+          "supporting_data"
+        ]
+      },
+      "journalInfo": {
+        "issue": "8",
+        "volume": "27",
+        "journalIssueId": 4003948,
+        "dateOfPublication": "2025 Jul",
+        "monthOfPublication": 7,
+        "yearOfPublication": 2025,
+        "journal": {
+          "medlineAbbreviation": "Entropy (Basel)",
+          "title": "Entropy (Basel, Switzerland)",
+          "essn": "1099-4300",
+          "issn": "1099-4300",
+          "nlmid": "101243874",
+          "isoabbreviation": "Entropy (Basel)"
+        },
+        "printPublicationDate": "2025-07-01"
+      },
+      "pubYear": "2025",
+      "pageInfo": "792",
+      "abstractText": "Heart rate (HR) is strongly affected by the autonomic nervous system (ANS), while its spontaneous fluctuations, called heart rate variability (HRV), report about the dynamics of the complex, vegetative regulation of the heart rhythm. Hence, HRV is widely considered an important marker of the ANS effects on the cardiac system, and as such, a crucial diagnostic tool in cardiology. In order to obtain nontrivial results from HRV analysis, it would be desirable to establish exact, universal interrelations between the typical HRV parameters and HR itself. That, however, has not yet been fully accomplished. Hence, our aim was to perform a comparative statistical analysis of ECG recordings from a public database, with a focus on the HR dependence of typical HRV parameters. We revealed their fundamental connections, which were substantiated by basic mathematical considerations, and were experimentally demonstrated via the analysis of 24 h of ECG recordings of more than 200 healthy individuals. The large database allowed us to perform unique age-cohort analyses. We confirmed the HR dependence of typical time-domain parameters, such as RMSSD and SDNN, frequency-domain parameters such as the VLF, LF, and HF components, and nonlinear indices such as sample entropy and DFA exponents. In addition to shedding light on their relationship, we are the first, to our knowledge, to identify a new, diffuse structure in the VHF regime as an important indicator of SNS activity. In addition, the demonstrated age dependence of the HRV parameters gives important new insight into the long-term changes in the ANS regulation of the cardiac system. As a possible molecular physiological mechanism underlying our new findings, we suggest that they are associated with Piezo2 channel function and its age-related degradation. We expect our results to be utilized in HRV analysis related to both medical research and practice.",
+      "affiliation": "Institute of Biophysics, HUN-REN Biological Research Center, 6701 Szeged, Hungary.",
+      "publicationStatus": "epublish",
+      "language": "eng",
+      "pubModel": "Electronic",
+      "pubTypeList": {
+        "pubType": [
+          "research-article",
+          "Journal Article"
+        ]
+      },
+      "keywordList": {
+        "keyword": [
+          "Autonomic nervous system",
+          "Bland\u2013altman Plot",
+          "Rmssd",
+          "Age Dependence",
+          "Piezo Ion Channel",
+          "Heart Rate Dependence",
+          "Correlated And Uncorrelated Noise",
+          "Entropy And Dfa Analysis",
+          "Hrv Spectral Band",
+          "Parseval Theorem"
+        ]
+      },
+      "fullTextUrlList": {
+        "fullTextUrl": [
+          {
+            "availability": "Subscription required",
+            "availabilityCode": "S",
+            "documentStyle": "doi",
+            "site": "DOI",
+            "url": "https://doi.org/10.3390/e27080792"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "html",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC12385741"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "pdf",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC12385741?pdf=render"
+          }
+        ]
+      },
+      "commentCorrectionList": {
+        "commentCorrection": [
+          {
+            "source": "PPR",
+            "id": "PPR1045793",
+            "type": "Preprint in",
+            "note": "CrossRef Pre-print loader",
+            "orderIn": 10002
+          }
+        ]
+      },
+      "isOpenAccess": "Y",
+      "inEPMC": "Y",
+      "inPMC": "Y",
+      "citedByCount": 2,
+      "hasReferences": "Y",
+      "hasTextMinedTerms": "Y",
+      "hasDbCrossReferences": "N",
+      "hasPDF": "Y",
+      "hasBook": "N",
+      "hasSuppl": "Y",
+      "hasLabsLinks": "Y",
+      "hasData": "Y",
+      "license": "cc by",
+      "authMan": "N",
+      "epmcAuthMan": "N",
+      "nihAuthMan": "N",
+      "hasTMAccessionNumbers": "Y",
+      "tmAccessionTypeList": {
+        "accessionType": [
+          "doi"
+        ]
+      },
+      "dateOfCompletion": "2025-09-14",
+      "dateOfCreation": "2025-08-28",
+      "dateOfRevision": "2025-09-14",
+      "electronicPublicationDate": "2025-07-25",
+      "firstPublicationDate": "2025-07-25",
+      "firstIndexDate": "2025-09-04",
+      "fullTextReceivedDate": "2025-08-29",
+      "hasEvaluations": "N"
+    },
+    {
+      "id": "41572183",
+      "source": "MED",
+      "pmid": "41572183",
+      "pmcid": "PMC12911255",
+      "fullTextIdList": {
+        "fullTextId": [
+          "PMC12911255"
+        ]
+      },
+      "doi": "10.1186/s12883-026-04653-7",
+      "title": "Multiparameters of heart rate variability predict symptomatic hemorrhagic transformation in patients following mechanical thrombectomy.",
+      "authorString": "Lin Y, Su Y, Yang S, Liu Y, Ouyang X, Xiao Z, Chen Y, Xu Z, Liao X, Zhou H, Huang Q, Huang J, Fang P, Hong D, Lin J.",
+      "authorList": {
+        "author": [
+          {
+            "fullName": "Lin Y",
+            "lastName": "Lin",
+            "firstName": "Yuyang",
+            "initials": "Y",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Neurology, The First Affiliated Hospital, Jiangxi Medical College, Nanchang University, Nanchang, Jiangxi, 330000, China."
+                },
+                {
+                  "affiliation": "School of Electrical and Information Engineering, North Minzu University, Yinchuan, Ningxia, 750021, China."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Su Y",
+            "lastName": "Su",
+            "firstName": "Yingwen",
+            "initials": "Y",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0009-0009-6205-6054"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Neurology, The First Affiliated Hospital, Jiangxi Medical College, Nanchang University, Nanchang, Jiangxi, 330000, China."
+                },
+                {
+                  "affiliation": "Rare Disease Center, the First Affiliated Hospital, Jiangxi Medical College, Nanchang University, Nanchang, Jiangxi, 330000, China."
+                },
+                {
+                  "affiliation": "Key Laboratory of Rare, Neurological Diseases of Jiangxi Provincial Health Commission, Jiangxi Medical College, Nanchang University, Nanchang, Jiangxi, 330000, China."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Yang S",
+            "lastName": "Yang",
+            "firstName": "Shanglin",
+            "initials": "S",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "School of Electrical and Information Engineering, North Minzu University, Yinchuan, Ningxia, 750021, China."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Liu Y",
+            "lastName": "Liu",
+            "firstName": "Yi",
+            "initials": "Y",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Neurology, Qingyuan District People's Hospital, Jian, Jiangxi, 343009, China."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Ouyang X",
+            "lastName": "Ouyang",
+            "firstName": "Xiaoqing",
+            "initials": "X",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Neurology, Qingyuan District People's Hospital, Jian, Jiangxi, 343009, China."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Xiao Z",
+            "lastName": "Xiao",
+            "firstName": "Zhihua",
+            "initials": "Z",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Neurology, Qingyuan District People's Hospital, Jian, Jiangxi, 343009, China."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Chen Y",
+            "lastName": "Chen",
+            "firstName": "Yunqing",
+            "initials": "Y",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Neurology, The First Affiliated Hospital, Jiangxi Medical College, Nanchang University, Nanchang, Jiangxi, 330000, China."
+                },
+                {
+                  "affiliation": "Rare Disease Center, the First Affiliated Hospital, Jiangxi Medical College, Nanchang University, Nanchang, Jiangxi, 330000, China."
+                },
+                {
+                  "affiliation": "Key Laboratory of Rare, Neurological Diseases of Jiangxi Provincial Health Commission, Jiangxi Medical College, Nanchang University, Nanchang, Jiangxi, 330000, China."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Xu Z",
+            "lastName": "Xu",
+            "firstName": "Zubing",
+            "initials": "Z",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Neurology, The First Affiliated Hospital, Jiangxi Medical College, Nanchang University, Nanchang, Jiangxi, 330000, China."
+                },
+                {
+                  "affiliation": "Rare Disease Center, the First Affiliated Hospital, Jiangxi Medical College, Nanchang University, Nanchang, Jiangxi, 330000, China."
+                },
+                {
+                  "affiliation": "Key Laboratory of Rare, Neurological Diseases of Jiangxi Provincial Health Commission, Jiangxi Medical College, Nanchang University, Nanchang, Jiangxi, 330000, China."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Liao X",
+            "lastName": "Liao",
+            "firstName": "Xuwei",
+            "initials": "X",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "School of Electrical and Information Engineering, North Minzu University, Yinchuan, Ningxia, 750021, China."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Zhou H",
+            "lastName": "Zhou",
+            "firstName": "Hongbin",
+            "initials": "H",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "School of Electrical and Information Engineering, North Minzu University, Yinchuan, Ningxia, 750021, China."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Huang Q",
+            "lastName": "Huang",
+            "firstName": "Qin",
+            "initials": "Q",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Neurology, The First Affiliated Hospital, Jiangxi Medical College, Nanchang University, Nanchang, Jiangxi, 330000, China."
+                },
+                {
+                  "affiliation": "Rare Disease Center, the First Affiliated Hospital, Jiangxi Medical College, Nanchang University, Nanchang, Jiangxi, 330000, China."
+                },
+                {
+                  "affiliation": "Key Laboratory of Rare, Neurological Diseases of Jiangxi Provincial Health Commission, Jiangxi Medical College, Nanchang University, Nanchang, Jiangxi, 330000, China."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Huang J",
+            "lastName": "Huang",
+            "firstName": "Jingwei",
+            "initials": "J",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Neurology, The First Affiliated Hospital, Jiangxi Medical College, Nanchang University, Nanchang, Jiangxi, 330000, China."
+                },
+                {
+                  "affiliation": "Rare Disease Center, the First Affiliated Hospital, Jiangxi Medical College, Nanchang University, Nanchang, Jiangxi, 330000, China."
+                },
+                {
+                  "affiliation": "Key Laboratory of Rare, Neurological Diseases of Jiangxi Provincial Health Commission, Jiangxi Medical College, Nanchang University, Nanchang, Jiangxi, 330000, China."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Fang P",
+            "lastName": "Fang",
+            "firstName": "Pu",
+            "initials": "P",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Neurology, The First Affiliated Hospital, Jiangxi Medical College, Nanchang University, Nanchang, Jiangxi, 330000, China."
+                },
+                {
+                  "affiliation": "Rare Disease Center, the First Affiliated Hospital, Jiangxi Medical College, Nanchang University, Nanchang, Jiangxi, 330000, China."
+                },
+                {
+                  "affiliation": "Key Laboratory of Rare, Neurological Diseases of Jiangxi Provincial Health Commission, Jiangxi Medical College, Nanchang University, Nanchang, Jiangxi, 330000, China."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Hong D",
+            "lastName": "Hong",
+            "firstName": "Daojun",
+            "initials": "D",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Neurology, The First Affiliated Hospital, Jiangxi Medical College, Nanchang University, Nanchang, Jiangxi, 330000, China."
+                },
+                {
+                  "affiliation": "Rare Disease Center, the First Affiliated Hospital, Jiangxi Medical College, Nanchang University, Nanchang, Jiangxi, 330000, China."
+                },
+                {
+                  "affiliation": "Key Laboratory of Rare, Neurological Diseases of Jiangxi Provincial Health Commission, Jiangxi Medical College, Nanchang University, Nanchang, Jiangxi, 330000, China."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Lin J",
+            "lastName": "Lin",
+            "firstName": "Jing",
+            "initials": "J",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Neurology, The First Affiliated Hospital, Jiangxi Medical College, Nanchang University, Nanchang, Jiangxi, 330000, China. ndyfy08200@ncu.edu.cn."
+                },
+                {
+                  "affiliation": "Rare Disease Center, the First Affiliated Hospital, Jiangxi Medical College, Nanchang University, Nanchang, Jiangxi, 330000, China. ndyfy08200@ncu.edu.cn."
+                },
+                {
+                  "affiliation": "Key Laboratory of Rare, Neurological Diseases of Jiangxi Provincial Health Commission, Jiangxi Medical College, Nanchang University, Nanchang, Jiangxi, 330000, China. ndyfy08200@ncu.edu.cn."
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "authorIdList": {
+        "authorId": [
+          {
+            "type": "ORCID",
+            "value": "0009-0009-6205-6054"
+          }
+        ]
+      },
+      "dataLinksTagsList": {
+        "dataLinkstag": [
+          "supporting_data"
+        ]
+      },
+      "journalInfo": {
+        "issue": "1",
+        "volume": "26",
+        "journalIssueId": 4090846,
+        "dateOfPublication": "2026 Jan",
+        "monthOfPublication": 1,
+        "yearOfPublication": 2026,
+        "journal": {
+          "medlineAbbreviation": "BMC Neurol",
+          "title": "BMC neurology",
+          "essn": "1471-2377",
+          "issn": "1471-2377",
+          "nlmid": "100968555",
+          "isoabbreviation": "BMC Neurol"
+        },
+        "printPublicationDate": "2026-01-01"
+      },
+      "pubYear": "2026",
+      "pageInfo": "117",
+      "abstractText": "BACKGROUND: Hemorrhagic transformation (HT), especially symptomatic HT (sHT), seriously affects the functional prognosis in patients following mechanical thrombectomy (MT). The present study aimed to investigate the association of HT with heart rate variability (HRV) using multiple parameters in patients undergoing MT. METHODS: Between November 2019 and April 2024, we enrolled eligible patients according to the inclusion criteria and exclusion criteria. Linear parameters and nonlinear approaches reflecting HRV were calculated and analyzed. RESULTS: A total of 254 patients were included in the analysis, including 56 patients with HT and 198 patients without, and 24 patients with sHT and 230 patients without. Nonlinear approaches including SD1/SD2 ratio, Higuchi fractal dimension (HFD), large-scale multiscale entropy index (MSELS), multiscale entropy area under the curve (MSEAUC), large-scale composite multiscale entropy index (CMSELS), and composite multiscale entropy area under the curve (CMSEAUC) were showed to be independently associated with sHT (p\u2009<\u20090.05). Meanwhile, receiver operating characteristic curves suggested that CMSELS was a better indicator to predict sHT than other HRV parameters, with the area under the curve of 0.708 (95%CI 0.581\u20130.835). CONCLUSIONS: Nonlinear parameters of HRV including SD1/SD2 ratio, HFD, MSELS, MSEAUC, CMSELS, and CMSEAUC provide an independent indicator for predicting sHT in patients following MT.",
+      "affiliation": "Department of Neurology, The First Affiliated Hospital, Jiangxi Medical College, Nanchang University, Nanchang, Jiangxi, 330000, China.",
+      "publicationStatus": "epublish",
+      "language": "eng",
+      "pubModel": "Electronic",
+      "pubTypeList": {
+        "pubType": [
+          "research-article",
+          "Journal Article"
+        ]
+      },
+      "meshHeadingList": {
+        "meshHeading": [
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Humans"
+          },
+          {
+            "majorTopic_YN": "Y",
+            "descriptorName": "Cerebral Hemorrhage",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "ET",
+                  "qualifierName": "etiology"
+                },
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "PP",
+                  "qualifierName": "physiopathology"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "Y",
+            "descriptorName": "Thrombectomy",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "AE",
+                  "qualifierName": "adverse effects"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "Y",
+            "descriptorName": "Heart Rate",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "PH",
+                  "qualifierName": "physiology"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Aged"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Middle Aged"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Female"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Male"
+          }
+        ]
+      },
+      "keywordList": {
+        "keyword": [
+          "heart rate variability",
+          "Mechanical Thrombectomy",
+          "Hemorrhagic Transformation",
+          "Nonlinear Parameters",
+          "Linear Parameters"
+        ]
+      },
+      "subsetList": {
+        "subset": [
+          {
+            "code": "IM",
+            "name": "Index Medicus"
+          }
+        ]
+      },
+      "fullTextUrlList": {
+        "fullTextUrl": [
+          {
+            "availability": "Subscription required",
+            "availabilityCode": "S",
+            "documentStyle": "doi",
+            "site": "DOI",
+            "url": "https://doi.org/10.1186/s12883-026-04653-7"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "html",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC12911255"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "pdf",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC12911255?pdf=render"
+          }
+        ]
+      },
+      "isOpenAccess": "Y",
+      "inEPMC": "Y",
+      "inPMC": "Y",
+      "citedByCount": 0,
+      "hasReferences": "Y",
+      "hasTextMinedTerms": "Y",
+      "hasDbCrossReferences": "N",
+      "hasPDF": "Y",
+      "hasBook": "N",
+      "hasSuppl": "Y",
+      "hasLabsLinks": "Y",
+      "hasData": "Y",
+      "license": "cc by-nc-nd",
+      "authMan": "N",
+      "epmcAuthMan": "N",
+      "nihAuthMan": "N",
+      "hasTMAccessionNumbers": "N",
+      "dateOfCompletion": "2026-06-27",
+      "dateOfCreation": "2026-01-22",
+      "dateOfRevision": "2026-08-13",
+      "electronicPublicationDate": "2026-01-23",
+      "firstPublicationDate": "2026-01-23",
+      "firstIndexDate": "2026-01-24",
+      "fullTextReceivedDate": "2026-02-18",
+      "hasEvaluations": "N"
+    },
+    {
+      "id": "40917579",
+      "source": "MED",
+      "pmid": "40917579",
+      "pmcid": "PMC12409150",
+      "fullTextIdList": {
+        "fullTextId": [
+          "PMC12409150"
+        ]
+      },
+      "doi": "10.12965/jer.2550358.179",
+      "title": "Impaired oxygen consumption kinetics and autonomic dysfunction contribute to increased fatigue in obese young males during sustained exercise.",
+      "authorString": "Phoemsapthawee J, Phoemsapthawee S.",
+      "authorList": {
+        "author": [
+          {
+            "fullName": "Phoemsapthawee J",
+            "lastName": "Phoemsapthawee",
+            "firstName": "Jatuporn",
+            "initials": "J",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0001-8859-3899"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Sports Science, Faculty of Sports and Health Science, Kasetsart University, Nakhon Pathom, Thailand."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Phoemsapthawee S",
+            "lastName": "Phoemsapthawee",
+            "firstName": "Surasak",
+            "initials": "S",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Maritime Engineering, Faculty of International Maritime Studies, Kasetsart University, Chonburi, Thailand."
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "authorIdList": {
+        "authorId": [
+          {
+            "type": "ORCID",
+            "value": "0000-0001-8859-3899"
+          }
+        ]
+      },
+      "dataLinksTagsList": {
+        "dataLinkstag": [
+          "supporting_data"
+        ]
+      },
+      "journalInfo": {
+        "issue": "4",
+        "volume": "21",
+        "journalIssueId": 4012460,
+        "dateOfPublication": "2025 Aug",
+        "monthOfPublication": 8,
+        "yearOfPublication": 2025,
+        "journal": {
+          "medlineAbbreviation": "J Exerc Rehabil",
+          "title": "Journal of exercise rehabilitation",
+          "essn": "2288-1778",
+          "issn": "2288-176X",
+          "nlmid": "101615171",
+          "isoabbreviation": "J Exerc Rehabil"
+        },
+        "printPublicationDate": "2025-08-01"
+      },
+      "pubYear": "2025",
+      "pageInfo": "219-230",
+      "abstractText": "Obesity is associated with reduced exercise tolerance, yet the physiological mechanisms underlying this impairment remain unclear. This study examined whether oxygen uptake (V\u0307O<sub>2</sub>) kinetics reflect autonomic regulation during prolonged moderate-intensity exercise in normal-weight and obese males. This cross-sectional study included nine normal-weight and nine obese males (aged 20-22) who performed 30 min of constant-load cycling at 70% of ventilatory threshold to assess V\u0307O<sub>2</sub> kinetics and heart rate variability (HRV) responses. V\u0307O<sub>2</sub> kinetics parameters-including the time constant (\u03c4), which reflects the rate of cardiopulmonary and muscular adjustment to exercise, and the V\u0307O<sub>2</sub> drift slope-were analyzed. HRV was assessed at rest and during exercise. Changes in HRV and their correlations with V\u0307O<sub>2</sub> kinetics and perceived fatigue were evaluated. The obese group had a significantly longer \u03c4 than the normal-weight group, despite similar relative intensities. During exercise, HRV indices-including overall HRV, low-frequency, very low-frequency, and the standard deviation along the line of identity (SD2) -were significantly lower in the obese group, indicating attenuated autonomic responsiveness. In the normal-weight group, the slope was strongly correlated with the changes in the root mean square of successive differences, the high-frequency power, the standard deviation perpendicular to the line of identity (SD1), and SD1/SD2 (<i>r</i>=-0.769 to -0.857; <i>P</i><0.05), whereas these associations were absent in the obese group. These findings suggest that in normal-weight individuals, V\u0307O<sub>2</sub> kinetics are closely linked to autonomic modulation during prolonged exercise, whereas this link is disrupted in obesity, potentially leading to reduced aerobic efficiency and greater exercise intolerance.",
+      "affiliation": "Department of Sports Science, Faculty of Sports and Health Science, Kasetsart University, Nakhon Pathom, Thailand.",
+      "publicationStatus": "epublish",
+      "language": "eng",
+      "pubModel": "Electronic-eCollection",
+      "pubTypeList": {
+        "pubType": [
+          "research-article",
+          "Journal Article"
+        ]
+      },
+      "keywordList": {
+        "keyword": [
+          "Obesity",
+          "Oxygen consumption",
+          "Exercise",
+          "Heart rate",
+          "Fatigue",
+          "Autonomic Function"
+        ]
+      },
+      "fullTextUrlList": {
+        "fullTextUrl": [
+          {
+            "availability": "Subscription required",
+            "availabilityCode": "S",
+            "documentStyle": "doi",
+            "site": "DOI",
+            "url": "https://doi.org/10.12965/jer.2550358.179"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "html",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC12409150"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "pdf",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC12409150?pdf=render"
+          }
+        ]
+      },
+      "isOpenAccess": "Y",
+      "inEPMC": "Y",
+      "inPMC": "Y",
+      "citedByCount": 2,
+      "hasReferences": "Y",
+      "hasTextMinedTerms": "Y",
+      "hasDbCrossReferences": "N",
+      "hasPDF": "Y",
+      "hasBook": "N",
+      "hasSuppl": "N",
+      "hasLabsLinks": "N",
+      "hasData": "Y",
+      "license": "cc by-nc",
+      "authMan": "N",
+      "epmcAuthMan": "N",
+      "nihAuthMan": "N",
+      "hasTMAccessionNumbers": "Y",
+      "tmAccessionTypeList": {
+        "accessionType": [
+          "doi"
+        ]
+      },
+      "dateOfCreation": "2025-09-08",
+      "dateOfRevision": "2025-09-10",
+      "electronicPublicationDate": "2025-08-31",
+      "firstPublicationDate": "2025-08-31",
+      "firstIndexDate": "2025-09-09",
+      "fullTextReceivedDate": "2025-11-28",
+      "hasEvaluations": "N"
+    },
+    {
+      "id": "41322044",
+      "source": "MED",
+      "pmid": "41322044",
+      "pmcid": "PMC12664356",
+      "fullTextIdList": {
+        "fullTextId": [
+          "PMC12664356"
+        ]
+      },
+      "doi": "10.1016/j.ijcchd.2025.100636",
+      "title": "Cardiac autonomic function in patients with single ventricle physiology after Fontan palliation: A literature review.",
+      "authorString": "Polyakova E, Nederend M, Kies P, Egorova AD, Jongbloed MRM.",
+      "authorList": {
+        "author": [
+          {
+            "fullName": "Polyakova E",
+            "lastName": "Polyakova",
+            "firstName": "Elizaveta",
+            "initials": "E",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "CAHAL, Center for Congenital Heart Disease Amsterdam Leiden, Leiden University Medical Center, Leiden, the Netherlands."
+                },
+                {
+                  "affiliation": "Department of Anatomy & Embryology, Leiden University Medical Center, Leiden, the Netherlands."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Nederend M",
+            "lastName": "Nederend",
+            "firstName": "Marieke",
+            "initials": "M",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "CAHAL, Center for Congenital Heart Disease Amsterdam Leiden, Leiden University Medical Center, Leiden, the Netherlands."
+                },
+                {
+                  "affiliation": "Department of Cardiology, Leiden University Medical Center, Leiden, the Netherlands."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Kies P",
+            "lastName": "Kies",
+            "firstName": "Philippine",
+            "initials": "P",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "CAHAL, Center for Congenital Heart Disease Amsterdam Leiden, Leiden University Medical Center, Leiden, the Netherlands."
+                },
+                {
+                  "affiliation": "Department of Cardiology, Leiden University Medical Center, Leiden, the Netherlands."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Egorova AD",
+            "lastName": "Egorova",
+            "firstName": "Anastasia D",
+            "initials": "AD",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0001-9312-2338"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "CAHAL, Center for Congenital Heart Disease Amsterdam Leiden, Leiden University Medical Center, Leiden, the Netherlands."
+                },
+                {
+                  "affiliation": "Department of Cardiology, Leiden University Medical Center, Leiden, the Netherlands."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Jongbloed MRM",
+            "lastName": "Jongbloed",
+            "firstName": "Monique R M",
+            "initials": "MRM",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0002-9132-0418"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "CAHAL, Center for Congenital Heart Disease Amsterdam Leiden, Leiden University Medical Center, Leiden, the Netherlands."
+                },
+                {
+                  "affiliation": "Department of Anatomy & Embryology, Leiden University Medical Center, Leiden, the Netherlands."
+                },
+                {
+                  "affiliation": "Department of Cardiology, Leiden University Medical Center, Leiden, the Netherlands."
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "authorIdList": {
+        "authorId": [
+          {
+            "type": "ORCID",
+            "value": "0000-0001-9312-2338"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0002-9132-0418"
+          }
+        ]
+      },
+      "dataLinksTagsList": {
+        "dataLinkstag": [
+          "supporting_data"
+        ]
+      },
+      "journalInfo": {
+        "volume": "22",
+        "journalIssueId": 4017111,
+        "dateOfPublication": "2025 Dec",
+        "monthOfPublication": 12,
+        "yearOfPublication": 2025,
+        "journal": {
+          "medlineAbbreviation": "Int J Cardiol Congenit Heart Dis",
+          "title": "International journal of cardiology. Congenital heart disease",
+          "essn": "2666-6685",
+          "issn": "2666-6685",
+          "nlmid": "9918367981006676",
+          "isoabbreviation": "Int J Cardiol Congenit Heart Dis"
+        },
+        "printPublicationDate": "2025-12-01"
+      },
+      "pubYear": "2025",
+      "pageInfo": "100636",
+      "abstractText": "<h4>Background</h4>The Fontan operation has significantly improved survival in patients with single ventricle physiology. This comes at a price of highly prevalent long-term complications. Autonomic dysfunction has been documented in patients after Fontan palliation. Although autonomic dysfunction is associated with a range of adverse outcomes, the exact clinical implications in patients with a Fontan circulation remain unclear.<h4>Aims</h4>The aims of this review are to address (1) the extent and characteristics of autonomic dysfunction in Fontan patients; (2) its association with clinical short- and long-term outcomes, and (3) identify key gaps in the literature.<h4>Methods</h4>A literature search was performed in PubMed using a dedicated query for single ventricle disease and cardiac autonomic (dys)function.<h4>Results</h4>Data from the literature consistently indicated overt autonomic dysfunction in patients after Fontan operation versus controls, marked by reduced heart rate variability and impaired parasympathetic tone. However, autonomic dysfunction showed different associations with clinical outcomes in Fontan patients. Several studies reported an association with diminished exercise capacity, arrhythmias, organ function markers, while other studies found no clear predictive value. Gaps in literature include data on adult patients, the influence of anatomical substrate, sex and lifestyle, as well as specific \"driving\" factors for the development of cardiac autonomic dysfunction.<h4>Conclusion</h4>Autonomic dysfunction in Fontan patients is a persistent and potentially progressive condition, characterized by reduced heart rate variability and reduced parasympathetic tone. Long-term studies are needed to clarify its clinical significance and address gaps in literature relating to contributing factors like sex, anatomy, and underlying mechanisms.",
+      "affiliation": "CAHAL, Center for Congenital Heart Disease Amsterdam Leiden, Leiden University Medical Center, Leiden, the Netherlands.",
+      "publicationStatus": "epublish",
+      "language": "eng",
+      "pubModel": "Electronic-eCollection",
+      "pubTypeList": {
+        "pubType": [
+          "review-article",
+          "Review",
+          "Journal Article"
+        ]
+      },
+      "grantsList": {
+        "grant": [
+          {
+            "agency": "Dutch Research Council (NWO)",
+            "orderIn": 0
+          }
+        ]
+      },
+      "keywordList": {
+        "keyword": [
+          "Congenital heart disease",
+          "heart rate variability",
+          "Univentricular Heart",
+          "Fontan Circulation",
+          "Cardiac Autonomic Nervous System",
+          "Single Ventricle Disease"
+        ]
+      },
+      "fullTextUrlList": {
+        "fullTextUrl": [
+          {
+            "availability": "Subscription required",
+            "availabilityCode": "S",
+            "documentStyle": "doi",
+            "site": "DOI",
+            "url": "https://doi.org/10.1016/j.ijcchd.2025.100636"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "html",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC12664356"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "pdf",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC12664356?pdf=render"
+          }
+        ]
+      },
+      "isOpenAccess": "Y",
+      "inEPMC": "Y",
+      "inPMC": "Y",
+      "citedByCount": 1,
+      "hasReferences": "Y",
+      "hasTextMinedTerms": "Y",
+      "hasDbCrossReferences": "N",
+      "hasPDF": "Y",
+      "hasBook": "N",
+      "hasSuppl": "Y",
+      "hasLabsLinks": "Y",
+      "hasData": "Y",
+      "license": "cc by",
+      "authMan": "N",
+      "epmcAuthMan": "N",
+      "nihAuthMan": "N",
+      "hasTMAccessionNumbers": "N",
+      "dateOfCompletion": "2025-12-01",
+      "dateOfCreation": "2025-12-01",
+      "dateOfRevision": "2026-09-25",
+      "electronicPublicationDate": "2025-10-30",
+      "firstPublicationDate": "2025-10-30",
+      "firstIndexDate": "2025-12-01",
+      "fullTextReceivedDate": "2025-12-22",
+      "hasEvaluations": "N"
+    },
+    {
+      "id": "41060147",
+      "source": "MED",
+      "pmid": "41060147",
+      "pmcid": "PMC12517380",
+      "fullTextIdList": {
+        "fullTextId": [
+          "PMC12517380"
+        ]
+      },
+      "doi": "10.1167/iovs.66.13.16",
+      "title": "Impaired Vagal Tone Function-Based Regulation of Systemic Inflammation in Patients With Neovascular Age-Related Macular Degeneration.",
+      "authorString": "Molbech CR, B\u00f8egh MM, Nielsen MK, Subhi Y, Liisborg C, Roubeix C, Sennlaub F, Mehlsen J, S\u00f8rensen TL.",
+      "authorList": {
+        "author": [
+          {
+            "fullName": "Molbech CR",
+            "lastName": "Molbech",
+            "firstName": "Christopher R",
+            "initials": "CR",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Ophthalmology, Zealand University Hospital, Roskilde, Denmark."
+                },
+                {
+                  "affiliation": "Faculty of Health and Medical Sciences, University of Copenhagen, Copenhagen, Denmark."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "B\u00f8egh MM",
+            "lastName": "B\u00f8egh",
+            "firstName": "Marie-Louise Munch",
+            "initials": "MM",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Ophthalmology, Zealand University Hospital, Roskilde, Denmark."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Nielsen MK",
+            "lastName": "Nielsen",
+            "firstName": "Marie Krogh",
+            "initials": "MK",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Ophthalmology, Zealand University Hospital, Roskilde, Denmark."
+                },
+                {
+                  "affiliation": "Faculty of Health and Medical Sciences, University of Copenhagen, Copenhagen, Denmark."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Subhi Y",
+            "lastName": "Subhi",
+            "firstName": "Yousif",
+            "initials": "Y",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0001-6620-5365"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Ophthalmology, Rigshospitalet, Glostrup, Copenhagen, Denmark."
+                },
+                {
+                  "affiliation": "Department of Clinical Medicine, University of Copenhagen, Copenhagen, Denmark."
+                },
+                {
+                  "affiliation": "Department of Clinical Research, University of Southern Denmark, Odense, Denmark."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Liisborg C",
+            "lastName": "Liisborg",
+            "firstName": "Charlotte",
+            "initials": "C",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Ophthalmology, Rigshospitalet, Glostrup, Copenhagen, Denmark."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Roubeix C",
+            "lastName": "Roubeix",
+            "firstName": "Christophe",
+            "initials": "C",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Sorbonne Universit\u00e9, INSERM, CNRS, Institut de la Vision, Paris, France."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Sennlaub F",
+            "lastName": "Sennlaub",
+            "firstName": "Florian",
+            "initials": "F",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Sorbonne Universit\u00e9, INSERM, CNRS, Institut de la Vision, Paris, France."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Mehlsen J",
+            "lastName": "Mehlsen",
+            "firstName": "Jesper",
+            "initials": "J",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Unit of Surgical Pathophysiology, University of Copenhagen, Rigshospitalet, Denmark."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "S\u00f8rensen TL",
+            "lastName": "S\u00f8rensen",
+            "firstName": "Torben L",
+            "initials": "TL",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0002-6790-0199"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Ophthalmology, Zealand University Hospital, Roskilde, Denmark."
+                },
+                {
+                  "affiliation": "Faculty of Health and Medical Sciences, University of Copenhagen, Copenhagen, Denmark."
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "authorIdList": {
+        "authorId": [
+          {
+            "type": "ORCID",
+            "value": "0000-0001-6620-5365"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0002-6790-0199"
+          }
+        ]
+      },
+      "dataLinksTagsList": {
+        "dataLinkstag": [
+          "altmetrics",
+          "supporting_data"
+        ]
+      },
+      "journalInfo": {
+        "issue": "13",
+        "volume": "66",
+        "journalIssueId": 4024586,
+        "dateOfPublication": "2025 Oct",
+        "monthOfPublication": 10,
+        "yearOfPublication": 2025,
+        "journal": {
+          "medlineAbbreviation": "Invest Ophthalmol Vis Sci",
+          "title": "Investigative ophthalmology & visual science",
+          "essn": "1552-5783",
+          "issn": "0146-0404",
+          "nlmid": "7703701",
+          "isoabbreviation": "Invest Ophthalmol Vis Sci"
+        },
+        "printPublicationDate": "2025-10-01"
+      },
+      "pubYear": "2025",
+      "pageInfo": "16",
+      "abstractText": "<h4>Purpose</h4>The purpose of this study was to investigate vagal nerve function and correlation to CD4+ T-cell population in patients with neovascular age-related macular degeneration (nvAMD) and healthy individuals.<h4>Methods</h4>This study is a prospective case-control study including 36 patients with nvAMD and 40 healthy individuals. We measured the proxy of vagus nerve activity, the resting heart rate variability (HRV). Freshly sampled venous blood was prepared to measure CD4+ T-cell populations regulated by the vagal tone (regulatory T cells [Tregs], recently thymic emigrant Tregs, na\u00efve Tregs, and effector memory T cells).<h4>Results</h4>Compared with healthy individuals, patients with nvAMD had significantly lower HRV (low frequency/high frequency [LF/HR] ratio, P = 0.037 and standard deviation [SD] ratio, P = 0.011), indicating impaired vagal function. HRV measures negatively correlated to the proportion of Tregs (square root of the mean squared difference of successive NN intervals [RMSSD], P = 0.046) and memory T cells (RMSSD, P = 0.046) in healthy individuals, suggesting an intact regulatory capacity. These correlations were not found in patients with neovascular AMD, suggesting an impaired vagus nerve-regulatory T cell axis. Patients with nvAMD had significantly higher Tregs (P = 0.0005), na\u00efve Tregs (P = 0.016), and recent thymic emigrant Tregs (P = 0.015).<h4>Conclusions</h4>Vagal tone is impaired in patients with nvAMD which disharmonizes with increased Tregs in the systemic circulation. These altered regulators may be the key to increased systemic inflammation, present in patients with nvAMD.",
+      "affiliation": "Department of Ophthalmology, Zealand University Hospital, Roskilde, Denmark.",
+      "publicationStatus": "ppublish",
+      "language": "eng",
+      "pubModel": "Print",
+      "pubTypeList": {
+        "pubType": [
+          "Research Support, Non-U.S. Gov't",
+          "research-article",
+          "Journal Article"
+        ]
+      },
+      "meshHeadingList": {
+        "meshHeading": [
+          {
+            "majorTopic_YN": "Y",
+            "descriptorName": "Vagus Nerve",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "PH",
+                  "qualifierName": "physiology"
+                },
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "PP",
+                  "qualifierName": "physiopathology"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "CD4-Positive T-Lymphocytes",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "IM",
+                  "qualifierName": "immunology"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Humans"
+          },
+          {
+            "majorTopic_YN": "Y",
+            "descriptorName": "Inflammation",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "PP",
+                  "qualifierName": "physiopathology"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Case-Control Studies"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Prospective Studies"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Heart Rate",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "PH",
+                  "qualifierName": "physiology"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Aged"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Aged, 80 and over"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Middle Aged"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Female"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Male"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "T-Lymphocytes, Regulatory",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "IM",
+                  "qualifierName": "immunology"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "Y",
+            "descriptorName": "Wet Macular Degeneration",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "IM",
+                  "qualifierName": "immunology"
+                },
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "PP",
+                  "qualifierName": "physiopathology"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "subsetList": {
+        "subset": [
+          {
+            "code": "IM",
+            "name": "Index Medicus"
+          }
+        ]
+      },
+      "fullTextUrlList": {
+        "fullTextUrl": [
+          {
+            "availability": "Subscription required",
+            "availabilityCode": "S",
+            "documentStyle": "doi",
+            "site": "DOI",
+            "url": "https://doi.org/10.1167/iovs.66.13.16"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "html",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC12517380"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "pdf",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC12517380?pdf=render"
+          }
+        ]
+      },
+      "isOpenAccess": "Y",
+      "inEPMC": "Y",
+      "inPMC": "Y",
+      "citedByCount": 4,
+      "hasReferences": "Y",
+      "hasTextMinedTerms": "Y",
+      "hasDbCrossReferences": "N",
+      "hasPDF": "Y",
+      "hasBook": "N",
+      "hasSuppl": "Y",
+      "hasLabsLinks": "Y",
+      "hasData": "Y",
+      "license": "cc by-nc-nd",
+      "authMan": "N",
+      "epmcAuthMan": "N",
+      "nihAuthMan": "N",
+      "hasTMAccessionNumbers": "Y",
+      "tmAccessionTypeList": {
+        "accessionType": [
+          "doi"
+        ]
+      },
+      "dateOfCompletion": "2025-10-08",
+      "dateOfCreation": "2025-10-08",
+      "dateOfRevision": "2026-07-18",
+      "firstPublicationDate": "2025-10-01",
+      "firstIndexDate": "2025-10-08",
+      "fullTextReceivedDate": "2025-11-26",
+      "hasEvaluations": "N"
+    },
+    {
+      "id": "41158669",
+      "source": "MED",
+      "pmid": "41158669",
+      "pmcid": "PMC12554719",
+      "fullTextIdList": {
+        "fullTextId": [
+          "PMC12554719"
+        ]
+      },
+      "doi": "10.3389/fphys.2025.1658174",
+      "title": "Coherence analysis of peripheral blood flow signals is a potential method for evaluating autonomic nervous system function.",
+      "authorString": "Lyu Q, Qin Y, Wang X, Wang Q, Liu Q, Tu N, Liu Y, Huo Z, Song X, Wang S, Zhang W, Cao X, Lu E, Zhao X, Jia S, He L, Wang G.",
+      "authorList": {
+        "author": [
+          {
+            "fullName": "Lyu Q",
+            "lastName": "Lyu",
+            "firstName": "Qiuyue",
+            "initials": "Q",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Institute of Acupuncture and Moxibustion, China Academy of Chinese Medical Sciences, Beijing, China."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Qin Y",
+            "lastName": "Qin",
+            "firstName": "Yuning",
+            "initials": "Y",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Institute of Basic Research in Clinical Medicine, China Academy of Chinese Medical Sciences, Beijing, China."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Wang X",
+            "lastName": "Wang",
+            "firstName": "Xin",
+            "initials": "X",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Chinese Medicine Data Center, China Academy of Chinese Medicine, Beijing, China."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Wang Q",
+            "lastName": "Wang",
+            "firstName": "Qizhen",
+            "initials": "Q",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Institute of Basic Research in Clinical Medicine, China Academy of Chinese Medical Sciences, Beijing, China."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Liu Q",
+            "lastName": "Liu",
+            "firstName": "Qi",
+            "initials": "Q",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Institute of Acupuncture and Moxibustion, China Academy of Chinese Medical Sciences, Beijing, China."
+                },
+                {
+                  "affiliation": "School of Acupuncture-Moxibustion and Tuina, Tianjin University of Traditional Chinese Medicine, Tianjin, China."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Tu N",
+            "lastName": "Tu",
+            "firstName": "Na",
+            "initials": "N",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Institute of Acupuncture and Moxibustion, China Academy of Chinese Medical Sciences, Beijing, China."
+                },
+                {
+                  "affiliation": "School of Acupuncture-Moxibustion and Tuina, Tianjin University of Traditional Chinese Medicine, Tianjin, China."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Liu Y",
+            "lastName": "Liu",
+            "firstName": "Yuhan",
+            "initials": "Y",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Institute of Acupuncture and Moxibustion, China Academy of Chinese Medical Sciences, Beijing, China."
+                },
+                {
+                  "affiliation": "School of Acupuncture-Moxibustion and Tuina, Tianjin University of Traditional Chinese Medicine, Tianjin, China."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Huo Z",
+            "lastName": "Huo",
+            "firstName": "Zixin",
+            "initials": "Z",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Institute of Acupuncture and Moxibustion, China Academy of Chinese Medical Sciences, Beijing, China."
+                },
+                {
+                  "affiliation": "School of Acupuncture-Moxibustion and Tuina, Tianjin University of Traditional Chinese Medicine, Tianjin, China."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Song X",
+            "lastName": "Song",
+            "firstName": "Xiaojing",
+            "initials": "X",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Institute of Acupuncture and Moxibustion, China Academy of Chinese Medical Sciences, Beijing, China."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Wang S",
+            "lastName": "Wang",
+            "firstName": "Shuyou",
+            "initials": "S",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Institute of Acupuncture and Moxibustion, China Academy of Chinese Medical Sciences, Beijing, China."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Zhang W",
+            "lastName": "Zhang",
+            "firstName": "Weibo",
+            "initials": "W",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Institute of Acupuncture and Moxibustion, China Academy of Chinese Medical Sciences, Beijing, China."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Cao X",
+            "lastName": "Cao",
+            "firstName": "Xue",
+            "initials": "X",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Institute of Basic Research in Clinical Medicine, China Academy of Chinese Medical Sciences, Beijing, China."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Lu E",
+            "lastName": "Lu",
+            "firstName": "Enshi",
+            "initials": "E",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Institute of Basic Research in Clinical Medicine, China Academy of Chinese Medical Sciences, Beijing, China."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Zhao X",
+            "lastName": "Zhao",
+            "firstName": "Xiaoliang",
+            "initials": "X",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Institute of Basic Research in Clinical Medicine, China Academy of Chinese Medical Sciences, Beijing, China."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Jia S",
+            "lastName": "Jia",
+            "firstName": "Shuyong",
+            "initials": "S",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Institute of Acupuncture and Moxibustion, China Academy of Chinese Medical Sciences, Beijing, China."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "He L",
+            "lastName": "He",
+            "firstName": "Liyun",
+            "initials": "L",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Institute of Basic Research in Clinical Medicine, China Academy of Chinese Medical Sciences, Beijing, China."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Wang G",
+            "lastName": "Wang",
+            "firstName": "Guangjun",
+            "initials": "G",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Institute of Acupuncture and Moxibustion, China Academy of Chinese Medical Sciences, Beijing, China."
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "authorIdList": {
+        "authorId": [
+          {
+            "type": "ORCID",
+            "value": "0000-0001-5344-4594"
+          }
+        ]
+      },
+      "dataLinksTagsList": {
+        "dataLinkstag": [
+          "altmetrics",
+          "supporting_data"
+        ]
+      },
+      "journalInfo": {
+        "volume": "16",
+        "journalIssueId": 3892895,
+        "dateOfPublication": "2025 ",
+        "monthOfPublication": 0,
+        "yearOfPublication": 2025,
+        "journal": {
+          "medlineAbbreviation": "Front Physiol",
+          "title": "Frontiers in physiology",
+          "essn": "1664-042X",
+          "issn": "1664-042X",
+          "nlmid": "101549006",
+          "isoabbreviation": "Front Physiol"
+        },
+        "printPublicationDate": "2025-01-01"
+      },
+      "pubYear": "2025",
+      "pageInfo": "1658174",
+      "abstractText": "<h4>Introduction</h4>The autonomic nervous system (ANS) is crucial for maintaining homeostasis in the body and plays an important role in cardiovascular diseases. Although heart rate variability (HRV) is a commonly used non-invasive clinical tool to evaluate the function of ANS, it mainly reflects cardiac activity, and it is difficult to comprehensively capture the functional information of peripheral vascular regulation of ANS.<h4>Methods</h4>This study explored the feasibility of using peripheral blood flow signals to evaluate the function of ANS. The ANS function of healthy subjects was artificially intervened by giving glucose solutions at different temperatures. Subsequently, the correlation between peripheral blood flow signals and HRV was further explored. Finally, the quantitative relationship was verified by using an independent dataset.<h4>Results</h4>Coherence analysis shows that within a specific frequency band, the peak values of peripheral blood flow signals are significantly correlated with HRV.<h4>Discussion</h4>This study shows that peripheral blood flow signals analysis provides a new non-invasive way to evaluate the function of ANS. This method not only complements the limitations of traditional HRV analysis, but also hopes to promote the construction of a more comprehensive and multi-dimensional ANS functional evaluation system.",
+      "affiliation": "Institute of Acupuncture and Moxibustion, China Academy of Chinese Medical Sciences, Beijing, China.",
+      "publicationStatus": "epublish",
+      "language": "eng",
+      "pubModel": "Electronic-eCollection",
+      "pubTypeList": {
+        "pubType": [
+          "research-article",
+          "Journal Article"
+        ]
+      },
+      "keywordList": {
+        "keyword": [
+          "Sympathetic nervous system",
+          "Autonomic nervous system",
+          "heart rate variability",
+          "Parasympathetic nervous system",
+          "Coherence Analysis",
+          "Blood Flow Signal",
+          "Gastrointestinal Electricity"
+        ]
+      },
+      "fullTextUrlList": {
+        "fullTextUrl": [
+          {
+            "availability": "Subscription required",
+            "availabilityCode": "S",
+            "documentStyle": "doi",
+            "site": "DOI",
+            "url": "https://doi.org/10.3389/fphys.2025.1658174"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "html",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC12554719"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "pdf",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC12554719?pdf=render"
+          }
+        ]
+      },
+      "isOpenAccess": "Y",
+      "inEPMC": "Y",
+      "inPMC": "Y",
+      "citedByCount": 1,
+      "hasReferences": "Y",
+      "hasTextMinedTerms": "Y",
+      "hasDbCrossReferences": "N",
+      "hasPDF": "Y",
+      "hasBook": "N",
+      "hasSuppl": "Y",
+      "hasLabsLinks": "Y",
+      "hasData": "Y",
+      "license": "cc by",
+      "authMan": "N",
+      "epmcAuthMan": "N",
+      "nihAuthMan": "N",
+      "hasTMAccessionNumbers": "Y",
+      "tmAccessionTypeList": {
+        "accessionType": [
+          "doi"
+        ]
+      },
+      "dateOfCompletion": "2025-10-29",
+      "dateOfCreation": "2025-10-29",
+      "dateOfRevision": "2025-10-31",
+      "electronicPublicationDate": "2025-10-13",
+      "firstPublicationDate": "2025-10-13",
+      "firstIndexDate": "2025-10-29",
+      "fullTextReceivedDate": "2025-12-04",
+      "hasEvaluations": "N"
+    },
+    {
+      "id": "39964815",
+      "source": "MED",
+      "pmid": "39964815",
+      "pmcid": "PMC13628574",
+      "fullTextIdList": {
+        "fullTextId": [
+          "PMC13628574"
+        ]
+      },
+      "doi": "10.1113/jp288400",
+      "title": "Modelling the time-resolved modulations of cardiac activity in rats: A study on pharmacological autonomic stimulation.",
+      "authorString": "Candia-Rivera D, Carrion-Falgarona S, de Vico Fallani F, Chavez M.",
+      "authorList": {
+        "author": [
+          {
+            "fullName": "Candia-Rivera D",
+            "lastName": "Candia-Rivera",
+            "firstName": "Diego",
+            "initials": "D",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0002-4043-217X"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Paris Brain Institute (ICM), CNRS UMR7225, INRIA Paris, INSERM U1127, H\u00f4pital de la Piti\u00e9 Salp\u00eatri\u00e8re AP-HP, Sorbonne Universit\u00e9, Paris, France."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Carrion-Falgarona S",
+            "lastName": "Carrion-Falgarona",
+            "firstName": "Sofia",
+            "initials": "S",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Paris Brain Institute (ICM), CNRS UMR7225, INRIA Paris, INSERM U1127, H\u00f4pital de la Piti\u00e9 Salp\u00eatri\u00e8re AP-HP, Sorbonne Universit\u00e9, Paris, France."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "de Vico Fallani F",
+            "lastName": "de Vico Fallani",
+            "firstName": "Fabrizio",
+            "initials": "F",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0001-8035-7883"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Paris Brain Institute (ICM), CNRS UMR7225, INRIA Paris, INSERM U1127, H\u00f4pital de la Piti\u00e9 Salp\u00eatri\u00e8re AP-HP, Sorbonne Universit\u00e9, Paris, France."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Chavez M",
+            "lastName": "Chavez",
+            "firstName": "Mario",
+            "initials": "M",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0003-0390-4833"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Paris Brain Institute (ICM), CNRS UMR7225, INRIA Paris, INSERM U1127, H\u00f4pital de la Piti\u00e9 Salp\u00eatri\u00e8re AP-HP, Sorbonne Universit\u00e9, Paris, France."
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "authorIdList": {
+        "authorId": [
+          {
+            "type": "ORCID",
+            "value": "0000-0001-8035-7883"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0002-4043-217X"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0003-0390-4833"
+          }
+        ]
+      },
+      "dataLinksTagsList": {
+        "dataLinkstag": [
+          "altmetrics",
+          "supporting_data"
+        ]
+      },
+      "journalInfo": {
+        "issue": "19",
+        "volume": "604",
+        "journalIssueId": 4276483,
+        "dateOfPublication": "2026 Oct",
+        "monthOfPublication": 10,
+        "yearOfPublication": 2026,
+        "journal": {
+          "medlineAbbreviation": "J Physiol",
+          "title": "The Journal of physiology",
+          "essn": "1469-7793",
+          "issn": "0022-3751",
+          "nlmid": "0266262",
+          "isoabbreviation": "J Physiol"
+        },
+        "printPublicationDate": "2026-10-01"
+      },
+      "pubYear": "2026",
+      "pageInfo": "8100-8111",
+      "abstractText": "Assessing cardiac dynamics over time is essential for understanding cardiovascular health and its parallel patterns of activity with the brain. We present a methodology to estimate the time-resolved sympathetic and parasympathetic modulations of cardiac dynamics, specifically tailored for the rat heart. To evaluate the performance of our method, we study a dataset comprising spontaneously hypertensive rats (SHR) and Wistar-Kyoto (WKY) rats. These rats were administered dobutamine to elicit autonomic dynamics. The results obtained from our method demonstrated accurate time-resolved depiction of sympathetic reactivity induced by dobutamine administration. These responses closely resembled the expected autonomic alterations observed during physical exercise conditions, albeit emulated pharmacologically. We further compared our method with standard measures of low-frequency (LF) and high-frequency (HF) components, which are commonly used, although debated, for sympathetic and parasympathetic activity estimation. The comparisons with LF and HF measures further confirmed the effectiveness of our method in better capturing autonomic changes in rat cardiac dynamics. Our findings highlight the potential of our adapted method for time-resolved analysis in future clinical and translational studies involving rodent models. The validation of our approach in animal models opens new avenues for investigating the relationship between ongoing changes in cardiac activity and parallel changes in brain dynamics. Such investigations are crucial for advancing our understanding of the brain-heart connection, particularly in cases involving neurodegeneration, brain injuries and cardiovascular conditions. KEY POINTS: We developed a method for time-resolved estimation of sympathetic and parasympathetic modulations in rat cardiac dynamics, validated against standard low-frequency and high-frequency measures. We used a cohort of spontaneously hypertensive rats and Wistar-Kyoto rats, with dobutamine administration to induce autonomic responses. Our method accurately depicted time-resolved sympathetic reactivity similar to autonomic changes during physical exercise. Our findings suggest potential for future clinical and translational studies on the brain-heart connection, particularly in cardiovascular conditions.",
+      "affiliation": "Paris Brain Institute (ICM), CNRS UMR7225, INRIA Paris, INSERM U1127, H\u00f4pital de la Piti\u00e9 Salp\u00eatri\u00e8re AP-HP, Sorbonne Universit\u00e9, Paris, France.",
+      "publicationStatus": "ppublish",
+      "language": "eng",
+      "pubModel": "Print-Electronic",
+      "pubTypeList": {
+        "pubType": [
+          "research-article",
+          "Journal Article"
+        ]
+      },
+      "grantsList": {
+        "grant": [
+          {
+            "agency": "EC | Horizon Europe | Excellent Science |",
+            "orderIn": 0
+          },
+          {
+            "agency": "HORIZON EUROPE Marie Sklodowska-Curie Actions",
+            "grantId": "101151118",
+            "orderIn": 0
+          }
+        ]
+      },
+      "meshHeadingList": {
+        "meshHeading": [
+          {
+            "majorTopic_YN": "Y",
+            "descriptorName": "Heart",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "DE",
+                  "qualifierName": "drug effects"
+                },
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "IR",
+                  "qualifierName": "innervation"
+                },
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "PH",
+                  "qualifierName": "physiology"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "Y",
+            "descriptorName": "Autonomic Nervous System",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "DE",
+                  "qualifierName": "drug effects"
+                },
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "PH",
+                  "qualifierName": "physiology"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Sympathetic Nervous System",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "DE",
+                  "qualifierName": "drug effects"
+                },
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "PH",
+                  "qualifierName": "physiology"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Animals"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Rats, Inbred SHR"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Rats, Inbred WKY"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Rats"
+          },
+          {
+            "majorTopic_YN": "Y",
+            "descriptorName": "Dobutamine",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "PD",
+                  "qualifierName": "pharmacology"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "Y",
+            "descriptorName": "Heart Rate",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "DE",
+                  "qualifierName": "drug effects"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Male"
+          }
+        ]
+      },
+      "keywordList": {
+        "keyword": [
+          "Dobutamine",
+          "Autonomic nervous system",
+          "heart rate variability",
+          "Poincare Plot"
+        ]
+      },
+      "chemicalList": {
+        "chemical": [
+          {
+            "name": "Dobutamine",
+            "registryNumber": "3S12J47372"
+          }
+        ]
+      },
+      "subsetList": {
+        "subset": [
+          {
+            "code": "IM",
+            "name": "Index Medicus"
+          }
+        ]
+      },
+      "fullTextUrlList": {
+        "fullTextUrl": [
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "doi",
+            "site": "Unpaywall",
+            "url": "https://doi.org/10.1113/jp288400"
+          },
+          {
+            "availability": "Subscription required",
+            "availabilityCode": "S",
+            "documentStyle": "doi",
+            "site": "DOI",
+            "url": "https://doi.org/10.1113/JP288400"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "html",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC13628574"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "pdf",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC13628574?pdf=render"
+          }
+        ]
+      },
+      "isOpenAccess": "Y",
+      "inEPMC": "Y",
+      "inPMC": "Y",
+      "citedByCount": 5,
+      "hasReferences": "Y",
+      "hasTextMinedTerms": "Y",
+      "hasDbCrossReferences": "N",
+      "hasPDF": "Y",
+      "hasBook": "N",
+      "hasSuppl": "Y",
+      "hasLabsLinks": "Y",
+      "hasData": "Y",
+      "license": "cc by",
+      "authMan": "N",
+      "epmcAuthMan": "N",
+      "nihAuthMan": "N",
+      "hasTMAccessionNumbers": "Y",
+      "tmAccessionTypeList": {
+        "accessionType": [
+          "doi"
+        ]
+      },
+      "dateOfCompletion": "2026-10-01",
+      "dateOfCreation": "2025-02-18",
+      "dateOfRevision": "2026-10-03",
+      "electronicPublicationDate": "2025-02-18",
+      "firstPublicationDate": "2025-02-18",
+      "firstIndexDate": "2025-02-19",
+      "fullTextReceivedDate": "2026-10-03",
+      "hasEvaluations": "N"
+    },
+    {
+      "id": "40191605",
+      "source": "MED",
+      "pmid": "40191605",
+      "pmcid": "PMC11970940",
+      "fullTextIdList": {
+        "fullTextId": [
+          "PMC11970940"
+        ]
+      },
+      "doi": "10.1063/5.0256590",
+      "title": "Photoplethysmography-based HRV analysis and machine learning for real-time stress quantification in mental health applications.",
+      "authorString": "Tsai YY, Chen YJ, Lin YF, Hsiao FC, Hsu CH, Liao LD.",
+      "authorList": {
+        "author": [
+          {
+            "fullName": "Tsai YY",
+            "lastName": "Tsai",
+            "firstName": "Ying-Ying",
+            "initials": "YY",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0009-0006-1346-1828"
+            }
+          },
+          {
+            "fullName": "Chen YJ",
+            "lastName": "Chen",
+            "firstName": "Yu-Jie",
+            "initials": "YJ",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Institute of Biomedical Engineering and Nanomedicine, National Health Research Institutes, 35, Keyan Road, Zhunan Town, Miaoli County 350, Taiwan."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Lin YF",
+            "lastName": "Lin",
+            "firstName": "Yen-Feng",
+            "initials": "YF",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0003-3017-6026"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Center for Neuropsychiatric Research, National Health Research Institutes, 35, Keyan Road, Zhunan Town, Miaoli County 350, Taiwan."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Hsiao FC",
+            "lastName": "Hsiao",
+            "firstName": "Fan-Chi",
+            "initials": "FC",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0002-8559-9707"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Counseling, Clinical and Industrial/Organizational Psychology, Ming Chuan University, Taoyuan, Taiwan."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Hsu CH",
+            "lastName": "Hsu",
+            "firstName": "Ching-Han",
+            "initials": "CH",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0003-2351-2052"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Biomedical Engineering and Environmental Sciences, National Tsing-Hua University, Hsinchu, Taiwan."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Liao LD",
+            "lastName": "Liao",
+            "firstName": "Lun-De",
+            "initials": "LD",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0002-2601-3673"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Institute of Biomedical Engineering and Nanomedicine, National Health Research Institutes, 35, Keyan Road, Zhunan Town, Miaoli County 350, Taiwan."
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "authorIdList": {
+        "authorId": [
+          {
+            "type": "ORCID",
+            "value": "0000-0002-2601-3673"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0002-8559-9707"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0003-2351-2052"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0003-3017-6026"
+          },
+          {
+            "type": "ORCID",
+            "value": "0009-0006-1346-1828"
+          }
+        ]
+      },
+      "dataLinksTagsList": {
+        "dataLinkstag": [
+          "supporting_data"
+        ]
+      },
+      "journalInfo": {
+        "issue": "2",
+        "volume": "9",
+        "journalIssueId": 3924515,
+        "dateOfPublication": "2025 Jun",
+        "monthOfPublication": 6,
+        "yearOfPublication": 2025,
+        "journal": {
+          "medlineAbbreviation": "APL Bioeng",
+          "title": "APL bioengineering",
+          "essn": "2473-2877",
+          "issn": "2473-2877",
+          "nlmid": "101726398",
+          "isoabbreviation": "APL Bioeng"
+        },
+        "printPublicationDate": "2025-06-01"
+      },
+      "pubYear": "2025",
+      "pageInfo": "026103",
+      "abstractText": "Prolonged exposure to high-stress environments can lead to mental illnesses such as anxiety disorders, depression, and posttraumatic stress disorder. Here, a wearable device utilizing photoplethysmography (PPG) technology is developed to noninvasively measure physiological signals and analyze heart rate variability (HRV) parameters. Traditional normative HRV databases typically do not account for responses induced by specific stressors such as cognitive tasks. Therefore, machine learning is used to build a more dynamic stress assessment model. Machine learning can capture complex nonlinear relationships among HRV parameters during stress-inducing tasks, adapts to individual stress response variations, and provides real-time stress level predictions. Furthermore, machine learning models can integrate temporal patterns in HRV data to achieve nuanced stress level assessment. This study examines the feasibility of PPG signals and validates the developed stress model. The RR intervals derived from PPG signals were highly positively correlated with those from electrocardiography signals (correlation coefficient\u2009=\u20090.9920, R-squared\u2009=\u20090.9837); this confirms the usability of PPG signals for HRV analysis. The stress model is constructed via the open-source Swell dataset. In the experiments, participants complete the Depression Anxiety Stress Scales-21-Chinese (DASS-21-C) questionnaire to quantify levels of depression, anxiety, and stress over a week. Baseline and stress-state PPG data are collected, converted into HRV values, and input into the model for stress quantification. The Stroop test is used to elicit stress responses. After the experiment, the DASS-21-C stress scores were compared with the model's baseline, stress state, and combined scores. The highest correlation was observed between the model's baseline score and the DASS-21-C stress score (correlation coefficient\u2009=\u20090.92, R-squared\u2009=\u2009\u20090.8457), supporting the model's psychological significance in quantifying everyday stress. HRV parameter changes across experimental phases are discussed as well as sex differences in stress responses. In the future, this device may be applied in clinical scenarios for further validation and could be integrated with additional physiological indicators for broader application in daily health management and stress warning systems.",
+      "publicationStatus": "epublish",
+      "language": "eng",
+      "pubModel": "Electronic-eCollection",
+      "pubTypeList": {
+        "pubType": [
+          "research-article",
+          "Journal Article"
+        ]
+      },
+      "grantsList": {
+        "grant": [
+          {
+            "agency": "Ministry of Health and Welfare",
+            "grantId": "MOHW 114-EC-17-A-22-1905",
+            "orderIn": 0
+          },
+          {
+            "agency": "Ministry of Health and Welfare",
+            "grantId": "MOHW 114-EC-17-A-22-1906",
+            "orderIn": 0
+          },
+          {
+            "agency": "National Health Research Institutes",
+            "grantId": "NHRI-EX111-11129EI",
+            "orderIn": 0
+          },
+          {
+            "agency": "National Science and Technology Council",
+            "grantId": "111-2221-E-035-015",
+            "orderIn": 0
+          },
+          {
+            "agency": "National Science and Technology Council",
+            "grantId": "111-2218-E-007-019",
+            "orderIn": 0
+          },
+          {
+            "agency": "National Science and Technology Council",
+            "grantId": "112-2629-E-400-001",
+            "orderIn": 0
+          },
+          {
+            "agency": "National Science and Technology Council",
+            "grantId": "113-2221-E-400-003",
+            "orderIn": 0
+          },
+          {
+            "agency": "National Health Research Institutes",
+            "grantId": "NHRI-EX111-11111EI",
+            "orderIn": 0
+          }
+        ]
+      },
+      "fullTextUrlList": {
+        "fullTextUrl": [
+          {
+            "availability": "Subscription required",
+            "availabilityCode": "S",
+            "documentStyle": "doi",
+            "site": "DOI",
+            "url": "https://doi.org/10.1063/5.0256590"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "html",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC11970940"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "pdf",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC11970940?pdf=render"
+          }
+        ]
+      },
+      "isOpenAccess": "Y",
+      "inEPMC": "Y",
+      "inPMC": "Y",
+      "citedByCount": 12,
+      "hasReferences": "Y",
+      "hasTextMinedTerms": "Y",
+      "hasDbCrossReferences": "N",
+      "hasPDF": "Y",
+      "hasBook": "N",
+      "hasSuppl": "Y",
+      "hasLabsLinks": "N",
+      "hasData": "Y",
+      "license": "cc by",
+      "authMan": "N",
+      "epmcAuthMan": "N",
+      "nihAuthMan": "N",
+      "hasTMAccessionNumbers": "Y",
+      "tmAccessionTypeList": {
+        "accessionType": [
+          "doi"
+        ]
+      },
+      "dateOfCreation": "2025-04-07",
+      "dateOfRevision": "2025-04-08",
+      "electronicPublicationDate": "2025-04-03",
+      "firstPublicationDate": "2025-04-03",
+      "firstIndexDate": "2025-04-07",
+      "fullTextReceivedDate": "2025-11-25",
+      "hasEvaluations": "N"
+    },
+    {
+      "id": "40421338",
+      "source": "MED",
+      "pmid": "40421338",
+      "pmcid": "PMC12104847",
+      "fullTextIdList": {
+        "fullTextId": [
+          "PMC12104847"
+        ]
+      },
+      "doi": "10.7759/cureus.83025",
+      "title": "Text Neck and Its Association With Cardiac Autonomic Function, Smartphone Addiction, and Psychophysiological Status in Young Adults.",
+      "authorString": "Sureshbabu D, Rajalakshmi R, Prakash P, Vasipalli SS.",
+      "authorList": {
+        "author": [
+          {
+            "fullName": "Sureshbabu D",
+            "lastName": "Sureshbabu",
+            "firstName": "Divyasree",
+            "initials": "D",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Physiology, Jawaharlal Institute of Postgraduate Medical Education and Research, Puducherry, IND."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Rajalakshmi R",
+            "lastName": "Rajalakshmi",
+            "firstName": "Rajasegaran",
+            "initials": "R",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Physiology, Jawaharlal Institute of Postgraduate Medical Education and Research, Puducherry, IND."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Prakash P",
+            "lastName": "Prakash",
+            "firstName": "Praveen",
+            "initials": "P",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0003-0899-7071"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Physiology, Jawaharlal Institute of Postgraduate Medical Education and Research, Puducherry, IND."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Vasipalli SS",
+            "lastName": "Vasipalli",
+            "firstName": "Sonit S",
+            "initials": "SS",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Physiology, Jawaharlal Institute of Postgraduate Medical Education and Research, Puducherry, IND."
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "authorIdList": {
+        "authorId": [
+          {
+            "type": "ORCID",
+            "value": "0000-0002-6483-769X"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0003-0899-7071"
+          },
+          {
+            "type": "ORCID",
+            "value": "0009-0008-7298-3866"
+          }
+        ]
+      },
+      "dataLinksTagsList": {
+        "dataLinkstag": [
+          "altmetrics",
+          "supporting_data"
+        ]
+      },
+      "journalInfo": {
+        "issue": "4",
+        "volume": "17",
+        "journalIssueId": 3923659,
+        "dateOfPublication": "2025 Apr",
+        "monthOfPublication": 4,
+        "yearOfPublication": 2025,
+        "journal": {
+          "medlineAbbreviation": "Cureus",
+          "title": "Cureus",
+          "essn": "2168-8184",
+          "issn": "2168-8184",
+          "nlmid": "101596737",
+          "isoabbreviation": "Cureus"
+        },
+        "printPublicationDate": "2025-04-01"
+      },
+      "pubYear": "2025",
+      "pageInfo": "e83025",
+      "abstractText": "Background The increasing use of mobile devices has led to a rise in forward head posture (FHP), or \"text neck,\" contributing to health issues. Additionally, nomophobia, or the fear of being without a mobile phone, has emerged as a growing behavioral concern, particularly among younger users. Methods This cross-sectional study aimed to assess\u00a0FHP and its association with cardiac autonomic function, smartphone addiction, nomophobia, ergonomic risk, and neck disability in 84 participants aged 19-45 years. FHP was evaluated via craniovertebral (CV) angle measurement and cardiac autonomic status through heart rate variability, alongside smartphone addiction and psychological distress. Results Heart rate variability (HRV) analyses revealed a significant inverse relationship between the CV angle and the LF/HF ratio, indicating heightened sympathetic activity with reduced CV angle. Parasympathetic indicators, root mean square of successive differences between adjacent NN intervals (RMSSD) and pNN50, positively correlated with CV angle, suggesting a link between optimal posture and enhanced parasympathetic function. Psychophysiological assessments showed that smartphone addiction moderately correlated with nomophobia. Conclusion Text neck or forward head posture is associated with increased sympathetic and decreased parasympathetic modulation, as evidenced by HRV indices.",
+      "affiliation": "Physiology, Jawaharlal Institute of Postgraduate Medical Education and Research, Puducherry, IND.",
+      "publicationStatus": "epublish",
+      "language": "eng",
+      "pubModel": "Electronic-eCollection",
+      "pubTypeList": {
+        "pubType": [
+          "research-article",
+          "Journal Article"
+        ]
+      },
+      "keywordList": {
+        "keyword": [
+          "Neck Disability Index (Ndi)",
+          "Heart Rate Variability (Hrv)",
+          "Forward Head Posture",
+          "Nomophobia",
+          "Text Neck Syndrome"
+        ]
+      },
+      "fullTextUrlList": {
+        "fullTextUrl": [
+          {
+            "availability": "Subscription required",
+            "availabilityCode": "S",
+            "documentStyle": "doi",
+            "site": "DOI",
+            "url": "https://doi.org/10.7759/cureus.83025"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "html",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC12104847"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "pdf",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC12104847?pdf=render"
+          }
+        ]
+      },
+      "isOpenAccess": "Y",
+      "inEPMC": "Y",
+      "inPMC": "Y",
+      "citedByCount": 1,
+      "hasReferences": "Y",
+      "hasTextMinedTerms": "Y",
+      "hasDbCrossReferences": "N",
+      "hasPDF": "Y",
+      "hasBook": "N",
+      "hasSuppl": "N",
+      "hasLabsLinks": "Y",
+      "hasData": "Y",
+      "license": "cc by",
+      "authMan": "N",
+      "epmcAuthMan": "N",
+      "nihAuthMan": "N",
+      "hasTMAccessionNumbers": "Y",
+      "tmAccessionTypeList": {
+        "accessionType": [
+          "doi"
+        ]
+      },
+      "dateOfCreation": "2025-05-27",
+      "dateOfRevision": "2025-05-30",
+      "electronicPublicationDate": "2025-04-26",
+      "firstPublicationDate": "2025-04-26",
+      "firstIndexDate": "2025-05-28",
+      "fullTextReceivedDate": "2025-05-29",
+      "hasEvaluations": "N"
+    }
+  ]
+}

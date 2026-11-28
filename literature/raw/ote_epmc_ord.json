@@ -1,0 +1,3584 @@
+{
+  "hitCount": 57,
+  "nextCursorMark": "AoIIQC3n4Sg1MzI4MzMwOQ==",
+  "results": [
+    {
+      "id": "42037999",
+      "source": "MED",
+      "pmid": "42037999",
+      "pmcid": "PMC13105476",
+      "fullTextIdList": {
+        "fullTextId": [
+          "PMC13105476"
+        ]
+      },
+      "doi": "10.3389/fphys.2026.1795118",
+      "title": "Advancing entropy analysis for heart rate variability: clinical insights for aging and diabetes.",
+      "authorString": "Yang S, Wu H, Liao X, Lin Y, Liou JJ.",
+      "authorList": {
+        "author": [
+          {
+            "fullName": "Yang S",
+            "lastName": "Yang",
+            "firstName": "Shanglin",
+            "initials": "S",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "School of Electrical and Information Engineering, North Minzu University, Yinchuan, Ningxia,\u00a0China."
+                },
+                {
+                  "affiliation": "Microelectronics and Solid-State Electronics Device Research Centre, North Minzu University, Yinchuan, Ningxia,\u00a0China."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Wu H",
+            "lastName": "Wu",
+            "firstName": "Hsientsai",
+            "initials": "H",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0002-2581-9384"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "School of Electrical and Information Engineering, North Minzu University, Yinchuan, Ningxia,\u00a0China."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Liao X",
+            "lastName": "Liao",
+            "firstName": "Xuwei",
+            "initials": "X",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "School of Electrical and Information Engineering, North Minzu University, Yinchuan, Ningxia,\u00a0China."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Lin Y",
+            "lastName": "Lin",
+            "firstName": "Yuyang",
+            "initials": "Y",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "School of Electrical and Information Engineering, North Minzu University, Yinchuan, Ningxia,\u00a0China."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Liou JJ",
+            "lastName": "Liou",
+            "firstName": "Juin J",
+            "initials": "JJ",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "School of Electrical and Information Engineering, North Minzu University, Yinchuan, Ningxia,\u00a0China."
+                },
+                {
+                  "affiliation": "Microelectronics and Solid-State Electronics Device Research Centre, North Minzu University, Yinchuan, Ningxia,\u00a0China."
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "authorIdList": {
+        "authorId": [
+          {
+            "type": "ORCID",
+            "value": "0000-0002-2581-9384"
+          }
+        ]
+      },
+      "dataLinksTagsList": {
+        "dataLinkstag": [
+          "altmetrics",
+          "supporting_data"
+        ]
+      },
+      "journalInfo": {
+        "volume": "17",
+        "journalIssueId": 4103352,
+        "dateOfPublication": "2026 ",
+        "monthOfPublication": 0,
+        "yearOfPublication": 2026,
+        "journal": {
+          "medlineAbbreviation": "Front Physiol",
+          "title": "Frontiers in physiology",
+          "essn": "1664-042X",
+          "issn": "1664-042X",
+          "nlmid": "101549006",
+          "isoabbreviation": "Front Physiol"
+        },
+        "printPublicationDate": "2026-01-01"
+      },
+      "pubYear": "2026",
+      "pageInfo": "1795118",
+      "abstractText": "Heart rate variability (HRV) entropy analysis is an emerging tool for assessing autonomic function, particularly in older and diabetic populations. Traditional HRV metrics, limited in capturing signal complexity, have been supplemented by advanced entropy methods such as multi-scale entropy (MSE), permutation entropy (PermEn), and the baroreflex entropy index (BEI). In this review, we introduce novel entropy indices, including percussion entropy (PercEn), and explore their potential to enhance HRV assessment. Additionally, we discuss the integration of novel data sources, such as pulse wave velocity (PWV) and crest time, offering an in-depth evaluation of autonomic dysfunction. Performance metrics such as classification accuracy (up to 92.5% in diabetic autonomic dysfunction prediction), sensitivity (87.3%), and specificity (89.1%) demonstrate the potential clinical utility of entropy-based HRV analysis. The key challenges include the prognostic value of entropy metrics, the impact of confounding factors, and the need for standardised methodologies. Advances in machine learning and wearable technology are also examined for real-time HRV monitoring and personalised healthcare. The findings highlight entropy analysis as a promising avenue for autonomic dysfunction assessment, with future research needed to optimise methodologies and establish clinical validation.",
+      "affiliation": "School of Electrical and Information Engineering, North Minzu University, Yinchuan, Ningxia,\u00a0China.",
+      "publicationStatus": "epublish",
+      "language": "eng",
+      "pubModel": "Electronic-eCollection",
+      "pubTypeList": {
+        "pubType": [
+          "review-article",
+          "Review",
+          "Journal Article"
+        ]
+      },
+      "keywordList": {
+        "keyword": [
+          "Type 2 diabetes mellitus",
+          "Autonomic Function",
+          "Heart Rate Variability (Hrv)",
+          "Entropy Analysis",
+          "Electrocardiograph (Ecg)"
+        ]
+      },
+      "fullTextUrlList": {
+        "fullTextUrl": [
+          {
+            "availability": "Subscription required",
+            "availabilityCode": "S",
+            "documentStyle": "doi",
+            "site": "DOI",
+            "url": "https://doi.org/10.3389/fphys.2026.1795118"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "html",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC13105476"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "pdf",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC13105476?pdf=render"
+          }
+        ]
+      },
+      "isOpenAccess": "Y",
+      "inEPMC": "Y",
+      "inPMC": "Y",
+      "citedByCount": 2,
+      "hasReferences": "Y",
+      "hasTextMinedTerms": "Y",
+      "hasDbCrossReferences": "N",
+      "hasPDF": "Y",
+      "hasBook": "N",
+      "hasSuppl": "N",
+      "hasLabsLinks": "Y",
+      "hasData": "Y",
+      "license": "cc by",
+      "authMan": "N",
+      "epmcAuthMan": "N",
+      "nihAuthMan": "N",
+      "hasTMAccessionNumbers": "Y",
+      "tmAccessionTypeList": {
+        "accessionType": [
+          "doi"
+        ]
+      },
+      "dateOfCompletion": "2026-04-27",
+      "dateOfCreation": "2026-04-27",
+      "dateOfRevision": "2026-08-13",
+      "electronicPublicationDate": "2026-04-10",
+      "firstPublicationDate": "2026-04-10",
+      "firstIndexDate": "2026-04-27",
+      "fullTextReceivedDate": "2026-04-24",
+      "hasEvaluations": "N"
+    },
+    {
+      "id": "42940814",
+      "source": "MED",
+      "pmid": "42940814",
+      "pmcid": "PMC13703545",
+      "fullTextIdList": {
+        "fullTextId": [
+          "PMC13703545"
+        ]
+      },
+      "doi": "10.3390/e28101092",
+      "title": "Generalized Weighted Ordinal Pattern Descriptors for the Characterization of Adventitious Respiratory Sounds.",
+      "authorString": "Lopez Perez JI, Duarte CD, Delrieux CA.",
+      "authorList": {
+        "author": [
+          {
+            "fullName": "Lopez Perez JI",
+            "lastName": "Lopez Perez",
+            "firstName": "Jorge I",
+            "initials": "JI",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0001-7132-676X"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Departamento de Ingenier\u00eda El\u00e9ctrica y Computadoras, Instituto de Ciencias e Ingenier\u00eda de la Computaci\u00f3n, Universidad Nacional del Sur-Consejo Nacional de Investigaciones Cient\u00edficas y T\u00e9cnicas (CONICET), Bah\u00eda Blanca 8000, Argentina."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Duarte CD",
+            "lastName": "Duarte",
+            "firstName": "Cristina D",
+            "initials": "CD",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0009-0007-8034-4987"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Departamento de F\u00edsica, Instituto de F\u00edsica del Sur, Universidad Nacional del Sur-Consejo Nacional de Investigaciones Cient\u00edficas y T\u00e9cnicas (CONICET), Bah\u00eda Blanca 8000, Argentina."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Delrieux CA",
+            "lastName": "Delrieux",
+            "firstName": "Claudio A",
+            "initials": "CA",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0002-2727-8374"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Departamento de Ingenier\u00eda El\u00e9ctrica y Computadoras, Instituto de Ciencias e Ingenier\u00eda de la Computaci\u00f3n, Universidad Nacional del Sur-Consejo Nacional de Investigaciones Cient\u00edficas y T\u00e9cnicas (CONICET), Bah\u00eda Blanca 8000, Argentina."
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "authorIdList": {
+        "authorId": [
+          {
+            "type": "ORCID",
+            "value": "0000-0001-7132-676X"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0002-2727-8374"
+          },
+          {
+            "type": "ORCID",
+            "value": "0009-0007-8034-4987"
+          }
+        ]
+      },
+      "journalInfo": {
+        "issue": "10",
+        "volume": "28",
+        "journalIssueId": 4299025,
+        "dateOfPublication": "2026 Oct",
+        "monthOfPublication": 10,
+        "yearOfPublication": 2026,
+        "journal": {
+          "medlineAbbreviation": "Entropy (Basel)",
+          "title": "Entropy (Basel, Switzerland)",
+          "essn": "1099-4300",
+          "issn": "1099-4300",
+          "nlmid": "101243874",
+          "isoabbreviation": "Entropy (Basel)"
+        },
+        "printPublicationDate": "2026-10-01"
+      },
+      "pubYear": "2026",
+      "pageInfo": "1092",
+      "abstractText": "Automatic characterization of adventitious respiratory sounds is essential for developing computer-aided systems that support respiratory disease diagnosis. Commonly used acoustic descriptors, such as Mel frequency cepstral coefficients (MFCCs), primarily characterize spectral information and may not fully capture the nonlinear temporal dynamics of respiratory signals. In this work, we investigate the discriminative capability of Generalized Weighted Ordinal Pattern (GWOP) descriptors for representing adventitious respiratory sounds. Using respiratory recordings from the publicly available SPRSound pediatric database, GWOP descriptors were computed over multiple embedding dimensions, weighting factors, and time delays. An XGBoost classifier was employed exclusively as a supervised validation model to assess the discriminative information contained in the proposed feature representation, while the XGBoost Gain criterion was used to analyze the contribution of individual descriptor components. The proposed representation achieved stable performance across cross-validation folds, outperformed a conventional MFCC representation under the same evaluation protocol, and demonstrated that a reduced subset of Gain selected features preserved, and slightly improved, the classification performance while substantially reducing the dimensionality of the original feature space. These findings indicate that GWOP provides a lighter yet more informative and interpretable representation of adventitious respiratory sounds, capturing nonlinear ordinal dynamics that complement conventional spectral descriptors and offering a promising alternative for respiratory sound characterization.",
+      "affiliation": "Departamento de Ingenier\u00eda El\u00e9ctrica y Computadoras, Instituto de Ciencias e Ingenier\u00eda de la Computaci\u00f3n, Universidad Nacional del Sur-Consejo Nacional de Investigaciones Cient\u00edficas y T\u00e9cnicas (CONICET), Bah\u00eda Blanca 8000, Argentina.",
+      "publicationStatus": "epublish",
+      "language": "eng",
+      "pubModel": "Electronic",
+      "pubTypeList": {
+        "pubType": [
+          "research-article",
+          "Journal Article"
+        ]
+      },
+      "grantsList": {
+        "grant": [
+          {
+            "agency": "Universidad Nacional del Sur",
+            "grantId": "PGI 24/K093",
+            "orderIn": 0
+          }
+        ]
+      },
+      "keywordList": {
+        "keyword": [
+          "Permutation Entropy",
+          "Adventitious Respiratory Sounds",
+          "Ordinal Patterns",
+          "Respiratory Sound Analysis",
+          "Generalized Weighted Ordinal Patterns"
+        ]
+      },
+      "fullTextUrlList": {
+        "fullTextUrl": [
+          {
+            "availability": "Subscription required",
+            "availabilityCode": "S",
+            "documentStyle": "doi",
+            "site": "DOI",
+            "url": "https://doi.org/10.3390/e28101092"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "html",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC13703545"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "pdf",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC13703545?pdf=render"
+          }
+        ]
+      },
+      "commentCorrectionList": {
+        "commentCorrection": [
+          {
+            "source": "PPR",
+            "id": "PPR1311305",
+            "type": "Preprint in",
+            "note": "Link created based on a title-first author match",
+            "orderIn": 10002
+          }
+        ]
+      },
+      "isOpenAccess": "Y",
+      "inEPMC": "Y",
+      "inPMC": "Y",
+      "citedByCount": 0,
+      "hasReferences": "Y",
+      "hasTextMinedTerms": "Y",
+      "hasDbCrossReferences": "N",
+      "hasPDF": "Y",
+      "hasBook": "N",
+      "hasSuppl": "Y",
+      "hasLabsLinks": "N",
+      "hasData": "Y",
+      "license": "cc by",
+      "authMan": "N",
+      "epmcAuthMan": "N",
+      "nihAuthMan": "N",
+      "hasTMAccessionNumbers": "N",
+      "dateOfCompletion": "2026-10-27",
+      "dateOfCreation": "2026-10-27",
+      "dateOfRevision": "2026-10-28",
+      "electronicPublicationDate": "2026-10-07",
+      "firstPublicationDate": "2026-10-07",
+      "firstIndexDate": "2026-10-28",
+      "fullTextReceivedDate": "2026-10-27",
+      "hasEvaluations": "N"
+    },
+    {
+      "id": "41329768",
+      "source": "MED",
+      "pmid": "41329768",
+      "pmcid": "PMC12671824",
+      "fullTextIdList": {
+        "fullTextId": [
+          "PMC12671824"
+        ]
+      },
+      "doi": "10.1371/journal.pone.0337620",
+      "title": "Age-dependent patterns of cardiac complexity unveiled by topological data analysis of pediatric heart rate variability.",
+      "authorString": "Dom\u00ednguez-Monterroza A, Mateos Caballero A, Jim\u00e9nez-Mart\u00edn A.",
+      "authorList": {
+        "author": [
+          {
+            "fullName": "Dom\u00ednguez-Monterroza A",
+            "lastName": "Dom\u00ednguez-Monterroza",
+            "firstName": "Andy",
+            "initials": "A",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0002-5274-7443"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Artificial Intelligence, Universidad Polit\u00e9cnica de Madrid, Madrid, Spain."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Mateos Caballero A",
+            "lastName": "Mateos Caballero",
+            "firstName": "Alfonso",
+            "initials": "A",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0003-4764-6047"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Artificial Intelligence, Universidad Polit\u00e9cnica de Madrid, Madrid, Spain."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Jim\u00e9nez-Mart\u00edn A",
+            "lastName": "Jim\u00e9nez-Mart\u00edn",
+            "firstName": "Antonio",
+            "initials": "A",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0002-4947-8430"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Artificial Intelligence, Universidad Polit\u00e9cnica de Madrid, Madrid, Spain."
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "authorIdList": {
+        "authorId": [
+          {
+            "type": "ORCID",
+            "value": "0000-0002-4947-8430"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0002-5274-7443"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0003-4764-6047"
+          }
+        ]
+      },
+      "dataLinksTagsList": {
+        "dataLinkstag": [
+          "altmetrics",
+          "supporting_data"
+        ]
+      },
+      "journalInfo": {
+        "issue": "12",
+        "volume": "20",
+        "journalIssueId": 4059784,
+        "dateOfPublication": "2025 ",
+        "monthOfPublication": 0,
+        "yearOfPublication": 2025,
+        "journal": {
+          "medlineAbbreviation": "PLoS One",
+          "title": "PloS one",
+          "essn": "1932-6203",
+          "issn": "1932-6203",
+          "nlmid": "101285081",
+          "isoabbreviation": "PLoS One"
+        },
+        "printPublicationDate": "2025-01-01"
+      },
+      "pubYear": "2025",
+      "pageInfo": "e0337620",
+      "abstractText": "Heart rate variability (HRV) is a well-established marker of autonomic regulation and undergoes profound maturation during early human development. In this study, topological data analysis (TDA) is applied to investigate the evolving geometric complexity of HRV across pediatric developmental stages. Using persistent homology in homological dimension 1, we extracted topological descriptors from time-delay embedded RR interval series of 127 individuals aged 1 month to 17 years. We identified statistically significant, age-dependent transformations in the topological structure of HRV signals. Neonates and infants exhibited a greater number and strength of persistent features, reflecting highly heterogeneous cardiac control dynamics during early autonomic maturation. In contrast, adolescents displayed reduced topological complexity and increased entropy, suggesting a shift toward more uniform and structured physiological control. Topological measures correlated with conventional HRV indices, confirming their physiological relevance. Furthermore, pairwise distances between persistence landscapes revealed an inverse relationship between intra-group topological variability and classical HRV measures. Collectively, our findings demonstrate that persistent homology provides a powerful, multiscale-aware framework to capture developmental trajectories in cardiac autonomic regulation, with potential applications in pediatric monitoring, developmental physiology, and early detection of dysautonomia.",
+      "affiliation": "Department of Artificial Intelligence, Universidad Polit\u00e9cnica de Madrid, Madrid, Spain.",
+      "publicationStatus": "epublish",
+      "language": "eng",
+      "pubModel": "Electronic-eCollection",
+      "pubTypeList": {
+        "pubType": [
+          "Research Support, Non-U.S. Gov't",
+          "research-article",
+          "Journal Article"
+        ]
+      },
+      "meshHeadingList": {
+        "meshHeading": [
+          {
+            "majorTopic_YN": "Y",
+            "descriptorName": "Heart",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "PH",
+                  "qualifierName": "physiology"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Autonomic Nervous System",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "PH",
+                  "qualifierName": "physiology"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Humans"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Electrocardiography"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Age Factors"
+          },
+          {
+            "majorTopic_YN": "Y",
+            "descriptorName": "Heart Rate",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "PH",
+                  "qualifierName": "physiology"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Adolescent"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Child"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Child, Preschool"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Infant"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Infant, Newborn"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Female"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Male"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Data Analysis"
+          }
+        ]
+      },
+      "subsetList": {
+        "subset": [
+          {
+            "code": "IM",
+            "name": "Index Medicus"
+          }
+        ]
+      },
+      "fullTextUrlList": {
+        "fullTextUrl": [
+          {
+            "availability": "Subscription required",
+            "availabilityCode": "S",
+            "documentStyle": "doi",
+            "site": "DOI",
+            "url": "https://doi.org/10.1371/journal.pone.0337620"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "html",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC12671824"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "pdf",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC12671824?pdf=render"
+          }
+        ]
+      },
+      "isOpenAccess": "Y",
+      "inEPMC": "Y",
+      "inPMC": "Y",
+      "citedByCount": 1,
+      "hasReferences": "Y",
+      "hasTextMinedTerms": "Y",
+      "hasDbCrossReferences": "N",
+      "hasPDF": "Y",
+      "hasBook": "N",
+      "hasSuppl": "Y",
+      "hasLabsLinks": "Y",
+      "hasData": "Y",
+      "license": "cc by",
+      "authMan": "N",
+      "epmcAuthMan": "N",
+      "nihAuthMan": "N",
+      "hasTMAccessionNumbers": "Y",
+      "tmAccessionTypeList": {
+        "accessionType": [
+          "doi"
+        ]
+      },
+      "dateOfCompletion": "2025-12-02",
+      "dateOfCreation": "2025-12-02",
+      "dateOfRevision": "2026-11-08",
+      "electronicPublicationDate": "2025-12-02",
+      "firstPublicationDate": "2025-12-02",
+      "firstIndexDate": "2025-12-03",
+      "fullTextReceivedDate": "2025-12-23",
+      "hasEvaluations": "N"
+    },
+    {
+      "id": "41008109",
+      "source": "MED",
+      "pmid": "41008109",
+      "pmcid": "PMC12468477",
+      "fullTextIdList": {
+        "fullTextId": [
+          "PMC12468477"
+        ]
+      },
+      "doi": "10.3390/e27090983",
+      "title": "Review of Recent (2015-2024) Popular Entropy Definitions Applied to Physiological Signals.",
+      "authorString": "Platakis D, Manis G.",
+      "authorList": {
+        "author": [
+          {
+            "fullName": "Platakis D",
+            "lastName": "Platakis",
+            "firstName": "Dimitrios",
+            "initials": "D",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Computer Science and Engineering, University of Ioannina, 45110 Ioannina, Greece."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Manis G",
+            "lastName": "Manis",
+            "firstName": "George",
+            "initials": "G",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Computer Science and Engineering, University of Ioannina, 45110 Ioannina, Greece."
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "dataLinksTagsList": {
+        "dataLinkstag": [
+          "supporting_data"
+        ]
+      },
+      "journalInfo": {
+        "issue": "9",
+        "volume": "27",
+        "journalIssueId": 4022912,
+        "dateOfPublication": "2025 Sep",
+        "monthOfPublication": 9,
+        "yearOfPublication": 2025,
+        "journal": {
+          "medlineAbbreviation": "Entropy (Basel)",
+          "title": "Entropy (Basel, Switzerland)",
+          "essn": "1099-4300",
+          "issn": "1099-4300",
+          "nlmid": "101243874",
+          "isoabbreviation": "Entropy (Basel)"
+        },
+        "printPublicationDate": "2025-09-01"
+      },
+      "pubYear": "2025",
+      "pageInfo": "983",
+      "abstractText": "Entropy estimation is widely used in time series analysis, particularly in the field of Biomedical Engineering. It plays a key role in analyzing a wide range of physiological signals and serves as a measure of signal complexity, which reflects the complexity of the underlying system. The widespread adoption of entropy in research has led to numerous entropy definitions, with Approximate Entropy and Sample Entropy being among the most widely used. Over the past decade, the field has remained highly active, with a significant number of new entropy definitions being proposed, some inspired by Approximate and Sample Entropy, some by Permutation entropy, while others followed their own course of thought. In this paper, we review and compare the most prominent entropy definitions that have appeared in the last decade (2015-2024). We performed the search on 20 December 2024. We adopt the PRISMA methodology for this purpose, a widely accepted standard for conducting systematic literature reviews. With the included articles, we present statistical results on the number of citations for each method and the application domains in which they have been used. We also conducted a thorough review of the selected articles, documenting for each paper which definition has been employed and on which physiological signal it has been applied.",
+      "affiliation": "Department of Computer Science and Engineering, University of Ioannina, 45110 Ioannina, Greece.",
+      "publicationStatus": "epublish",
+      "language": "eng",
+      "pubModel": "Electronic",
+      "pubTypeList": {
+        "pubType": [
+          "review-article",
+          "Review",
+          "Journal Article"
+        ]
+      },
+      "keywordList": {
+        "keyword": [
+          "Review",
+          "Entropy",
+          "Biomedical engineering",
+          "Physiological Signals",
+          "Distribution Entropy",
+          "Dispersion Entropy",
+          "Phase Entropy",
+          "Bubble Entropy",
+          "Slope Entropy"
+        ]
+      },
+      "fullTextUrlList": {
+        "fullTextUrl": [
+          {
+            "availability": "Subscription required",
+            "availabilityCode": "S",
+            "documentStyle": "doi",
+            "site": "DOI",
+            "url": "https://doi.org/10.3390/e27090983"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "html",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC12468477"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "pdf",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC12468477?pdf=render"
+          }
+        ]
+      },
+      "isOpenAccess": "Y",
+      "inEPMC": "Y",
+      "inPMC": "Y",
+      "citedByCount": 1,
+      "hasReferences": "Y",
+      "hasTextMinedTerms": "Y",
+      "hasDbCrossReferences": "N",
+      "hasPDF": "Y",
+      "hasBook": "N",
+      "hasSuppl": "N",
+      "hasLabsLinks": "N",
+      "hasData": "Y",
+      "license": "cc by",
+      "authMan": "N",
+      "epmcAuthMan": "N",
+      "nihAuthMan": "N",
+      "hasTMAccessionNumbers": "Y",
+      "tmAccessionTypeList": {
+        "accessionType": [
+          "doi"
+        ]
+      },
+      "dateOfCompletion": "2025-09-27",
+      "dateOfCreation": "2025-09-27",
+      "dateOfRevision": "2025-09-30",
+      "electronicPublicationDate": "2025-09-20",
+      "firstPublicationDate": "2025-09-20",
+      "firstIndexDate": "2025-09-27",
+      "fullTextReceivedDate": "2025-11-19",
+      "hasEvaluations": "N"
+    },
+    {
+      "id": "42711267",
+      "source": "MED",
+      "pmid": "42711267",
+      "pmcid": "PMC13730506",
+      "fullTextIdList": {
+        "fullTextId": [
+          "PMC13730506"
+        ]
+      },
+      "doi": "10.1097/cm9.0000000000004295",
+      "title": "Complexity analysis of physiological signals in the wearable era: New insights into chronic diseases and aging.",
+      "authorString": "Yao Y, Cai J, Wang Y, Ni J, Cao L, Lu J, Zhou J.",
+      "authorList": {
+        "author": [
+          {
+            "fullName": "Yao Y",
+            "lastName": "Yao",
+            "firstName": "Yuan",
+            "initials": "Y",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Endocrinology and Metabolism, Shanghai Sixth People's Hospital Affiliated to Shanghai Jiao Tong University School of Medicine, Shanghai Clinical Center for Diabetes, Shanghai Diabetes Institute, Shanghai Key Laboratory of Diabetes Mellitus, Shanghai 200233, China."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Cai J",
+            "lastName": "Cai",
+            "firstName": "Jinghao",
+            "initials": "J",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Endocrinology and Metabolism, Shanghai Clinical Center for Diabetes, Shanghai Diabetes Institute, Shanghai Key Laboratory of Diabetes Mellitus, Shanghai Sixth People' s Hospital Affiliated to Shanghai Jiao Tong University School of Medicine, Shanghai 200233, China."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Wang Y",
+            "lastName": "Wang",
+            "firstName": "Yaxin",
+            "initials": "Y",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Endocrinology and Metabolism, Shanghai Sixth People's Hospital Affiliated to Shanghai Jiao Tong University School of Medicine, Shanghai Clinical Center for Diabetes, Shanghai Diabetes Institute, Shanghai Key Laboratory of Diabetes Mellitus, Shanghai 200233, China."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Ni J",
+            "lastName": "Ni",
+            "firstName": "Jiaying",
+            "initials": "J",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Endocrinology and Metabolism, Shanghai Sixth People's Hospital Affiliated to Shanghai Jiao Tong University School of Medicine, Shanghai Clinical Center for Diabetes, Shanghai Diabetes Institute, Shanghai Key Laboratory of Diabetes Mellitus, Shanghai 200233, China."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Cao L",
+            "lastName": "Cao",
+            "firstName": "Li",
+            "initials": "L",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Endocrinology and Metabolism, Shanghai Sixth People's Hospital Affiliated to Shanghai Jiao Tong University School of Medicine, Shanghai Clinical Center for Diabetes, Shanghai Diabetes Institute, Shanghai Key Laboratory of Diabetes Mellitus, Shanghai 200233, China."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Lu J",
+            "lastName": "Lu",
+            "firstName": "Jingyi",
+            "initials": "J",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Endocrinology and Metabolism, Shanghai Sixth People's Hospital Affiliated to Shanghai Jiao Tong University School of Medicine, Shanghai Clinical Center for Diabetes, Shanghai Diabetes Institute, Shanghai Key Laboratory of Diabetes Mellitus, Shanghai 200233, China."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Zhou J",
+            "lastName": "Zhou",
+            "firstName": "Jian",
+            "initials": "J",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Endocrinology and Metabolism, Shanghai Sixth People's Hospital Affiliated to Shanghai Jiao Tong University School of Medicine, Shanghai Clinical Center for Diabetes, Shanghai Diabetes Institute, Shanghai Key Laboratory of Diabetes Mellitus, Shanghai 200233, China."
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "dataLinksTagsList": {
+        "dataLinkstag": [
+          "supporting_data"
+        ]
+      },
+      "journalInfo": {
+        "issue": "21",
+        "volume": "139",
+        "journalIssueId": 4312052,
+        "dateOfPublication": "2026 Nov",
+        "monthOfPublication": 11,
+        "yearOfPublication": 2026,
+        "journal": {
+          "medlineAbbreviation": "Chin Med J (Engl)",
+          "title": "Chinese medical journal",
+          "essn": "2542-5641",
+          "issn": "0366-6999",
+          "nlmid": "7513795",
+          "isoabbreviation": "Chin Med J (Engl)"
+        },
+        "printPublicationDate": "2026-11-01"
+      },
+      "pubYear": "2026",
+      "pageInfo": "3161-3187",
+      "abstractText": "<h4>Abstract</h4>The human body is a complex and irregular system that generates diverse physiological signals. In the era of wearable technology, an increasing number of physiological signals can be continuously monitored, generating rich time series data that capture the dynamic physiological fluctuations and may reveal subtle signs of dysregulation. For example, continuous glucose monitoring (CGM) systems generate glucose time series data. As such, new metrics harnessing the time series nature of physiological signals may serve as sensitive markers of health. Of them, complexity focuses more on the dynamical characteristics of physiological signals and can reveal hidden information that linear methods may miss, allowing for the handling of nonstationary data and providing a more precise capture of individual differences. Importantly, the complexity of physiological signals may reflect the regulatory capacity, adaptability, and functional reserves of the body, which are often impaired in chronic diseases and during aging. Using CGM-derived glucose complexity as a representative example, this review discusses the clinical significance and applications of complexity in chronic diseases and aging. Finally, we outline future directions for complexity-related research, particularly regarding the roles of artificial intelligence (AI), wearable devices, and clinical translation.",
+      "affiliation": "Department of Endocrinology and Metabolism, Shanghai Sixth People's Hospital Affiliated to Shanghai Jiao Tong University School of Medicine, Shanghai Clinical Center for Diabetes, Shanghai Diabetes Institute, Shanghai Key Laboratory of Diabetes Mellitus, Shanghai 200233, China.",
+      "publicationStatus": "ppublish",
+      "language": "eng",
+      "pubModel": "Print-Electronic",
+      "pubTypeList": {
+        "pubType": [
+          "review-article",
+          "Review",
+          "Journal Article"
+        ]
+      },
+      "meshHeadingList": {
+        "meshHeading": [
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Humans"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Chronic Disease"
+          },
+          {
+            "majorTopic_YN": "Y",
+            "descriptorName": "Aging",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "PH",
+                  "qualifierName": "physiology"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Artificial Intelligence"
+          },
+          {
+            "majorTopic_YN": "Y",
+            "descriptorName": "Wearable Electronic Devices"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Continuous Glucose Monitoring"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Digital Health"
+          }
+        ]
+      },
+      "keywordList": {
+        "keyword": [
+          "Artificial intelligence",
+          "Complexity",
+          "Diabetes",
+          "Continuous glucose monitoring",
+          "Wearable Devices"
+        ]
+      },
+      "subsetList": {
+        "subset": [
+          {
+            "code": "IM",
+            "name": "Index Medicus"
+          }
+        ]
+      },
+      "fullTextUrlList": {
+        "fullTextUrl": [
+          {
+            "availability": "Subscription required",
+            "availabilityCode": "S",
+            "documentStyle": "doi",
+            "site": "DOI",
+            "url": "https://doi.org/10.1097/CM9.0000000000004295"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "html",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC13730506"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "pdf",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC13730506?pdf=render"
+          }
+        ]
+      },
+      "isOpenAccess": "Y",
+      "inEPMC": "Y",
+      "inPMC": "Y",
+      "citedByCount": 0,
+      "hasReferences": "Y",
+      "hasTextMinedTerms": "Y",
+      "hasDbCrossReferences": "N",
+      "hasPDF": "Y",
+      "hasBook": "N",
+      "hasSuppl": "N",
+      "hasLabsLinks": "N",
+      "hasData": "Y",
+      "license": "cc by-nc-nd",
+      "authMan": "N",
+      "epmcAuthMan": "N",
+      "nihAuthMan": "N",
+      "hasTMAccessionNumbers": "Y",
+      "tmAccessionTypeList": {
+        "accessionType": [
+          "doi"
+        ]
+      },
+      "dateOfCompletion": "2026-11-09",
+      "dateOfCreation": "2026-09-08",
+      "dateOfRevision": "2026-11-09",
+      "electronicPublicationDate": "2026-09-08",
+      "firstPublicationDate": "2026-09-08",
+      "firstIndexDate": "2026-09-09",
+      "fullTextReceivedDate": "2026-11-05",
+      "hasEvaluations": "N"
+    },
+    {
+      "id": "42830577",
+      "source": "MED",
+      "pmid": "42830577",
+      "pmcid": "PMC13635602",
+      "fullTextIdList": {
+        "fullTextId": [
+          "PMC13635602"
+        ]
+      },
+      "doi": "10.1111/cpf.70094",
+      "title": "Cardiovascular reserve as an integrative physiological construct: Current evidence, emerging technologies and future directions.",
+      "authorString": "Gabbay U, Fein S, Drescher MJ.",
+      "authorList": {
+        "author": [
+          {
+            "fullName": "Gabbay U",
+            "lastName": "Gabbay",
+            "firstName": "Uri",
+            "initials": "U",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0003-4396-5446"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Gray Faculty of Medicine and Health Sciences, Tel Aviv University, Tel Aviv, Israel."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Fein S",
+            "lastName": "Fein",
+            "firstName": "Shai",
+            "initials": "S",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Gray Faculty of Medicine and Health Sciences, Tel Aviv University, Tel Aviv, Israel."
+                },
+                {
+                  "affiliation": "Department of Anesthesiology, Beilinson Medical Center, Petach Tikva, Israel."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Drescher MJ",
+            "lastName": "Drescher",
+            "firstName": "Michael J",
+            "initials": "MJ",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0001-5170-5690"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Gray Faculty of Medicine and Health Sciences, Tel Aviv University, Tel Aviv, Israel."
+                },
+                {
+                  "affiliation": "Department of Emergency Medicine, Beilinson Medical Center, Petach Tikva, Israel."
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "authorIdList": {
+        "authorId": [
+          {
+            "type": "ORCID",
+            "value": "0000-0001-5170-5690"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0003-4396-5446"
+          }
+        ]
+      },
+      "journalInfo": {
+        "issue": "6",
+        "volume": "46",
+        "journalIssueId": 4274120,
+        "dateOfPublication": "2026 Nov",
+        "monthOfPublication": 11,
+        "yearOfPublication": 2026,
+        "journal": {
+          "medlineAbbreviation": "Clin Physiol Funct Imaging",
+          "title": "Clinical physiology and functional imaging",
+          "essn": "1475-097X",
+          "issn": "1475-0961",
+          "nlmid": "101137604",
+          "isoabbreviation": "Clin Physiol Funct Imaging"
+        },
+        "printPublicationDate": "2026-11-01"
+      },
+      "pubYear": "2026",
+      "pageInfo": "e70094",
+      "abstractText": "Cardiovascular reserve represents the integrated physiological capacity of the cardiovascular system to maintain tissue perfusion during increasing physiological stress. Although reserve has long been recognized conceptually, its direct assessment remains challenging. No universally accepted definition or gold-standard measure of cardiovascular reserve currently exists. Nevertheless, if cardiovascular reserve can be estimated reliably, reserve-based monitoring could permit earlier recognition of impending circulatory deterioration before conventional physiological indicators become abnormal. Among the reserve-monitoring technologies currently under investigation, the Compensatory Reserve Metric (CRM) and the Cardiovascular Reserve Index (CVRI) represent two distinct approaches to estimating remaining cardiovascular reserve. This review examines the physiological basis of reserve-based monitoring, critically evaluates the available experimental and clinical evidence supporting CRM and CVRI, assesses their strengths and limitations and outlines priorities for future research and potential clinical applications. CRM has demonstrated strong performance in experimental haemorrhage models and remains the most extensively studied reserve-monitoring technology in low output conditions. Although evidence supporting CVRI is more limited, findings from cardiopulmonary exercise testing, haemorrhage and heat stress suggest that it may reflect progressive depletion of cardiovascular reserve across diverse forms of circulatory and physiological stress. Although seemingly promising, current evidence remains limited by small clinical cohorts, heterogeneous study designs and limited independent validation.",
+      "affiliation": "Gray Faculty of Medicine and Health Sciences, Tel Aviv University, Tel Aviv, Israel.",
+      "publicationStatus": "ppublish",
+      "language": "eng",
+      "pubModel": "Print",
+      "pubTypeList": {
+        "pubType": [
+          "review-article",
+          "Review",
+          "Journal Article"
+        ]
+      },
+      "grantsList": {
+        "grant": [
+          {
+            "agency": "None",
+            "orderIn": 0
+          }
+        ]
+      },
+      "meshHeadingList": {
+        "meshHeading": [
+          {
+            "majorTopic_YN": "Y",
+            "descriptorName": "Cardiovascular System",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "PP",
+                  "qualifierName": "physiopathology"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Animals"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Humans"
+          },
+          {
+            "majorTopic_YN": "Y",
+            "descriptorName": "Cardiovascular Diseases",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "DI",
+                  "qualifierName": "diagnosis"
+                },
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "PP",
+                  "qualifierName": "physiopathology"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Prognosis"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Predictive Value of Tests"
+          },
+          {
+            "majorTopic_YN": "Y",
+            "descriptorName": "Coronary Circulation"
+          }
+        ]
+      },
+      "keywordList": {
+        "keyword": [
+          "Shock",
+          "Haemorrhage",
+          "Cardiovascular Reserve",
+          "Physiological Reserve",
+          "Compensatory Reserve",
+          "Cardiovascular Reserve Index (Cvri)",
+          "Compensatory Reserve Metric (Crm)",
+          "Compensatory Reserve Index (Cri)"
+        ]
+      },
+      "subsetList": {
+        "subset": [
+          {
+            "code": "IM",
+            "name": "Index Medicus"
+          }
+        ]
+      },
+      "fullTextUrlList": {
+        "fullTextUrl": [
+          {
+            "availability": "Subscription required",
+            "availabilityCode": "S",
+            "documentStyle": "doi",
+            "site": "DOI",
+            "url": "https://doi.org/10.1111/cpf.70094"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "html",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC13635602"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "pdf",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC13635602?pdf=render"
+          }
+        ]
+      },
+      "isOpenAccess": "Y",
+      "inEPMC": "Y",
+      "inPMC": "Y",
+      "citedByCount": 0,
+      "hasReferences": "Y",
+      "hasTextMinedTerms": "Y",
+      "hasDbCrossReferences": "N",
+      "hasPDF": "Y",
+      "hasBook": "N",
+      "hasSuppl": "Y",
+      "hasLabsLinks": "N",
+      "hasData": "Y",
+      "license": "cc by",
+      "authMan": "N",
+      "epmcAuthMan": "N",
+      "nihAuthMan": "N",
+      "hasTMAccessionNumbers": "N",
+      "dateOfCompletion": "2026-10-05",
+      "dateOfCreation": "2026-10-05",
+      "dateOfRevision": "2026-10-07",
+      "firstPublicationDate": "2026-11-01",
+      "firstIndexDate": "2026-10-05",
+      "fullTextReceivedDate": "2026-10-06",
+      "hasEvaluations": "N"
+    },
+    {
+      "id": "41212860",
+      "source": "MED",
+      "pmid": "41212860",
+      "pmcid": "PMC12599942",
+      "fullTextIdList": {
+        "fullTextId": [
+          "PMC12599942"
+        ]
+      },
+      "doi": "10.1371/journal.pone.0336394",
+      "title": "Multi-modal inflammatory risk modeling in post-PCI patients using behavioral and physiologic data.",
+      "authorString": "Kim S.",
+      "authorList": {
+        "author": [
+          {
+            "fullName": "Kim S",
+            "lastName": "Kim",
+            "firstName": "Sanghee",
+            "initials": "S",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0001-7331-5247"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "College of Nursing, Keimyung University, Daegu, Republic of Korea."
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "authorIdList": {
+        "authorId": [
+          {
+            "type": "ORCID",
+            "value": "0000-0001-7331-5247"
+          }
+        ]
+      },
+      "dataLinksTagsList": {
+        "dataLinkstag": [
+          "altmetrics"
+        ]
+      },
+      "journalInfo": {
+        "issue": "11",
+        "volume": "20",
+        "journalIssueId": 4041491,
+        "dateOfPublication": "2025 ",
+        "monthOfPublication": 0,
+        "yearOfPublication": 2025,
+        "journal": {
+          "medlineAbbreviation": "PLoS One",
+          "title": "PloS one",
+          "essn": "1932-6203",
+          "issn": "1932-6203",
+          "nlmid": "101285081",
+          "isoabbreviation": "PLoS One"
+        },
+        "printPublicationDate": "2025-01-01"
+      },
+      "pubYear": "2025",
+      "pageInfo": "e0336394",
+      "abstractText": "<h4>Background</h4>Persistent low-grade inflammation following percutaneous coronary intervention (PCI) is a known contributor to major adverse cardiovascular events (MACE). While biomarkers such as high-sensitivity C-reactive protein (hs-CRP) are routinely assessed, the predictive role of behavioral factors derived from wearable devices remains underutilized.<h4>Aim</h4>This study aimed to develop and validate a multimodal predictive model integrating wearable-derived behavioral data and physiologic biomarkers to assess sustained inflammatory risk in post-PCI patients.<h4>Methods</h4>In this prospective observational study, data from 312 adult patients who underwent PCI between January 2022 and December 2024 were analyzed. Data sources included electronic health records, blood-based inflammatory markers (hs-CRP, IL-6, NLR), and continuous wearable-based lifelog variables (step count, sleep efficiency, HRV, SpO\u2082) collected for up to 6 months. Four machine learning approaches-including logistic regression, random forest, LSTM, and Transformer-were compared for predicting \u22651.0\u2009mg/L reduction in hs-CRP. SHAP and attention weight analyses were used to assess feature importance and model interpretability.<h4>Results</h4>Participants with improved inflammation (59.3%) demonstrated significantly higher step count (8,050 vs. 6,140 steps/day), sleep efficiency (87.1% vs. 78.2%), HRV (64.7 vs. 51.1\u2009ms), and SpO\u2082 (97.1% vs. 95.2%) compared to non-responders (all p\u2009<\u20090.001). The Transformer model yielded the best performance (AUC 0.88, F1-score 0.81), outperforming other models. SHAP results confirmed the strong predictive contribution of modifiable behavioral features.<h4>Conclusions</h4>Multimodal integration of wearable-informed behavioral and physiologic data enhances the prediction of inflammatory outcomes after PCI. The strong association of behavioral metrics with inflammation supports the development of patient-centered, self-regulatory interventions for long-term cardiovascular risk management.",
+      "affiliation": "College of Nursing, Keimyung University, Daegu, Republic of Korea.",
+      "publicationStatus": "epublish",
+      "language": "eng",
+      "pubModel": "Electronic-eCollection",
+      "pubTypeList": {
+        "pubType": [
+          "Research Support, Non-U.S. Gov't",
+          "research-article",
+          "Journal Article",
+          "Observational Study"
+        ]
+      },
+      "meshHeadingList": {
+        "meshHeading": [
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Humans"
+          },
+          {
+            "majorTopic_YN": "Y",
+            "descriptorName": "Inflammation",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "BL",
+                  "qualifierName": "blood"
+                },
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "ET",
+                  "qualifierName": "etiology"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "C-Reactive Protein",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "AN",
+                  "qualifierName": "analysis"
+                },
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "ME",
+                  "qualifierName": "metabolism"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Risk Factors"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Prospective Studies"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Aged"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Middle Aged"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Female"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Male"
+          },
+          {
+            "majorTopic_YN": "Y",
+            "descriptorName": "Percutaneous Coronary Intervention",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "AE",
+                  "qualifierName": "adverse effects"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Biomarkers",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "BL",
+                  "qualifierName": "blood"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Machine Learning"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Wearable Electronic Devices"
+          }
+        ]
+      },
+      "chemicalList": {
+        "chemical": [
+          {
+            "name": "C-Reactive Protein",
+            "registryNumber": "9007-41-4"
+          },
+          {
+            "name": "Biomarkers",
+            "registryNumber": "0"
+          }
+        ]
+      },
+      "subsetList": {
+        "subset": [
+          {
+            "code": "IM",
+            "name": "Index Medicus"
+          }
+        ]
+      },
+      "fullTextUrlList": {
+        "fullTextUrl": [
+          {
+            "availability": "Subscription required",
+            "availabilityCode": "S",
+            "documentStyle": "doi",
+            "site": "DOI",
+            "url": "https://doi.org/10.1371/journal.pone.0336394"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "html",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC12599942"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "pdf",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC12599942?pdf=render"
+          }
+        ]
+      },
+      "isOpenAccess": "Y",
+      "inEPMC": "Y",
+      "inPMC": "Y",
+      "citedByCount": 1,
+      "hasReferences": "Y",
+      "hasTextMinedTerms": "Y",
+      "hasDbCrossReferences": "N",
+      "hasPDF": "Y",
+      "hasBook": "N",
+      "hasSuppl": "N",
+      "hasLabsLinks": "Y",
+      "hasData": "N",
+      "license": "cc by",
+      "authMan": "N",
+      "epmcAuthMan": "N",
+      "nihAuthMan": "N",
+      "hasTMAccessionNumbers": "N",
+      "dateOfCompletion": "2025-11-12",
+      "dateOfCreation": "2025-11-10",
+      "dateOfRevision": "2026-11-04",
+      "electronicPublicationDate": "2025-11-10",
+      "firstPublicationDate": "2025-11-10",
+      "firstIndexDate": "2025-11-10",
+      "fullTextReceivedDate": "2025-12-04",
+      "hasEvaluations": "N"
+    },
+    {
+      "id": "37914788",
+      "source": "MED",
+      "pmid": "37914788",
+      "pmcid": "PMC10620210",
+      "fullTextIdList": {
+        "fullTextId": [
+          "PMC10620210"
+        ]
+      },
+      "doi": "10.1038/s41598-023-46113-z",
+      "title": "Entropy in scalp EEG can be used as a preimplantation marker for VNS efficacy.",
+      "authorString": "Sklenarova B, Chladek J, Macek M, Brazdil M, Chrastina J, Jurkova T, Burilova P, Plesinger F, Zatloukalova E, Dolezalova I.",
+      "authorList": {
+        "author": [
+          {
+            "fullName": "Sklenarova B",
+            "lastName": "Sklenarova",
+            "firstName": "B",
+            "initials": "B",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Brno Epilepsy Center, First Department of Neurology, Member of ERN-Epicar, St. Anne's University Hospital and Faculty of Medicine, Masaryk University, Peka\u0159sk\u00e1 53, 602 00, Brno, Czech Republic."
+                },
+                {
+                  "affiliation": "International Clinical Research Center, St. Anne's University Hospital, Brno, Czech Republic."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Chladek J",
+            "lastName": "Chladek",
+            "firstName": "J",
+            "initials": "J",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0002-9500-0657"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Brno Epilepsy Center, First Department of Neurology, Member of ERN-Epicar, St. Anne's University Hospital and Faculty of Medicine, Masaryk University, Peka\u0159sk\u00e1 53, 602 00, Brno, Czech Republic."
+                },
+                {
+                  "affiliation": "Institute of Scientific Instruments, Czech Academy of Sciences, Brno, Czech Republic."
+                },
+                {
+                  "affiliation": "Behavioral and Social Neuroscience Research Group, CEITEC-Central European Institute of Technology, Masaryk University, Brno, Czech Republic."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Macek M",
+            "lastName": "Macek",
+            "firstName": "M",
+            "initials": "M",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0002-2735-7531"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Institute of Scientific Instruments, Czech Academy of Sciences, Brno, Czech Republic."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Brazdil M",
+            "lastName": "Brazdil",
+            "firstName": "M",
+            "initials": "M",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Brno Epilepsy Center, First Department of Neurology, Member of ERN-Epicar, St. Anne's University Hospital and Faculty of Medicine, Masaryk University, Peka\u0159sk\u00e1 53, 602 00, Brno, Czech Republic."
+                },
+                {
+                  "affiliation": "Behavioral and Social Neuroscience Research Group, CEITEC-Central European Institute of Technology, Masaryk University, Brno, Czech Republic."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Chrastina J",
+            "lastName": "Chrastina",
+            "firstName": "J",
+            "initials": "J",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Brno Epilepsy Center, Department of Neurosurgery, St. Anne's University Hospital and Masaryk University, Brno, Czech Republic."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Jurkova T",
+            "lastName": "Jurkova",
+            "firstName": "T",
+            "initials": "T",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Institute of Biostatistics and Analyses, Faculty of Medicine, Masaryk University, Brno, Czech Republic."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Burilova P",
+            "lastName": "Burilova",
+            "firstName": "P",
+            "initials": "P",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Health Sciences, Faculty of Medicine, Masaryk University, Brno, Czech Republic."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Plesinger F",
+            "lastName": "Plesinger",
+            "firstName": "F",
+            "initials": "F",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Institute of Scientific Instruments, Czech Academy of Sciences, Brno, Czech Republic."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Zatloukalova E",
+            "lastName": "Zatloukalova",
+            "firstName": "E",
+            "initials": "E",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0003-4364-532X"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Brno Epilepsy Center, First Department of Neurology, Member of ERN-Epicar, St. Anne's University Hospital and Faculty of Medicine, Masaryk University, Peka\u0159sk\u00e1 53, 602 00, Brno, Czech Republic."
+                },
+                {
+                  "affiliation": "International Clinical Research Center, St. Anne's University Hospital, Brno, Czech Republic."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Dolezalova I",
+            "lastName": "Dolezalova",
+            "firstName": "I",
+            "initials": "I",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Brno Epilepsy Center, First Department of Neurology, Member of ERN-Epicar, St. Anne's University Hospital and Faculty of Medicine, Masaryk University, Peka\u0159sk\u00e1 53, 602 00, Brno, Czech Republic. Irena.dolezalova@fnusa.cz."
+                },
+                {
+                  "affiliation": "International Clinical Research Center, St. Anne's University Hospital, Brno, Czech Republic. Irena.dolezalova@fnusa.cz."
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "authorIdList": {
+        "authorId": [
+          {
+            "type": "ORCID",
+            "value": "0000-0002-2735-7531"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0002-9500-0657"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0003-4364-532X"
+          }
+        ]
+      },
+      "dataLinksTagsList": {
+        "dataLinkstag": [
+          "supporting_data"
+        ]
+      },
+      "journalInfo": {
+        "issue": "1",
+        "volume": "13",
+        "journalIssueId": 3656691,
+        "dateOfPublication": "2023 Nov",
+        "monthOfPublication": 11,
+        "yearOfPublication": 2023,
+        "journal": {
+          "medlineAbbreviation": "Sci Rep",
+          "title": "Scientific reports",
+          "essn": "2045-2322",
+          "issn": "2045-2322",
+          "nlmid": "101563288",
+          "isoabbreviation": "Sci Rep"
+        },
+        "printPublicationDate": "2023-11-01"
+      },
+      "pubYear": "2023",
+      "pageInfo": "18849",
+      "abstractText": "Vagus nerve stimulation (VNS) is a therapeutic option in drug-resistant epilepsy. VNS leads to\u2009\u2265\u200950% seizure reduction in 50 to 60% of patients, termed \"responders\". The remaining 40 to 50% of patients, \"non-responders\", exhibit seizure reduction\u2009<\u200950%. Our work aims to differentiate between these two patient groups in preimplantation EEG analysis by employing several Entropy methods. We identified 59 drug-resistant epilepsy patients treated with VNS. We established their response to VNS in terms of responders and non-responders. A preimplantation EEG with eyes open/closed, photic stimulation, and hyperventilation was found for each patient. The EEG was segmented into eight time intervals within four standard frequency bands. In all, 32 EEG segments were obtained. Seven Entropy methods were calculated for all segments. Subsequently, VNS responders and non-responders were compared using individual Entropy methods. VNS responders and non-responders differed significantly in all Entropy methods except Approximate Entropy. Spectral Entropy revealed the highest number of EEG segments differentiating between responders and non-responders. The most useful frequency band distinguishing responders and non-responders was the alpha frequency, and the most helpful time interval was hyperventilation and rest 4 (the end of EEG recording).",
+      "affiliation": "Brno Epilepsy Center, First Department of Neurology, Member of ERN-Epicar, St. Anne's University Hospital and Faculty of Medicine, Masaryk University, Peka\u0159sk\u00e1 53, 602 00, Brno, Czech Republic.",
+      "publicationStatus": "epublish",
+      "language": "eng",
+      "pubModel": "Electronic",
+      "pubTypeList": {
+        "pubType": [
+          "Research Support, Non-U.S. Gov't",
+          "research-article",
+          "Journal Article"
+        ]
+      },
+      "meshHeadingList": {
+        "meshHeading": [
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Scalp"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Vagus Nerve"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Humans"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Hyperventilation"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Seizures"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Electroencephalography"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Treatment Outcome"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Entropy"
+          },
+          {
+            "majorTopic_YN": "Y",
+            "descriptorName": "Vagus Nerve Stimulation",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "MT",
+                  "qualifierName": "methods"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "Y",
+            "descriptorName": "Drug Resistant Epilepsy",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "TH",
+                  "qualifierName": "therapy"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "subsetList": {
+        "subset": [
+          {
+            "code": "IM",
+            "name": "Index Medicus"
+          }
+        ]
+      },
+      "fullTextUrlList": {
+        "fullTextUrl": [
+          {
+            "availability": "Subscription required",
+            "availabilityCode": "S",
+            "documentStyle": "doi",
+            "site": "DOI",
+            "url": "https://doi.org/10.1038/s41598-023-46113-z"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "html",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC10620210"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "pdf",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC10620210?pdf=render"
+          }
+        ]
+      },
+      "commentCorrectionList": {
+        "commentCorrection": [
+          {
+            "source": "PPR",
+            "id": "PPR708558",
+            "type": "Preprint in",
+            "note": "CrossRef Pre-print loader",
+            "orderIn": 10002
+          }
+        ]
+      },
+      "isOpenAccess": "Y",
+      "inEPMC": "Y",
+      "inPMC": "Y",
+      "citedByCount": 8,
+      "hasReferences": "Y",
+      "hasTextMinedTerms": "Y",
+      "hasDbCrossReferences": "N",
+      "hasPDF": "Y",
+      "hasBook": "N",
+      "hasSuppl": "Y",
+      "hasLabsLinks": "Y",
+      "hasData": "Y",
+      "license": "cc by",
+      "authMan": "N",
+      "epmcAuthMan": "N",
+      "nihAuthMan": "N",
+      "hasTMAccessionNumbers": "Y",
+      "tmAccessionTypeList": {
+        "accessionType": [
+          "doi"
+        ]
+      },
+      "dateOfCompletion": "2023-11-03",
+      "dateOfCreation": "2023-11-02",
+      "dateOfRevision": "2023-11-08",
+      "electronicPublicationDate": "2023-11-01",
+      "firstPublicationDate": "2023-11-01",
+      "firstIndexDate": "2023-11-02",
+      "fullTextReceivedDate": "2023-11-04",
+      "hasEvaluations": "N"
+    },
+    {
+      "id": "36551056",
+      "source": "MED",
+      "pmid": "36551056",
+      "pmcid": "PMC9775447",
+      "fullTextIdList": {
+        "fullTextId": [
+          "PMC9775447"
+        ]
+      },
+      "doi": "10.3390/bios12121089",
+      "title": "Information-Based Similarity of Ordinal Pattern Sequences as a Novel Descriptor in Obstructive Sleep Apnea Screening Based on Wearable Photoplethysmography Bracelets.",
+      "authorString": "Chen M, Wu S, Chen T, Wang C, Liu G.",
+      "authorList": {
+        "author": [
+          {
+            "fullName": "Chen M",
+            "lastName": "Chen",
+            "firstName": "Mingjing",
+            "initials": "M",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "School of Biomedical Engineering, Sun Yat-Sen University, Shenzhen 518107, China."
+                },
+                {
+                  "affiliation": "Alfred E. Mann Department of Biomedical Engineering, University of Southern California, Los Angeles, CA 90089-1112, USA."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Wu S",
+            "lastName": "Wu",
+            "firstName": "Shan",
+            "initials": "S",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "School of Biomedical Engineering, Sun Yat-Sen University, Shenzhen 518107, China."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Chen T",
+            "lastName": "Chen",
+            "firstName": "Tian",
+            "initials": "T",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0002-2978-2224"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "School of Biomedical Engineering, Sun Yat-Sen University, Shenzhen 518107, China."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Wang C",
+            "lastName": "Wang",
+            "firstName": "Changhong",
+            "initials": "C",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "School of Biomedical Engineering, Sun Yat-Sen University, Shenzhen 518107, China."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Liu G",
+            "lastName": "Liu",
+            "firstName": "Guanzheng",
+            "initials": "G",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0002-3692-0314"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "School of Biomedical Engineering, Sun Yat-Sen University, Shenzhen 518107, China."
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "authorIdList": {
+        "authorId": [
+          {
+            "type": "ORCID",
+            "value": "0000-0002-2978-2224"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0002-3692-0314"
+          }
+        ]
+      },
+      "dataLinksTagsList": {
+        "dataLinkstag": [
+          "supporting_data"
+        ]
+      },
+      "journalInfo": {
+        "issue": "12",
+        "volume": "12",
+        "journalIssueId": 3477687,
+        "dateOfPublication": "2022 Nov",
+        "monthOfPublication": 11,
+        "yearOfPublication": 2022,
+        "journal": {
+          "medlineAbbreviation": "Biosensors (Basel)",
+          "title": "Biosensors",
+          "essn": "2079-6374",
+          "issn": "2079-6374",
+          "nlmid": "101609191",
+          "isoabbreviation": "Biosensors (Basel)"
+        },
+        "printPublicationDate": "2022-11-01"
+      },
+      "pubYear": "2022",
+      "pageInfo": "1089",
+      "abstractText": "Obstructive sleep apnea (OSA) is a common respiratory disorder associated with autonomic nervous system (ANS) dysfunction, resulting in abnormal heart rate variability (HRV). Capable of acquiring heart rate (HR) information with more convenience, wearable photoplethysmography (PPG) bracelets are proven to be a potential surrogate for electrocardiogram (ECG)-based devices. Meanwhile, bracelet-type PPG has been heavily marketed and widely accepted. This study aims to investigate the algorithm that can identify OSA with wearable devices. The information-based similarity of ordinal pattern sequences (OP_IBS), which is a modified version of the information-based similarity (IBS), has been proposed as a novel index to detect OSA based on wearable PPG signals. A total of 92 PPG recordings (29 normal subjects, 39 mild-moderate OSA subjects and 24 severe OSA subjects) were included in this study. OP_IBS along with classical indices were calculated. For severe OSA detection, the accuracy of OP_IBS was 85.9%, much higher than that of the low-frequency power to high-frequency power ratio (70.7%). The combination of OP_IBS, IBS, CV and LF/HF can achieve 91.3% accuracy, 91.0% sensitivity and 91.5% specificity. The performance of OP_IBS is significantly improved compared with our previous study based on the same database with the IBS method. In the Physionet database, OP_IBS also performed exceptionally well with an accuracy of 91.7%. This research shows that the OP_IBS method can access the HR dynamics of OSA subjects and help diagnose OSA in clinical environments.",
+      "affiliation": "School of Biomedical Engineering, Sun Yat-Sen University, Shenzhen 518107, China.",
+      "publicationStatus": "epublish",
+      "language": "eng",
+      "pubModel": "Electronic",
+      "pubTypeList": {
+        "pubType": [
+          "research-article",
+          "Journal Article"
+        ]
+      },
+      "grantsList": {
+        "grant": [
+          {
+            "agency": "Shenzhen Science and Technology Plan for fundamental research",
+            "grantId": "2021A1515110029",
+            "orderIn": 0
+          },
+          {
+            "agency": "the Guangdong Basic and Applied Basic Research Foundation",
+            "grantId": "2020A1515010701",
+            "orderIn": 0
+          },
+          {
+            "agency": "Shenzhen Science and Technology Plan for fundamental research",
+            "grantId": "JCY20190807162003696",
+            "orderIn": 0
+          },
+          {
+            "agency": "Shenzhen Science and Technology Plan for fundamental research",
+            "grantId": "2020A1515010701",
+            "orderIn": 0
+          },
+          {
+            "agency": "the Shenzhen Science and Technology Plan for fundamental research",
+            "grantId": "JCY20190807162003696",
+            "orderIn": 0
+          },
+          {
+            "agency": "Guangdong Basic and Applied Basic Research Foundation",
+            "grantId": "JCY20190807162003696",
+            "orderIn": 0
+          },
+          {
+            "agency": "the Shenzhen Science and Technology Plan for fundamental research",
+            "grantId": "JCYJ20180307153213863",
+            "orderIn": 0
+          },
+          {
+            "agency": "Guangdong Basic and Applied Basic Research Foundation",
+            "grantId": "2020A1515010701",
+            "orderIn": 0
+          },
+          {
+            "agency": "Guangdong Basic and Applied Basic Research Foundation",
+            "grantId": "2021A1515110029",
+            "orderIn": 0
+          }
+        ]
+      },
+      "meshHeadingList": {
+        "meshHeading": [
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Humans"
+          },
+          {
+            "majorTopic_YN": "Y",
+            "descriptorName": "Sleep Apnea, Obstructive",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "DI",
+                  "qualifierName": "diagnosis"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Photoplethysmography",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "MT",
+                  "qualifierName": "methods"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Heart Rate",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "PH",
+                  "qualifierName": "physiology"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "Y",
+            "descriptorName": "Wearable Electronic Devices"
+          }
+        ]
+      },
+      "keywordList": {
+        "keyword": [
+          "Obstructive Sleep Apnea (Osa)",
+          "Photoplethysmography (Ppg)",
+          "Wearable Bracelets",
+          "Information-Based Similarity Of Ordinal Pattern Sequences (Op_Ibs)"
+        ]
+      },
+      "subsetList": {
+        "subset": [
+          {
+            "code": "IM",
+            "name": "Index Medicus"
+          }
+        ]
+      },
+      "fullTextUrlList": {
+        "fullTextUrl": [
+          {
+            "availability": "Subscription required",
+            "availabilityCode": "S",
+            "documentStyle": "doi",
+            "site": "DOI",
+            "url": "https://doi.org/10.3390/bios12121089"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "html",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC9775447"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "pdf",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC9775447?pdf=render"
+          }
+        ]
+      },
+      "isOpenAccess": "Y",
+      "inEPMC": "Y",
+      "inPMC": "Y",
+      "citedByCount": 4,
+      "hasReferences": "Y",
+      "hasTextMinedTerms": "Y",
+      "hasDbCrossReferences": "N",
+      "hasPDF": "Y",
+      "hasBook": "N",
+      "hasSuppl": "N",
+      "hasLabsLinks": "N",
+      "hasData": "Y",
+      "license": "cc by",
+      "authMan": "N",
+      "epmcAuthMan": "N",
+      "nihAuthMan": "N",
+      "hasTMAccessionNumbers": "Y",
+      "tmAccessionTypeList": {
+        "accessionType": [
+          "doi"
+        ]
+      },
+      "dateOfCompletion": "2023-09-14",
+      "dateOfCreation": "2022-12-23",
+      "dateOfRevision": "2023-09-14",
+      "electronicPublicationDate": "2022-11-28",
+      "firstPublicationDate": "2022-11-28",
+      "firstIndexDate": "2022-12-25",
+      "fullTextReceivedDate": "2022-12-24",
+      "hasEvaluations": "N"
+    },
+    {
+      "id": "35880142",
+      "source": "MED",
+      "pmid": "35880142",
+      "pmcid": "PMC9307944",
+      "fullTextIdList": {
+        "fullTextId": [
+          "PMC9307944"
+        ]
+      },
+      "doi": "10.1016/j.mex.2022.101782",
+      "title": "Comprehensive HRV estimation pipeline in Python using Neurokit2: Application to sleep physiology.",
+      "authorString": "Frasch MG.",
+      "authorList": {
+        "author": [
+          {
+            "fullName": "Frasch MG",
+            "lastName": "Frasch",
+            "firstName": "Martin G",
+            "initials": "MG",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0003-3159-6321"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "University of Washington, Seattle, WA, United States of America."
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "authorIdList": {
+        "authorId": [
+          {
+            "type": "ORCID",
+            "value": "0000-0003-3159-6321"
+          }
+        ]
+      },
+      "dataLinksTagsList": {
+        "dataLinkstag": [
+          "altmetrics",
+          "supporting_data"
+        ]
+      },
+      "journalInfo": {
+        "volume": "9",
+        "journalIssueId": 3282433,
+        "dateOfPublication": "2022 ",
+        "monthOfPublication": 0,
+        "yearOfPublication": 2022,
+        "journal": {
+          "medlineAbbreviation": "MethodsX",
+          "title": "MethodsX",
+          "essn": "2215-0161",
+          "issn": "2215-0161",
+          "nlmid": "101639829",
+          "isoabbreviation": "MethodsX"
+        },
+        "printPublicationDate": "2022-01-01"
+      },
+      "pubYear": "2022",
+      "pageInfo": "101782",
+      "abstractText": "NeuroKit2 is a Python Toolbox for Neurophysiological Signal Processing. The presented method is an adaptation of NeuroKit2 to simplify and automate computation of the various mathematical estimates of heart rate variability (HRV) or similar time series. By default, the present approach accepts as input electrocardiogram's R-R intervals (RRIs) or peak times, i.e., timestamp of each consecutive R peak, but the RRIs or peak times can also stem from other biosensors such as photoplethysmography (PPGs) or represent more general kinds of biological or non-biological time series oscillations. The data may be derived from a single or several sources such as conventional univariate heart rate time series or intermittently weakly coupled fetal and maternal heart rate data. The method describes preprocessing and computation of an output of 124 HRV measures including measures with a dynamic, time-series-specific optimal time delay-based complexity estimation with a user-definable time window length. I also provide an additional layer of HRV estimation looking at the temporal fluctuations of the HRV estimates themselves, an approach not yet widely used in the field, yet showing promise (doi: 10.3389/fphys.2017.01112). To demonstrate the application of the methodology, I present an approach to studying the dynamic relationships between sleep state architecture and multi-dimensional HRV metrics in 31 subjects. NeuroKit2's documentation is extensive. Here, I attempted to simplify things summarizing all you need to produce the most extensive HRV estimation output available to date as open source and all in one place. The presented Jupyter notebooks allow the user to run HRV analyses quickly and at scale on univariate or multivariate time-series data. I gratefully acknowledge the excellent support from the NeuroKit team.\u2022Univariate or multivariate time series input; ingestion, preprocessing, and computation of 124 HRV metrics.\u2022Estimation of intra- and inter-individual higher order temporal fluctuations of HRV metrics.\u2022Application to a sleep dataset recorded using Apple Watch and expert sleep labeling.",
+      "affiliation": "University of Washington, Seattle, WA, United States of America.",
+      "publicationStatus": "epublish",
+      "language": "eng",
+      "pubModel": "Electronic-eCollection",
+      "pubTypeList": {
+        "pubType": [
+          "research-article",
+          "Journal Article"
+        ]
+      },
+      "keywordList": {
+        "keyword": [
+          "heart rate variability",
+          "Biological Oscillations",
+          "Higher Order Time Series Property Estimation",
+          "Reproducible, Tunable Hrv Computation"
+        ]
+      },
+      "fullTextUrlList": {
+        "fullTextUrl": [
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "doi",
+            "site": "Unpaywall",
+            "url": "https://doi.org/10.1016/j.mex.2022.101782"
+          },
+          {
+            "availability": "Subscription required",
+            "availabilityCode": "S",
+            "documentStyle": "doi",
+            "site": "DOI",
+            "url": "https://doi.org/10.1016/j.mex.2022.101782"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "html",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC9307944"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "pdf",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC9307944?pdf=render"
+          }
+        ]
+      },
+      "isOpenAccess": "Y",
+      "inEPMC": "Y",
+      "inPMC": "Y",
+      "citedByCount": 14,
+      "hasReferences": "Y",
+      "hasTextMinedTerms": "Y",
+      "hasDbCrossReferences": "N",
+      "hasPDF": "Y",
+      "hasBook": "N",
+      "hasSuppl": "N",
+      "hasLabsLinks": "Y",
+      "hasData": "Y",
+      "license": "cc by",
+      "authMan": "N",
+      "epmcAuthMan": "N",
+      "nihAuthMan": "N",
+      "hasTMAccessionNumbers": "Y",
+      "tmAccessionTypeList": {
+        "accessionType": [
+          "doi"
+        ]
+      },
+      "dateOfCreation": "2022-07-26",
+      "dateOfRevision": "2024-09-01",
+      "electronicPublicationDate": "2022-07-14",
+      "firstPublicationDate": "2022-07-14",
+      "firstIndexDate": "2022-07-26",
+      "fullTextReceivedDate": "2022-07-25",
+      "hasEvaluations": "N"
+    },
+    {
+      "id": "39738154",
+      "source": "MED",
+      "pmid": "39738154",
+      "pmcid": "PMC11685601",
+      "fullTextIdList": {
+        "fullTextId": [
+          "PMC11685601"
+        ]
+      },
+      "doi": "10.1038/s41598-024-79728-x",
+      "title": "Heart rate dynamics for cognitive load estimation in a driving simulation task.",
+      "authorString": "Arutyunova KR, Bakhchina AV, Konovalov DI, Margaryan M, Filimonov AV, Shishalov IS.",
+      "authorList": {
+        "author": [
+          {
+            "fullName": "Arutyunova KR",
+            "lastName": "Arutyunova",
+            "firstName": "Karina Rollandovna",
+            "initials": "KR",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0003-3056-5670"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Harman International, HarmanX Neurosense, 30001 Cabot Dr, Novi, MI, 48377, USA. karina.arutyunova@harman.com."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Bakhchina AV",
+            "lastName": "Bakhchina",
+            "firstName": "Anastasiia Vladimirovna",
+            "initials": "AV",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Harman International, HarmanX Neurosense, 30001 Cabot Dr, Novi, MI, 48377, USA."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Konovalov DI",
+            "lastName": "Konovalov",
+            "firstName": "Daniil Igorevich",
+            "initials": "DI",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Harman International, HarmanX Neurosense, 30001 Cabot Dr, Novi, MI, 48377, USA."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Margaryan M",
+            "lastName": "Margaryan",
+            "firstName": "Mane",
+            "initials": "M",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Harman International, HarmanX Neurosense, 30001 Cabot Dr, Novi, MI, 48377, USA."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Filimonov AV",
+            "lastName": "Filimonov",
+            "firstName": "Andrei Viktorovich",
+            "initials": "AV",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Harman International, HarmanX Neurosense, 30001 Cabot Dr, Novi, MI, 48377, USA."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Shishalov IS",
+            "lastName": "Shishalov",
+            "firstName": "Ivan Sergeevich",
+            "initials": "IS",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Harman International, HarmanX Neurosense, 30001 Cabot Dr, Novi, MI, 48377, USA."
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "authorIdList": {
+        "authorId": [
+          {
+            "type": "ORCID",
+            "value": "0000-0003-3056-5670"
+          }
+        ]
+      },
+      "dataLinksTagsList": {
+        "dataLinkstag": [
+          "altmetrics",
+          "supporting_data"
+        ]
+      },
+      "journalInfo": {
+        "issue": "1",
+        "volume": "14",
+        "journalIssueId": 3862029,
+        "dateOfPublication": "2024 Dec",
+        "monthOfPublication": 12,
+        "yearOfPublication": 2024,
+        "journal": {
+          "medlineAbbreviation": "Sci Rep",
+          "title": "Scientific reports",
+          "essn": "2045-2322",
+          "issn": "2045-2322",
+          "nlmid": "101563288",
+          "isoabbreviation": "Sci Rep"
+        },
+        "printPublicationDate": "2024-12-01"
+      },
+      "pubYear": "2024",
+      "pageInfo": "31656",
+      "abstractText": "Cognitive load (CL) is one of the leading factors moderating states and performance among drivers. Heavily increased CL may contribute to the development of mental stress. Averaged heart rate (HR) and heart rate variability (HRV) indices are shown to reflect CL levels in different tasks. The aim of this large-scale study was to explore how accurately HR and HRV metrics can differentiate between varying CL conditions during driving. Participants (N\u2009=\u2009892, 44% female, from 18 to 79 years old) performed simulated driving in highway and urban scenarios. The n-back task was used as a mental distraction to further increase CL. The results have shown that increased CL was accompanied by higher HR, lower HRV, as measured by RMSSD, and higher HR complexity, as measured by permutation entropy. HR displayed the highest accuracy in discriminating between short windows (30\u00a0s) of different CL conditions, particularly highway versus urban driving and mental distraction during highway driving. We found gender and age effects on discriminative accuracy of HR and HRV metrics which were related to subjective ratings of CL. These results illustrate that HR and HRV indices provide a valid source for applications in the field of CL monitoring and mental stress detection.",
+      "affiliation": "Harman International, HarmanX Neurosense, 30001 Cabot Dr, Novi, MI, 48377, USA. karina.arutyunova@harman.com.",
+      "publicationStatus": "epublish",
+      "language": "eng",
+      "pubModel": "Electronic",
+      "pubTypeList": {
+        "pubType": [
+          "Research Support, Non-U.S. Gov't",
+          "research-article",
+          "Journal Article"
+        ]
+      },
+      "meshHeadingList": {
+        "meshHeading": [
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Humans"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Stress, Psychological",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "PP",
+                  "qualifierName": "physiopathology"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "Y",
+            "descriptorName": "Cognition",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "PH",
+                  "qualifierName": "physiology"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "Y",
+            "descriptorName": "Heart Rate",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "PH",
+                  "qualifierName": "physiology"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "Y",
+            "descriptorName": "Automobile Driving",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "PX",
+                  "qualifierName": "psychology"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Computer Simulation"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Adolescent"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Adult"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Aged"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Middle Aged"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Female"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Male"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Young Adult"
+          }
+        ]
+      },
+      "keywordList": {
+        "keyword": [
+          "Heart rate",
+          "heart rate variability",
+          "Mental Stress",
+          "Cognitive Load",
+          "Driving Simulation"
+        ]
+      },
+      "subsetList": {
+        "subset": [
+          {
+            "code": "IM",
+            "name": "Index Medicus"
+          }
+        ]
+      },
+      "fullTextUrlList": {
+        "fullTextUrl": [
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "pdf",
+            "site": "Unpaywall",
+            "url": "https://www.nature.com/articles/s41598-024-79728-x.pdf"
+          },
+          {
+            "availability": "Subscription required",
+            "availabilityCode": "S",
+            "documentStyle": "doi",
+            "site": "DOI",
+            "url": "https://doi.org/10.1038/s41598-024-79728-x"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "html",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC11685601"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "pdf",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC11685601?pdf=render"
+          }
+        ]
+      },
+      "isOpenAccess": "Y",
+      "inEPMC": "Y",
+      "inPMC": "Y",
+      "citedByCount": 11,
+      "hasReferences": "Y",
+      "hasTextMinedTerms": "Y",
+      "hasDbCrossReferences": "N",
+      "hasPDF": "Y",
+      "hasBook": "N",
+      "hasSuppl": "Y",
+      "hasLabsLinks": "Y",
+      "hasData": "Y",
+      "license": "cc by-nc-nd",
+      "authMan": "N",
+      "epmcAuthMan": "N",
+      "nihAuthMan": "N",
+      "hasTMAccessionNumbers": "N",
+      "dateOfCompletion": "2024-12-31",
+      "dateOfCreation": "2024-12-31",
+      "dateOfRevision": "2025-03-24",
+      "electronicPublicationDate": "2024-12-30",
+      "firstPublicationDate": "2024-12-30",
+      "firstIndexDate": "2025-01-01",
+      "fullTextReceivedDate": "2025-11-29",
+      "hasEvaluations": "N"
+    },
+    {
+      "id": "42779437",
+      "source": "MED",
+      "pmid": "42779437",
+      "pmcid": "PMC13601893",
+      "fullTextIdList": {
+        "fullTextId": [
+          "PMC13601893"
+        ]
+      },
+      "doi": "10.1098/rstb.2026.0004",
+      "title": "Mutual positive engagement with mother is uniquely associated with increases in human infant heart rate variability.",
+      "authorString": "Abney DH, Sheinkopf SJ, Mitsven SG, Seifer R, Lester BM, Tronick EZ, Messinger DS.",
+      "authorList": {
+        "author": [
+          {
+            "fullName": "Abney DH",
+            "lastName": "Abney",
+            "firstName": "Drew H",
+            "initials": "DH",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0003-3040-2927"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Psychology, University of Georgia , Athens, GA 30602, USA."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Sheinkopf SJ",
+            "lastName": "Sheinkopf",
+            "firstName": "Stephen J",
+            "initials": "SJ",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Thompson Center for Autism & Neurodevelopment, University of Missouri , Columbia, MO 65201, USA."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Mitsven SG",
+            "lastName": "Mitsven",
+            "firstName": "Samantha G",
+            "initials": "SG",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Psychology, University of Miami , Coral Gables, FL 33146, USA."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Seifer R",
+            "lastName": "Seifer",
+            "firstName": "Ronald",
+            "initials": "R",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Frank Porter Graham Child Development Institute, The University of North Carolina , Chapel Hill, NC 27514, USA."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Lester BM",
+            "lastName": "Lester",
+            "firstName": "Barry M",
+            "initials": "BM",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Pediatrics, The Warren Alpert School of Medicine of Brown University , Providence, RI 02903, USA."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Tronick EZ",
+            "lastName": "Tronick",
+            "firstName": "Ed Z",
+            "initials": "EZ",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "University of Massachusetts , Boston, MA 02125, USA."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Messinger DS",
+            "lastName": "Messinger",
+            "firstName": "Daniel S",
+            "initials": "DS",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0002-9551-675X"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Psychology, University of Miami , Coral Gables, FL 33146, USA."
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "authorIdList": {
+        "authorId": [
+          {
+            "type": "ORCID",
+            "value": "0000-0002-9551-675X"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0003-3040-2927"
+          }
+        ]
+      },
+      "dataLinksTagsList": {
+        "dataLinkstag": [
+          "supporting_data"
+        ]
+      },
+      "journalInfo": {
+        "issue": "1959",
+        "volume": "381",
+        "journalIssueId": 4270043,
+        "dateOfPublication": "2026 Sep",
+        "monthOfPublication": 9,
+        "yearOfPublication": 2026,
+        "journal": {
+          "medlineAbbreviation": "Philos Trans R Soc Lond B Biol Sci",
+          "title": "Philosophical transactions of the Royal Society of London. Series B, Biological sciences",
+          "essn": "1471-2970",
+          "issn": "0962-8436",
+          "nlmid": "7503623",
+          "isoabbreviation": "Philos Trans R Soc Lond B Biol Sci"
+        },
+        "printPublicationDate": "2026-09-01"
+      },
+      "pubYear": "2026",
+      "pageInfo": "20260004",
+      "abstractText": "The ability of human infants to dynamically adapt their physiological states to changing social demands is critical for the development of emotion regulation. We investigated infant parasympathetic dynamics related to emotion regulation-changes in respiratory sinus arrhythmia (RSA)-using a large sample of 974 at-risk infant-mother dyads (infant age: 4 months). Infant RSA was elevated during bouts of positive engagement matching with their mothers, characterized by mutual positive engagement. Specifically, infant RSA began to increase more than 5 seconds before the onset of bouts of positive engagement matching and remained elevated for at least 4 seconds after bout onsets. These periods were substantially extended when the bouts began with positive expressions from the mother. Strikingly, there were no increases in infant RSA before or during bouts of either infant or mother solo positive engagement. Findings from these exploratory analyses suggest the possibility of bi-directional associations between ongoing social interactions and infant parasympathetic reactivity in which positive mother expressions support increases in infant RSA that in turn support prolonged infant engagement in mutual positivity. Thus, early social interaction is not simply an elicitor of infant positive expressions. Instead, mutual positive expressivity may facilitate infant neurophysiological changes that underlie emotion regulation. This article is part of the theme issue 'Mechanisms, development, phylogeny and functions of emotional expressions'.",
+      "affiliation": "Department of Psychology, University of Georgia , Athens, GA 30602, USA.",
+      "publicationStatus": "ppublish",
+      "language": "eng",
+      "pubModel": "Print",
+      "pubTypeList": {
+        "pubType": [
+          "research-article",
+          "Journal Article"
+        ]
+      },
+      "grantsList": {
+        "grant": [
+          {
+            "agency": "NICHD NIH HHS",
+            "acronym": "HD",
+            "grantId": "U10 HD021397",
+            "orderIn": 0
+          },
+          {
+            "agency": "NICHD NIH HHS",
+            "acronym": "HD",
+            "grantId": "U10 HD036790",
+            "orderIn": 0
+          },
+          {
+            "agency": "National Institute of Child Health and Human Development",
+            "grantId": "U10HD21397",
+            "orderIn": 0
+          },
+          {
+            "agency": "National Institute of Child Health and Human Development",
+            "grantId": "U10HD21385",
+            "orderIn": 0
+          },
+          {
+            "agency": "National Institute of Child Health and Human Development",
+            "grantId": "U10HD27904",
+            "orderIn": 0
+          },
+          {
+            "agency": "National Institute of Child Health and Human Development",
+            "grantId": "U10HD21415",
+            "orderIn": 0
+          },
+          {
+            "agency": "Administration on Children, Youth, and Families",
+            "orderIn": 0
+          },
+          {
+            "agency": "National Institute of Child Health and Human Development",
+            "grantId": "N01-HD-2-3159",
+            "orderIn": 0
+          },
+          {
+            "agency": "NICHD NIH HHS",
+            "acronym": "HD",
+            "grantId": "U10 HD027904",
+            "orderIn": 0
+          },
+          {
+            "agency": "NICHD NIH HHS",
+            "acronym": "HD",
+            "grantId": "U10 HD021385",
+            "orderIn": 0
+          },
+          {
+            "agency": "NIDA NIH HHS",
+            "acronym": "DA",
+            "orderIn": 0
+          },
+          {
+            "agency": "National Institute of Child Health and Human Development",
+            "grantId": "U10HD36790",
+            "orderIn": 0
+          },
+          {
+            "agency": "CSAT SAMHSA HHS",
+            "acronym": "TI",
+            "orderIn": 0
+          }
+        ]
+      },
+      "meshHeadingList": {
+        "meshHeading": [
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Humans"
+          },
+          {
+            "majorTopic_YN": "Y",
+            "descriptorName": "Mother-Child Relations"
+          },
+          {
+            "majorTopic_YN": "Y",
+            "descriptorName": "Mothers",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "PX",
+                  "qualifierName": "psychology"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "Y",
+            "descriptorName": "Heart Rate"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Infant"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Female"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Male"
+          },
+          {
+            "majorTopic_YN": "Y",
+            "descriptorName": "Respiratory Sinus Arrhythmia"
+          },
+          {
+            "majorTopic_YN": "Y",
+            "descriptorName": "Emotional Regulation"
+          },
+          {
+            "majorTopic_YN": "Y",
+            "descriptorName": "Social Interaction"
+          }
+        ]
+      },
+      "keywordList": {
+        "keyword": [
+          "heart rate variability",
+          "Emotion Regulation",
+          "Infant\u2013caregiver Interaction"
+        ]
+      },
+      "subsetList": {
+        "subset": [
+          {
+            "code": "IM",
+            "name": "Index Medicus"
+          }
+        ]
+      },
+      "fullTextUrlList": {
+        "fullTextUrl": [
+          {
+            "availability": "Subscription required",
+            "availabilityCode": "S",
+            "documentStyle": "doi",
+            "site": "DOI",
+            "url": "https://doi.org/10.1098/rstb.2026.0004"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "html",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC13601893"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "pdf",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC13601893?pdf=render"
+          }
+        ]
+      },
+      "isOpenAccess": "Y",
+      "inEPMC": "Y",
+      "inPMC": "Y",
+      "citedByCount": 2,
+      "hasReferences": "Y",
+      "hasTextMinedTerms": "Y",
+      "hasDbCrossReferences": "N",
+      "hasPDF": "Y",
+      "hasBook": "N",
+      "hasSuppl": "Y",
+      "hasLabsLinks": "N",
+      "hasData": "Y",
+      "license": "cc by",
+      "authMan": "N",
+      "epmcAuthMan": "N",
+      "nihAuthMan": "N",
+      "hasTMAccessionNumbers": "Y",
+      "tmAccessionTypeList": {
+        "accessionType": [
+          "doi"
+        ]
+      },
+      "dateOfCompletion": "2026-09-24",
+      "dateOfCreation": "2026-09-24",
+      "dateOfRevision": "2026-09-27",
+      "firstPublicationDate": "2026-09-01",
+      "firstIndexDate": "2026-09-25",
+      "fullTextReceivedDate": "2026-09-25",
+      "hasEvaluations": "N"
+    },
+    {
+      "id": "37055770",
+      "source": "MED",
+      "pmid": "37055770",
+      "pmcid": "PMC10103447",
+      "fullTextIdList": {
+        "fullTextId": [
+          "PMC10103447"
+        ]
+      },
+      "doi": "10.1186/s12938-023-01100-3",
+      "title": "Nonlinear analysis of heart rate variability signals in meditative state: a review and perspective.",
+      "authorString": "Deka B, Deka D.",
+      "authorList": {
+        "author": [
+          {
+            "fullName": "Deka B",
+            "lastName": "Deka",
+            "firstName": "Bhabesh",
+            "initials": "B",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of ECE, School of Engineering, Tezpur University, Assam, India. bdeka@tezu.ernet.in."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Deka D",
+            "lastName": "Deka",
+            "firstName": "Dipen",
+            "initials": "D",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of ECE, School of Engineering, Tezpur University, Assam, India."
+                },
+                {
+                  "affiliation": "Department of Instrumentation Engineering, Central Institute of Technology, Kokrajhar, India."
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "dataLinksTagsList": {
+        "dataLinkstag": [
+          "altmetrics",
+          "supporting_data"
+        ]
+      },
+      "journalInfo": {
+        "issue": "1",
+        "volume": "22",
+        "journalIssueId": 3535898,
+        "dateOfPublication": "2023 Apr",
+        "monthOfPublication": 4,
+        "yearOfPublication": 2023,
+        "journal": {
+          "medlineAbbreviation": "Biomed Eng Online",
+          "title": "Biomedical engineering online",
+          "essn": "1475-925X",
+          "issn": "1475-925X",
+          "nlmid": "101147518",
+          "isoabbreviation": "Biomed Eng Online"
+        },
+        "printPublicationDate": "2023-04-01"
+      },
+      "pubYear": "2023",
+      "pageInfo": "35",
+      "abstractText": "<h4>Introduction</h4>In recent times, an upsurge in the investigation related to the effects of meditation in reconditioning various cardiovascular and psychological disorders is seen. In majority of these studies, heart rate variability (HRV) signal is used, probably for its ease of acquisition and low cost. Although understanding the dynamical complexity of HRV is not an easy task, the advances in nonlinear analysis has significantly helped in analyzing the impact of meditation of heart regulations. In this review, we intend to present the various nonlinear approaches, scientific findings and their limitations to develop deeper insights to carry out further research on this topic.<h4>Results</h4>Literature have shown that research focus on nonlinear domain is mainly concentrated on assessing predictability, fractality, and entropy-based dynamical complexity of HRV signal. Although there were some conflicting results, most of the studies observed a reduced dynamical complexity, reduced fractal dimension, and decimated long-range correlation behavior during meditation. However, techniques, such as multiscale entropy (MSE) and multifractal analysis (MFA) of HRV can be more effective in analyzing non-stationary HRV signal, which were hardly used in the existing research works on meditation.<h4>Conclusions</h4>After going through the literature, it is realized that there is a requirement of a more rigorous research to get consistent and new findings about the changes in HRV dynamics due to the practice of meditation. The lack of adequate standard open access database is a concern in drawing statistically reliable results. Albeit, data augmentation technique is an alternative option to deal with this problem, data from adequate number of subjects can be more effective. Multiscale entropy analysis is scantily employed in studying the effect of meditation, which probably need more attention along with multifractal analysis.<h4>Methods</h4>Scientific databases, namely PubMed, Google Scholar, Web of Science, Scopus were searched to obtain the literature on \"HRV analysis during meditation by nonlinear methods\". Following an exclusion criteria, 26 articles were selected to carry out this scientific analysis.",
+      "affiliation": "Department of ECE, School of Engineering, Tezpur University, Assam, India. bdeka@tezu.ernet.in.",
+      "publicationStatus": "epublish",
+      "language": "eng",
+      "pubModel": "Electronic",
+      "pubTypeList": {
+        "pubType": [
+          "review-article",
+          "Review",
+          "Journal Article"
+        ]
+      },
+      "meshHeadingList": {
+        "meshHeading": [
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Heart"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Humans"
+          },
+          {
+            "majorTopic_YN": "Y",
+            "descriptorName": "Meditation"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Heart Rate",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "PH",
+                  "qualifierName": "physiology"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Nonlinear Dynamics"
+          },
+          {
+            "majorTopic_YN": "Y",
+            "descriptorName": "Heart Failure"
+          }
+        ]
+      },
+      "keywordList": {
+        "keyword": [
+          "Entropy",
+          "heart rate variability",
+          "Meditation",
+          "Long-range Correlation",
+          "Dynamical Complexity",
+          "Phase-space Representation"
+        ]
+      },
+      "subsetList": {
+        "subset": [
+          {
+            "code": "IM",
+            "name": "Index Medicus"
+          }
+        ]
+      },
+      "fullTextUrlList": {
+        "fullTextUrl": [
+          {
+            "availability": "Subscription required",
+            "availabilityCode": "S",
+            "documentStyle": "doi",
+            "site": "DOI",
+            "url": "https://doi.org/10.1186/s12938-023-01100-3"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "html",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC10103447"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "pdf",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC10103447?pdf=render"
+          }
+        ]
+      },
+      "isOpenAccess": "Y",
+      "inEPMC": "Y",
+      "inPMC": "Y",
+      "citedByCount": 11,
+      "hasReferences": "Y",
+      "hasTextMinedTerms": "Y",
+      "hasDbCrossReferences": "N",
+      "hasPDF": "Y",
+      "hasBook": "N",
+      "hasSuppl": "N",
+      "hasLabsLinks": "Y",
+      "hasData": "Y",
+      "license": "cc by",
+      "authMan": "N",
+      "epmcAuthMan": "N",
+      "nihAuthMan": "N",
+      "hasTMAccessionNumbers": "Y",
+      "tmAccessionTypeList": {
+        "accessionType": [
+          "doi"
+        ]
+      },
+      "dateOfCompletion": "2023-04-17",
+      "dateOfCreation": "2023-04-13",
+      "dateOfRevision": "2023-04-17",
+      "electronicPublicationDate": "2023-04-13",
+      "firstPublicationDate": "2023-04-13",
+      "firstIndexDate": "2023-04-14",
+      "fullTextReceivedDate": "2025-02-04",
+      "hasEvaluations": "N"
+    },
+    {
+      "id": "37998254",
+      "source": "MED",
+      "pmid": "37998254",
+      "pmcid": "PMC10670811",
+      "fullTextIdList": {
+        "fullTextId": [
+          "PMC10670811"
+        ]
+      },
+      "doi": "10.3390/e25111562",
+      "title": "Multiscale Cumulative Residual Dispersion Entropy with Applications to Cardiovascular Signals.",
+      "authorString": "Kim Y, Choi YS.",
+      "authorList": {
+        "author": [
+          {
+            "fullName": "Kim Y",
+            "lastName": "Kim",
+            "firstName": "Youngjun",
+            "initials": "Y",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Electronics and Communications Engineering, Kwangwoon University, Seoul 01897, Republic of Korea."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Choi YS",
+            "lastName": "Choi",
+            "firstName": "Young-Seok",
+            "initials": "YS",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0001-8292-7093"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Electronics and Communications Engineering, Kwangwoon University, Seoul 01897, Republic of Korea."
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "authorIdList": {
+        "authorId": [
+          {
+            "type": "ORCID",
+            "value": "0000-0001-8292-7093"
+          }
+        ]
+      },
+      "dataLinksTagsList": {
+        "dataLinkstag": [
+          "altmetrics",
+          "supporting_data"
+        ]
+      },
+      "journalInfo": {
+        "issue": "11",
+        "volume": "25",
+        "journalIssueId": 3668504,
+        "dateOfPublication": "2023 Nov",
+        "monthOfPublication": 11,
+        "yearOfPublication": 2023,
+        "journal": {
+          "medlineAbbreviation": "Entropy (Basel)",
+          "title": "Entropy (Basel, Switzerland)",
+          "essn": "1099-4300",
+          "issn": "1099-4300",
+          "nlmid": "101243874",
+          "isoabbreviation": "Entropy (Basel)"
+        },
+        "printPublicationDate": "2023-11-01"
+      },
+      "pubYear": "2023",
+      "pageInfo": "1562",
+      "abstractText": "Heart rate variability (HRV) is used as an index reflecting the adaptability of the autonomic nervous system to external stimuli and can be used to detect various heart diseases. Since HRVs are the time series signal with nonlinear property, entropy has been an attractive analysis method. Among the various entropy methods, dispersion entropy (DE) has been preferred due to its ability to quantify the time series' underlying complexity with low computational cost. However, the order between patterns is not considered in the probability distribution of dispersion patterns for computing the DE value. Here, a multiscale cumulative residual dispersion entropy (MCRDE), which employs a cumulative residual entropy and DE estimation in multiple temporal scales, is presented. Thus, a generalized and fast estimation of complexity in temporal structures is inherited in the proposed MCRDE. To verify the performance of the proposed MCRDE, the complexity of inter-beat interval obtained from ECG signals of congestive heart failure (CHF), atrial fibrillation (AF), and the healthy group was compared. The experimental results show that MCRDE is more capable of quantifying physiological conditions than preceding multiscale entropy methods in that MCRDE achieves more statistically significant cases in terms of <i>p</i>-value from the Mann-Whitney test.",
+      "affiliation": "Department of Electronics and Communications Engineering, Kwangwoon University, Seoul 01897, Republic of Korea.",
+      "publicationStatus": "epublish",
+      "language": "eng",
+      "pubModel": "Electronic",
+      "pubTypeList": {
+        "pubType": [
+          "research-article",
+          "Journal Article"
+        ]
+      },
+      "grantsList": {
+        "grant": [
+          {
+            "agency": "Information & communications Technology Planning & Evaluation",
+            "grantId": "No.2021-0-00034",
+            "orderIn": 0
+          },
+          {
+            "agency": "Kwangwoon University",
+            "grantId": "Research Grant of Kwangwoon University in 2022",
+            "orderIn": 0
+          },
+          {
+            "agency": "Korea government",
+            "grantId": "2021-0-00034",
+            "orderIn": 0
+          },
+          {
+            "agency": "Research Grant of Kwangwoon University",
+            "orderIn": 0
+          }
+        ]
+      },
+      "keywordList": {
+        "keyword": [
+          "Complexity",
+          "Electrocardiogram",
+          "heart rate variability",
+          "R-r Interval",
+          "Cumulative Residual Dispersion Entropy"
+        ]
+      },
+      "fullTextUrlList": {
+        "fullTextUrl": [
+          {
+            "availability": "Subscription required",
+            "availabilityCode": "S",
+            "documentStyle": "doi",
+            "site": "DOI",
+            "url": "https://doi.org/10.3390/e25111562"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "html",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC10670811"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "pdf",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC10670811?pdf=render"
+          }
+        ]
+      },
+      "isOpenAccess": "Y",
+      "inEPMC": "Y",
+      "inPMC": "Y",
+      "citedByCount": 0,
+      "hasReferences": "Y",
+      "hasTextMinedTerms": "Y",
+      "hasDbCrossReferences": "N",
+      "hasPDF": "Y",
+      "hasBook": "N",
+      "hasSuppl": "N",
+      "hasLabsLinks": "Y",
+      "hasData": "Y",
+      "license": "cc by",
+      "authMan": "N",
+      "epmcAuthMan": "N",
+      "nihAuthMan": "N",
+      "hasTMAccessionNumbers": "Y",
+      "tmAccessionTypeList": {
+        "accessionType": [
+          "doi"
+        ]
+      },
+      "dateOfCreation": "2023-11-24",
+      "dateOfRevision": "2023-11-27",
+      "electronicPublicationDate": "2023-11-20",
+      "firstPublicationDate": "2023-11-20",
+      "firstIndexDate": "2023-11-24",
+      "fullTextReceivedDate": "2023-11-27",
+      "hasEvaluations": "N"
+    },
+    {
+      "id": "40591080",
+      "source": "MED",
+      "pmid": "40591080",
+      "pmcid": "PMC12214179",
+      "fullTextIdList": {
+        "fullTextId": [
+          "PMC12214179"
+        ]
+      },
+      "doi": "10.1007/s44192-025-00231-4",
+      "title": "Chaos to clarity: interpreting time series complexity metrics with an application to depression.",
+      "authorString": "George SV.",
+      "authorList": {
+        "author": [
+          {
+            "fullName": "George SV",
+            "lastName": "George",
+            "firstName": "Sandip V",
+            "initials": "SV",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0003-1549-8289"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Physics, Institute for Complex Systems and Mathematical Biology, University of Aberdeen, Aberdeen, UK. sandip.george@abdn.ac.uk."
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "authorIdList": {
+        "authorId": [
+          {
+            "type": "ORCID",
+            "value": "0000-0003-1549-8289"
+          }
+        ]
+      },
+      "journalInfo": {
+        "issue": "1",
+        "volume": "5",
+        "journalIssueId": 3968651,
+        "dateOfPublication": "2025 Jul",
+        "monthOfPublication": 7,
+        "yearOfPublication": 2025,
+        "journal": {
+          "medlineAbbreviation": "Discov Ment Health",
+          "title": "Discover mental health",
+          "essn": "2731-4383",
+          "issn": "2731-4383",
+          "nlmid": "9918350483906676",
+          "isoabbreviation": "Discov Ment Health"
+        },
+        "printPublicationDate": "2025-07-01"
+      },
+      "pubYear": "2025",
+      "pageInfo": "97",
+      "abstractText": "There is an increasing understanding in recent years that mental health and psychiatric illnesses can be interpreted as complex dynamical systems. This understanding is largely derived from the complexity of dynamics that is observed in time series that are closely related to mental health. This complexity is quantified using a range of metrics from information theory and nonlinear time series analysis. Interpreting these metrics correctly and discerning how they vary as the nature of the dynamics changes is important to correctly identify the effect of mental illness. In this perspective article\u00a0I attempt to do this, by first describing complexity of time series and the metrics that are used to quantify this complexity. I then analyze the behavior of these metrics as dynamics transition between periodicity, chaos and noise. Finally, I explore these changes in the context of depression by studying existing literature, and interpret what this implies for the nature of its underlying dynamics. There are divergent trends across studies and across domains such as actigraphy, EEG, and ECG. These findings emphasize the need for a nuanced interpretation of complexity metrics and their role in advancing our understanding of the nonlinear dynamics underlying mental health conditions like depression.",
+      "affiliation": "Department of Physics, Institute for Complex Systems and Mathematical Biology, University of Aberdeen, Aberdeen, UK. sandip.george@abdn.ac.uk.",
+      "publicationStatus": "epublish",
+      "language": "eng",
+      "pubModel": "Electronic",
+      "pubTypeList": {
+        "pubType": [
+          "review-article",
+          "Review",
+          "Journal Article"
+        ]
+      },
+      "grantsList": {
+        "grant": [
+          {
+            "agency": "Royal Society",
+            "grantId": "RG\\R1\\241044",
+            "orderIn": 0
+          }
+        ]
+      },
+      "keywordList": {
+        "keyword": [
+          "Complexity",
+          "Depression",
+          "Entropy",
+          "time series",
+          "Psychopathology"
+        ]
+      },
+      "fullTextUrlList": {
+        "fullTextUrl": [
+          {
+            "availability": "Subscription required",
+            "availabilityCode": "S",
+            "documentStyle": "doi",
+            "site": "DOI",
+            "url": "https://doi.org/10.1007/s44192-025-00231-4"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "html",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC12214179"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "pdf",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC12214179?pdf=render"
+          }
+        ]
+      },
+      "isOpenAccess": "Y",
+      "inEPMC": "Y",
+      "inPMC": "Y",
+      "citedByCount": 1,
+      "hasReferences": "Y",
+      "hasTextMinedTerms": "Y",
+      "hasDbCrossReferences": "N",
+      "hasPDF": "Y",
+      "hasBook": "N",
+      "hasSuppl": "Y",
+      "hasLabsLinks": "N",
+      "hasData": "Y",
+      "license": "cc by",
+      "authMan": "N",
+      "epmcAuthMan": "N",
+      "nihAuthMan": "N",
+      "hasTMAccessionNumbers": "N",
+      "dateOfCreation": "2025-07-01",
+      "dateOfRevision": "2025-07-04",
+      "electronicPublicationDate": "2025-07-01",
+      "firstPublicationDate": "2025-07-01",
+      "firstIndexDate": "2025-07-02",
+      "fullTextReceivedDate": "2025-11-27",
+      "hasEvaluations": "N"
+    }
+  ]
+}

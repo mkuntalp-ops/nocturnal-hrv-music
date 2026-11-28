@@ -1,0 +1,1468 @@
+{
+  "hitCount": 8,
+  "nextCursorMark": "",
+  "results": [
+    {
+      "id": "28798326",
+      "source": "MED",
+      "pmid": "28798326",
+      "pmcid": "PMC5552885",
+      "fullTextIdList": {
+        "fullTextId": [
+          "PMC5552885"
+        ]
+      },
+      "doi": "10.1038/s41598-017-08245-x",
+      "title": "Constructing ordinal partition transition networks from multivariate time series.",
+      "authorString": "Zhang J, Zhou J, Tang M, Guo H, Small M, Zou Y.",
+      "authorList": {
+        "author": [
+          {
+            "fullName": "Zhang J",
+            "lastName": "Zhang",
+            "firstName": "Jiayang",
+            "initials": "J",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Physics, East China Normal University, Shanghai, 200241, China."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Zhou J",
+            "lastName": "Zhou",
+            "firstName": "Jie",
+            "initials": "J",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Physics, East China Normal University, Shanghai, 200241, China."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Tang M",
+            "lastName": "Tang",
+            "firstName": "Ming",
+            "initials": "M",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "School of Information Science Technology, East China Normal University, Shanghai, 200241, China."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Guo H",
+            "lastName": "Guo",
+            "firstName": "Heng",
+            "initials": "H",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Physics, East China Normal University, Shanghai, 200241, China."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Small M",
+            "lastName": "Small",
+            "firstName": "Michael",
+            "initials": "M",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0001-5378-1582"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "School of Mathematics and Statistics, University of Western Australia, Crawley, WA, 6009, Australia."
+                },
+                {
+                  "affiliation": "Mineral Resources, CSIRO, Kensington, WA, Australia."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Zou Y",
+            "lastName": "Zou",
+            "firstName": "Yong",
+            "initials": "Y",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0002-3241-3139"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Physics, East China Normal University, Shanghai, 200241, China. yzou@phy.ecnu.edu.cn."
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "authorIdList": {
+        "authorId": [
+          {
+            "type": "ORCID",
+            "value": "0000-0001-5378-1582"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0002-3241-3139"
+          }
+        ]
+      },
+      "journalInfo": {
+        "issue": "1",
+        "volume": "7",
+        "journalIssueId": 2582427,
+        "dateOfPublication": "2017 Aug",
+        "monthOfPublication": 8,
+        "yearOfPublication": 2017,
+        "journal": {
+          "medlineAbbreviation": "Sci Rep",
+          "title": "Scientific reports",
+          "essn": "2045-2322",
+          "issn": "2045-2322",
+          "nlmid": "101563288",
+          "isoabbreviation": "Sci Rep"
+        },
+        "printPublicationDate": "2017-08-01"
+      },
+      "pubYear": "2017",
+      "pageInfo": "7795",
+      "abstractText": "A growing number of algorithms have been proposed to map a scalar time series into ordinal partition transition networks. However, most observable phenomena in the empirical sciences are of a multivariate nature. We construct ordinal partition transition networks for multivariate time series. This approach yields weighted directed networks representing the pattern transition properties of time series in velocity space, which hence provides dynamic insights of the underling system. Furthermore, we propose a measure of entropy to characterize ordinal partition transition dynamics, which is sensitive to capturing the possible local geometric changes of phase space trajectories. We demonstrate the applicability of pattern transition networks to capture phase coherence to non-coherence transitions, and to characterize paths to phase synchronizations. Therefore, we conclude that the ordinal partition transition network approach provides complementary insight to the traditional symbolic analysis of nonlinear multivariate time series.",
+      "affiliation": "Department of Physics, East China Normal University, Shanghai, 200241, China.",
+      "publicationStatus": "epublish",
+      "language": "eng",
+      "pubModel": "Electronic",
+      "pubTypeList": {
+        "pubType": [
+          "Research Support, Non-U.S. Gov't",
+          "research-article",
+          "Journal Article"
+        ]
+      },
+      "fullTextUrlList": {
+        "fullTextUrl": [
+          {
+            "availability": "Subscription required",
+            "availabilityCode": "S",
+            "documentStyle": "doi",
+            "site": "DOI",
+            "url": "https://doi.org/10.1038/s41598-017-08245-x"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "html",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC5552885"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "pdf",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC5552885?pdf=render"
+          }
+        ]
+      },
+      "isOpenAccess": "Y",
+      "inEPMC": "Y",
+      "inPMC": "Y",
+      "citedByCount": 33,
+      "hasReferences": "Y",
+      "hasTextMinedTerms": "Y",
+      "hasDbCrossReferences": "N",
+      "hasPDF": "Y",
+      "hasBook": "N",
+      "hasSuppl": "N",
+      "hasLabsLinks": "N",
+      "hasData": "N",
+      "license": "cc by",
+      "authMan": "N",
+      "epmcAuthMan": "N",
+      "nihAuthMan": "N",
+      "hasTMAccessionNumbers": "N",
+      "dateOfCompletion": "2019-02-14",
+      "dateOfCreation": "2017-08-12",
+      "dateOfRevision": "2024-06-03",
+      "electronicPublicationDate": "2017-08-10",
+      "firstPublicationDate": "2017-08-10",
+      "firstIndexDate": "2017-08-11",
+      "fullTextReceivedDate": "2025-02-02",
+      "hasEvaluations": "N"
+    },
+    {
+      "id": "30930582",
+      "source": "MED",
+      "pmid": "30930582",
+      "pmcid": "PMC6405353",
+      "fullTextIdList": {
+        "fullTextId": [
+          "PMC6405353"
+        ]
+      },
+      "doi": "10.1142/s1013702518500087",
+      "title": "Effectiveness of surgical versus conservative treatment for carpal tunnel syndrome: A systematic review, meta-analysis and qualitative analysis.",
+      "authorString": "Klokkari D, Mamais I.",
+      "authorList": {
+        "author": [
+          {
+            "fullName": "Klokkari D",
+            "lastName": "Klokkari",
+            "firstName": "Diony",
+            "initials": "D",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Private Physiotherapist, MSc, Nicosia, Cyprus."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Mamais I",
+            "lastName": "Mamais",
+            "firstName": "Ioannis",
+            "initials": "I",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0002-4835-8031"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Hygiene, Epidemiology and Medical Statistics Medical School, National and Kapodistrian University of Athens, Greece."
+                },
+                {
+                  "affiliation": "Department of Health Science & Department of Life Science, European University of Cyprus, Cyprus."
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "authorIdList": {
+        "authorId": [
+          {
+            "type": "ORCID",
+            "value": "0000-0002-4835-8031"
+          }
+        ]
+      },
+      "dataLinksTagsList": {
+        "dataLinkstag": [
+          "altmetrics"
+        ]
+      },
+      "journalInfo": {
+        "issue": "2",
+        "volume": "38",
+        "journalIssueId": 2799299,
+        "dateOfPublication": "2018 Dec",
+        "monthOfPublication": 12,
+        "yearOfPublication": 2018,
+        "journal": {
+          "medlineAbbreviation": "Hong Kong Physiother J",
+          "title": "Hong Kong physiotherapy journal : official publication of the Hong Kong Physiotherapy Association Limited = Wu li chih liao",
+          "essn": "1876-441X",
+          "issn": "1013-7025",
+          "nlmid": "100908968",
+          "isoabbreviation": "Hong Kong Physiother J"
+        },
+        "printPublicationDate": "2018-12-01"
+      },
+      "pubYear": "2018",
+      "pageInfo": "91-114",
+      "abstractText": "<h4>Background</h4>Carpal tunnel syndrome (CTS) is the most common entrapment neuropathy of the upper limb. Treatment options include physiotherapy, splinting, steroid injections or surgery.<h4>Objective</h4>To compare the effectiveness of surgical versus conservative treatment for CTS for symptom and functional improvement and improvement of neurophysiological parameters.<h4>Methods</h4>Systematic searches of PubMed and EBSCO host were conducted to identify the studies published between 1990 and 2016, comparing any surgical treatment to any conservative treatment. Participants were adults with a diagnosis of CTS, with symptom duration ranging from 8 months to 3 years. A meta-analysis and a qualitative analysis were conducted to summarize the results of the included studies and establish any agreement between the two.<h4>Results</h4>A total of 15 studies were included in the study and 10 were included in the meta-analysis, involving 1787 wrists. The qualitative and quantitative analyses were consistent with the results of both indicating that surgical treatment leads to a greater improvement of symptoms at six months (mean difference: 0.52, 95%CI 0.27 to 0.78) and a greater improvement of neurophysiological parameters [distal motor latency (mean difference: 0.31, 95%CI 0.06 to 0.56), sensory nerve conduction velocity (mean difference: 3.71 m/s, 95%CI 1.94 to 5.49)]. At 3 months and 12 months, the results were not significant in favor of surgery or conservative treatment.<h4>Conclusion</h4>Conservative treatment for CTS should be preferred for mild and short-term CTS.\u00a0Surgery is more effective than conservative in CTS, and should be considered in persisting symptoms, taking into account the complications, which are more severe after surgery. Further research should focus on the field of manual therapy and compare it to surgical treatment for CTS.",
+      "affiliation": "Private Physiotherapist, MSc, Nicosia, Cyprus.",
+      "publicationStatus": "ppublish",
+      "language": "eng",
+      "pubModel": "Print-Electronic",
+      "pubTypeList": {
+        "pubType": [
+          "research-article",
+          "Journal Article"
+        ]
+      },
+      "keywordList": {
+        "keyword": [
+          "Meta-analysis",
+          "Surgical treatment",
+          "Systematic review",
+          "Carpal Tunnel Syndrome",
+          "Conservative Treatment",
+          "Median Nerve Entrapment"
+        ]
+      },
+      "fullTextUrlList": {
+        "fullTextUrl": [
+          {
+            "availability": "Subscription required",
+            "availabilityCode": "S",
+            "documentStyle": "doi",
+            "site": "DOI",
+            "url": "https://doi.org/10.1142/S1013702518500087"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "html",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC6405353"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "pdf",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC6405353?pdf=render"
+          }
+        ]
+      },
+      "isOpenAccess": "Y",
+      "inEPMC": "Y",
+      "inPMC": "Y",
+      "citedByCount": 32,
+      "hasReferences": "Y",
+      "hasTextMinedTerms": "Y",
+      "hasDbCrossReferences": "N",
+      "hasPDF": "Y",
+      "hasBook": "N",
+      "hasSuppl": "N",
+      "hasLabsLinks": "Y",
+      "hasData": "N",
+      "license": "cc by-nc-nd",
+      "authMan": "N",
+      "epmcAuthMan": "N",
+      "nihAuthMan": "N",
+      "hasTMAccessionNumbers": "N",
+      "dateOfCreation": "2019-04-02",
+      "dateOfRevision": "2022-04-08",
+      "electronicPublicationDate": "2018-07-02",
+      "firstPublicationDate": "2018-07-02",
+      "firstIndexDate": "2019-04-02",
+      "fullTextReceivedDate": "2025-02-03",
+      "hasEvaluations": "N"
+    },
+    {
+      "id": "38785681",
+      "source": "MED",
+      "pmid": "38785681",
+      "pmcid": "PMC11119498",
+      "fullTextIdList": {
+        "fullTextId": [
+          "PMC11119498"
+        ]
+      },
+      "doi": "10.3390/e26050432",
+      "title": "Revisiting the Characterization of Resting Brain Dynamics with the Permutation Jensen-Shannon Distance.",
+      "authorString": "Zunino L.",
+      "authorList": {
+        "author": [
+          {
+            "fullName": "Zunino L",
+            "lastName": "Zunino",
+            "firstName": "Luciano",
+            "initials": "L",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0002-2852-3263"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Centro de Investigaciones \u00d3pticas (CONICET La Plata-CIC-UNLP), 1897 Gonnet, La Plata, Argentina."
+                },
+                {
+                  "affiliation": "Departamento de Ciencias B\u00e1sicas, Facultad de Ingenier\u00eda, Universidad Nacional de La Plata (UNLP), 1900 La Plata, Argentina."
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "authorIdList": {
+        "authorId": [
+          {
+            "type": "ORCID",
+            "value": "0000-0002-2852-3263"
+          }
+        ]
+      },
+      "journalInfo": {
+        "issue": "5",
+        "volume": "26",
+        "journalIssueId": 3775178,
+        "dateOfPublication": "2024 May",
+        "monthOfPublication": 5,
+        "yearOfPublication": 2024,
+        "journal": {
+          "medlineAbbreviation": "Entropy (Basel)",
+          "title": "Entropy (Basel, Switzerland)",
+          "essn": "1099-4300",
+          "issn": "1099-4300",
+          "nlmid": "101243874",
+          "isoabbreviation": "Entropy (Basel)"
+        },
+        "printPublicationDate": "2024-05-01"
+      },
+      "pubYear": "2024",
+      "pageInfo": "432",
+      "abstractText": "Taking into account the complexity of the human brain dynamics, the appropriate characterization of any brain state is a challenge not easily met. Actually, even the discrimination of simple behavioral tasks, such as resting with eyes closed or eyes open, represents an intricate problem and many efforts have been and are being made to overcome it. In this work, the aforementioned issue is carefully addressed by performing multiscale analyses of electroencephalogram records with the permutation Jensen-Shannon distance. The influence that linear and nonlinear temporal correlations have on the discrimination is unveiled. Results obtained lead to significant conclusions that help to achieve an improved distinction between these resting brain states.",
+      "affiliation": "Centro de Investigaciones \u00d3pticas (CONICET La Plata-CIC-UNLP), 1897 Gonnet, La Plata, Argentina.",
+      "publicationStatus": "epublish",
+      "language": "eng",
+      "pubModel": "Electronic",
+      "pubTypeList": {
+        "pubType": [
+          "research-article",
+          "Journal Article"
+        ]
+      },
+      "grantsList": {
+        "grant": [
+          {
+            "agency": "Consejo Nacional de Investigaciones Cient\u00edficas y T\u00e9cnicas (CONICET), Argentina",
+            "orderIn": 0
+          }
+        ]
+      },
+      "keywordList": {
+        "keyword": [
+          "time series",
+          "Multiscale Analysis",
+          "Permutation Entropy",
+          "Symbolic Analysis",
+          "Eeg Records",
+          "Linear And Nonlinear Temporal Correlations",
+          "Permutation Jensen\u2013shannon Distance",
+          "Resting Brain States",
+          "Ordinal Patterns",
+          "Jensen\u2013shannon Divergence"
+        ]
+      },
+      "fullTextUrlList": {
+        "fullTextUrl": [
+          {
+            "availability": "Subscription required",
+            "availabilityCode": "S",
+            "documentStyle": "doi",
+            "site": "DOI",
+            "url": "https://doi.org/10.3390/e26050432"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "html",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC11119498"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "pdf",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC11119498?pdf=render"
+          }
+        ]
+      },
+      "isOpenAccess": "Y",
+      "inEPMC": "Y",
+      "inPMC": "Y",
+      "citedByCount": 5,
+      "hasReferences": "Y",
+      "hasTextMinedTerms": "Y",
+      "hasDbCrossReferences": "N",
+      "hasPDF": "Y",
+      "hasBook": "N",
+      "hasSuppl": "N",
+      "hasLabsLinks": "N",
+      "hasData": "N",
+      "license": "cc by",
+      "authMan": "N",
+      "epmcAuthMan": "N",
+      "nihAuthMan": "N",
+      "hasTMAccessionNumbers": "N",
+      "dateOfCreation": "2024-05-24",
+      "dateOfRevision": "2024-05-26",
+      "electronicPublicationDate": "2024-05-20",
+      "firstPublicationDate": "2024-05-20",
+      "firstIndexDate": "2024-05-24",
+      "fullTextReceivedDate": "2026-10-13",
+      "hasEvaluations": "N"
+    },
+    {
+      "id": "37510026",
+      "source": "MED",
+      "pmid": "37510026",
+      "pmcid": "PMC10378875",
+      "fullTextIdList": {
+        "fullTextId": [
+          "PMC10378875"
+        ]
+      },
+      "doi": "10.3390/e25071079",
+      "title": "Unveiling the Connectivity of Complex Networks Using Ordinal Transition Methods.",
+      "authorString": "Almendral JA, Leyva I, Sendi\u00f1a-Nadal I.",
+      "authorList": {
+        "author": [
+          {
+            "fullName": "Almendral JA",
+            "lastName": "Almendral",
+            "firstName": "Juan A",
+            "initials": "JA",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0003-1100-7446"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Complex Systems Group & Grupo Interdisciplinar de Sistemas Complejos (GISC), Universidad Rey Juan Carlos, 28933 M\u00f3stoles, Madrid, Spain."
+                },
+                {
+                  "affiliation": "Center for Biomedical Technology, Universidad Polit\u00e9cnica de Madrid, 28223 Pozuelo de Alarc\u00f3n, Madrid, Spain."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Leyva I",
+            "lastName": "Leyva",
+            "firstName": "I",
+            "initials": "I",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0001-9634-5385"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Complex Systems Group & Grupo Interdisciplinar de Sistemas Complejos (GISC), Universidad Rey Juan Carlos, 28933 M\u00f3stoles, Madrid, Spain."
+                },
+                {
+                  "affiliation": "Center for Biomedical Technology, Universidad Polit\u00e9cnica de Madrid, 28223 Pozuelo de Alarc\u00f3n, Madrid, Spain."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Sendi\u00f1a-Nadal I",
+            "lastName": "Sendi\u00f1a-Nadal",
+            "firstName": "Irene",
+            "initials": "I",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0003-0432-235X"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Complex Systems Group & Grupo Interdisciplinar de Sistemas Complejos (GISC), Universidad Rey Juan Carlos, 28933 M\u00f3stoles, Madrid, Spain."
+                },
+                {
+                  "affiliation": "Center for Biomedical Technology, Universidad Polit\u00e9cnica de Madrid, 28223 Pozuelo de Alarc\u00f3n, Madrid, Spain."
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "authorIdList": {
+        "authorId": [
+          {
+            "type": "ORCID",
+            "value": "0000-0001-9634-5385"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0003-0432-235X"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0003-1100-7446"
+          }
+        ]
+      },
+      "dataLinksTagsList": {
+        "dataLinkstag": [
+          "altmetrics"
+        ]
+      },
+      "journalInfo": {
+        "issue": "7",
+        "volume": "25",
+        "journalIssueId": 3607324,
+        "dateOfPublication": "2023 Jul",
+        "monthOfPublication": 7,
+        "yearOfPublication": 2023,
+        "journal": {
+          "medlineAbbreviation": "Entropy (Basel)",
+          "title": "Entropy (Basel, Switzerland)",
+          "essn": "1099-4300",
+          "issn": "1099-4300",
+          "nlmid": "101243874",
+          "isoabbreviation": "Entropy (Basel)"
+        },
+        "printPublicationDate": "2023-07-01"
+      },
+      "pubYear": "2023",
+      "pageInfo": "1079",
+      "abstractText": "Ordinal measures provide a valuable collection of tools for analyzing correlated data series. However, using these methods to understand information interchange in the networks of dynamical systems, and uncover the interplay between dynamics and structure during the synchronization process, remains relatively unexplored. Here, we compare the ordinal permutation entropy, a standard complexity measure in the literature, and the permutation entropy of the ordinal transition probability matrix that describes the transitions between the ordinal patterns derived from a time series. We find that the permutation entropy based on the ordinal transition matrix outperforms the rest of the tested measures in discriminating the topological role of networked chaotic R\u00f6ssler systems. Since the method is based on permutation entropy measures, it can be applied to arbitrary real-world time series exhibiting correlations originating from an existing underlying unknown network structure. In particular, we show the effectiveness of our method using experimental datasets of networks of nonlinear oscillators.",
+      "affiliation": "Complex Systems Group & Grupo Interdisciplinar de Sistemas Complejos (GISC), Universidad Rey Juan Carlos, 28933 M\u00f3stoles, Madrid, Spain.",
+      "publicationStatus": "epublish",
+      "language": "eng",
+      "pubModel": "Electronic",
+      "pubTypeList": {
+        "pubType": [
+          "research-article",
+          "Journal Article"
+        ]
+      },
+      "grantsList": {
+        "grant": [
+          {
+            "agency": "Spanish Ministerio de Ciencia e Innovaci\u00f3n",
+            "grantId": "PID200-113737GB-I00",
+            "orderIn": 0
+          },
+          {
+            "agency": "Spanish Ministerio de Ciencia e Innovaci\u00f3n",
+            "grantId": "PID2020-113737GB-I00",
+            "orderIn": 0
+          }
+        ]
+      },
+      "keywordList": {
+        "keyword": [
+          "Chaotic synchronization",
+          "Complex Networks",
+          "Ordinal Patterns",
+          "Ordinal Permutation Entropy",
+          "Ordinal Transition Network"
+        ]
+      },
+      "fullTextUrlList": {
+        "fullTextUrl": [
+          {
+            "availability": "Subscription required",
+            "availabilityCode": "S",
+            "documentStyle": "doi",
+            "site": "DOI",
+            "url": "https://doi.org/10.3390/e25071079"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "html",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC10378875"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "pdf",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC10378875?pdf=render"
+          }
+        ]
+      },
+      "isOpenAccess": "Y",
+      "inEPMC": "Y",
+      "inPMC": "Y",
+      "citedByCount": 5,
+      "hasReferences": "Y",
+      "hasTextMinedTerms": "Y",
+      "hasDbCrossReferences": "N",
+      "hasPDF": "Y",
+      "hasBook": "N",
+      "hasSuppl": "N",
+      "hasLabsLinks": "Y",
+      "hasData": "N",
+      "license": "cc by",
+      "authMan": "N",
+      "epmcAuthMan": "N",
+      "nihAuthMan": "N",
+      "hasTMAccessionNumbers": "N",
+      "dateOfCreation": "2023-07-29",
+      "dateOfRevision": "2023-08-01",
+      "electronicPublicationDate": "2023-07-18",
+      "firstPublicationDate": "2023-07-18",
+      "firstIndexDate": "2023-07-30",
+      "fullTextReceivedDate": "2023-08-20",
+      "hasEvaluations": "N"
+    },
+    {
+      "id": "40003110",
+      "source": "MED",
+      "pmid": "40003110",
+      "pmcid": "PMC11854891",
+      "fullTextIdList": {
+        "fullTextId": [
+          "PMC11854891"
+        ]
+      },
+      "doi": "10.3390/e27020113",
+      "title": "Local Predictors of Explosive Synchronization with Ordinal Methods.",
+      "authorString": "Leyva I, Almendral JA, Letellier C, Sendi\u00f1a-Nadal I.",
+      "authorList": {
+        "author": [
+          {
+            "fullName": "Leyva I",
+            "lastName": "Leyva",
+            "firstName": "I",
+            "initials": "I",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0001-9634-5385"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Complex Systems Group & GISC, Universidad Rey Juan Carlos, 28933 M\u00f3stoles, Spain."
+                },
+                {
+                  "affiliation": "Center for Biomedical Technology, Universidad Polit\u00e9cnica de Madrid, 28223 Pozuelo de Alarc\u00f3n, Spain."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Almendral JA",
+            "lastName": "Almendral",
+            "firstName": "Juan A",
+            "initials": "JA",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0003-1100-7446"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Complex Systems Group & GISC, Universidad Rey Juan Carlos, 28933 M\u00f3stoles, Spain."
+                },
+                {
+                  "affiliation": "Center for Biomedical Technology, Universidad Polit\u00e9cnica de Madrid, 28223 Pozuelo de Alarc\u00f3n, Spain."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Letellier C",
+            "lastName": "Letellier",
+            "firstName": "Christophe",
+            "initials": "C",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0003-3603-394X"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Campus Universitaire du Madrillet, Rouen Normandie Universit\u00e9-CORIA, F-76800 Saint-Etienne du Rouvray, France."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Sendi\u00f1a-Nadal I",
+            "lastName": "Sendi\u00f1a-Nadal",
+            "firstName": "Irene",
+            "initials": "I",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0003-0432-235X"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Complex Systems Group & GISC, Universidad Rey Juan Carlos, 28933 M\u00f3stoles, Spain."
+                },
+                {
+                  "affiliation": "Center for Biomedical Technology, Universidad Polit\u00e9cnica de Madrid, 28223 Pozuelo de Alarc\u00f3n, Spain."
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "authorIdList": {
+        "authorId": [
+          {
+            "type": "ORCID",
+            "value": "0000-0001-9634-5385"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0003-0432-235X"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0003-1100-7446"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0003-3603-394X"
+          }
+        ]
+      },
+      "dataLinksTagsList": {
+        "dataLinkstag": [
+          "supporting_data"
+        ]
+      },
+      "journalInfo": {
+        "issue": "2",
+        "volume": "27",
+        "journalIssueId": 3905543,
+        "dateOfPublication": "2025 Jan",
+        "monthOfPublication": 1,
+        "yearOfPublication": 2025,
+        "journal": {
+          "medlineAbbreviation": "Entropy (Basel)",
+          "title": "Entropy (Basel, Switzerland)",
+          "essn": "1099-4300",
+          "issn": "1099-4300",
+          "nlmid": "101243874",
+          "isoabbreviation": "Entropy (Basel)"
+        },
+        "printPublicationDate": "2025-01-01"
+      },
+      "pubYear": "2025",
+      "pageInfo": "113",
+      "abstractText": "We propose using the ordinal pattern transition (OPT) entropy measured at sentinel central nodes as a potential predictor of explosive transitions to synchronization in networks of various dynamical systems with increasing complexity. Our results demonstrate that the OPT entropic measure surpasses traditional early warning signal (EWS) measures and could be valuable to the tools available for predicting critical transitions. In particular, we investigate networks of diffusively coupled phase oscillators and chaotic R\u00f6ssler systems. As maps, we consider a neural network of Chialvo maps coupled in star and scale-free configurations. Furthermore, we apply this measure to time series data obtained from a network of electronic circuits operating in the chaotic regime.",
+      "affiliation": "Complex Systems Group & GISC, Universidad Rey Juan Carlos, 28933 M\u00f3stoles, Spain.",
+      "publicationStatus": "epublish",
+      "language": "eng",
+      "pubModel": "Electronic",
+      "pubTypeList": {
+        "pubType": [
+          "research-article",
+          "Journal Article"
+        ]
+      },
+      "grantsList": {
+        "grant": [
+          {
+            "agency": "Ministerio de Ciencia, Innovaci\u00f3n y Universidades",
+            "grantId": "PID2023-147827NB-I00",
+            "orderIn": 0
+          },
+          {
+            "agency": "Ministerio de Ciencia, Innovaci\u00f3n y Universidades",
+            "grantId": "PID2020-113737GB-I00",
+            "orderIn": 0
+          },
+          {
+            "agency": "Spanish Ministerio de Ciencia e Innovaci\u00f3n",
+            "grantId": "PID2020-113737GB-I00",
+            "orderIn": 0
+          },
+          {
+            "agency": "Spanish Ministerio de Ciencia e Innovaci\u00f3n",
+            "grantId": "PID2023-147827NB-I00",
+            "orderIn": 0
+          }
+        ]
+      },
+      "keywordList": {
+        "keyword": [
+          "Chaotic synchronization",
+          "Complex Networks",
+          "Early Warning Signals",
+          "Ordinal Patterns",
+          "Ordinal Permutation Entropy",
+          "Ordinal Transition Network"
+        ]
+      },
+      "fullTextUrlList": {
+        "fullTextUrl": [
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "pdf",
+            "site": "Unpaywall",
+            "url": "https://www.mdpi.com/1099-4300/27/2/113/pdf?version=1737702805"
+          },
+          {
+            "availability": "Subscription required",
+            "availabilityCode": "S",
+            "documentStyle": "doi",
+            "site": "DOI",
+            "url": "https://doi.org/10.3390/e27020113"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "html",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC11854891"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "pdf",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC11854891?pdf=render"
+          }
+        ]
+      },
+      "isOpenAccess": "Y",
+      "inEPMC": "Y",
+      "inPMC": "Y",
+      "citedByCount": 2,
+      "hasReferences": "Y",
+      "hasTextMinedTerms": "Y",
+      "hasDbCrossReferences": "N",
+      "hasPDF": "Y",
+      "hasBook": "N",
+      "hasSuppl": "N",
+      "hasLabsLinks": "N",
+      "hasData": "Y",
+      "license": "cc by",
+      "authMan": "N",
+      "epmcAuthMan": "N",
+      "nihAuthMan": "N",
+      "hasTMAccessionNumbers": "Y",
+      "tmAccessionTypeList": {
+        "accessionType": [
+          "doi"
+        ]
+      },
+      "dateOfCreation": "2025-02-26",
+      "dateOfRevision": "2026-09-24",
+      "electronicPublicationDate": "2025-01-24",
+      "firstPublicationDate": "2025-01-24",
+      "firstIndexDate": "2025-02-26",
+      "fullTextReceivedDate": "2025-11-29",
+      "hasEvaluations": "N"
+    },
+    {
+      "id": "33614064",
+      "source": "MED",
+      "pmid": "33614064",
+      "pmcid": "PMC7890473",
+      "fullTextIdList": {
+        "fullTextId": [
+          "PMC7890473"
+        ]
+      },
+      "doi": "10.1098/rsos.201011",
+      "title": "Short-term prediction through ordinal patterns.",
+      "authorString": "Neuman Y, Cohen Y, Tamir B.",
+      "authorList": {
+        "author": [
+          {
+            "fullName": "Neuman Y",
+            "lastName": "Neuman",
+            "firstName": "Yair",
+            "initials": "Y",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0002-3920-0355"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Cognitive and Brain Sciences and the Zlotowski Center for Neuroscience, Ben-Gurion University of the Negev, Beer-Sheva 84105, Israel."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Cohen Y",
+            "lastName": "Cohen",
+            "firstName": "Yochai",
+            "initials": "Y",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Gilasio Coding, Tel-Aviv, Israel."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Tamir B",
+            "lastName": "Tamir",
+            "firstName": "Boaz",
+            "initials": "B",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "The STS Program, Bar-Ilan University, Ramat-Gan, Israel."
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "authorIdList": {
+        "authorId": [
+          {
+            "type": "ORCID",
+            "value": "0000-0002-3920-0355"
+          }
+        ]
+      },
+      "dataLinksTagsList": {
+        "dataLinkstag": [
+          "supporting_data"
+        ]
+      },
+      "journalInfo": {
+        "issue": "1",
+        "volume": "8",
+        "journalIssueId": 3115757,
+        "dateOfPublication": "2021 Jan",
+        "monthOfPublication": 1,
+        "yearOfPublication": 2021,
+        "journal": {
+          "medlineAbbreviation": "R Soc Open Sci",
+          "title": "Royal Society open science",
+          "essn": "2054-5703",
+          "issn": "2054-5703",
+          "nlmid": "101647528",
+          "isoabbreviation": "R Soc Open Sci"
+        },
+        "printPublicationDate": "2021-01-01"
+      },
+      "pubYear": "2021",
+      "pageInfo": "201011",
+      "abstractText": "Prediction in natural environments is a challenging task, and there is a lack of clarity around how a myopic organism can make short-term predictions given limited data availability and cognitive resources. In this context, we may ask what kind of resources are available to the organism to help it address the challenge of short-term prediction within its own cognitive limits. We point to one potentially important resource: <i>ordinal patterns</i>, which are extensively used in physics but not in the study of cognitive processes. We explain the potential importance of ordinal patterns for short-term prediction, and how natural constraints imposed through (i) ordinal pattern types, (ii) their transition probabilities and (iii) their irreversibility signature may support short-term prediction. Having tested these ideas on a massive dataset of Bitcoin prices representing a highly fluctuating environment, we provide preliminary empirical support showing how organisms characterized by bounded rationality may generate short-term predictions by relying on ordinal patterns.",
+      "affiliation": "Department of Cognitive and Brain Sciences and the Zlotowski Center for Neuroscience, Ben-Gurion University of the Negev, Beer-Sheva 84105, Israel.",
+      "publicationStatus": "epublish",
+      "language": "eng",
+      "pubModel": "Electronic-eCollection",
+      "pubTypeList": {
+        "pubType": [
+          "research-article",
+          "Journal Article"
+        ]
+      },
+      "keywordList": {
+        "keyword": [
+          "Natural Cognition",
+          "Ordinal Patterns",
+          "Short-term Prediction",
+          "Multidisciplinary Cognition"
+        ]
+      },
+      "fullTextUrlList": {
+        "fullTextUrl": [
+          {
+            "availability": "Subscription required",
+            "availabilityCode": "S",
+            "documentStyle": "doi",
+            "site": "DOI",
+            "url": "https://doi.org/10.1098/rsos.201011"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "html",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC7890473"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "pdf",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC7890473?pdf=render"
+          }
+        ]
+      },
+      "isOpenAccess": "Y",
+      "inEPMC": "Y",
+      "inPMC": "Y",
+      "citedByCount": 2,
+      "hasReferences": "Y",
+      "hasTextMinedTerms": "Y",
+      "hasDbCrossReferences": "N",
+      "hasPDF": "Y",
+      "hasBook": "N",
+      "hasSuppl": "Y",
+      "hasLabsLinks": "Y",
+      "hasData": "Y",
+      "license": "cc by",
+      "authMan": "N",
+      "epmcAuthMan": "N",
+      "nihAuthMan": "N",
+      "hasTMAccessionNumbers": "Y",
+      "tmAccessionTypeList": {
+        "accessionType": [
+          "doi"
+        ]
+      },
+      "dateOfCreation": "2021-02-22",
+      "dateOfRevision": "2024-08-06",
+      "electronicPublicationDate": "2021-01-20",
+      "firstPublicationDate": "2021-01-20",
+      "firstIndexDate": "2021-02-23",
+      "fullTextReceivedDate": "2025-02-04",
+      "hasEvaluations": "N"
+    },
+    {
+      "id": "40542581",
+      "source": "MED",
+      "pmid": "40542581",
+      "pmcid": "PMC12181712",
+      "fullTextIdList": {
+        "fullTextId": [
+          "PMC12181712"
+        ]
+      },
+      "doi": "10.1111/ene.70191",
+      "title": "Special Issue: Abstracts of the 11<sup>th</sup> Congress of the European Academy of Neurology, Helsinki, Finland.",
+      "authorIdList": {
+        "authorId": [
+          {
+            "type": "ORCID",
+            "value": "0000-0001-6591-1444"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0002-5680-5495"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0002-7480-113X"
+          },
+          {
+            "type": "ORCID",
+            "value": "0009-0001-8411-8510"
+          },
+          {
+            "type": "ORCID",
+            "value": "0009-0009-7565-6278"
+          }
+        ]
+      },
+      "dataLinksTagsList": {
+        "dataLinkstag": [
+          "altmetrics",
+          "supporting_data"
+        ]
+      },
+      "journalInfo": {
+        "volume": "32 Suppl 1",
+        "journalIssueId": 3964292,
+        "dateOfPublication": "2025 Jun",
+        "monthOfPublication": 6,
+        "yearOfPublication": 2025,
+        "journal": {
+          "medlineAbbreviation": "Eur J Neurol",
+          "title": "European journal of neurology",
+          "essn": "1468-1331",
+          "issn": "1351-5101",
+          "nlmid": "9506311",
+          "isoabbreviation": "Eur J Neurol"
+        },
+        "printPublicationDate": "2025-06-01"
+      },
+      "pubYear": "2025",
+      "pageInfo": "e70191",
+      "publicationStatus": "ppublish",
+      "language": "eng",
+      "pubModel": "Print",
+      "pubTypeList": {
+        "pubType": [
+          "abstract",
+          "Journal Article"
+        ]
+      },
+      "subsetList": {
+        "subset": [
+          {
+            "code": "IM",
+            "name": "Index Medicus"
+          }
+        ]
+      },
+      "fullTextUrlList": {
+        "fullTextUrl": [
+          {
+            "availability": "Subscription required",
+            "availabilityCode": "S",
+            "documentStyle": "doi",
+            "site": "DOI",
+            "url": "https://doi.org/10.1111/ene.70191"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "html",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC12181712"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "pdf",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC12181712?pdf=render"
+          }
+        ]
+      },
+      "isOpenAccess": "Y",
+      "inEPMC": "Y",
+      "inPMC": "Y",
+      "citedByCount": 0,
+      "hasReferences": "N",
+      "hasTextMinedTerms": "Y",
+      "hasDbCrossReferences": "N",
+      "hasPDF": "Y",
+      "hasBook": "N",
+      "hasSuppl": "N",
+      "hasLabsLinks": "Y",
+      "hasData": "Y",
+      "license": "cc by",
+      "authMan": "N",
+      "epmcAuthMan": "N",
+      "nihAuthMan": "N",
+      "hasTMAccessionNumbers": "Y",
+      "tmAccessionTypeList": {
+        "accessionType": [
+          "refsnp",
+          "uniprot",
+          "nct",
+          "pdb"
+        ]
+      },
+      "dateOfCreation": "2025-06-21",
+      "dateOfRevision": "2025-09-11",
+      "firstPublicationDate": "2025-06-01",
+      "firstIndexDate": "2025-06-22",
+      "fullTextReceivedDate": "2025-06-23",
+      "hasEvaluations": "N"
+    },
+    {
+      "id": "40455979",
+      "source": "MED",
+      "pmid": "40455979",
+      "pmcid": "PMC12168019",
+      "fullTextIdList": {
+        "fullTextId": [
+          "PMC12168019"
+        ]
+      },
+      "doi": "10.1073/pnas.2415913122",
+      "title": "Circuit complexity and functionality: A statistical thermodynamics perspective.",
+      "authorString": "Chamon C, Ruckenstein AE, Mucciolo ER, Canetti R.",
+      "authorList": {
+        "author": [
+          {
+            "fullName": "Chamon C",
+            "lastName": "Chamon",
+            "firstName": "Claudio",
+            "initials": "C",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0002-8275-2024"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Physics, Boston University, Boston, MA 02215."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Ruckenstein AE",
+            "lastName": "Ruckenstein",
+            "firstName": "Andrei E",
+            "initials": "AE",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0009-0003-8314-9803"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Physics, Boston University, Boston, MA 02215."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Mucciolo ER",
+            "lastName": "Mucciolo",
+            "firstName": "Eduardo R",
+            "initials": "ER",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0002-8629-0509"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Physics, University of Central Florida, Orlando, FL 32816."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Canetti R",
+            "lastName": "Canetti",
+            "firstName": "Ran",
+            "initials": "R",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0002-5479-7540"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Computer Science, Boston University, Boston, MA 02215."
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "authorIdList": {
+        "authorId": [
+          {
+            "type": "ORCID",
+            "value": "0000-0002-5479-7540"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0002-8275-2024"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0002-8629-0509"
+          },
+          {
+            "type": "ORCID",
+            "value": "0009-0003-8314-9803"
+          }
+        ]
+      },
+      "journalInfo": {
+        "issue": "23",
+        "volume": "122",
+        "journalIssueId": 3946698,
+        "dateOfPublication": "2025 Jun",
+        "monthOfPublication": 6,
+        "yearOfPublication": 2025,
+        "journal": {
+          "medlineAbbreviation": "Proc Natl Acad Sci U S A",
+          "title": "Proceedings of the National Academy of Sciences of the United States of America",
+          "essn": "1091-6490",
+          "issn": "0027-8424",
+          "nlmid": "7505876",
+          "isoabbreviation": "Proc Natl Acad Sci U S A"
+        },
+        "printPublicationDate": "2025-06-01"
+      },
+      "pubYear": "2025",
+      "pageInfo": "e2415913122",
+      "abstractText": "Circuit complexity, defined as the minimum circuit size required for implementing a particular Boolean computation, is a foundational concept in computer science. Determining circuit complexity is believed to be a hard computational problem. Recently, in the context of black holes, circuit complexity has been promoted to a physical property, wherein the growth of complexity is reflected in the time evolution of the Einstein-Rosen bridge (\"wormhole\") connecting the two sides of an anti-de Sitter \"eternal\" black hole. Here, we are motivated by an independent set of considerations and explore links between complexity and thermodynamics for functionally equivalent circuits, making the physics-inspired approach relevant to real computational problems, for which functionality is the key element of interest. In particular, our thermodynamic framework provides an alternative perspective on the obfuscation of programs of arbitrary length-an important problem in cryptography-as thermalization through recursive mixing of neighboring sections of a circuit, which can be viewed as the mixing of two containers with \"gases of gates.\" This recursive process equilibrates the average complexity and leads to the saturation of the circuit entropy, while preserving functionality of the overall circuit. The thermodynamic arguments hinge on ergodicity in the space of circuits which we conjecture is limited to disconnected ergodic sectors due to fragmentation. The notion of fragmentation has important implications for the problem of circuit obfuscation as it implies that there are circuits of same size and functionality that cannot be connected via a polynomial number of local moves. Furthermore, we argue that fragmentation is unavoidable unless the complexity classes NP and coNP coincide, a statement that implies the collapse of the polynomial hierarchy of computational complexity theory to its first level.",
+      "affiliation": "Department of Physics, Boston University, Boston, MA 02215.",
+      "publicationStatus": "ppublish",
+      "language": "eng",
+      "pubModel": "Print-Electronic",
+      "pubTypeList": {
+        "pubType": [
+          "research-article",
+          "Journal Article"
+        ]
+      },
+      "grantsList": {
+        "grant": [
+          {
+            "agency": "DOE",
+            "grantId": "DE-FG02-06ER46316",
+            "orderIn": 0
+          },
+          {
+            "agency": "NSF",
+            "grantId": "GCR-2428487",
+            "orderIn": 0
+          }
+        ]
+      },
+      "keywordList": {
+        "keyword": [
+          "Complexity",
+          "thermodynamics",
+          "Cryptography",
+          "Quantum Circuits",
+          "Classical Reversible Circuits"
+        ]
+      },
+      "subsetList": {
+        "subset": [
+          {
+            "code": "IM",
+            "name": "Index Medicus"
+          }
+        ]
+      },
+      "fullTextUrlList": {
+        "fullTextUrl": [
+          {
+            "availability": "Subscription required",
+            "availabilityCode": "S",
+            "documentStyle": "doi",
+            "site": "DOI",
+            "url": "https://doi.org/10.1073/pnas.2415913122"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "html",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC12168019"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "pdf",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC12168019?pdf=render"
+          }
+        ]
+      },
+      "isOpenAccess": "Y",
+      "inEPMC": "Y",
+      "inPMC": "Y",
+      "citedByCount": 0,
+      "hasReferences": "Y",
+      "hasTextMinedTerms": "N",
+      "hasDbCrossReferences": "N",
+      "hasPDF": "Y",
+      "hasBook": "N",
+      "hasSuppl": "Y",
+      "hasLabsLinks": "N",
+      "hasData": "Y",
+      "license": "cc by",
+      "authMan": "N",
+      "epmcAuthMan": "N",
+      "nihAuthMan": "N",
+      "hasTMAccessionNumbers": "N",
+      "dateOfCreation": "2025-06-02",
+      "dateOfRevision": "2025-06-18",
+      "electronicPublicationDate": "2025-06-02",
+      "firstPublicationDate": "2025-06-02",
+      "firstIndexDate": "2025-06-11",
+      "fullTextReceivedDate": "2025-11-29",
+      "hasEvaluations": "N"
+    }
+  ]
+}

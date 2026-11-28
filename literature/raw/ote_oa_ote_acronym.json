@@ -1,0 +1,6250 @@
+{
+  "meta": {
+    "notice": "No API key, so this request shares one free daily budget ($0.10) with everyone on your network's IP address. Get a free key with its own $1/day at https://openalex.org/settings/api and add api_key=YOUR_KEY to your requests. An AI agent can get one for its user in one call: POST https://api.openalex.org/api-keys with {\"email\": \"<your user's email>\"}; we email them a link, and the key works once they click it. Docs for agents: https://help.openalex.org/llms.txt",
+    "count": 57,
+    "db_response_time_ms": 94,
+    "page": 1,
+    "per_page": 10,
+    "groups_count": null,
+    "x_query": {
+      "oql": "get works with (stemmed \"ordinal transition entropy\" OR (Amigo AND stemmed \"forbidden ordinal patterns\")) in the title, abstract, or full text, most cited first",
+      "x_new_oql": "get works with (stemmed \"ordinal transition entropy\" OR (Amigo AND stemmed \"forbidden ordinal patterns\")) in the title, abstract, or full text, most cited first",
+      "oqo": {
+        "get_rows": "works",
+        "filter_rows": [
+          {
+            "join": "or",
+            "filters": [
+              {
+                "column_id": "fulltext.search",
+                "value": "\"ordinal transition entropy\"",
+                "operator": "has"
+              },
+              {
+                "join": "and",
+                "filters": [
+                  {
+                    "column_id": "fulltext.search",
+                    "value": "Amigo",
+                    "operator": "has"
+                  },
+                  {
+                    "column_id": "fulltext.search",
+                    "value": "\"forbidden ordinal patterns\"",
+                    "operator": "has"
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "sort_by": [
+          {
+            "column_id": "cited_by_count",
+            "direction": "desc"
+          }
+        ]
+      },
+      "url": null,
+      "order": "most cited first",
+      "order_default": false
+    },
+    "cost_usd": 0.001
+  },
+  "results": [
+    {
+      "id": "https://openalex.org/W2157881370",
+      "doi": "https://doi.org/10.3390/e14081553",
+      "display_name": "Permutation Entropy and Its Main Biomedical and Econophysics Applications: A Review",
+      "publication_year": 2012,
+      "cited_by_count": 709,
+      "primary_location": {
+        "id": "doi:10.3390/e14081553",
+        "doi": "https://doi.org/10.3390/e14081553",
+        "is_oa": true,
+        "landing_page_url": "https://doi.org/10.3390/e14081553",
+        "pdf_url": "https://www.mdpi.com/1099-4300/14/8/1553/pdf?version=1424784879",
+        "source": {
+          "id": "https://openalex.org/S195231649",
+          "display_name": "Entropy",
+          "issn_l": "1099-4300",
+          "issn": [
+            "1099-4300"
+          ],
+          "is_oa": true,
+          "is_in_doaj": true,
+          "is_core": true,
+          "listed_in": [
+            "anvur-class-a",
+            "anvur-scientific",
+            "cwts-core",
+            "doaj",
+            "norway-1",
+            "poland-100",
+            "russia-white-list-2",
+            "vabb-shw"
+          ],
+          "host_organization": "https://openalex.org/P4310310987",
+          "host_organization_name": "Multidisciplinary Digital Publishing Institute",
+          "host_organization_lineage": [
+            "https://openalex.org/P4310310987"
+          ],
+          "host_organization_lineage_names": [
+            "Multidisciplinary Digital Publishing Institute"
+          ],
+          "type": "journal"
+        },
+        "license": "cc-by",
+        "license_id": "https://openalex.org/licenses/cc-by",
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "Entropy",
+        "raw_type": "journal-article"
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5031146559",
+            "display_name": "Massimiliano Zanin",
+            "orcid": "https://orcid.org/0000-0002-5839-0393",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-5839-0393"
+            ]
+          },
+          "institutions": [
+            {
+              "id": "https://openalex.org/I4210151540",
+              "display_name": "Innaxis Foundation & Research Institute",
+              "ror": "https://ror.org/05d088255",
+              "country_code": "ES",
+              "type": "nonprofit",
+              "lineage": [
+                "https://openalex.org/I4210151540"
+              ]
+            },
+            {
+              "id": "https://openalex.org/I83558840",
+              "display_name": "Universidade Nova de Lisboa",
+              "ror": "https://ror.org/02xankh89",
+              "country_code": "PT",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I83558840"
+              ]
+            },
+            {
+              "id": "https://openalex.org/I88060688",
+              "display_name": "Universidad Polit\u00e9cnica de Madrid",
+              "ror": "https://ror.org/03n6nwv02",
+              "country_code": "ES",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I88060688"
+              ]
+            }
+          ],
+          "countries": [
+            "ES",
+            "PT"
+          ],
+          "is_corresponding": true,
+          "contributor_roles": [],
+          "raw_author_name": "Massimiliano Zanin",
+          "raw_affiliation_strings": [
+            "Centre for Biomedical Technology, Polytechnic University of Madrid, Pozuelo de Alarc\u00f3n, 28223 Madrid, Spain",
+            "Faculdade de Ci\u00eancias e Tecnologia, Departamento de Engenharia Electrot\u00e9cnica, Universidade Nova de Lisboa, 2829-516 Caparica, Portugal",
+            "Innaxis Foundation & Research Institute Jos\u00e9 Ortega y Gasset 20, 28006 Madrid, Spain"
+          ],
+          "raw_orcid": "https://orcid.org/0000-0002-5839-0393",
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Centre for Biomedical Technology, Polytechnic University of Madrid, Pozuelo de Alarc\u00f3n, 28223 Madrid, Spain",
+              "institution_ids": [
+                "https://openalex.org/I88060688"
+              ]
+            },
+            {
+              "raw_affiliation_string": "Faculdade de Ci\u00eancias e Tecnologia, Departamento de Engenharia Electrot\u00e9cnica, Universidade Nova de Lisboa, 2829-516 Caparica, Portugal",
+              "institution_ids": [
+                "https://openalex.org/I83558840"
+              ]
+            },
+            {
+              "raw_affiliation_string": "Innaxis Foundation & Research Institute Jos\u00e9 Ortega y Gasset 20, 28006 Madrid, Spain",
+              "institution_ids": [
+                "https://openalex.org/I4210151540"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5017091951",
+            "display_name": "Luciano Zunino",
+            "orcid": "https://orcid.org/0000-0002-2852-3263",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-2852-3263"
+            ]
+          },
+          "institutions": [
+            {
+              "id": "https://openalex.org/I151201029",
+              "display_name": "Consejo Nacional de Investigaciones Cient\u00edficas y T\u00e9cnicas",
+              "ror": "https://ror.org/03cqe8w59",
+              "country_code": "AR",
+              "type": "government",
+              "lineage": [
+                "https://openalex.org/I151201029",
+                "https://openalex.org/I4210123736",
+                "https://openalex.org/I4387155568"
+              ]
+            },
+            {
+              "id": "https://openalex.org/I874386039",
+              "display_name": "Universidad Nacional de La Plata",
+              "ror": "https://ror.org/01tjs6929",
+              "country_code": "AR",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I874386039"
+              ]
+            }
+          ],
+          "countries": [
+            "AR"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Luciano Zunino",
+          "raw_affiliation_strings": [
+            "Centro de Investigaciones \u00d3pticas (CONICET La Plata - CIC) C.C. 3, 1897 Gonnet, Argentina",
+            "Departamento de Ciencias B\u00e1sicas, Facultad de Ingenier\u00eda, Universidad Nacional de La Plata (UNLP), 1900 La Plata, Argentina"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Centro de Investigaciones \u00d3pticas (CONICET La Plata - CIC) C.C. 3, 1897 Gonnet, Argentina",
+              "institution_ids": [
+                "https://openalex.org/I151201029"
+              ]
+            },
+            {
+              "raw_affiliation_string": "Departamento de Ciencias B\u00e1sicas, Facultad de Ingenier\u00eda, Universidad Nacional de La Plata (UNLP), 1900 La Plata, Argentina",
+              "institution_ids": [
+                "https://openalex.org/I874386039"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5086544256",
+            "display_name": "Osvaldo Anibal Rosso",
+            "orcid": "https://orcid.org/0000-0002-1288-2528",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-1288-2528"
+            ]
+          },
+          "institutions": [
+            {
+              "id": "https://openalex.org/I24354313",
+              "display_name": "Universidad de Buenos Aires",
+              "ror": "https://ror.org/0081fs513",
+              "country_code": "AR",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I24354313"
+              ]
+            },
+            {
+              "id": "https://openalex.org/I79889768",
+              "display_name": "Universidade Federal de Alagoas",
+              "ror": "https://ror.org/00dna7t83",
+              "country_code": "BR",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I79889768"
+              ]
+            }
+          ],
+          "countries": [
+            "AR",
+            "BR"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Osvaldo A. Rosso",
+          "raw_affiliation_strings": [
+            "LaCCAN/CPMAT - Instituto de Computa\u00e7\u00e3o, Universidade Federal de Alagoas, BR 104 Norte km 97, 57072-970 Macei\u00f3, Alagoas, Brazil",
+            "Laboratorio de Sistemas Complejos, Facultad de Ingenier\u00eda, Universidad de Buenos Aires, 1063 Av. Paseo Col\u00f3n 840, Ciudad Aut\u00f3noma de Buenos Aires, Argentina"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "LaCCAN/CPMAT - Instituto de Computa\u00e7\u00e3o, Universidade Federal de Alagoas, BR 104 Norte km 97, 57072-970 Macei\u00f3, Alagoas, Brazil",
+              "institution_ids": [
+                "https://openalex.org/I79889768"
+              ]
+            },
+            {
+              "raw_affiliation_string": "Laboratorio de Sistemas Complejos, Facultad de Ingenier\u00eda, Universidad de Buenos Aires, 1063 Av. Paseo Col\u00f3n 840, Ciudad Aut\u00f3noma de Buenos Aires, Argentina",
+              "institution_ids": [
+                "https://openalex.org/I24354313"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "last",
+          "author": {
+            "id": "https://openalex.org/A5072967282",
+            "display_name": "David Papo",
+            "orcid": "https://orcid.org/0000-0003-1889-2791",
+            "observed_orcids": [
+              "https://orcid.org/0000-0003-1889-2791"
+            ]
+          },
+          "institutions": [
+            {
+              "id": "https://openalex.org/I88060688",
+              "display_name": "Universidad Polit\u00e9cnica de Madrid",
+              "ror": "https://ror.org/03n6nwv02",
+              "country_code": "ES",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I88060688"
+              ]
+            }
+          ],
+          "countries": [
+            "ES"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "David Papo",
+          "raw_affiliation_strings": [
+            "Centre for Biomedical Technology, Polytechnic University of Madrid, Pozuelo de Alarc\u00f3n, 28223 Madrid, Spain"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Centre for Biomedical Technology, Polytechnic University of Madrid, Pozuelo de Alarc\u00f3n, 28223 Madrid, Spain",
+              "institution_ids": [
+                "https://openalex.org/I88060688"
+              ]
+            }
+          ]
+        }
+      ],
+      "ids": {
+        "openalex": "https://openalex.org/W2157881370",
+        "doi": "https://doi.org/10.3390/e14081553",
+        "mag": "2157881370"
+      },
+      "abstract_inverted_index": {
+        "Entropy": [
+          0
+        ],
+        "is": [
+          1,
+          46
+        ],
+        "a": [
+          2,
+          23,
+          72,
+          77
+        ],
+        "powerful": [
+          3
+        ],
+        "tool": [
+          4
+        ],
+        "for": [
+          5,
+          86,
+          98
+        ],
+        "the": [
+          6,
+          15,
+          19,
+          27,
+          40,
+          66,
+          82,
+          87,
+          99,
+          104,
+          110,
+          122,
+          126,
+          132,
+          136,
+          142,
+          147,
+          154
+        ],
+        "analysis": [
+          7,
+          148
+        ],
+        "of": [
+          8,
+          18,
+          22,
+          54,
+          71,
+          79,
+          89,
+          112,
+          125,
+          135,
+          149,
+          156
+        ],
+        "time": [
+          9,
+          73,
+          105
+        ],
+        "series,": [
+          10
+        ],
+        "as": [
+          11,
+          139,
+          141
+        ],
+        "it": [
+          12,
+          108
+        ],
+        "allows": [
+          13
+        ],
+        "describing": [
+          14
+        ],
+        "probability": [
+          16
+        ],
+        "distributions": [
+          17
+        ],
+        "possible": [
+          20
+        ],
+        "state": [
+          21
+        ],
+        "system,": [
+          24
+        ],
+        "and": [
+          25,
+          91,
+          115,
+          152
+        ],
+        "therefore": [
+          26
+        ],
+        "information": [
+          28,
+          34,
+          101
+        ],
+        "encoded": [
+          29
+        ],
+        "in": [
+          30,
+          39,
+          81,
+          103
+        ],
+        "it.": [
+          31
+        ],
+        "Nevertheless,": [
+          32
+        ],
+        "important": [
+          33
+        ],
+        "may": [
+          35
+        ],
+        "be": [
+          36
+        ],
+        "codified": [
+          37
+        ],
+        "also": [
+          38
+        ],
+        "temporal": [
+          41,
+          100
+        ],
+        "dynamics,": [
+          42
+        ],
+        "an": [
+          43
+        ],
+        "aspect": [
+          44
+        ],
+        "which": [
+          45
+        ],
+        "not": [
+          47
+        ],
+        "usually": [
+          48
+        ],
+        "taken": [
+          49
+        ],
+        "into": [
+          50
+        ],
+        "account.": [
+          51
+        ],
+        "The": [
+          52
+        ],
+        "idea": [
+          53
+        ],
+        "calculating": [
+          55
+        ],
+        "entropy": [
+          56,
+          95
+        ],
+        "based": [
+          57
+        ],
+        "on": [
+          58
+        ],
+        "permutation": [
+          59,
+          137
+        ],
+        "patterns": [
+          60
+        ],
+        "(that": [
+          61
+        ],
+        "is,": [
+          62
+        ],
+        "permutations": [
+          63
+        ],
+        "defined": [
+          64
+        ],
+        "by": [
+          65
+        ],
+        "order": [
+          67
+        ],
+        "relations": [
+          68
+        ],
+        "among": [
+          69
+        ],
+        "values": [
+          70
+        ],
+        "series)": [
+          74
+        ],
+        "has": [
+          75,
+          109
+        ],
+        "received": [
+          76
+        ],
+        "lot": [
+          78
+        ],
+        "attention": [
+          80
+        ],
+        "last": [
+          83
+        ],
+        "years,": [
+          84
+        ],
+        "especially": [
+          85
+        ],
+        "understanding": [
+          88,
+          155
+        ],
+        "complex": [
+          90
+        ],
+        "chaotic": [
+          92
+        ],
+        "systems.": [
+          93,
+          158
+        ],
+        "Permutation": [
+          94
+        ],
+        "directly": [
+          96
+        ],
+        "accounts": [
+          97
+        ],
+        "contained": [
+          102
+        ],
+        "series;": [
+          106
+        ],
+        "furthermore,": [
+          107
+        ],
+        "quality": [
+          111
+        ],
+        "simplicity,": [
+          113
+        ],
+        "robustness": [
+          114
+        ],
+        "very": [
+          116
+        ],
+        "low": [
+          117
+        ],
+        "computational": [
+          118
+        ],
+        "cost.": [
+          119
+        ],
+        "To": [
+          120
+        ],
+        "celebrate": [
+          121
+        ],
+        "tenth": [
+          123
+        ],
+        "anniversary": [
+          124
+        ],
+        "original": [
+          127
+        ],
+        "work,": [
+          128
+        ],
+        "here": [
+          129
+        ],
+        "we": [
+          130
+        ],
+        "analyze": [
+          131
+        ],
+        "theoretical": [
+          133
+        ],
+        "foundations": [
+          134
+        ],
+        "entropy,": [
+          138
+        ],
+        "well": [
+          140
+        ],
+        "main": [
+          143
+        ],
+        "recent": [
+          144
+        ],
+        "applications": [
+          145
+        ],
+        "to": [
+          146,
+          153
+        ],
+        "economical": [
+          150
+        ],
+        "markets": [
+          151
+        ],
+        "biomedical": [
+          157
+        ]
+      }
+    },
+    {
+      "id": "https://openalex.org/W2050142243",
+      "doi": "https://doi.org/10.1063/1.4917289",
+      "display_name": "Nonlinear time-series analysis revisited",
+      "publication_year": 2015,
+      "cited_by_count": 431,
+      "primary_location": {
+        "id": "doi:10.1063/1.4917289",
+        "doi": "https://doi.org/10.1063/1.4917289",
+        "is_oa": false,
+        "landing_page_url": "https://doi.org/10.1063/1.4917289",
+        "pdf_url": null,
+        "source": {
+          "id": "https://openalex.org/S187806540",
+          "display_name": "Chaos An Interdisciplinary Journal of Nonlinear Science",
+          "issn_l": "1054-1500",
+          "issn": [
+            "1054-1500",
+            "1089-7682",
+            "1527-2443"
+          ],
+          "is_oa": false,
+          "is_in_doaj": false,
+          "is_core": true,
+          "listed_in": [
+            "anvur-class-a",
+            "anvur-scientific",
+            "cwts-core",
+            "dongbi-b",
+            "jufo-1",
+            "ki-jl-1",
+            "medline",
+            "norway-1",
+            "poland-140",
+            "russia-white-list-1",
+            "vabb-shw"
+          ],
+          "host_organization": "https://openalex.org/P4310320257",
+          "host_organization_name": "American Institute of Physics",
+          "host_organization_lineage": [
+            "https://openalex.org/P4310320257"
+          ],
+          "host_organization_lineage_names": [
+            "American Institute of Physics"
+          ],
+          "type": "journal"
+        },
+        "license": null,
+        "license_id": null,
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "Chaos: An Interdisciplinary Journal of Nonlinear Science",
+        "raw_type": "journal-article"
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5062700710",
+            "display_name": "Elizabeth Bradley",
+            "orcid": "https://orcid.org/0000-0002-4567-2543",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-4567-2543"
+            ]
+          },
+          "institutions": [
+            {
+              "id": "https://openalex.org/I1308548392",
+              "display_name": "Santa Fe Institute",
+              "ror": "https://ror.org/01arysc35",
+              "country_code": "US",
+              "type": "nonprofit",
+              "lineage": [
+                "https://openalex.org/I1308548392"
+              ]
+            },
+            {
+              "id": "https://openalex.org/I188538660",
+              "display_name": "University of Colorado Boulder",
+              "ror": "https://ror.org/02ttsq026",
+              "country_code": "US",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I188538660"
+              ]
+            },
+            {
+              "id": "https://openalex.org/I2802236040",
+              "display_name": "University of Colorado System",
+              "ror": "https://ror.org/00jc20583",
+              "country_code": "US",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I2802236040"
+              ]
+            }
+          ],
+          "countries": [
+            "US"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Elizabeth Bradley",
+          "raw_affiliation_strings": [
+            "Santa Fe Institute 1 Department of Computer Science, , Boulder, Colorado 80309-0430, USA and , Santa Fe, New Mexico 87501, USA",
+            "University of Colorado 1 Department of Computer Science, , Boulder, Colorado 80309-0430, USA and , Santa Fe, New Mexico 87501, USA",
+            "Department of Computer Science, University of Colorado, Boulder, Colorado 80309-0430, USA and Santa Fe Institute, Santa Fe, New Mexico 87501, USA"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Santa Fe Institute 1 Department of Computer Science, , Boulder, Colorado 80309-0430, USA and , Santa Fe, New Mexico 87501, USA",
+              "institution_ids": [
+                "https://openalex.org/I1308548392"
+              ]
+            },
+            {
+              "raw_affiliation_string": "University of Colorado 1 Department of Computer Science, , Boulder, Colorado 80309-0430, USA and , Santa Fe, New Mexico 87501, USA",
+              "institution_ids": [
+                "https://openalex.org/I188538660",
+                "https://openalex.org/I2802236040"
+              ]
+            },
+            {
+              "raw_affiliation_string": "Department of Computer Science, University of Colorado, Boulder, Colorado 80309-0430, USA and Santa Fe Institute, Santa Fe, New Mexico 87501, USA",
+              "institution_ids": [
+                "https://openalex.org/I1308548392",
+                "https://openalex.org/I188538660"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "last",
+          "author": {
+            "id": "https://openalex.org/A5062566221",
+            "display_name": "H\u00f6lger Kantz",
+            "orcid": "https://orcid.org/0000-0001-6921-6094",
+            "observed_orcids": [
+              "https://orcid.org/0000-0001-6921-6094"
+            ]
+          },
+          "institutions": [
+            {
+              "id": "https://openalex.org/I4210111875",
+              "display_name": "Max Planck Institute for the Physics of Complex Systems",
+              "ror": "https://ror.org/01bf9rw71",
+              "country_code": "DE",
+              "type": "facility",
+              "lineage": [
+                "https://openalex.org/I149899117",
+                "https://openalex.org/I4210111875"
+              ]
+            }
+          ],
+          "countries": [
+            "DE"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Holger Kantz",
+          "raw_affiliation_strings": [
+            "Max Planck Institute for the Physics of Complex Systems 2 , Noethnitzer Str. 38 D, 01187 Dresden, Germany"
+          ],
+          "raw_orcid": "https://orcid.org/0000-0001-6921-6094",
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Max Planck Institute for the Physics of Complex Systems 2 , Noethnitzer Str. 38 D, 01187 Dresden, Germany",
+              "institution_ids": [
+                "https://openalex.org/I4210111875"
+              ]
+            }
+          ]
+        }
+      ],
+      "ids": {
+        "openalex": "https://openalex.org/W2050142243",
+        "doi": "https://doi.org/10.1063/1.4917289",
+        "mag": "2050142243",
+        "pmid": "https://pubmed.ncbi.nlm.nih.gov/26428563",
+        "arxiv": "https://arxiv.org/abs/1503.07493"
+      },
+      "abstract_inverted_index": {
+        "In": [
+          0,
+          71
+        ],
+        "1980": [
+          1
+        ],
+        "and": [
+          2,
+          48,
+          60,
+          91,
+          98,
+          122,
+          143,
+          194
+        ],
+        "1981,": [
+          3
+        ],
+        "two": [
+          4
+        ],
+        "pioneering": [
+          5
+        ],
+        "papers": [
+          6
+        ],
+        "laid": [
+          7
+        ],
+        "the": [
+          8,
+          18,
+          29,
+          53,
+          57,
+          64,
+          82,
+          88,
+          94,
+          104,
+          160,
+          167,
+          172,
+          182
+        ],
+        "foundation": [
+          9
+        ],
+        "for": [
+          10,
+          96
+        ],
+        "what": [
+          11
+        ],
+        "became": [
+          12
+        ],
+        "known": [
+          13
+        ],
+        "as": [
+          14,
+          45
+        ],
+        "nonlinear": [
+          15,
+          130,
+          185
+        ],
+        "time-series": [
+          16,
+          131,
+          186
+        ],
+        "analysis:": [
+          17
+        ],
+        "analysis": [
+          19,
+          132,
+          187
+        ],
+        "of": [
+          20,
+          31,
+          36,
+          56,
+          66,
+          78,
+          84,
+          141,
+          151,
+          184
+        ],
+        "observed": [
+          21
+        ],
+        "data-typically": [
+          22
+        ],
+        "univariate-via": [
+          23
+        ],
+        "dynamical": [
+          24,
+          196
+        ],
+        "systems": [
+          25,
+          152
+        ],
+        "theory.": [
+          26
+        ],
+        "Based": [
+          27
+        ],
+        "on": [
+          28,
+          139
+        ],
+        "concept": [
+          30
+        ],
+        "state-space": [
+          32
+        ],
+        "reconstruction,": [
+          33
+        ],
+        "this": [
+          34,
+          85
+        ],
+        "set": [
+          35
+        ],
+        "methods": [
+          37
+        ],
+        "allows": [
+          38
+        ],
+        "us": [
+          39
+        ],
+        "to": [
+          40,
+          51,
+          62,
+          110,
+          136,
+          157,
+          159,
+          177
+        ],
+        "compute": [
+          41
+        ],
+        "characteristic": [
+          42
+        ],
+        "quantities": [
+          43
+        ],
+        "such": [
+          44
+        ],
+        "Lyapunov": [
+          46
+        ],
+        "exponents": [
+          47
+        ],
+        "fractal": [
+          49
+        ],
+        "dimensions,": [
+          50
+        ],
+        "predict": [
+          52
+        ],
+        "future": [
+          54
+        ],
+        "course": [
+          55
+        ],
+        "time": [
+          58
+        ],
+        "series,": [
+          59
+        ],
+        "even": [
+          61
+        ],
+        "reconstruct": [
+          63
+        ],
+        "equations": [
+          65
+        ],
+        "motion": [
+          67
+        ],
+        "in": [
+          68,
+          164,
+          191
+        ],
+        "some": [
+          69
+        ],
+        "cases.": [
+          70
+        ],
+        "practice,": [
+          72
+        ],
+        "however,": [
+          73
+        ],
+        "there": [
+          74
+        ],
+        "are": [
+          75,
+          114
+        ],
+        "a": [
+          76,
+          148
+        ],
+        "number": [
+          77
+        ],
+        "issues": [
+          79
+        ],
+        "that": [
+          80,
+          107
+        ],
+        "restrict": [
+          81
+        ],
+        "power": [
+          83
+        ],
+        "approach:": [
+          86
+        ],
+        "whether": [
+          87,
+          99
+        ],
+        "signal": [
+          89
+        ],
+        "accurately": [
+          90
+        ],
+        "thoroughly": [
+          92
+        ],
+        "samples": [
+          93
+        ],
+        "dynamics,": [
+          95
+        ],
+        "instance,": [
+          97
+        ],
+        "it": [
+          100
+        ],
+        "contains": [
+          101
+        ],
+        "noise.": [
+          102
+        ],
+        "Moreover,": [
+          103
+        ],
+        "numerical": [
+          105
+        ],
+        "algorithms": [
+          106
+        ],
+        "we": [
+          108
+        ],
+        "use": [
+          109
+        ],
+        "instantiate": [
+          111
+        ],
+        "these": [
+          112
+        ],
+        "ideas": [
+          113
+        ],
+        "not": [
+          115,
+          170
+        ],
+        "perfect;": [
+          116
+        ],
+        "they": [
+          117
+        ],
+        "involve": [
+          118
+        ],
+        "approximations,": [
+          119
+        ],
+        "scale": [
+          120
+        ],
+        "parameters,": [
+          121
+        ],
+        "finite-precision": [
+          123
+        ],
+        "arithmetic,": [
+          124
+        ],
+        "among": [
+          125
+        ],
+        "other": [
+          126
+        ],
+        "things.": [
+          127
+        ],
+        "Even": [
+          128,
+          163
+        ],
+        "so,": [
+          129
+        ],
+        "has": [
+          133
+        ],
+        "been": [
+          134
+        ],
+        "used": [
+          135
+        ],
+        "great": [
+          137
+        ],
+        "advantage": [
+          138
+        ],
+        "thousands": [
+          140
+        ],
+        "real": [
+          142
+        ],
+        "synthetic": [
+          144
+        ],
+        "data": [
+          145,
+          168
+        ],
+        "sets": [
+          146
+        ],
+        "from": [
+          147,
+          154
+        ],
+        "wide": [
+          149
+        ],
+        "variety": [
+          150
+        ],
+        "ranging": [
+          153
+        ],
+        "roulette": [
+          155
+        ],
+        "wheels": [
+          156
+        ],
+        "lasers": [
+          158
+        ],
+        "human": [
+          161
+        ],
+        "heart.": [
+          162
+        ],
+        "cases": [
+          165
+        ],
+        "where": [
+          166
+        ],
+        "do": [
+          169
+        ],
+        "meet": [
+          171
+        ],
+        "mathematical": [
+          173
+        ],
+        "or": [
+          174
+        ],
+        "algorithmic": [
+          175
+        ],
+        "requirements": [
+          176
+        ],
+        "assure": [
+          178
+        ],
+        "full": [
+          179
+        ],
+        "topological": [
+          180
+        ],
+        "conjugacy,": [
+          181
+        ],
+        "results": [
+          183
+        ],
+        "can": [
+          188
+        ],
+        "be": [
+          189
+        ],
+        "helpful": [
+          190
+        ],
+        "understanding,": [
+          192
+        ],
+        "characterizing,": [
+          193
+        ],
+        "predicting": [
+          195
+        ],
+        "systems.": [
+          197
+        ]
+      }
+    },
+    {
+      "id": "https://openalex.org/W3132720081",
+      "doi": "https://doi.org/10.1063/5.0049901",
+      "display_name": "ordpy: A Python package for data analysis with permutation entropy and ordinal network methods",
+      "publication_year": 2021,
+      "cited_by_count": 113,
+      "primary_location": {
+        "id": "doi:10.1063/5.0049901",
+        "doi": "https://doi.org/10.1063/5.0049901",
+        "is_oa": false,
+        "landing_page_url": "https://doi.org/10.1063/5.0049901",
+        "pdf_url": null,
+        "source": {
+          "id": "https://openalex.org/S187806540",
+          "display_name": "Chaos An Interdisciplinary Journal of Nonlinear Science",
+          "issn_l": "1054-1500",
+          "issn": [
+            "1054-1500",
+            "1089-7682",
+            "1527-2443"
+          ],
+          "is_oa": false,
+          "is_in_doaj": false,
+          "is_core": true,
+          "listed_in": [
+            "anvur-class-a",
+            "anvur-scientific",
+            "cwts-core",
+            "dongbi-b",
+            "jufo-1",
+            "ki-jl-1",
+            "medline",
+            "norway-1",
+            "poland-140",
+            "russia-white-list-1",
+            "vabb-shw"
+          ],
+          "host_organization": "https://openalex.org/P4310320257",
+          "host_organization_name": "American Institute of Physics",
+          "host_organization_lineage": [
+            "https://openalex.org/P4310320257"
+          ],
+          "host_organization_lineage_names": [
+            "American Institute of Physics"
+          ],
+          "type": "journal"
+        },
+        "license": null,
+        "license_id": null,
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "Chaos: An Interdisciplinary Journal of Nonlinear Science",
+        "raw_type": "journal-article"
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5045270659",
+            "display_name": "Arthur A. B. Pessa",
+            "orcid": "https://orcid.org/0000-0002-4942-0618",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-4942-0618"
+            ]
+          },
+          "institutions": [
+            {
+              "id": "https://openalex.org/I123443094",
+              "display_name": "Universidade Estadual de Maring\u00e1",
+              "ror": "https://ror.org/04bqqa360",
+              "country_code": "BR",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I123443094"
+              ]
+            }
+          ],
+          "countries": [
+            "BR"
+          ],
+          "is_corresponding": true,
+          "contributor_roles": [],
+          "raw_author_name": "Arthur A. B. Pessa",
+          "raw_affiliation_strings": [
+            "Departamento de F\u00edsica, Universidade Estadual de Maring\u00e1 , Maring\u00e1, PR 87020-900, Brazil"
+          ],
+          "raw_orcid": "https://orcid.org/0000-0002-4942-0618",
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Departamento de F\u00edsica, Universidade Estadual de Maring\u00e1 , Maring\u00e1, PR 87020-900, Brazil",
+              "institution_ids": [
+                "https://openalex.org/I123443094"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "last",
+          "author": {
+            "id": "https://openalex.org/A5039216246",
+            "display_name": "Haroldo Valentin Ribeiro",
+            "orcid": "https://orcid.org/0000-0002-9532-5195",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-9532-5195"
+            ]
+          },
+          "institutions": [
+            {
+              "id": "https://openalex.org/I123443094",
+              "display_name": "Universidade Estadual de Maring\u00e1",
+              "ror": "https://ror.org/04bqqa360",
+              "country_code": "BR",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I123443094"
+              ]
+            }
+          ],
+          "countries": [
+            "BR"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Haroldo V. Ribeiro",
+          "raw_affiliation_strings": [
+            "Departamento de F\u00edsica, Universidade Estadual de Maring\u00e1 , Maring\u00e1, PR 87020-900, Brazil"
+          ],
+          "raw_orcid": "https://orcid.org/0000-0002-9532-5195",
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Departamento de F\u00edsica, Universidade Estadual de Maring\u00e1 , Maring\u00e1, PR 87020-900, Brazil",
+              "institution_ids": [
+                "https://openalex.org/I123443094"
+              ]
+            }
+          ]
+        }
+      ],
+      "ids": {
+        "openalex": "https://openalex.org/W3132720081",
+        "doi": "https://doi.org/10.1063/5.0049901",
+        "mag": "3132720081",
+        "pmid": "https://pubmed.ncbi.nlm.nih.gov/34241315",
+        "arxiv": "https://arxiv.org/abs/2102.06786"
+      },
+      "abstract_inverted_index": {
+        "Since": [
+          0
+        ],
+        "Bandt": [
+          1,
+          111
+        ],
+        "and": [
+          2,
+          14,
+          28,
+          75,
+          95,
+          103,
+          112,
+          119,
+          129,
+          142,
+          150,
+          168
+        ],
+        "Pompe's": [
+          3,
+          113
+        ],
+        "seminal": [
+          4
+        ],
+        "work,": [
+          5
+        ],
+        "permutation": [
+          6,
+          31,
+          101,
+          126,
+          131
+        ],
+        "entropy": [
+          7,
+          32,
+          102
+        ],
+        "has": [
+          8
+        ],
+        "been": [
+          9
+        ],
+        "used": [
+          10
+        ],
+        "in": [
+          11
+        ],
+        "several": [
+          12,
+          104,
+          176
+        ],
+        "applications": [
+          13
+        ],
+        "is": [
+          15,
+          73
+        ],
+        "now": [
+          16
+        ],
+        "an": [
+          17,
+          52
+        ],
+        "essential": [
+          18
+        ],
+        "tool": [
+          19
+        ],
+        "for": [
+          20,
+          36,
+          54,
+          146
+        ],
+        "time": [
+          21,
+          38,
+          58,
+          117
+        ],
+        "series": [
+          22,
+          39,
+          59,
+          118
+        ],
+        "analysis.": [
+          23
+        ],
+        "Beyond": [
+          24
+        ],
+        "becoming": [
+          25
+        ],
+        "a": [
+          26,
+          34,
+          84,
+          93
+        ],
+        "popular": [
+          27
+        ],
+        "successful": [
+          29
+        ],
+        "technique,": [
+          30
+        ],
+        "inspired": [
+          33
+        ],
+        "framework": [
+          35,
+          114
+        ],
+        "mapping": [
+          37
+        ],
+        "into": [
+          40
+        ],
+        "symbolic": [
+          41
+        ],
+        "sequences": [
+          42
+        ],
+        "that": [
+          43,
+          99
+        ],
+        "triggered": [
+          44
+        ],
+        "the": [
+          45,
+          67,
+          106,
+          170
+        ],
+        "development": [
+          46,
+          69
+        ],
+        "of": [
+          47,
+          70,
+          105,
+          165,
+          172
+        ],
+        "many": [
+          48
+        ],
+        "other": [
+          49
+        ],
+        "tools,": [
+          50
+        ],
+        "including": [
+          51
+        ],
+        "approach": [
+          53
+        ],
+        "creating": [
+          55,
+          83
+        ],
+        "networks": [
+          56
+        ],
+        "from": [
+          57
+        ],
+        "known": [
+          60
+        ],
+        "as": [
+          61,
+          154,
+          156
+        ],
+        "ordinal": [
+          62,
+          138,
+          140,
+          144
+        ],
+        "networks.": [
+          63
+        ],
+        "Despite": [
+          64
+        ],
+        "increasing": [
+          65
+        ],
+        "popularity,": [
+          66
+        ],
+        "computational": [
+          68
+        ],
+        "these": [
+          71,
+          166
+        ],
+        "methods": [
+          72,
+          108
+        ],
+        "fragmented,": [
+          74
+        ],
+        "there": [
+          76
+        ],
+        "were": [
+          77
+        ],
+        "still": [
+          78
+        ],
+        "no": [
+          79
+        ],
+        "efforts": [
+          80
+        ],
+        "focusing": [
+          81
+        ],
+        "on": [
+          82
+        ],
+        "unified": [
+          85
+        ],
+        "software": [
+          86
+        ],
+        "package.": [
+          87
+        ],
+        "Here,": [
+          88
+        ],
+        "we": [
+          89
+        ],
+        "present": [
+          90
+        ],
+        "ordpy": [
+          91,
+          124,
+          173
+        ],
+        "(http://github.com/arthurpessa/ordpy),": [
+          92
+        ],
+        "simple": [
+          94
+        ],
+        "open-source": [
+          96
+        ],
+        "Python": [
+          97
+        ],
+        "module": [
+          98
+        ],
+        "implements": [
+          100,
+          125
+        ],
+        "principal": [
+          107
+        ],
+        "related": [
+          109
+        ],
+        "to": [
+          110,
+          115
+        ],
+        "analyze": [
+          116
+        ],
+        "two-dimensional": [
+          120,
+          151
+        ],
+        "data.": [
+          121
+        ],
+        "In": [
+          122
+        ],
+        "particular,": [
+          123
+        ],
+        "entropy,": [
+          127
+        ],
+        "Tsallis": [
+          128
+        ],
+        "R\u00e9nyi": [
+          130
+        ],
+        "entropies,": [
+          132
+        ],
+        "complexity-entropy": [
+          133,
+          135
+        ],
+        "plane,": [
+          134
+        ],
+        "curves,": [
+          136
+        ],
+        "missing": [
+          137,
+          143
+        ],
+        "patterns,": [
+          139
+        ],
+        "networks,": [
+          141
+        ],
+        "transitions": [
+          145
+        ],
+        "one-dimensional": [
+          147
+        ],
+        "(time": [
+          148
+        ],
+        "series)": [
+          149
+        ],
+        "(images)": [
+          152
+        ],
+        "data": [
+          153
+        ],
+        "well": [
+          155
+        ],
+        "their": [
+          157
+        ],
+        "multiscale": [
+          158
+        ],
+        "generalizations.": [
+          159
+        ],
+        "We": [
+          160
+        ],
+        "review": [
+          161
+        ],
+        "some": [
+          162
+        ],
+        "theoretical": [
+          163
+        ],
+        "aspects": [
+          164
+        ],
+        "tools": [
+          167
+        ],
+        "illustrate": [
+          169
+        ],
+        "use": [
+          171
+        ],
+        "by": [
+          174
+        ],
+        "replicating": [
+          175
+        ],
+        "literature": [
+          177
+        ],
+        "results.": [
+          178
+        ]
+      }
+    },
+    {
+      "id": "https://openalex.org/W2742400585",
+      "doi": "https://doi.org/10.1038/s41598-017-08245-x",
+      "display_name": "Constructing ordinal partition transition networks from multivariate time series",
+      "publication_year": 2017,
+      "cited_by_count": 110,
+      "primary_location": {
+        "id": "doi:10.1038/s41598-017-08245-x",
+        "doi": "https://doi.org/10.1038/s41598-017-08245-x",
+        "is_oa": true,
+        "landing_page_url": "https://doi.org/10.1038/s41598-017-08245-x",
+        "pdf_url": "https://www.nature.com/articles/s41598-017-08245-x.pdf",
+        "source": {
+          "id": "https://openalex.org/S196734849",
+          "display_name": "Scientific Reports",
+          "issn_l": "2045-2322",
+          "issn": [
+            "2045-2322"
+          ],
+          "is_oa": true,
+          "is_in_doaj": true,
+          "is_core": true,
+          "listed_in": [
+            "anvur-class-a",
+            "anvur-scientific",
+            "cwts-core",
+            "doaj",
+            "dongbi-c",
+            "doyens",
+            "jufo-1",
+            "ki-jl-1",
+            "medline",
+            "norway-1",
+            "poland-140",
+            "russia-white-list-1",
+            "vabb-shw"
+          ],
+          "host_organization": "https://openalex.org/P4310319908",
+          "host_organization_name": "Nature Portfolio",
+          "host_organization_lineage": [
+            "https://openalex.org/P4310319908",
+            "https://openalex.org/P4310319965"
+          ],
+          "host_organization_lineage_names": [
+            "Nature Portfolio",
+            "Springer Nature"
+          ],
+          "type": "journal"
+        },
+        "license": "cc-by",
+        "license_id": "https://openalex.org/licenses/cc-by",
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "Scientific Reports",
+        "raw_type": "journal-article"
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5086156794",
+            "display_name": "Jia-Yang Zhang",
+            "orcid": null,
+            "observed_orcids": []
+          },
+          "institutions": [
+            {
+              "id": "https://openalex.org/I66867065",
+              "display_name": "East China Normal University",
+              "ror": "https://ror.org/02n96ep67",
+              "country_code": "CN",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I66867065"
+              ]
+            }
+          ],
+          "countries": [
+            "CN"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Jiayang Zhang",
+          "raw_affiliation_strings": [
+            "Department of Physics, East China Normal University, Shanghai, 200241, China"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Department of Physics, East China Normal University, Shanghai, 200241, China",
+              "institution_ids": [
+                "https://openalex.org/I66867065"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5057768736",
+            "display_name": "Jie Zhou",
+            "orcid": "https://orcid.org/0000-0001-7006-2889",
+            "observed_orcids": [
+              "https://orcid.org/0000-0001-7006-2889"
+            ]
+          },
+          "institutions": [
+            {
+              "id": "https://openalex.org/I66867065",
+              "display_name": "East China Normal University",
+              "ror": "https://ror.org/02n96ep67",
+              "country_code": "CN",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I66867065"
+              ]
+            }
+          ],
+          "countries": [
+            "CN"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Jie Zhou",
+          "raw_affiliation_strings": [
+            "Department of Physics, East China Normal University, Shanghai, 200241, China"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Department of Physics, East China Normal University, Shanghai, 200241, China",
+              "institution_ids": [
+                "https://openalex.org/I66867065"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5035916726",
+            "display_name": "Ming Tang",
+            "orcid": "https://orcid.org/0000-0002-3017-7435",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-3017-7435"
+            ]
+          },
+          "institutions": [
+            {
+              "id": "https://openalex.org/I66867065",
+              "display_name": "East China Normal University",
+              "ror": "https://ror.org/02n96ep67",
+              "country_code": "CN",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I66867065"
+              ]
+            }
+          ],
+          "countries": [
+            "CN"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Ming Tang",
+          "raw_affiliation_strings": [
+            "School of Information Science Technology, East China Normal University, Shanghai, 200241, China"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "School of Information Science Technology, East China Normal University, Shanghai, 200241, China",
+              "institution_ids": [
+                "https://openalex.org/I66867065"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5045072759",
+            "display_name": "Heng Guo",
+            "orcid": "https://orcid.org/0000-0002-5252-5015",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-5252-5015"
+            ]
+          },
+          "institutions": [
+            {
+              "id": "https://openalex.org/I66867065",
+              "display_name": "East China Normal University",
+              "ror": "https://ror.org/02n96ep67",
+              "country_code": "CN",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I66867065"
+              ]
+            }
+          ],
+          "countries": [
+            "CN"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Heng Guo",
+          "raw_affiliation_strings": [
+            "Department of Physics, East China Normal University, Shanghai, 200241, China"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Department of Physics, East China Normal University, Shanghai, 200241, China",
+              "institution_ids": [
+                "https://openalex.org/I66867065"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5015055144",
+            "display_name": "MICHAEL P. SMALL",
+            "orcid": "https://orcid.org/0000-0001-5378-1582",
+            "observed_orcids": [
+              "https://orcid.org/0000-0001-5378-1582"
+            ]
+          },
+          "institutions": [
+            {
+              "id": "https://openalex.org/I1292875679",
+              "display_name": "Commonwealth Scientific and Industrial Research Organisation",
+              "ror": "https://ror.org/03qn8fb07",
+              "country_code": "AU",
+              "type": "government",
+              "lineage": [
+                "https://openalex.org/I1292875679",
+                "https://openalex.org/I2801453606",
+                "https://openalex.org/I4387156119"
+              ]
+            },
+            {
+              "id": "https://openalex.org/I177877127",
+              "display_name": "The University of Western Australia",
+              "ror": "https://ror.org/047272k79",
+              "country_code": "AU",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I177877127"
+              ]
+            },
+            {
+              "id": "https://openalex.org/I4210130959",
+              "display_name": "Mineral Resources",
+              "ror": "https://ror.org/039b65w79",
+              "country_code": "AU",
+              "type": "facility",
+              "lineage": [
+                "https://openalex.org/I1292875679",
+                "https://openalex.org/I2801453606",
+                "https://openalex.org/I4210130959",
+                "https://openalex.org/I4387156119"
+              ]
+            }
+          ],
+          "countries": [
+            "AU"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Michael Small",
+          "raw_affiliation_strings": [
+            "Mineral Resources, CSIRO, Kensington, WA, Australia",
+            "School of Mathematics and Statistics, University of Western Australia, Crawley, WA, 6009, Australia"
+          ],
+          "raw_orcid": "https://orcid.org/0000-0001-5378-1582",
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Mineral Resources, CSIRO, Kensington, WA, Australia",
+              "institution_ids": [
+                "https://openalex.org/I1292875679",
+                "https://openalex.org/I4210130959"
+              ]
+            },
+            {
+              "raw_affiliation_string": "School of Mathematics and Statistics, University of Western Australia, Crawley, WA, 6009, Australia",
+              "institution_ids": [
+                "https://openalex.org/I177877127"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "last",
+          "author": {
+            "id": "https://openalex.org/A5007342254",
+            "display_name": "Yong Zou",
+            "orcid": "https://orcid.org/0000-0002-3241-3139",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-3241-3139"
+            ]
+          },
+          "institutions": [
+            {
+              "id": "https://openalex.org/I66867065",
+              "display_name": "East China Normal University",
+              "ror": "https://ror.org/02n96ep67",
+              "country_code": "CN",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I66867065"
+              ]
+            }
+          ],
+          "countries": [
+            "CN"
+          ],
+          "is_corresponding": true,
+          "contributor_roles": [],
+          "raw_author_name": "Yong Zou",
+          "raw_affiliation_strings": [
+            "Department of Physics, East China Normal University, Shanghai, 200241, China. yzou@phy.ecnu.edu.cn",
+            "Department of Physics, East China Normal University, Shanghai, 200241, China"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Department of Physics, East China Normal University, Shanghai, 200241, China. yzou@phy.ecnu.edu.cn",
+              "institution_ids": [
+                "https://openalex.org/I66867065"
+              ]
+            },
+            {
+              "raw_affiliation_string": "Department of Physics, East China Normal University, Shanghai, 200241, China",
+              "institution_ids": [
+                "https://openalex.org/I66867065"
+              ]
+            }
+          ]
+        }
+      ],
+      "ids": {
+        "openalex": "https://openalex.org/W2742400585",
+        "doi": "https://doi.org/10.1038/s41598-017-08245-x",
+        "mag": "2742400585",
+        "pmid": "https://pubmed.ncbi.nlm.nih.gov/28798326",
+        "pmcid": "https://www.ncbi.nlm.nih.gov/pmc/articles/5552885"
+      },
+      "abstract_inverted_index": {
+        "A": [
+          0
+        ],
+        "growing": [
+          1
+        ],
+        "number": [
+          2
+        ],
+        "of": [
+          3,
+          28,
+          53,
+          64,
+          73,
+          91,
+          99,
+          135
+        ],
+        "algorithms": [
+          4
+        ],
+        "have": [
+          5
+        ],
+        "been": [
+          6
+        ],
+        "proposed": [
+          7
+        ],
+        "to": [
+          8,
+          75,
+          84,
+          103,
+          107,
+          111,
+          114,
+          130
+        ],
+        "map": [
+          9
+        ],
+        "a": [
+          10,
+          29,
+          71
+        ],
+        "scalar": [
+          11
+        ],
+        "time": [
+          12,
+          40,
+          54,
+          138
+        ],
+        "series": [
+          13,
+          55
+        ],
+        "into": [
+          14
+        ],
+        "ordinal": [
+          15,
+          34,
+          77,
+          122
+        ],
+        "partition": [
+          16,
+          35,
+          78,
+          123
+        ],
+        "transition": [
+          17,
+          36,
+          51,
+          79,
+          101,
+          124
+        ],
+        "networks.": [
+          18
+        ],
+        "However,": [
+          19
+        ],
+        "most": [
+          20
+        ],
+        "observable": [
+          21
+        ],
+        "phenomena": [
+          22
+        ],
+        "in": [
+          23,
+          56
+        ],
+        "the": [
+          24,
+          49,
+          65,
+          86,
+          97,
+          121,
+          131
+        ],
+        "empirical": [
+          25
+        ],
+        "sciences": [
+          26
+        ],
+        "are": [
+          27
+        ],
+        "multivariate": [
+          30,
+          39,
+          137
+        ],
+        "nature.": [
+          31
+        ],
+        "We": [
+          32,
+          95
+        ],
+        "construct": [
+          33
+        ],
+        "networks": [
+          37,
+          47,
+          102
+        ],
+        "for": [
+          38
+        ],
+        "series.": [
+          41,
+          139
+        ],
+        "This": [
+          42
+        ],
+        "approach": [
+          43,
+          126
+        ],
+        "yields": [
+          44
+        ],
+        "weighted": [
+          45
+        ],
+        "directed": [
+          46
+        ],
+        "representing": [
+          48
+        ],
+        "pattern": [
+          50,
+          100
+        ],
+        "properties": [
+          52
+        ],
+        "velocity": [
+          57
+        ],
+        "space,": [
+          58
+        ],
+        "which": [
+          59,
+          81
+        ],
+        "hence": [
+          60
+        ],
+        "provides": [
+          61,
+          127
+        ],
+        "dynamic": [
+          62
+        ],
+        "insights": [
+          63
+        ],
+        "underling": [
+          66
+        ],
+        "system.": [
+          67
+        ],
+        "Furthermore,": [
+          68
+        ],
+        "we": [
+          69,
+          118
+        ],
+        "propose": [
+          70
+        ],
+        "measure": [
+          72
+        ],
+        "entropy": [
+          74
+        ],
+        "characterize": [
+          76,
+          112
+        ],
+        "dynamics,": [
+          80
+        ],
+        "is": [
+          82
+        ],
+        "sensitive": [
+          83
+        ],
+        "capturing": [
+          85
+        ],
+        "possible": [
+          87
+        ],
+        "local": [
+          88
+        ],
+        "geometric": [
+          89
+        ],
+        "changes": [
+          90
+        ],
+        "phase": [
+          92,
+          105,
+          115
+        ],
+        "space": [
+          93
+        ],
+        "trajectories.": [
+          94
+        ],
+        "demonstrate": [
+          96
+        ],
+        "applicability": [
+          98
+        ],
+        "capture": [
+          104
+        ],
+        "coherence": [
+          106
+        ],
+        "non-coherence": [
+          108
+        ],
+        "transitions,": [
+          109
+        ],
+        "and": [
+          110
+        ],
+        "paths": [
+          113
+        ],
+        "synchronizations.": [
+          116
+        ],
+        "Therefore,": [
+          117
+        ],
+        "conclude": [
+          119
+        ],
+        "that": [
+          120
+        ],
+        "network": [
+          125
+        ],
+        "complementary": [
+          128
+        ],
+        "insight": [
+          129
+        ],
+        "traditional": [
+          132
+        ],
+        "symbolic": [
+          133
+        ],
+        "analysis": [
+          134
+        ],
+        "nonlinear": [
+          136
+        ]
+      }
+    },
+    {
+      "id": "https://openalex.org/W2058447058",
+      "doi": "https://doi.org/10.1016/j.physa.2012.04.009",
+      "display_name": "On the efficiency of sovereign bond markets",
+      "publication_year": 2012,
+      "cited_by_count": 108,
+      "primary_location": {
+        "id": "doi:10.1016/j.physa.2012.04.009",
+        "doi": "https://doi.org/10.1016/j.physa.2012.04.009",
+        "is_oa": false,
+        "landing_page_url": "https://doi.org/10.1016/j.physa.2012.04.009",
+        "pdf_url": null,
+        "source": {
+          "id": "https://openalex.org/S24688465",
+          "display_name": "Physica A Statistical Mechanics and its Applications",
+          "issn_l": "0378-4371",
+          "issn": [
+            "0378-4371",
+            "1873-2119"
+          ],
+          "is_oa": false,
+          "is_in_doaj": false,
+          "is_core": true,
+          "listed_in": [
+            "anvur-class-a",
+            "anvur-scientific",
+            "cwts-core",
+            "dongbi-b",
+            "jufo-1",
+            "ki-jl-1",
+            "norway-1",
+            "poland-70",
+            "russia-white-list-1",
+            "vabb-shw"
+          ],
+          "host_organization": "https://openalex.org/P4310320990",
+          "host_organization_name": "Elsevier BV",
+          "host_organization_lineage": [
+            "https://openalex.org/P4310320990"
+          ],
+          "host_organization_lineage_names": [
+            "Elsevier BV"
+          ],
+          "type": "journal"
+        },
+        "license": null,
+        "license_id": null,
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "Physica A: Statistical Mechanics and its Applications",
+        "raw_type": "journal-article"
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5017091951",
+            "display_name": "Luciano Zunino",
+            "orcid": "https://orcid.org/0000-0002-2852-3263",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-2852-3263"
+            ]
+          },
+          "institutions": [
+            {
+              "id": "https://openalex.org/I151201029",
+              "display_name": "Consejo Nacional de Investigaciones Cient\u00edficas y T\u00e9cnicas",
+              "ror": "https://ror.org/03cqe8w59",
+              "country_code": "AR",
+              "type": "government",
+              "lineage": [
+                "https://openalex.org/I151201029",
+                "https://openalex.org/I4210123736",
+                "https://openalex.org/I4387155568"
+              ]
+            },
+            {
+              "id": "https://openalex.org/I874386039",
+              "display_name": "Universidad Nacional de La Plata",
+              "ror": "https://ror.org/01tjs6929",
+              "country_code": "AR",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I874386039"
+              ]
+            }
+          ],
+          "countries": [
+            "AR"
+          ],
+          "is_corresponding": true,
+          "contributor_roles": [],
+          "raw_author_name": "Luciano Zunino",
+          "raw_affiliation_strings": [
+            "Centro de Investigaciones \u00d3pticas (CONICET La Plata - CIC), C.C. 3, 1897 Gonnet, Argentina",
+            "Departamento de Ciencias B\u00e1sicas, Facultad de Ingenier\u00eda, Universidad Nacional de La Plata (UNLP), 1900 La Plata, Argentina"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Centro de Investigaciones \u00d3pticas (CONICET La Plata - CIC), C.C. 3, 1897 Gonnet, Argentina",
+              "institution_ids": [
+                "https://openalex.org/I151201029"
+              ]
+            },
+            {
+              "raw_affiliation_string": "Departamento de Ciencias B\u00e1sicas, Facultad de Ingenier\u00eda, Universidad Nacional de La Plata (UNLP), 1900 La Plata, Argentina",
+              "institution_ids": [
+                "https://openalex.org/I874386039"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5022196267",
+            "display_name": "Aurelio F. Bariviera",
+            "orcid": "https://orcid.org/0000-0003-1014-1010",
+            "observed_orcids": [
+              "https://orcid.org/0000-0003-1014-1010"
+            ]
+          },
+          "institutions": [
+            {
+              "id": "https://openalex.org/I55952717",
+              "display_name": "Universitat Rovira i Virgili",
+              "ror": "https://ror.org/00g5sqv46",
+              "country_code": "ES",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I55952717"
+              ]
+            }
+          ],
+          "countries": [
+            "ES"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Aurelio Fern\u00e1ndez Bariviera",
+          "raw_affiliation_strings": [
+            "Department of Business, Universitat Rovira i Virgili, Av. Universitat 1, 43204 Reus, Spain"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Department of Business, Universitat Rovira i Virgili, Av. Universitat 1, 43204 Reus, Spain",
+              "institution_ids": [
+                "https://openalex.org/I55952717"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5035470477",
+            "display_name": "Maria Guercio",
+            "orcid": "https://orcid.org/0000-0001-5780-2854",
+            "observed_orcids": [
+              "https://orcid.org/0000-0001-5780-2854"
+            ]
+          },
+          "institutions": [
+            {
+              "id": "https://openalex.org/I55952717",
+              "display_name": "Universitat Rovira i Virgili",
+              "ror": "https://ror.org/00g5sqv46",
+              "country_code": "ES",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I55952717"
+              ]
+            }
+          ],
+          "countries": [
+            "ES"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "M. Bel\u00e9n Guercio",
+          "raw_affiliation_strings": [
+            "Department of Business, Universitat Rovira i Virgili, Av. Universitat 1, 43204 Reus, Spain"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Department of Business, Universitat Rovira i Virgili, Av. Universitat 1, 43204 Reus, Spain",
+              "institution_ids": [
+                "https://openalex.org/I55952717"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5070591615",
+            "display_name": "Lisana B. Mart\u00ednez",
+            "orcid": "https://orcid.org/0000-0001-5201-6651",
+            "observed_orcids": [
+              "https://orcid.org/0000-0001-5201-6651"
+            ]
+          },
+          "institutions": [
+            {
+              "id": "https://openalex.org/I55952717",
+              "display_name": "Universitat Rovira i Virgili",
+              "ror": "https://ror.org/00g5sqv46",
+              "country_code": "ES",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I55952717"
+              ]
+            }
+          ],
+          "countries": [
+            "ES"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Lisana B. Martinez",
+          "raw_affiliation_strings": [
+            "Department of Business, Universitat Rovira i Virgili, Av. Universitat 1, 43204 Reus, Spain"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Department of Business, Universitat Rovira i Virgili, Av. Universitat 1, 43204 Reus, Spain",
+              "institution_ids": [
+                "https://openalex.org/I55952717"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "last",
+          "author": {
+            "id": "https://openalex.org/A5086544256",
+            "display_name": "Osvaldo Anibal Rosso",
+            "orcid": "https://orcid.org/0000-0002-1288-2528",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-1288-2528"
+            ]
+          },
+          "institutions": [
+            {
+              "id": "https://openalex.org/I24354313",
+              "display_name": "Universidad de Buenos Aires",
+              "ror": "https://ror.org/0081fs513",
+              "country_code": "AR",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I24354313"
+              ]
+            },
+            {
+              "id": "https://openalex.org/I79889768",
+              "display_name": "Universidade Federal de Alagoas",
+              "ror": "https://ror.org/00dna7t83",
+              "country_code": "BR",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I79889768"
+              ]
+            }
+          ],
+          "countries": [
+            "AR",
+            "BR"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Osvaldo A. Rosso",
+          "raw_affiliation_strings": [
+            "LaCCAN/CPMAT - Instituto de Computa\u00e7\u00e3o, Universidade Federal de Alagoas, BR 104 Norte km\u00a097, 57072-970 Macei\u00f3, Alagoas, Brazil",
+            "Laboratorio de Sistemas Complejos, Facultad de Ingenier\u00eda, Universidad de Buenos Aires. 1063 Av. Paseo Col\u00f3n 840, Ciudad Aut\u00f3noma de Buenos Aires, Argentina"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "LaCCAN/CPMAT - Instituto de Computa\u00e7\u00e3o, Universidade Federal de Alagoas, BR 104 Norte km\u00a097, 57072-970 Macei\u00f3, Alagoas, Brazil",
+              "institution_ids": [
+                "https://openalex.org/I79889768"
+              ]
+            },
+            {
+              "raw_affiliation_string": "Laboratorio de Sistemas Complejos, Facultad de Ingenier\u00eda, Universidad de Buenos Aires. 1063 Av. Paseo Col\u00f3n 840, Ciudad Aut\u00f3noma de Buenos Aires, Argentina",
+              "institution_ids": [
+                "https://openalex.org/I24354313"
+              ]
+            }
+          ]
+        }
+      ],
+      "ids": {
+        "openalex": "https://openalex.org/W2058447058",
+        "doi": "https://doi.org/10.1016/j.physa.2012.04.009",
+        "mag": "2058447058"
+      },
+      "abstract_inverted_index": null
+    },
+    {
+      "id": "https://openalex.org/W2000259494",
+      "doi": "https://doi.org/10.1371/journal.pone.0108004",
+      "display_name": "Distinguishing Noise from Chaos: Objective versus Subjective Criteria Using Horizontal Visibility Graph",
+      "publication_year": 2014,
+      "cited_by_count": 107,
+      "primary_location": {
+        "id": "doi:10.1371/journal.pone.0108004",
+        "doi": "https://doi.org/10.1371/journal.pone.0108004",
+        "is_oa": true,
+        "landing_page_url": "https://doi.org/10.1371/journal.pone.0108004",
+        "pdf_url": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0108004&type=printable",
+        "source": {
+          "id": "https://openalex.org/S202381698",
+          "display_name": "PLoS ONE",
+          "issn_l": "1932-6203",
+          "issn": [
+            "1932-6203"
+          ],
+          "is_oa": true,
+          "is_in_doaj": true,
+          "is_core": true,
+          "listed_in": [
+            "anvur-class-a",
+            "anvur-scientific",
+            "cwts-core",
+            "doaj",
+            "dongbi-c",
+            "doyens",
+            "erih-plus",
+            "jufo-1",
+            "ki-jl-1",
+            "medline",
+            "norway-1",
+            "poland-100",
+            "russia-white-list-1",
+            "vabb-shw"
+          ],
+          "host_organization": "https://openalex.org/P4310315706",
+          "host_organization_name": "Public Library of Science",
+          "host_organization_lineage": [
+            "https://openalex.org/P4310315706"
+          ],
+          "host_organization_lineage_names": [
+            "Public Library of Science"
+          ],
+          "type": "journal"
+        },
+        "license": "cc-by",
+        "license_id": "https://openalex.org/licenses/cc-by",
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "PLoS ONE",
+        "raw_type": "journal-article"
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5020539818",
+            "display_name": "Mart\u00edn G\u00f3mez Ravetti",
+            "orcid": "https://orcid.org/0000-0001-7781-0034",
+            "observed_orcids": [
+              "https://orcid.org/0000-0001-7781-0034"
+            ]
+          },
+          "institutions": [
+            {
+              "id": "https://openalex.org/I110200422",
+              "display_name": "Universidade Federal de Minas Gerais",
+              "ror": "https://ror.org/0176yjw32",
+              "country_code": "BR",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I110200422"
+              ]
+            },
+            {
+              "id": "https://openalex.org/I71999127",
+              "display_name": "Universitat de Barcelona",
+              "ror": "https://ror.org/021018s57",
+              "country_code": "ES",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I71999127"
+              ]
+            }
+          ],
+          "countries": [
+            "BR",
+            "ES"
+          ],
+          "is_corresponding": true,
+          "contributor_roles": [],
+          "raw_author_name": "Mart\u00edn G\u00f3mez Ravetti",
+          "raw_affiliation_strings": [
+            "Departamento de Engenharia de Produ\u00e7\u00e3o, Universidade Federal de Minas Gerais, Belo Horizonte, Minas Gerais, Brazil; Departament de F\u00edsica Fonamental, Universitat de Barcelona, Barcelona, Spain",
+            "Departament de F\u00edsica Fonamental, Universitat de Barcelona, Barcelona, Spain",
+            "Departamento de Engenharia de Produ\u00e7\u00e3o, Universidade Federal de Minas Gerais, Belo Horizonte, Minas Gerais, Brazil"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Departamento de Engenharia de Produ\u00e7\u00e3o, Universidade Federal de Minas Gerais, Belo Horizonte, Minas Gerais, Brazil; Departament de F\u00edsica Fonamental, Universitat de Barcelona, Barcelona, Spain",
+              "institution_ids": [
+                "https://openalex.org/I110200422",
+                "https://openalex.org/I71999127"
+              ]
+            },
+            {
+              "raw_affiliation_string": "Departament de F\u00edsica Fonamental, Universitat de Barcelona, Barcelona, Spain",
+              "institution_ids": [
+                "https://openalex.org/I71999127"
+              ]
+            },
+            {
+              "raw_affiliation_string": "Departamento de Engenharia de Produ\u00e7\u00e3o, Universidade Federal de Minas Gerais, Belo Horizonte, Minas Gerais, Brazil",
+              "institution_ids": [
+                "https://openalex.org/I110200422"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5048252710",
+            "display_name": "Laura C. Carpi",
+            "orcid": "https://orcid.org/0000-0003-0344-4486",
+            "observed_orcids": [
+              "https://orcid.org/0000-0003-0344-4486"
+            ]
+          },
+          "institutions": [
+            {
+              "id": "https://openalex.org/I79889768",
+              "display_name": "Universidade Federal de Alagoas",
+              "ror": "https://ror.org/00dna7t83",
+              "country_code": "BR",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I79889768"
+              ]
+            }
+          ],
+          "countries": [
+            "BR"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Laura C. Carpi",
+          "raw_affiliation_strings": [
+            "Laborat\u00f3rio de Computa\u00e7\u00e3o Cient\u00edfica e An\u00e1lise Num\u00e9rica (LaCCAN), Universidade Federal de Alagoas, Macei\u00f3, Alagoas, Brazil"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Laborat\u00f3rio de Computa\u00e7\u00e3o Cient\u00edfica e An\u00e1lise Num\u00e9rica (LaCCAN), Universidade Federal de Alagoas, Macei\u00f3, Alagoas, Brazil",
+              "institution_ids": [
+                "https://openalex.org/I79889768"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5003258695",
+            "display_name": "Bruna Amin Gon\u00e7alves",
+            "orcid": null,
+            "observed_orcids": []
+          },
+          "institutions": [
+            {
+              "id": "https://openalex.org/I110200422",
+              "display_name": "Universidade Federal de Minas Gerais",
+              "ror": "https://ror.org/0176yjw32",
+              "country_code": "BR",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I110200422"
+              ]
+            },
+            {
+              "id": "https://openalex.org/I4210135669",
+              "display_name": "Centro Universit\u00e1rio Una",
+              "ror": "https://ror.org/04dcx0979",
+              "country_code": "BR",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I4210135669"
+              ]
+            }
+          ],
+          "countries": [
+            "BR"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Bruna Amin Gon\u00e7alves",
+          "raw_affiliation_strings": [
+            "Departamento de Engenharia de Produ\u00e7\u00e3o, Universidade Federal de Minas Gerais, Belo Horizonte, Minas Gerais, Brazil; Instituto Polit\u00e9cnico. Centro Universit\u00e1rio UNA, Belo Horizonte, Minas Gerais, Brazil",
+            "Departamento de Engenharia de Produ\u00e7\u00e3o, Universidade Federal de Minas Gerais, Belo Horizonte, Minas Gerais, Brazil",
+            "Instituto Polit\u00e9cnico. Centro Universit\u00e1rio UNA, Belo Horizonte, Minas Gerais, Brazil"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Departamento de Engenharia de Produ\u00e7\u00e3o, Universidade Federal de Minas Gerais, Belo Horizonte, Minas Gerais, Brazil; Instituto Polit\u00e9cnico. Centro Universit\u00e1rio UNA, Belo Horizonte, Minas Gerais, Brazil",
+              "institution_ids": [
+                "https://openalex.org/I110200422"
+              ]
+            },
+            {
+              "raw_affiliation_string": "Departamento de Engenharia de Produ\u00e7\u00e3o, Universidade Federal de Minas Gerais, Belo Horizonte, Minas Gerais, Brazil",
+              "institution_ids": [
+                "https://openalex.org/I110200422"
+              ]
+            },
+            {
+              "raw_affiliation_string": "Instituto Polit\u00e9cnico. Centro Universit\u00e1rio UNA, Belo Horizonte, Minas Gerais, Brazil",
+              "institution_ids": [
+                "https://openalex.org/I4210135669"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5055912992",
+            "display_name": "Alejandro C. Frery",
+            "orcid": "https://orcid.org/0000-0002-8002-5341",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-8002-5341"
+            ]
+          },
+          "institutions": [
+            {
+              "id": "https://openalex.org/I79889768",
+              "display_name": "Universidade Federal de Alagoas",
+              "ror": "https://ror.org/00dna7t83",
+              "country_code": "BR",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I79889768"
+              ]
+            }
+          ],
+          "countries": [
+            "BR"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Alejandro C. Frery",
+          "raw_affiliation_strings": [
+            "Laborat\u00f3rio de Computa\u00e7\u00e3o Cient\u00edfica e An\u00e1lise Num\u00e9rica (LaCCAN), Universidade Federal de Alagoas, Macei\u00f3, Alagoas, Brazil"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Laborat\u00f3rio de Computa\u00e7\u00e3o Cient\u00edfica e An\u00e1lise Num\u00e9rica (LaCCAN), Universidade Federal de Alagoas, Macei\u00f3, Alagoas, Brazil",
+              "institution_ids": [
+                "https://openalex.org/I79889768"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "last",
+          "author": {
+            "id": "https://openalex.org/A5086544256",
+            "display_name": "Osvaldo Anibal Rosso",
+            "orcid": "https://orcid.org/0000-0002-1288-2528",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-1288-2528"
+            ]
+          },
+          "institutions": [
+            {
+              "id": "https://openalex.org/I4210133962",
+              "display_name": "Instituto Tecnol\u00f3gico de Buenos Aires (ITBA)",
+              "ror": "https://ror.org/02qwadn23",
+              "country_code": "AR",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I4210133962"
+              ]
+            },
+            {
+              "id": "https://openalex.org/I79889768",
+              "display_name": "Universidade Federal de Alagoas",
+              "ror": "https://ror.org/00dna7t83",
+              "country_code": "BR",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I79889768"
+              ]
+            }
+          ],
+          "countries": [
+            "AR",
+            "BR"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Osvaldo A. Rosso",
+          "raw_affiliation_strings": [
+            "Instituto de F\u00edsica, Universidade Federal de Alagoas, Macei\u00f3, Alagoas - Brazil; Instituto Tecnol\u00f3gico de Buenos Aires (ITBA), Ciudad Aut\u00f3noma de Buenos Aires, Argentina",
+            "Instituto Tecnol\u00f3gico de Buenos Aires (ITBA), Ciudad Aut\u00f3noma de Buenos Aires, Argentina",
+            "Instituto de F\u00edsica, Universidade Federal de Alagoas, Macei\u00f3, Alagoas \u2013 Brazil"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Instituto de F\u00edsica, Universidade Federal de Alagoas, Macei\u00f3, Alagoas - Brazil; Instituto Tecnol\u00f3gico de Buenos Aires (ITBA), Ciudad Aut\u00f3noma de Buenos Aires, Argentina",
+              "institution_ids": [
+                "https://openalex.org/I4210133962",
+                "https://openalex.org/I79889768"
+              ]
+            },
+            {
+              "raw_affiliation_string": "Instituto Tecnol\u00f3gico de Buenos Aires (ITBA), Ciudad Aut\u00f3noma de Buenos Aires, Argentina",
+              "institution_ids": [
+                "https://openalex.org/I4210133962"
+              ]
+            },
+            {
+              "raw_affiliation_string": "Instituto de F\u00edsica, Universidade Federal de Alagoas, Macei\u00f3, Alagoas \u2013 Brazil",
+              "institution_ids": [
+                "https://openalex.org/I79889768"
+              ]
+            }
+          ]
+        }
+      ],
+      "ids": {
+        "openalex": "https://openalex.org/W2000259494",
+        "doi": "https://doi.org/10.1371/journal.pone.0108004",
+        "mag": "2000259494",
+        "pmid": "https://pubmed.ncbi.nlm.nih.gov/25247303",
+        "pmcid": "https://www.ncbi.nlm.nih.gov/pmc/articles/4172653",
+        "arxiv": "https://arxiv.org/abs/1401.2139"
+      },
+      "abstract_inverted_index": {
+        "A": [
+          0
+        ],
+        "recently": [
+          1
+        ],
+        "proposed": [
+          2,
+          159
+        ],
+        "methodology": [
+          3,
+          158,
+          177
+        ],
+        "called": [
+          4
+        ],
+        "the": [
+          5,
+          25,
+          46,
+          68,
+          72,
+          84,
+          95,
+          123,
+          126,
+          157,
+          180,
+          193,
+          206,
+          218,
+          225
+        ],
+        "Horizontal": [
+          6
+        ],
+        "Visibility": [
+          7,
+          28
+        ],
+        "Graph": [
+          8,
+          29
+        ],
+        "(HVG)": [
+          9
+        ],
+        "[Luque": [
+          10
+        ],
+        "et": [
+          11,
+          32
+        ],
+        "al.,": [
+          12,
+          33
+        ],
+        "Phys.": [
+          13,
+          61
+        ],
+        "Rev.": [
+          14,
+          62
+        ],
+        "E.,": [
+          15,
+          63
+        ],
+        "80,": [
+          16
+        ],
+        "046103": [
+          17
+        ],
+        "(2009)]": [
+          18
+        ],
+        "that": [
+          19,
+          71,
+          178,
+          205
+        ],
+        "constitutes": [
+          20
+        ],
+        "a": [
+          21,
+          103,
+          176,
+          211
+        ],
+        "geometrical": [
+          22
+        ],
+        "simplification": [
+          23
+        ],
+        "of": [
+          24,
+          76,
+          83,
+          125,
+          192,
+          224
+        ],
+        "well": [
+          26
+        ],
+        "known": [
+          27
+        ],
+        "algorithm": [
+          30
+        ],
+        "[Lacasa": [
+          31
+        ],
+        "Proc.": [
+          34
+        ],
+        "Natl.": [
+          35
+        ],
+        "Sci.": [
+          36
+        ],
+        "U.S.A.": [
+          37
+        ],
+        "105,": [
+          38
+        ],
+        "4972": [
+          39
+        ],
+        "(2008)],": [
+          40
+        ],
+        "has": [
+          41
+        ],
+        "been": [
+          42
+        ],
+        "used": [
+          43
+        ],
+        "to": [
+          44,
+          107,
+          138,
+          203,
+          215
+        ],
+        "study": [
+          45,
+          156
+        ],
+        "distinction": [
+          47
+        ],
+        "between": [
+          48,
+          109
+        ],
+        "deterministic": [
+          49,
+          110,
+          221
+        ],
+        "and": [
+          50,
+          58,
+          98,
+          112,
+          115,
+          147,
+          162,
+          189
+        ],
+        "stochastic": [
+          51,
+          113,
+          152
+        ],
+        "components": [
+          52
+        ],
+        "in": [
+          53,
+          89
+        ],
+        "time": [
+          54,
+          135
+        ],
+        "series": [
+          55,
+          136
+        ],
+        "[L.": [
+          56
+        ],
+        "Lacasa": [
+          57,
+          161
+        ],
+        "R.": [
+          59
+        ],
+        "Toral,": [
+          60
+        ],
+        "82,": [
+          64
+        ],
+        "036120": [
+          65
+        ],
+        "(2010)].": [
+          66
+        ],
+        "Specifically,": [
+          67
+        ],
+        "authors": [
+          69
+        ],
+        "propose": [
+          70,
+          175
+        ],
+        "node": [
+          73,
+          96,
+          127,
+          194
+        ],
+        "degree": [
+          74,
+          97,
+          128,
+          195
+        ],
+        "distribution": [
+          75
+        ],
+        "these": [
+          77
+        ],
+        "processes": [
+          78
+        ],
+        "follows": [
+          79
+        ],
+        "an": [
+          80
+        ],
+        "exponential": [
+          81
+        ],
+        "functional": [
+          82
+        ],
+        "form": [
+          85
+        ],
+        "[Formula:": [
+          86,
+          91,
+          99,
+          139,
+          148
+        ],
+        "see": [
+          87,
+          92,
+          100,
+          140,
+          149
+        ],
+        "text],": [
+          88
+        ],
+        "which": [
+          90,
+          168
+        ],
+        "text]": [
+          93,
+          101,
+          141,
+          150
+        ],
+        "is": [
+          94,
+          102,
+          171,
+          210
+        ],
+        "positive": [
+          104
+        ],
+        "parameter": [
+          105
+        ],
+        "able": [
+          106,
+          214
+        ],
+        "distinguish": [
+          108
+        ],
+        "(chaotic)": [
+          111
+        ],
+        "(uncorrelated": [
+          114
+        ],
+        "correlated)": [
+          116
+        ],
+        "dynamics.": [
+          117
+        ],
+        "In": [
+          118
+        ],
+        "this": [
+          119
+        ],
+        "work,": [
+          120
+        ],
+        "we": [
+          121
+        ],
+        "investigate": [
+          122
+        ],
+        "characteristics": [
+          124
+        ],
+        "distributions": [
+          129,
+          196
+        ],
+        "constructed": [
+          130
+        ],
+        "by": [
+          131,
+          160,
+          198
+        ],
+        "using": [
+          132
+        ],
+        "HVG,": [
+          133
+        ],
+        "for": [
+          134,
+          167
+        ],
+        "corresponding": [
+          137
+        ],
+        "chaotic": [
+          142,
+          145
+        ],
+        "maps,": [
+          143
+        ],
+        "2": [
+          144
+        ],
+        "flows": [
+          146
+        ],
+        "different": [
+          151,
+          219
+        ],
+        "processes.": [
+          153
+        ],
+        "We": [
+          154,
+          174
+        ],
+        "thoroughly": [
+          155
+        ],
+        "Toral": [
+          163
+        ],
+        "finding": [
+          164
+        ],
+        "several": [
+          165
+        ],
+        "cases": [
+          166
+        ],
+        "their": [
+          169
+        ],
+        "hypothesis": [
+          170
+        ],
+        "not": [
+          172
+        ],
+        "valid.": [
+          173
+        ],
+        "uses": [
+          179
+        ],
+        "HVG": [
+          181,
+          200
+        ],
+        "together": [
+          182
+        ],
+        "with": [
+          183
+        ],
+        "Information": [
+          184
+        ],
+        "Theory": [
+          185
+        ],
+        "quantifiers.": [
+          186
+        ],
+        "An": [
+          187
+        ],
+        "extensive": [
+          188
+        ],
+        "careful": [
+          190
+        ],
+        "analysis": [
+          191
+        ],
+        "obtained": [
+          197
+        ],
+        "applying": [
+          199
+        ],
+        "allow": [
+          201
+        ],
+        "us": [
+          202
+        ],
+        "conclude": [
+          204
+        ],
+        "Fisher-Shannon": [
+          207
+        ],
+        "information": [
+          208
+        ],
+        "plane": [
+          209
+        ],
+        "remarkable": [
+          212
+        ],
+        "tool": [
+          213
+        ],
+        "graphically": [
+          216
+        ],
+        "represent": [
+          217
+        ],
+        "nature,": [
+          220
+        ],
+        "or": [
+          222
+        ],
+        "stochastic,": [
+          223
+        ],
+        "systems": [
+          226
+        ],
+        "under": [
+          227
+        ],
+        "study.": [
+          228
+        ]
+      }
+    },
+    {
+      "id": "https://openalex.org/W3195345047",
+      "doi": "https://doi.org/10.1038/s42005-021-00696-z",
+      "display_name": "Ordinal patterns-based methodologies for distinguishing chaos from noise in discrete time series",
+      "publication_year": 2021,
+      "cited_by_count": 101,
+      "primary_location": {
+        "id": "doi:10.1038/s42005-021-00696-z",
+        "doi": "https://doi.org/10.1038/s42005-021-00696-z",
+        "is_oa": true,
+        "landing_page_url": "https://doi.org/10.1038/s42005-021-00696-z",
+        "pdf_url": "https://www.nature.com/articles/s42005-021-00696-z.pdf",
+        "source": {
+          "id": "https://openalex.org/S4210200995",
+          "display_name": "Communications Physics",
+          "issn_l": "2399-3650",
+          "issn": [
+            "2399-3650"
+          ],
+          "is_oa": true,
+          "is_in_doaj": true,
+          "is_core": true,
+          "listed_in": [
+            "cwts-core",
+            "doaj",
+            "dongbi-b",
+            "jufo-2",
+            "ki-jl-1",
+            "norway-1",
+            "oarl",
+            "poland-70",
+            "russia-white-list-1",
+            "vabb-shw"
+          ],
+          "host_organization": "https://openalex.org/P4310319908",
+          "host_organization_name": "Nature Portfolio",
+          "host_organization_lineage": [
+            "https://openalex.org/P4310319908",
+            "https://openalex.org/P4310319965"
+          ],
+          "host_organization_lineage_names": [
+            "Nature Portfolio",
+            "Springer Nature"
+          ],
+          "type": "journal"
+        },
+        "license": "cc-by",
+        "license_id": "https://openalex.org/licenses/cc-by",
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "Communications Physics",
+        "raw_type": "journal-article"
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5031146559",
+            "display_name": "Massimiliano Zanin",
+            "orcid": "https://orcid.org/0000-0002-5839-0393",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-5839-0393"
+            ]
+          },
+          "institutions": [
+            {
+              "id": "https://openalex.org/I134820265",
+              "display_name": "Consejo Superior de Investigaciones Cient\u00edficas",
+              "ror": "https://ror.org/02gfc7t72",
+              "country_code": "ES",
+              "type": "government",
+              "lineage": [
+                "https://openalex.org/I134820265"
+              ]
+            },
+            {
+              "id": "https://openalex.org/I4210095952",
+              "display_name": "Institute for Cross-Disciplinary Physics and Complex Systems",
+              "ror": "https://ror.org/00pfxsh56",
+              "country_code": "ES",
+              "type": "facility",
+              "lineage": [
+                "https://openalex.org/I134820265",
+                "https://openalex.org/I4210095952",
+                "https://openalex.org/I50441567"
+              ]
+            },
+            {
+              "id": "https://openalex.org/I50441567",
+              "display_name": "Universitat de les Illes Balears",
+              "ror": "https://ror.org/03e10x626",
+              "country_code": "ES",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I50441567"
+              ]
+            }
+          ],
+          "countries": [
+            "ES"
+          ],
+          "is_corresponding": true,
+          "contributor_roles": [],
+          "raw_author_name": "Massimiliano Zanin",
+          "raw_affiliation_strings": [
+            "Instituto de F\u00edsica Interdisciplinar y Sistemas Complejos CSIC-UIB, Edifici Instituts Universitaris de Recerca, Palma de Mallorca, Spain"
+          ],
+          "raw_orcid": "https://orcid.org/0000-0002-5839-0393",
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Instituto de F\u00edsica Interdisciplinar y Sistemas Complejos CSIC-UIB, Edifici Instituts Universitaris de Recerca, Palma de Mallorca, Spain",
+              "institution_ids": [
+                "https://openalex.org/I134820265",
+                "https://openalex.org/I4210095952",
+                "https://openalex.org/I50441567"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "last",
+          "author": {
+            "id": "https://openalex.org/A5102777038",
+            "display_name": "Felipe Olivares",
+            "orcid": "https://orcid.org/0000-0002-6212-8865",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-6212-8865"
+            ]
+          },
+          "institutions": [
+            {
+              "id": "https://openalex.org/I134820265",
+              "display_name": "Consejo Superior de Investigaciones Cient\u00edficas",
+              "ror": "https://ror.org/02gfc7t72",
+              "country_code": "ES",
+              "type": "government",
+              "lineage": [
+                "https://openalex.org/I134820265"
+              ]
+            },
+            {
+              "id": "https://openalex.org/I4210095952",
+              "display_name": "Institute for Cross-Disciplinary Physics and Complex Systems",
+              "ror": "https://ror.org/00pfxsh56",
+              "country_code": "ES",
+              "type": "facility",
+              "lineage": [
+                "https://openalex.org/I134820265",
+                "https://openalex.org/I4210095952",
+                "https://openalex.org/I50441567"
+              ]
+            },
+            {
+              "id": "https://openalex.org/I50441567",
+              "display_name": "Universitat de les Illes Balears",
+              "ror": "https://ror.org/03e10x626",
+              "country_code": "ES",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I50441567"
+              ]
+            }
+          ],
+          "countries": [
+            "ES"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Felipe Olivares",
+          "raw_affiliation_strings": [
+            "Instituto de F\u00edsica Interdisciplinar y Sistemas Complejos CSIC-UIB, Edifici Instituts Universitaris de Recerca, Palma de Mallorca, Spain"
+          ],
+          "raw_orcid": "https://orcid.org/0000-0002-6212-8865",
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Instituto de F\u00edsica Interdisciplinar y Sistemas Complejos CSIC-UIB, Edifici Instituts Universitaris de Recerca, Palma de Mallorca, Spain",
+              "institution_ids": [
+                "https://openalex.org/I134820265",
+                "https://openalex.org/I4210095952",
+                "https://openalex.org/I50441567"
+              ]
+            }
+          ]
+        }
+      ],
+      "ids": {
+        "openalex": "https://openalex.org/W3195345047",
+        "doi": "https://doi.org/10.1038/s42005-021-00696-z",
+        "mag": "3195345047"
+      },
+      "abstract_inverted_index": {
+        "One": [
+          0
+        ],
+        "of": [
+          1,
+          6,
+          12,
+          19,
+          46,
+          57,
+          76,
+          99
+        ],
+        "the": [
+          2,
+          17,
+          44
+        ],
+        "most": [
+          3
+        ],
+        "important": [
+          4
+        ],
+        "aspects": [
+          5
+        ],
+        "time": [
+          7,
+          39,
+          59,
+          87
+        ],
+        "series": [
+          8,
+          88
+        ],
+        "is": [
+          9
+        ],
+        "their": [
+          10,
+          35,
+          79,
+          83,
+          94,
+          105,
+          108,
+          114
+        ],
+        "degree": [
+          11
+        ],
+        "stochasticity": [
+          13
+        ],
+        "vs.": [
+          14
+        ],
+        "chaoticity.": [
+          15
+        ],
+        "Since": [
+          16
+        ],
+        "discovery": [
+          18
+        ],
+        "chaotic": [
+          20,
+          69,
+          102
+        ],
+        "maps,": [
+          21,
+          103
+        ],
+        "many": [
+          22
+        ],
+        "algorithms": [
+          23
+        ],
+        "have": [
+          24
+        ],
+        "been": [
+          25
+        ],
+        "proposed": [
+          26
+        ],
+        "to": [
+          27,
+          66,
+          85
+        ],
+        "discriminate": [
+          28
+        ],
+        "between": [
+          29
+        ],
+        "these": [
+          30
+        ],
+        "two": [
+          31
+        ],
+        "alternatives": [
+          32
+        ],
+        "and": [
+          33,
+          62,
+          82,
+          89,
+          112
+        ],
+        "assess": [
+          34
+        ],
+        "prevalence": [
+          36
+        ],
+        "in": [
+          37
+        ],
+        "real-world": [
+          38,
+          90
+        ],
+        "series.": [
+          40
+        ],
+        "Approaches": [
+          41
+        ],
+        "based": [
+          42
+        ],
+        "on": [
+          43
+        ],
+        "combination": [
+          45
+        ],
+        "\u201cpermutation": [
+          47
+        ],
+        "patterns\u201d": [
+          48
+        ],
+        "with": [
+          49
+        ],
+        "different": [
+          50
+        ],
+        "metrics": [
+          51
+        ],
+        "provide": [
+          52,
+          73
+        ],
+        "a": [
+          53,
+          58,
+          74,
+          97
+        ],
+        "more": [
+          54
+        ],
+        "complete": [
+          55
+        ],
+        "picture": [
+          56
+        ],
+        "series\u2019": [
+          60
+        ],
+        "nature,": [
+          61
+        ],
+        "are": [
+          63
+        ],
+        "especially": [
+          64
+        ],
+        "useful": [
+          65
+        ],
+        "tackle": [
+          67
+        ],
+        "pathological": [
+          68
+        ],
+        "maps.": [
+          70
+        ],
+        "Here,": [
+          71
+        ],
+        "we": [
+          72
+        ],
+        "review": [
+          75
+        ],
+        "such": [
+          77
+        ],
+        "approaches,": [
+          78
+        ],
+        "theoretical": [
+          80
+        ],
+        "foundations,": [
+          81
+        ],
+        "application": [
+          84
+        ],
+        "discrete": [
+          86
+        ],
+        "problems.": [
+          91
+        ],
+        "We": [
+          92
+        ],
+        "compare": [
+          93
+        ],
+        "performance": [
+          95
+        ],
+        "using": [
+          96
+        ],
+        "set": [
+          98
+        ],
+        "representative": [
+          100
+        ],
+        "noisy": [
+          101
+        ],
+        "evaluate": [
+          104
+        ],
+        "applicability": [
+          106
+        ],
+        "through": [
+          107
+        ],
+        "respective": [
+          109
+        ],
+        "computational": [
+          110
+        ],
+        "cost,": [
+          111
+        ],
+        "discuss": [
+          113
+        ],
+        "limitations.": [
+          115
+        ]
+      }
+    },
+    {
+      "id": "https://openalex.org/W2615949771",
+      "doi": "https://doi.org/10.1103/physreve.95.062106",
+      "display_name": "Characterizing time series via complexity-entropy curves",
+      "publication_year": 2017,
+      "cited_by_count": 89,
+      "primary_location": {
+        "id": "doi:10.1103/physreve.95.062106",
+        "doi": "https://doi.org/10.1103/physreve.95.062106",
+        "is_oa": true,
+        "landing_page_url": "https://doi.org/10.1103/physreve.95.062106",
+        "pdf_url": "http://link.aps.org/pdf/10.1103/PhysRevE.95.062106",
+        "source": {
+          "id": "https://openalex.org/S4210235286",
+          "display_name": "Physical review. E",
+          "issn_l": "2470-0045",
+          "issn": [
+            "2470-0045",
+            "2470-0053",
+            "2470-0061"
+          ],
+          "is_oa": false,
+          "is_in_doaj": false,
+          "is_core": true,
+          "listed_in": [
+            "anvur-scientific",
+            "cwts-core",
+            "dongbi-b",
+            "jufo-2",
+            "ki-jl-1",
+            "medline",
+            "norway-1",
+            "poland-140",
+            "russia-white-list-1",
+            "vabb-shw"
+          ],
+          "host_organization": "https://openalex.org/P4310320261",
+          "host_organization_name": "American Physical Society",
+          "host_organization_lineage": [
+            "https://openalex.org/P4310320261"
+          ],
+          "host_organization_lineage_names": [
+            "American Physical Society"
+          ],
+          "type": "journal"
+        },
+        "license": null,
+        "license_id": null,
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "Physical Review E",
+        "raw_type": "journal-article"
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5039216246",
+            "display_name": "Haroldo Valentin Ribeiro",
+            "orcid": "https://orcid.org/0000-0002-9532-5195",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-9532-5195"
+            ]
+          },
+          "institutions": [
+            {
+              "id": "https://openalex.org/I123443094",
+              "display_name": "Universidade Estadual de Maring\u00e1",
+              "ror": "https://ror.org/04bqqa360",
+              "country_code": "BR",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I123443094"
+              ]
+            }
+          ],
+          "countries": [
+            "BR"
+          ],
+          "is_corresponding": true,
+          "contributor_roles": [],
+          "raw_author_name": "Haroldo V. Ribeiro",
+          "raw_affiliation_strings": [
+            "Departamento de F\u00edsica, Universidade Estadual de Maring\u00e1, Maring\u00e1, PR 87020-900, Brazil"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Departamento de F\u00edsica, Universidade Estadual de Maring\u00e1, Maring\u00e1, PR 87020-900, Brazil",
+              "institution_ids": [
+                "https://openalex.org/I123443094"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5036832366",
+            "display_name": "Max Jauregui",
+            "orcid": "https://orcid.org/0000-0002-5208-0239",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-5208-0239"
+            ]
+          },
+          "institutions": [
+            {
+              "id": "https://openalex.org/I123443094",
+              "display_name": "Universidade Estadual de Maring\u00e1",
+              "ror": "https://ror.org/04bqqa360",
+              "country_code": "BR",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I123443094"
+              ]
+            }
+          ],
+          "countries": [
+            "BR"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Max Jauregui",
+          "raw_affiliation_strings": [
+            "Departamento de F\u00edsica, Universidade Estadual de Maring\u00e1, Maring\u00e1, PR 87020-900, Brazil"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Departamento de F\u00edsica, Universidade Estadual de Maring\u00e1, Maring\u00e1, PR 87020-900, Brazil",
+              "institution_ids": [
+                "https://openalex.org/I123443094"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5017091951",
+            "display_name": "Luciano Zunino",
+            "orcid": "https://orcid.org/0000-0002-2852-3263",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-2852-3263"
+            ]
+          },
+          "institutions": [
+            {
+              "id": "https://openalex.org/I151201029",
+              "display_name": "Consejo Nacional de Investigaciones Cient\u00edficas y T\u00e9cnicas",
+              "ror": "https://ror.org/03cqe8w59",
+              "country_code": "AR",
+              "type": "government",
+              "lineage": [
+                "https://openalex.org/I151201029",
+                "https://openalex.org/I4210123736",
+                "https://openalex.org/I4387155568"
+              ]
+            },
+            {
+              "id": "https://openalex.org/I874386039",
+              "display_name": "Universidad Nacional de La Plata",
+              "ror": "https://ror.org/01tjs6929",
+              "country_code": "AR",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I874386039"
+              ]
+            }
+          ],
+          "countries": [
+            "AR"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Luciano Zunino",
+          "raw_affiliation_strings": [
+            "Centro de Investigaciones \u00d3pticas (CONICET La Plata - CIC), C.C. 3, 1897 Gonnet, Argentina",
+            "Departamento de Ciencias B\u00e1sicas, Facultad de Ingenier\u00eda, Universidad Nacional de La Plata (UNLP), 1900 La Plata, Argentina"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Centro de Investigaciones \u00d3pticas (CONICET La Plata - CIC), C.C. 3, 1897 Gonnet, Argentina",
+              "institution_ids": [
+                "https://openalex.org/I151201029"
+              ]
+            },
+            {
+              "raw_affiliation_string": "Departamento de Ciencias B\u00e1sicas, Facultad de Ingenier\u00eda, Universidad Nacional de La Plata (UNLP), 1900 La Plata, Argentina",
+              "institution_ids": [
+                "https://openalex.org/I874386039"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "last",
+          "author": {
+            "id": "https://openalex.org/A5060481487",
+            "display_name": "Ervin Kaminski Lenzi",
+            "orcid": "https://orcid.org/0000-0003-3853-1790",
+            "observed_orcids": [
+              "https://orcid.org/0000-0003-3853-1790"
+            ]
+          },
+          "institutions": [
+            {
+              "id": "https://openalex.org/I68207295",
+              "display_name": "Universidade Estadual de Ponta Grossa",
+              "ror": "https://ror.org/027s08w94",
+              "country_code": "BR",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I68207295"
+              ]
+            }
+          ],
+          "countries": [
+            "BR"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Ervin K. Lenzi",
+          "raw_affiliation_strings": [
+            "Departamento de F\u00edsica, Universidade Estadual de Ponta Grossa, Ponta Grossa, PR 84030-900, Brazil"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Departamento de F\u00edsica, Universidade Estadual de Ponta Grossa, Ponta Grossa, PR 84030-900, Brazil",
+              "institution_ids": [
+                "https://openalex.org/I68207295"
+              ]
+            }
+          ]
+        }
+      ],
+      "ids": {
+        "openalex": "https://openalex.org/W2615949771",
+        "doi": "https://doi.org/10.1103/physreve.95.062106",
+        "mag": "2615949771",
+        "pmid": "https://pubmed.ncbi.nlm.nih.gov/28709196",
+        "arxiv": "https://arxiv.org/abs/1705.04779"
+      },
+      "abstract_inverted_index": {
+        "The": [
+          0
+        ],
+        "search": [
+          1
+        ],
+        "for": [
+          2,
+          53,
+          101
+        ],
+        "patterns": [
+          3
+        ],
+        "in": [
+          4,
+          160
+        ],
+        "time": [
+          5,
+          54,
+          105,
+          141,
+          188
+        ],
+        "series": [
+          6,
+          55,
+          142,
+          189
+        ],
+        "is": [
+          7,
+          18,
+          99
+        ],
+        "a": [
+          8,
+          23,
+          38,
+          48,
+          58,
+          71,
+          92
+        ],
+        "very": [
+          9
+        ],
+        "common": [
+          10
+        ],
+        "task": [
+          11
+        ],
+        "when": [
+          12
+        ],
+        "dealing": [
+          13
+        ],
+        "with": [
+          14,
+          190,
+          201
+        ],
+        "complex": [
+          15
+        ],
+        "systems.": [
+          16
+        ],
+        "This": [
+          17
+        ],
+        "usually": [
+          19,
+          35
+        ],
+        "accomplished": [
+          20
+        ],
+        "by": [
+          21,
+          70
+        ],
+        "employing": [
+          22
+        ],
+        "complexity": [
+          24,
+          51,
+          86
+        ],
+        "measure": [
+          25
+        ],
+        "such": [
+          26,
+          33
+        ],
+        "as": [
+          27
+        ],
+        "entropies": [
+          28
+        ],
+        "and": [
+          29,
+          77,
+          103,
+          112,
+          129,
+          139,
+          171,
+          193,
+          199
+        ],
+        "fractal": [
+          30
+        ],
+        "dimensions.": [
+          31
+        ],
+        "However,": [
+          32
+        ],
+        "measures": [
+          34,
+          52
+        ],
+        "only": [
+          36
+        ],
+        "capture": [
+          37
+        ],
+        "single": [
+          39
+        ],
+        "aspect": [
+          40
+        ],
+        "of": [
+          41,
+          50,
+          60,
+          83,
+          115,
+          187,
+          196
+        ],
+        "the": [
+          42,
+          61,
+          67,
+          80,
+          84,
+          184
+        ],
+        "system": [
+          43
+        ],
+        "dynamics.": [
+          44
+        ],
+        "Here,": [
+          45
+        ],
+        "we": [
+          46,
+          89,
+          118,
+          134,
+          178
+        ],
+        "propose": [
+          47
+        ],
+        "family": [
+          49
+        ],
+        "based": [
+          56,
+          146
+        ],
+        "on": [
+          57,
+          108,
+          147
+        ],
+        "generalization": [
+          59,
+          82
+        ],
+        "complexity-entropy": [
+          62
+        ],
+        "causality": [
+          63
+        ],
+        "plane.": [
+          64
+        ],
+        "By": [
+          65
+        ],
+        "replacing": [
+          66
+        ],
+        "Shannon": [
+          68
+        ],
+        "entropy": [
+          69,
+          73
+        ],
+        "monoparametric": [
+          72
+        ],
+        "(Tsallis": [
+          74
+        ],
+        "q": [
+          75
+        ],
+        "entropy)": [
+          76
+        ],
+        "after": [
+          78
+        ],
+        "considering": [
+          79
+        ],
+        "proper": [
+          81
+        ],
+        "statistical": [
+          85
+        ],
+        "(q": [
+          87
+        ],
+        "complexity),": [
+          88
+        ],
+        "build": [
+          90
+        ],
+        "up": [
+          91
+        ],
+        "parametric": [
+          93
+        ],
+        "curve": [
+          94
+        ],
+        "(the": [
+          95
+        ],
+        "q-complexity-entropy": [
+          96
+        ],
+        "curve)": [
+          97
+        ],
+        "that": [
+          98,
+          120,
+          136,
+          180
+        ],
+        "used": [
+          100
+        ],
+        "characterizing": [
+          102
+        ],
+        "classifying": [
+          104
+        ],
+        "series.": [
+          106
+        ],
+        "Based": [
+          107
+        ],
+        "simple": [
+          109
+        ],
+        "exact": [
+          110
+        ],
+        "results": [
+          111
+        ],
+        "numerical": [
+          113
+        ],
+        "simulations": [
+          114
+        ],
+        "stochastic": [
+          116,
+          140
+        ],
+        "processes,": [
+          117
+        ],
+        "show": [
+          119
+        ],
+        "these": [
+          121,
+          149,
+          181
+        ],
+        "curves": [
+          122,
+          150,
+          182
+        ],
+        "can": [
+          123,
+          143
+        ],
+        "distinguish": [
+          124
+        ],
+        "among": [
+          125
+        ],
+        "different": [
+          126
+        ],
+        "long-range,": [
+          127
+        ],
+        "short-range,": [
+          128
+        ],
+        "oscillating": [
+          130
+        ],
+        "correlated": [
+          131
+        ],
+        "behaviors.": [
+          132
+        ],
+        "Also,": [
+          133
+        ],
+        "verify": [
+          135
+        ],
+        "simulated": [
+          137
+        ],
+        "chaotic": [
+          138,
+          165
+        ],
+        "be": [
+          144
+        ],
+        "distinguished": [
+          145
+        ],
+        "whether": [
+          148
+        ],
+        "are": [
+          151
+        ],
+        "open": [
+          152
+        ],
+        "or": [
+          153
+        ],
+        "closed.": [
+          154
+        ],
+        "We": [
+          155
+        ],
+        "further": [
+          156
+        ],
+        "test": [
+          157
+        ],
+        "this": [
+          158
+        ],
+        "technique": [
+          159
+        ],
+        "experimental": [
+          161
+        ],
+        "scenarios": [
+          162
+        ],
+        "related": [
+          163
+        ],
+        "to": [
+          164
+        ],
+        "laser": [
+          166
+        ],
+        "intensity,": [
+          167
+        ],
+        "stock": [
+          168
+        ],
+        "price,": [
+          169
+        ],
+        "sunspot,": [
+          170
+        ],
+        "geomagnetic": [
+          172
+        ],
+        "dynamics,": [
+          173
+        ],
+        "confirming": [
+          174
+        ],
+        "its": [
+          175
+        ],
+        "usefulness.": [
+          176
+        ],
+        "Finally,": [
+          177
+        ],
+        "prove": [
+          179
+        ],
+        "enhance": [
+          183
+        ],
+        "automatic": [
+          185
+        ],
+        "classification": [
+          186
+        ],
+        "long-range": [
+          191
+        ],
+        "correlations": [
+          192
+        ],
+        "interbeat": [
+          194
+        ],
+        "intervals": [
+          195
+        ],
+        "healthy": [
+          197
+        ],
+        "subjects": [
+          198
+        ],
+        "patients": [
+          200
+        ],
+        "heart": [
+          202
+        ],
+        "disease.": [
+          203
+        ]
+      }
+    },
+    {
+      "id": "https://openalex.org/W4405695003",
+      "doi": "https://doi.org/10.3390/e26121126",
+      "display_name": "Applications of Entropy in Data Analysis and Machine Learning: A Review",
+      "publication_year": 2024,
+      "cited_by_count": 85,
+      "primary_location": {
+        "id": "doi:10.3390/e26121126",
+        "doi": "https://doi.org/10.3390/e26121126",
+        "is_oa": true,
+        "landing_page_url": "https://doi.org/10.3390/e26121126",
+        "pdf_url": "https://www.mdpi.com/1099-4300/26/12/1126/pdf?version=1734936789",
+        "source": {
+          "id": "https://openalex.org/S195231649",
+          "display_name": "Entropy",
+          "issn_l": "1099-4300",
+          "issn": [
+            "1099-4300"
+          ],
+          "is_oa": true,
+          "is_in_doaj": true,
+          "is_core": true,
+          "listed_in": [
+            "anvur-class-a",
+            "anvur-scientific",
+            "cwts-core",
+            "doaj",
+            "norway-1",
+            "poland-100",
+            "russia-white-list-2",
+            "vabb-shw"
+          ],
+          "host_organization": "https://openalex.org/P4310310987",
+          "host_organization_name": "Multidisciplinary Digital Publishing Institute",
+          "host_organization_lineage": [
+            "https://openalex.org/P4310310987"
+          ],
+          "host_organization_lineage_names": [
+            "Multidisciplinary Digital Publishing Institute"
+          ],
+          "type": "journal"
+        },
+        "license": "cc-by",
+        "license_id": "https://openalex.org/licenses/cc-by",
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "Entropy",
+        "raw_type": "journal-article"
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5108183553",
+            "display_name": "Salom\u00e9 A. Sep\u00falveda-Fontaine",
+            "orcid": "https://orcid.org/0009-0005-2403-7726",
+            "observed_orcids": [
+              "https://orcid.org/0009-0005-2403-7726"
+            ]
+          },
+          "institutions": [
+            {
+              "id": "https://openalex.org/I111262870",
+              "display_name": "Universitat de Miguel Hern\u00e1ndez d'Elx",
+              "ror": "https://ror.org/01azzms13",
+              "country_code": "ES",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I111262870"
+              ]
+            }
+          ],
+          "countries": [
+            "ES"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Salom\u00e9 A. Sep\u00falveda-Fontaine",
+          "raw_affiliation_strings": [
+            "Centro de Investigaci\u00f3n Operativa, Universidad Miguel Hern\u00e1ndez de Elche, 03202 Elche, Spain"
+          ],
+          "raw_orcid": "https://orcid.org/0009-0005-2403-7726",
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Centro de Investigaci\u00f3n Operativa, Universidad Miguel Hern\u00e1ndez de Elche, 03202 Elche, Spain",
+              "institution_ids": [
+                "https://openalex.org/I111262870"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "last",
+          "author": {
+            "id": "https://openalex.org/A5091274013",
+            "display_name": "Jos\u00e9 M. Amig\u00f3",
+            "orcid": "https://orcid.org/0000-0002-1642-1171",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-1642-1171"
+            ]
+          },
+          "institutions": [
+            {
+              "id": "https://openalex.org/I111262870",
+              "display_name": "Universitat de Miguel Hern\u00e1ndez d'Elx",
+              "ror": "https://ror.org/01azzms13",
+              "country_code": "ES",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I111262870"
+              ]
+            }
+          ],
+          "countries": [
+            "ES"
+          ],
+          "is_corresponding": true,
+          "contributor_roles": [],
+          "raw_author_name": "Jos\u00e9 M. Amig\u00f3",
+          "raw_affiliation_strings": [
+            "Centro de Investigaci\u00f3n Operativa, Universidad Miguel Hern\u00e1ndez de Elche, 03202 Elche, Spain"
+          ],
+          "raw_orcid": "https://orcid.org/0000-0002-1642-1171",
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Centro de Investigaci\u00f3n Operativa, Universidad Miguel Hern\u00e1ndez de Elche, 03202 Elche, Spain",
+              "institution_ids": [
+                "https://openalex.org/I111262870"
+              ]
+            }
+          ]
+        }
+      ],
+      "ids": {
+        "openalex": "https://openalex.org/W4405695003",
+        "doi": "https://doi.org/10.3390/e26121126",
+        "pmid": "https://pubmed.ncbi.nlm.nih.gov/39766755",
+        "pmcid": "https://www.ncbi.nlm.nih.gov/pmc/articles/11675792",
+        "arxiv": "https://arxiv.org/abs/2503.02921"
+      },
+      "abstract_inverted_index": {
+        "Since": [
+          0
+        ],
+        "its": [
+          1
+        ],
+        "origin": [
+          2
+        ],
+        "in": [
+          3,
+          73,
+          94,
+          111,
+          163,
+          226,
+          242,
+          253
+        ],
+        "the": [
+          4,
+          7,
+          10,
+          37,
+          47,
+          50,
+          79,
+          83,
+          95,
+          112,
+          120,
+          136,
+          155,
+          222,
+          227,
+          236,
+          247
+        ],
+        "thermodynamics": [
+          5
+        ],
+        "of": [
+          6,
+          12,
+          19,
+          39,
+          78,
+          99,
+          114,
+          119,
+          123,
+          129,
+          144,
+          157,
+          224,
+          251
+        ],
+        "19th": [
+          8
+        ],
+        "century,": [
+          9
+        ],
+        "concept": [
+          11,
+          122
+        ],
+        "entropy": [
+          13,
+          124,
+          252
+        ],
+        "has": [
+          14
+        ],
+        "also": [
+          15
+        ],
+        "permeated": [
+          16
+        ],
+        "other": [
+          17,
+          117
+        ],
+        "fields": [
+          18,
+          102
+        ],
+        "physics": [
+          20
+        ],
+        "and": [
+          21,
+          26,
+          36,
+          56,
+          90,
+          97,
+          103,
+          166,
+          209,
+          219,
+          249,
+          256
+        ],
+        "mathematics,": [
+          22
+        ],
+        "such": [
+          23
+        ],
+        "as": [
+          24,
+          151,
+          202
+        ],
+        "Classical": [
+          25
+        ],
+        "Quantum": [
+          27
+        ],
+        "Statistical": [
+          28
+        ],
+        "Mechanics,": [
+          29
+        ],
+        "Information": [
+          30
+        ],
+        "Theory,": [
+          31,
+          33
+        ],
+        "Probability": [
+          32
+        ],
+        "Ergodic": [
+          34
+        ],
+        "Theory": [
+          35,
+          38
+        ],
+        "Dynamical": [
+          40
+        ],
+        "Systems.": [
+          41
+        ],
+        "Specifically,": [
+          42
+        ],
+        "we": [
+          43,
+          70,
+          139,
+          196,
+          229
+        ],
+        "are": [
+          44,
+          91,
+          178
+        ],
+        "referring": [
+          45
+        ],
+        "to": [
+          46,
+          61,
+          132,
+          142,
+          182,
+          217
+        ],
+        "classical": [
+          48,
+          80,
+          147,
+          237
+        ],
+        "entropies:": [
+          49
+        ],
+        "Boltzmann-Gibbs,": [
+          51
+        ],
+        "von": [
+          52
+        ],
+        "Neumann,": [
+          53
+        ],
+        "Shannon,": [
+          54
+        ],
+        "Kolmogorov-Sinai": [
+          55
+        ],
+        "topological": [
+          57
+        ],
+        "entropies.": [
+          58,
+          152
+        ],
+        "In": [
+          59,
+          153
+        ],
+        "addition": [
+          60
+        ],
+        "their": [
+          62,
+          100,
+          161
+        ],
+        "common": [
+          63
+        ],
+        "name,": [
+          64
+        ],
+        "which": [
+          65
+        ],
+        "is": [
+          66,
+          82,
+          107,
+          160,
+          175
+        ],
+        "historically": [
+          67
+        ],
+        "justified": [
+          68
+        ],
+        "(as": [
+          69
+        ],
+        "briefly": [
+          71
+        ],
+        "describe": [
+          72
+        ],
+        "this": [
+          74,
+          158,
+          243
+        ],
+        "review),": [
+          75
+        ],
+        "another": [
+          76
+        ],
+        "commonality": [
+          77
+        ],
+        "entropies": [
+          81,
+          177,
+          200,
+          225
+        ],
+        "important": [
+          84
+        ],
+        "role": [
+          85
+        ],
+        "that": [
+          86,
+          176,
+          214
+        ],
+        "they": [
+          87
+        ],
+        "have": [
+          88,
+          125,
+          230
+        ],
+        "played": [
+          89
+        ],
+        "still": [
+          92
+        ],
+        "playing": [
+          93
+        ],
+        "theory": [
+          96
+        ],
+        "applications": [
+          98,
+          162,
+          174,
+          240
+        ],
+        "respective": [
+          101
+        ],
+        "beyond.": [
+          104
+        ],
+        "Therefore,": [
+          105,
+          195
+        ],
+        "it": [
+          106
+        ],
+        "not": [
+          108
+        ],
+        "surprising": [
+          109
+        ],
+        "that,": [
+          110
+        ],
+        "course": [
+          113
+        ],
+        "time,": [
+          115
+        ],
+        "many": [
+          116
+        ],
+        "instances": [
+          118
+        ],
+        "overarching": [
+          121
+        ],
+        "been": [
+          126
+        ],
+        "proposed,": [
+          127
+        ],
+        "most": [
+          128
+        ],
+        "them": [
+          130
+        ],
+        "tailored": [
+          131
+        ],
+        "specific": [
+          133
+        ],
+        "purposes.": [
+          134
+        ],
+        "Following": [
+          135
+        ],
+        "current": [
+          137
+        ],
+        "usage,": [
+          138
+        ],
+        "will": [
+          140,
+          197
+        ],
+        "refer": [
+          141
+        ],
+        "all": [
+          143
+        ],
+        "them,": [
+          145
+        ],
+        "whether": [
+          146
+        ],
+        "or": [
+          148,
+          192
+        ],
+        "new,": [
+          149
+        ],
+        "simply": [
+          150
+        ],
+        "particular,": [
+          154
+        ],
+        "subject": [
+          156
+        ],
+        "review": [
+          159,
+          244
+        ],
+        "data": [
+          164,
+          254
+        ],
+        "analysis": [
+          165,
+          255
+        ],
+        "machine": [
+          167,
+          257
+        ],
+        "learning.": [
+          168,
+          258
+        ],
+        "The": [
+          169,
+          239
+        ],
+        "reason": [
+          170
+        ],
+        "for": [
+          171
+        ],
+        "these": [
+          172
+        ],
+        "particular": [
+          173
+        ],
+        "very": [
+          179
+        ],
+        "well": [
+          180
+        ],
+        "suited": [
+          181
+        ],
+        "characterize": [
+          183
+        ],
+        "probability": [
+          184,
+          206
+        ],
+        "mass": [
+          185,
+          207
+        ],
+        "distributions,": [
+          186
+        ],
+        "typically": [
+          187
+        ],
+        "generated": [
+          188
+        ],
+        "by": [
+          189
+        ],
+        "finite-state": [
+          190
+        ],
+        "processes": [
+          191
+        ],
+        "symbolized": [
+          193
+        ],
+        "signals.": [
+          194
+        ],
+        "focus": [
+          198
+        ],
+        "on": [
+          199,
+          205
+        ],
+        "defined": [
+          201
+        ],
+        "positive": [
+          203
+        ],
+        "functionals": [
+          204
+        ],
+        "distributions": [
+          208
+        ],
+        "provide": [
+          210
+        ],
+        "an": [
+          211
+        ],
+        "axiomatic": [
+          212
+        ],
+        "characterization": [
+          213
+        ],
+        "goes": [
+          215
+        ],
+        "back": [
+          216
+        ],
+        "Shannon": [
+          218
+        ],
+        "Khinchin.": [
+          220
+        ],
+        "Given": [
+          221
+        ],
+        "plethora": [
+          223
+        ],
+        "literature,": [
+          228
+        ],
+        "selected": [
+          231
+        ],
+        "a": [
+          232
+        ],
+        "representative": [
+          233
+        ],
+        "group,": [
+          234
+        ],
+        "including": [
+          235
+        ],
+        "ones.": [
+          238
+        ],
+        "summarized": [
+          241
+        ],
+        "nicely": [
+          245
+        ],
+        "illustrate": [
+          246
+        ],
+        "power": [
+          248
+        ],
+        "versatility": [
+          250
+        ]
+      }
+    },
+    {
+      "id": "https://openalex.org/W2141276899",
+      "doi": "https://doi.org/10.1140/epjb/e2013-30764-5",
+      "display_name": "Characterization of chaotic maps using the permutation Bandt-Pompe probability distribution",
+      "publication_year": 2013,
+      "cited_by_count": 81,
+      "primary_location": {
+        "id": "doi:10.1140/epjb/e2013-30764-5",
+        "doi": "https://doi.org/10.1140/epjb/e2013-30764-5",
+        "is_oa": true,
+        "landing_page_url": "https://doi.org/10.1140/epjb/e2013-30764-5",
+        "pdf_url": "https://link.springer.com/content/pdf/10.1140/epjb/e2013-30764-5.pdf",
+        "source": {
+          "id": "https://openalex.org/S9051360",
+          "display_name": "The European Physical Journal B",
+          "issn_l": "1434-6028",
+          "issn": [
+            "1434-6028",
+            "1434-6036"
+          ],
+          "is_oa": false,
+          "is_in_doaj": false,
+          "is_core": true,
+          "listed_in": [
+            "anvur-scientific",
+            "cwts-core",
+            "dongbi-d",
+            "jufo-1",
+            "norway-1",
+            "poland-40",
+            "russia-white-list-3"
+          ],
+          "host_organization": "https://openalex.org/P4310319900",
+          "host_organization_name": "Springer Science+Business Media",
+          "host_organization_lineage": [
+            "https://openalex.org/P4310319900",
+            "https://openalex.org/P4310319965"
+          ],
+          "host_organization_lineage_names": [
+            "Springer Science+Business Media",
+            "Springer Nature"
+          ],
+          "type": "journal"
+        },
+        "license": null,
+        "license_id": null,
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "The European Physical Journal B",
+        "raw_type": "journal-article"
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5086544256",
+            "display_name": "Osvaldo Anibal Rosso",
+            "orcid": "https://orcid.org/0000-0002-1288-2528",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-1288-2528"
+            ]
+          },
+          "institutions": [
+            {
+              "id": "https://openalex.org/I151201029",
+              "display_name": "Consejo Nacional de Investigaciones Cient\u00edficas y T\u00e9cnicas",
+              "ror": "https://ror.org/03cqe8w59",
+              "country_code": "AR",
+              "type": "government",
+              "lineage": [
+                "https://openalex.org/I151201029",
+                "https://openalex.org/I4210123736",
+                "https://openalex.org/I4387155568"
+              ]
+            },
+            {
+              "id": "https://openalex.org/I24354313",
+              "display_name": "Universidad de Buenos Aires",
+              "ror": "https://ror.org/0081fs513",
+              "country_code": "AR",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I24354313"
+              ]
+            },
+            {
+              "id": "https://openalex.org/I79889768",
+              "display_name": "Universidade Federal de Alagoas",
+              "ror": "https://ror.org/00dna7t83",
+              "country_code": "BR",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I79889768"
+              ]
+            }
+          ],
+          "countries": [
+            "AR",
+            "BR"
+          ],
+          "is_corresponding": true,
+          "contributor_roles": [],
+          "raw_author_name": "Osvaldo A. Rosso",
+          "raw_affiliation_strings": [
+            "Fellow of CONICET-Argentina, 1033 Av. Rivadavia 1917, Ciudad Aut\u00f3noma de Buenos Aires, Argentina",
+            "LaCCAN/CPMAT \u2013 Instituto de Computa\u00e7\u00e3o, Universidade Federal de Alagoas, BR 104 Norte km 97 57072-970, Macei\u00f3, Alagoas, Brazil",
+            "Laboratorio de Sistemas Complejos, Facultad de Ingenier\u00eda, Universidad de Buenos Aires, 1063 Av. Paseo Col\u00f3n 840, Ciudad Aut\u00f3noma de Buenos Aires, Argentina"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Fellow of CONICET-Argentina, 1033 Av. Rivadavia 1917, Ciudad Aut\u00f3noma de Buenos Aires, Argentina",
+              "institution_ids": [
+                "https://openalex.org/I151201029"
+              ]
+            },
+            {
+              "raw_affiliation_string": "LaCCAN/CPMAT \u2013 Instituto de Computa\u00e7\u00e3o, Universidade Federal de Alagoas, BR 104 Norte km 97 57072-970, Macei\u00f3, Alagoas, Brazil",
+              "institution_ids": [
+                "https://openalex.org/I79889768"
+              ]
+            },
+            {
+              "raw_affiliation_string": "Laboratorio de Sistemas Complejos, Facultad de Ingenier\u00eda, Universidad de Buenos Aires, 1063 Av. Paseo Col\u00f3n 840, Ciudad Aut\u00f3noma de Buenos Aires, Argentina",
+              "institution_ids": [
+                "https://openalex.org/I24354313"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5102777038",
+            "display_name": "Felipe Olivares",
+            "orcid": "https://orcid.org/0000-0002-6212-8865",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-6212-8865"
+            ]
+          },
+          "institutions": [
+            {
+              "id": "https://openalex.org/I79889768",
+              "display_name": "Universidade Federal de Alagoas",
+              "ror": "https://ror.org/00dna7t83",
+              "country_code": "BR",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I79889768"
+              ]
+            },
+            {
+              "id": "https://openalex.org/I874386039",
+              "display_name": "Universidad Nacional de La Plata",
+              "ror": "https://ror.org/01tjs6929",
+              "country_code": "AR",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I874386039"
+              ]
+            }
+          ],
+          "countries": [
+            "AR",
+            "BR"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Felipe Olivares",
+          "raw_affiliation_strings": [
+            "Departamento de F\u00edsica, Facultad de Ciencias Exactas, Universidad Nacional de La Plata (UNLP), C.C. 67, 1900, La Plata, Argentina",
+            "LaCCAN/CPMAT \u2013 Instituto de Computa\u00e7\u00e3o, Universidade Federal de Alagoas, BR 104 Norte km 97 57072-970, Macei\u00f3, Alagoas, Brazil"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Departamento de F\u00edsica, Facultad de Ciencias Exactas, Universidad Nacional de La Plata (UNLP), C.C. 67, 1900, La Plata, Argentina",
+              "institution_ids": [
+                "https://openalex.org/I874386039"
+              ]
+            },
+            {
+              "raw_affiliation_string": "LaCCAN/CPMAT \u2013 Instituto de Computa\u00e7\u00e3o, Universidade Federal de Alagoas, BR 104 Norte km 97 57072-970, Macei\u00f3, Alagoas, Brazil",
+              "institution_ids": [
+                "https://openalex.org/I79889768"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5017091951",
+            "display_name": "Luciano Zunino",
+            "orcid": "https://orcid.org/0000-0002-2852-3263",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-2852-3263"
+            ]
+          },
+          "institutions": [
+            {
+              "id": "https://openalex.org/I151201029",
+              "display_name": "Consejo Nacional de Investigaciones Cient\u00edficas y T\u00e9cnicas",
+              "ror": "https://ror.org/03cqe8w59",
+              "country_code": "AR",
+              "type": "government",
+              "lineage": [
+                "https://openalex.org/I151201029",
+                "https://openalex.org/I4210123736",
+                "https://openalex.org/I4387155568"
+              ]
+            },
+            {
+              "id": "https://openalex.org/I874386039",
+              "display_name": "Universidad Nacional de La Plata",
+              "ror": "https://ror.org/01tjs6929",
+              "country_code": "AR",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I874386039"
+              ]
+            }
+          ],
+          "countries": [
+            "AR"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Luciano Zunino",
+          "raw_affiliation_strings": [
+            "Centro de Investigaciones \u00d3pticas, CIOp (CONICET La Plata - CIC), C.C. 3, 1897, Gonnet, Argentina",
+            "Departamento de Ciencias B\u00e1sicas, Facultad de Ingenier\u00eda, Universidad Nacional de La Plata (UNLP), 1900, La Plata, Argentina",
+            "Fellow of CONICET-Argentina, 1033 Av. Rivadavia 1917, Ciudad Aut\u00f3noma de Buenos Aires, Argentina"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Centro de Investigaciones \u00d3pticas, CIOp (CONICET La Plata - CIC), C.C. 3, 1897, Gonnet, Argentina",
+              "institution_ids": [
+                "https://openalex.org/I151201029"
+              ]
+            },
+            {
+              "raw_affiliation_string": "Departamento de Ciencias B\u00e1sicas, Facultad de Ingenier\u00eda, Universidad Nacional de La Plata (UNLP), 1900, La Plata, Argentina",
+              "institution_ids": [
+                "https://openalex.org/I874386039"
+              ]
+            },
+            {
+              "raw_affiliation_string": "Fellow of CONICET-Argentina, 1033 Av. Rivadavia 1917, Ciudad Aut\u00f3noma de Buenos Aires, Argentina",
+              "institution_ids": [
+                "https://openalex.org/I151201029"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5041133014",
+            "display_name": "Luciana De Micco",
+            "orcid": "https://orcid.org/0000-0002-8348-0083",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-8348-0083"
+            ]
+          },
+          "institutions": [
+            {
+              "id": "https://openalex.org/I151201029",
+              "display_name": "Consejo Nacional de Investigaciones Cient\u00edficas y T\u00e9cnicas",
+              "ror": "https://ror.org/03cqe8w59",
+              "country_code": "AR",
+              "type": "government",
+              "lineage": [
+                "https://openalex.org/I151201029",
+                "https://openalex.org/I4210123736",
+                "https://openalex.org/I4387155568"
+              ]
+            },
+            {
+              "id": "https://openalex.org/I189075073",
+              "display_name": "National University of Mar del Plata",
+              "ror": "https://ror.org/055eqsb67",
+              "country_code": "AR",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I189075073"
+              ]
+            }
+          ],
+          "countries": [
+            "AR"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Luciana De Micco",
+          "raw_affiliation_strings": [
+            "Departamentos de F\u00edsica y de Ingenier\u00eda Electr\u00f3nica, Facultad de Ingenier\u00eda, Universidad Nacional de Mar del Plata, Av. Juan B. Justo 4302, 7600, Mar del Plata, Argentina",
+            "Fellow of CONICET-Argentina, 1033 Av. Rivadavia 1917, Ciudad Aut\u00f3noma de Buenos Aires, Argentina"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Departamentos de F\u00edsica y de Ingenier\u00eda Electr\u00f3nica, Facultad de Ingenier\u00eda, Universidad Nacional de Mar del Plata, Av. Juan B. Justo 4302, 7600, Mar del Plata, Argentina",
+              "institution_ids": [
+                "https://openalex.org/I189075073"
+              ]
+            },
+            {
+              "raw_affiliation_string": "Fellow of CONICET-Argentina, 1033 Av. Rivadavia 1917, Ciudad Aut\u00f3noma de Buenos Aires, Argentina",
+              "institution_ids": [
+                "https://openalex.org/I151201029"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5035388312",
+            "display_name": "Andr\u00e9 L. L. Aquino",
+            "orcid": "https://orcid.org/0000-0002-9008-5954",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-9008-5954"
+            ]
+          },
+          "institutions": [
+            {
+              "id": "https://openalex.org/I79889768",
+              "display_name": "Universidade Federal de Alagoas",
+              "ror": "https://ror.org/00dna7t83",
+              "country_code": "BR",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I79889768"
+              ]
+            }
+          ],
+          "countries": [
+            "BR"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Andr\u00e9 L. L. Aquino",
+          "raw_affiliation_strings": [
+            "LaCCAN/CPMAT \u2013 Instituto de Computa\u00e7\u00e3o, Universidade Federal de Alagoas, BR 104 Norte km 97 57072-970, Macei\u00f3, Alagoas, Brazil"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "LaCCAN/CPMAT \u2013 Instituto de Computa\u00e7\u00e3o, Universidade Federal de Alagoas, BR 104 Norte km 97 57072-970, Macei\u00f3, Alagoas, Brazil",
+              "institution_ids": [
+                "https://openalex.org/I79889768"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5108117664",
+            "display_name": "Angelo Plastino",
+            "orcid": "https://orcid.org/0000-0001-5934-2783",
+            "observed_orcids": [
+              "https://orcid.org/0000-0001-5934-2783"
+            ]
+          },
+          "institutions": [
+            {
+              "id": "https://openalex.org/I134820265",
+              "display_name": "Consejo Superior de Investigaciones Cient\u00edficas",
+              "ror": "https://ror.org/02gfc7t72",
+              "country_code": "ES",
+              "type": "government",
+              "lineage": [
+                "https://openalex.org/I134820265"
+              ]
+            },
+            {
+              "id": "https://openalex.org/I151201029",
+              "display_name": "Consejo Nacional de Investigaciones Cient\u00edficas y T\u00e9cnicas",
+              "ror": "https://ror.org/03cqe8w59",
+              "country_code": "AR",
+              "type": "government",
+              "lineage": [
+                "https://openalex.org/I151201029",
+                "https://openalex.org/I4210123736",
+                "https://openalex.org/I4387155568"
+              ]
+            },
+            {
+              "id": "https://openalex.org/I4210095952",
+              "display_name": "Institute for Cross-Disciplinary Physics and Complex Systems",
+              "ror": "https://ror.org/00pfxsh56",
+              "country_code": "ES",
+              "type": "facility",
+              "lineage": [
+                "https://openalex.org/I134820265",
+                "https://openalex.org/I4210095952",
+                "https://openalex.org/I50441567"
+              ]
+            },
+            {
+              "id": "https://openalex.org/I4210109836",
+              "display_name": "Instituto de F\u00edsica La Plata",
+              "ror": "https://ror.org/01pmtm379",
+              "country_code": "AR",
+              "type": "facility",
+              "lineage": [
+                "https://openalex.org/I151201029",
+                "https://openalex.org/I4210109836",
+                "https://openalex.org/I4210123736",
+                "https://openalex.org/I4210138160",
+                "https://openalex.org/I4387155568",
+                "https://openalex.org/I874386039"
+              ]
+            },
+            {
+              "id": "https://openalex.org/I50441567",
+              "display_name": "Universitat de les Illes Balears",
+              "ror": "https://ror.org/03e10x626",
+              "country_code": "ES",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I50441567"
+              ]
+            },
+            {
+              "id": "https://openalex.org/I874386039",
+              "display_name": "Universidad Nacional de La Plata",
+              "ror": "https://ror.org/01tjs6929",
+              "country_code": "AR",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I874386039"
+              ]
+            }
+          ],
+          "countries": [
+            "AR",
+            "ES"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Angelo Plastino",
+          "raw_affiliation_strings": [
+            "Fellow of CONICET-Argentina, 1033 Av. Rivadavia 1917, Ciudad Aut\u00f3noma de Buenos Aires, Argentina",
+            "Instituto de F\u00edsica Interdisciplinar y Sistemas Complejos, IFISC (CSIC-UIB), Campus Universitat de les Illes Balears, E-07122, Palma de Mallorca, Spain",
+            "Instituto de F\u00edsica, IFLP-CCT, Universidad Nacional de La Plata (UNLP), C.C. 727, 1900, La Plata, Argentina"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Fellow of CONICET-Argentina, 1033 Av. Rivadavia 1917, Ciudad Aut\u00f3noma de Buenos Aires, Argentina",
+              "institution_ids": [
+                "https://openalex.org/I151201029"
+              ]
+            },
+            {
+              "raw_affiliation_string": "Instituto de F\u00edsica Interdisciplinar y Sistemas Complejos, IFISC (CSIC-UIB), Campus Universitat de les Illes Balears, E-07122, Palma de Mallorca, Spain",
+              "institution_ids": [
+                "https://openalex.org/I134820265",
+                "https://openalex.org/I4210095952",
+                "https://openalex.org/I50441567"
+              ]
+            },
+            {
+              "raw_affiliation_string": "Instituto de F\u00edsica, IFLP-CCT, Universidad Nacional de La Plata (UNLP), C.C. 727, 1900, La Plata, Argentina",
+              "institution_ids": [
+                "https://openalex.org/I4210109836",
+                "https://openalex.org/I874386039"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "last",
+          "author": {
+            "id": "https://openalex.org/A5063995925",
+            "display_name": "H.A. Larrondo",
+            "orcid": "https://orcid.org/0000-0002-2394-6136",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-2394-6136"
+            ]
+          },
+          "institutions": [
+            {
+              "id": "https://openalex.org/I151201029",
+              "display_name": "Consejo Nacional de Investigaciones Cient\u00edficas y T\u00e9cnicas",
+              "ror": "https://ror.org/03cqe8w59",
+              "country_code": "AR",
+              "type": "government",
+              "lineage": [
+                "https://openalex.org/I151201029",
+                "https://openalex.org/I4210123736",
+                "https://openalex.org/I4387155568"
+              ]
+            },
+            {
+              "id": "https://openalex.org/I189075073",
+              "display_name": "National University of Mar del Plata",
+              "ror": "https://ror.org/055eqsb67",
+              "country_code": "AR",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I189075073"
+              ]
+            }
+          ],
+          "countries": [
+            "AR"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Hilda A. Larrondo",
+          "raw_affiliation_strings": [
+            "Departamentos de F\u00edsica y de Ingenier\u00eda Electr\u00f3nica, Facultad de Ingenier\u00eda, Universidad Nacional de Mar del Plata, Av. Juan B. Justo 4302, 7600, Mar del Plata, Argentina",
+            "Fellow of CONICET-Argentina, 1033 Av. Rivadavia 1917, Ciudad Aut\u00f3noma de Buenos Aires, Argentina"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Departamentos de F\u00edsica y de Ingenier\u00eda Electr\u00f3nica, Facultad de Ingenier\u00eda, Universidad Nacional de Mar del Plata, Av. Juan B. Justo 4302, 7600, Mar del Plata, Argentina",
+              "institution_ids": [
+                "https://openalex.org/I189075073"
+              ]
+            },
+            {
+              "raw_affiliation_string": "Fellow of CONICET-Argentina, 1033 Av. Rivadavia 1917, Ciudad Aut\u00f3noma de Buenos Aires, Argentina",
+              "institution_ids": [
+                "https://openalex.org/I151201029"
+              ]
+            }
+          ]
+        }
+      ],
+      "ids": {
+        "openalex": "https://openalex.org/W2141276899",
+        "doi": "https://doi.org/10.1140/epjb/e2013-30764-5",
+        "mag": "2141276899"
+      },
+      "abstract_inverted_index": null
+    }
+  ],
+  "group_by": []
+}

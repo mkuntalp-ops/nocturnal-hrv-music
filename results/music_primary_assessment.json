@@ -1,0 +1,157 @@
+{
+  "protocol": "docs/music_protokol_v2.md (frozen 2026-11-24)",
+  "ntprobnp_rule": {
+    "n": 563,
+    "ntprobnp_missing_frac": 0.09591474245115453,
+    "ntprobnp_in_m0": true,
+    "m0_covariates": [
+      "age",
+      "female",
+      "nyha3",
+      "lvef",
+      "ischemic",
+      "diabetes",
+      "log_creatinine",
+      "sodium",
+      "beta_blocker",
+      "amiodarone",
+      "log_ntprobnp"
+    ]
+  },
+  "outcomes": {
+    "n_before_outcome_merge": 563,
+    "cause_cells": {
+      "not_dead": 437,
+      "dead_cardiac": 97,
+      "dead_noncardiac": 29
+    },
+    "n_inconsistent": 0,
+    "inconsistent_frac": 0.0,
+    "n_outcome_missing": 0,
+    "n_time_zero_adjusted": 0,
+    "n_exit_blank_read_as_survivor": 424,
+    "transplant_followup_days": {
+      "n": 6,
+      "median": 542.0,
+      "q1": 297.0,
+      "q3": 880.0,
+      "min": 173.0,
+      "max": 1080.0
+    }
+  },
+  "complete_case": {
+    "n_before": 563,
+    "n_complete": 508,
+    "loss_frac": 0.09769094138543521,
+    "missing_by_column": {
+      "lvef": 2,
+      "log_creatinine": 1,
+      "sodium": 1,
+      "log_ntprobnp": 54
+    },
+    "requires_mi": true
+  },
+  "n_analysis": 508,
+  "n_events_death": 116,
+  "primary_all_cause_death_M3_vs_M1": {
+    "delta_c": -0.0019199498462080244,
+    "delta_c_ci_low": -0.004215806768497449,
+    "delta_c_ci_high": 0.0001177691068566541,
+    "statistical_success": false,
+    "clinically_meaningful_point_estimate": false
+  },
+  "secondary_cardiac_death": {
+    "analyses": {
+      "main": {
+        "delta_c": 0.0017849402045031493,
+        "delta_c_ci_low": -0.009313730224823121,
+        "delta_c_ci_high": 0.014071598138465398
+      },
+      "s1": {
+        "delta_c": 0.0017849402045031493,
+        "delta_c_ci_low": -0.009313730224823121,
+        "delta_c_ci_high": 0.014071598138465398
+      },
+      "s2": {
+        "delta_c": 0.0017849402045031493,
+        "delta_c_ci_low": -0.009313730224823121,
+        "delta_c_ci_high": 0.014071598138465398
+      }
+    },
+    "unknown_cause_robustness": "insensitive"
+  },
+  "d1_death_or_transplant": {
+    "delta_c": 0.0017672117119630348,
+    "delta_c_ci_low": -0.0068760184739951186,
+    "delta_c_ci_high": 0.009486434815111418,
+    "statistical_success": false,
+    "clinically_meaningful_point_estimate": false
+  },
+  "d2_ntprobnp": {
+    "run": false,
+    "reason": "NT-proBNP already in M0"
+  },
+  "exploratory": {
+    "scd": {
+      "run": true,
+      "n_events": 41,
+      "delta_c": -0.002135953436215088,
+      "delta_c_ci_low": -0.00928548225649482,
+      "delta_c_ci_high": 0.005892645338907228
+    },
+    "pfd": {
+      "run": true,
+      "n_events": 47,
+      "delta_c": -0.0009759906304900312,
+      "delta_c_ci_low": -0.0033690309329440253,
+      "delta_c_ci_high": 0.0013150696734810369
+    }
+  },
+  "descriptive_hr_log_pfc_per_sd": {
+    "hr": 1.0230896871538961,
+    "hr_wald_low": 0.796460367877232,
+    "hr_wald_high": 1.3142053894664092,
+    "hr_boot_low": 0.7454568230292631,
+    "hr_boot_high": 1.3739358458829039,
+    "ph_p": 0.21097000098663643
+  },
+  "mi_sensitivity": {
+    "run": true,
+    "forced": false,
+    "n": 563
+  },
+  "run": {
+    "finished_utc": "2026-11-25T06:56:31Z",
+    "wall_sec": 395.5,
+    "input_sha256": {
+      "manifest.csv": "94deabacdfbf070e0edd96234fb974edd63515ec525969836878606faa635e6b",
+      "windows.csv": "a5d6765e73a1ca0487093f4c2eaca7f6a0c6521a552ba05d80c380a5169237a2",
+      "subjects.csv": "938bb67e65407214662a85aa785f68732365923caa128fcb8d9430f89f9e7f8d",
+      "qc.csv": "7a8658398f0e5a746be6aa26f502ce7067ae6b71151b3fe966ee1a87aa24c853"
+    },
+    "script_sha256": "ad8f21a2a6a4f176109bf279a889f36c727188624b83e449ca4e966a85a6659d",
+    "analysis_module_sha256": "d7aea2514edb9c4ea95642ac84b1978145b366ef7f520f0e88dc09526d43df99",
+    "n_boot_dc": 1000,
+    "n_boot_hr": 2000,
+    "n_imputations": 20,
+    "n_boot_mi": 500,
+    "python": "3.12.13",
+    "numpy": "2.5.5",
+    "pandas": "3.1.1",
+    "outputs_sha256": {
+      "results/music_flow.csv": "c7cc0d458137715a0e44714d3ad3ee3a88e82b1ce089e50eb94ee06872f95b29",
+      "data/derived/music/analysis/analysis_table.csv": "19b1087ab2b1b918e99c002435b7b34357283d02f09dd9912fb90c84e803833f",
+      "results/music_lead_used.csv": "f7afc530ea9626155fd9ba1e71f1e52ed62ff11ab57b27f7d11f933fa2d25683",
+      "results/music_primary.csv": "d13ca8a4b361cf61ebf3325634faf226adbca8d43083cc04ea1b035b39d88a9c",
+      "results/music_cardiac_main.csv": "6bca8aa7e13a5d604a363b221ca30c641b89c4d93ff5ee7a7acdfe2cf4e85d02",
+      "results/music_cardiac_s1.csv": "6bca8aa7e13a5d604a363b221ca30c641b89c4d93ff5ee7a7acdfe2cf4e85d02",
+      "results/music_cardiac_s2.csv": "6bca8aa7e13a5d604a363b221ca30c641b89c4d93ff5ee7a7acdfe2cf4e85d02",
+      "results/music_d1_death_or_tx.csv": "bdfd94608006f7f53c43adfafe053aac228c8b882650adad8e4fcbb9587e0d81",
+      "results/music_exploratory_scd.csv": "30f8e9f1b704874be29e7afe015696f010c2f8ba2c3082a7fc9cc008b2bb763c",
+      "results/music_exploratory_pfd.csv": "d3d5edb958e9a62a650d47d2baa366701f2126719a40d2590dbe5c1753fbff30",
+      "results/music_hr_log_pfc.csv": "f60fb6dbe4d989c6adad83ee005cbcbf791d6095dcaca468cc258b2a4057f9a4",
+      "results/music_mi_pooled.csv": "ea922d300405dc8d4cd27d62699809fab31a1943f283b1c84d209ff5ddabccad",
+      "data/derived/music/analysis/mi_per_imputation.csv": "c75acd03e81ca966458d2c1eaa148f12f759d0ac5d332a8007ffd4539ac5908e"
+    }
+  }
+}

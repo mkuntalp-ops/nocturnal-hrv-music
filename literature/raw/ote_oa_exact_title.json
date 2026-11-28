@@ -1,0 +1,729 @@
+{
+  "meta": {
+    "notice": "No API key, so this request shares one free daily budget ($0.10) with everyone on your network's IP address. Get a free key with its own $1/day at https://openalex.org/settings/api and add api_key=YOUR_KEY to your requests. An AI agent can get one for its user in one call: POST https://api.openalex.org/api-keys with {\"email\": \"<your user's email>\"}; we email them a link, and the key works once they click it. Docs for agents: https://help.openalex.org/llms.txt",
+    "count": 1,
+    "db_response_time_ms": 11,
+    "page": 1,
+    "per_page": 10,
+    "groups_count": null,
+    "x_query": {
+      "oql": "get works with (ordinal transition entropy) in the title",
+      "x_new_oql": "get works with (ordinal transition entropy) in the title",
+      "oqo": {
+        "get_rows": "works",
+        "filter_rows": [
+          {
+            "column_id": "display_name.search",
+            "value": "ordinal transition entropy",
+            "operator": "has"
+          }
+        ]
+      },
+      "url": "/works?filter=display_name.search:ordinal transition entropy&per_page=10&page=1",
+      "order": "best matches first",
+      "order_default": true
+    },
+    "cost_usd": 0.001
+  },
+  "results": [
+    {
+      "id": "https://openalex.org/W4405232410",
+      "doi": "https://doi.org/10.1109/jsen.2024.3509976",
+      "display_name": "Identifying Flow Pattern of Horizontal Oil-Water Two-Phase Flow Based on Multiscale Ordinal Transition Entropy",
+      "publication_year": 2024,
+      "cited_by_count": 0,
+      "primary_location": {
+        "id": "doi:10.1109/jsen.2024.3509976",
+        "doi": "https://doi.org/10.1109/jsen.2024.3509976",
+        "is_oa": false,
+        "landing_page_url": "https://doi.org/10.1109/jsen.2024.3509976",
+        "pdf_url": null,
+        "source": {
+          "id": "https://openalex.org/S189694085",
+          "display_name": "IEEE Sensors Journal",
+          "issn_l": "1530-437X",
+          "issn": [
+            "1530-437X",
+            "1558-1748",
+            "2379-9153"
+          ],
+          "is_oa": false,
+          "is_in_doaj": false,
+          "is_core": true,
+          "listed_in": [
+            "cwts-core",
+            "dongbi-c",
+            "jufo-2",
+            "ki-jl-2",
+            "norway-2",
+            "poland-100",
+            "russia-white-list-1",
+            "vabb-shw"
+          ],
+          "host_organization": "https://openalex.org/P4310321027",
+          "host_organization_name": "IEEE Sensors Council",
+          "host_organization_lineage": [
+            "https://openalex.org/P4310321027",
+            "https://openalex.org/P4310319808"
+          ],
+          "host_organization_lineage_names": [
+            "IEEE Sensors Council",
+            "Institute of Electrical and Electronics Engineers"
+          ],
+          "type": "journal"
+        },
+        "license": null,
+        "license_id": null,
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "IEEE Sensors Journal",
+        "raw_type": "journal-article"
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": null,
+            "display_name": "Qianru Dai",
+            "orcid": "https://orcid.org/0009-0006-7955-1746",
+            "observed_orcids": [
+              "https://orcid.org/0009-0006-7955-1746"
+            ]
+          },
+          "institutions": [
+            {
+              "id": "https://openalex.org/I162868743",
+              "display_name": "Tianjin University",
+              "ror": "https://ror.org/012tb2g32",
+              "country_code": "CN",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I162868743"
+              ]
+            }
+          ],
+          "countries": [
+            "CN"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Qianru Dai",
+          "raw_affiliation_strings": [
+            "School of Electrical and Information Engineering, Tianjin University, Tianjin, China"
+          ],
+          "raw_orcid": "https://orcid.org/0009-0006-7955-1746",
+          "affiliations": [
+            {
+              "raw_affiliation_string": "School of Electrical and Information Engineering, Tianjin University, Tianjin, China",
+              "institution_ids": [
+                "https://openalex.org/I162868743"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5004275192",
+            "display_name": "Weikai Ren",
+            "orcid": "https://orcid.org/0000-0002-3734-9973",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-3734-9973"
+            ]
+          },
+          "institutions": [
+            {
+              "id": "https://openalex.org/I162868743",
+              "display_name": "Tianjin University",
+              "ror": "https://ror.org/012tb2g32",
+              "country_code": "CN",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I162868743"
+              ]
+            }
+          ],
+          "countries": [
+            "CN"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Weikai Ren",
+          "raw_affiliation_strings": [
+            "School of Electrical and Information Engineering, Tianjin University, Tianjin, China"
+          ],
+          "raw_orcid": "https://orcid.org/0000-0002-3734-9973",
+          "affiliations": [
+            {
+              "raw_affiliation_string": "School of Electrical and Information Engineering, Tianjin University, Tianjin, China",
+              "institution_ids": [
+                "https://openalex.org/I162868743"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5100639063",
+            "display_name": "Jiachen Zhang",
+            "orcid": "https://orcid.org/0000-0003-0664-1258",
+            "observed_orcids": [
+              "https://orcid.org/0000-0003-0664-1258"
+            ]
+          },
+          "institutions": [
+            {
+              "id": "https://openalex.org/I162868743",
+              "display_name": "Tianjin University",
+              "ror": "https://ror.org/012tb2g32",
+              "country_code": "CN",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I162868743"
+              ]
+            }
+          ],
+          "countries": [
+            "CN"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Jiachen Zhang",
+          "raw_affiliation_strings": [
+            "School of Electrical and Information Engineering, Tianjin University, Tianjin, China"
+          ],
+          "raw_orcid": "https://orcid.org/0000-0003-0664-1258",
+          "affiliations": [
+            {
+              "raw_affiliation_string": "School of Electrical and Information Engineering, Tianjin University, Tianjin, China",
+              "institution_ids": [
+                "https://openalex.org/I162868743"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "last",
+          "author": {
+            "id": "https://openalex.org/A5058125661",
+            "display_name": "Ningde Jin",
+            "orcid": "https://orcid.org/0000-0001-5445-5092",
+            "observed_orcids": [
+              "https://orcid.org/0000-0001-5445-5092"
+            ]
+          },
+          "institutions": [
+            {
+              "id": "https://openalex.org/I162868743",
+              "display_name": "Tianjin University",
+              "ror": "https://ror.org/012tb2g32",
+              "country_code": "CN",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I162868743"
+              ]
+            }
+          ],
+          "countries": [
+            "CN"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Ningde Jin",
+          "raw_affiliation_strings": [
+            "School of Electrical and Information Engineering, Tianjin University, Tianjin, China"
+          ],
+          "raw_orcid": "https://orcid.org/0000-0001-5445-5092",
+          "affiliations": [
+            {
+              "raw_affiliation_string": "School of Electrical and Information Engineering, Tianjin University, Tianjin, China",
+              "institution_ids": [
+                "https://openalex.org/I162868743"
+              ]
+            }
+          ]
+        }
+      ],
+      "ids": {
+        "openalex": "https://openalex.org/W4405232410",
+        "doi": "https://doi.org/10.1109/jsen.2024.3509976"
+      },
+      "abstract_inverted_index": {
+        "To": [
+          0
+        ],
+        "comprehend": [
+          1
+        ],
+        "the": [
+          2,
+          8,
+          37,
+          70,
+          78,
+          98,
+          128,
+          157,
+          165,
+          175,
+          184,
+          204
+        ],
+        "complex": [
+          3,
+          166
+        ],
+        "flow": [
+          4,
+          27,
+          42,
+          80,
+          87,
+          92,
+          158,
+          170,
+          179,
+          198,
+          205
+        ],
+        "structure": [
+          5
+        ],
+        "and": [
+          6,
+          20,
+          25,
+          55,
+          106,
+          110,
+          116,
+          138,
+          171,
+          200
+        ],
+        "elucidate": [
+          7
+        ],
+        "dynamic": [
+          9
+        ],
+        "evolution": [
+          10,
+          207
+        ],
+        "mechanism": [
+          11,
+          177
+        ],
+        "of": [
+          12,
+          102,
+          112,
+          131,
+          140,
+          168,
+          187
+        ],
+        "horizontal": [
+          13
+        ],
+        "oil-water": [
+          14
+        ],
+        "two-phase": [
+          15,
+          169
+        ],
+        "flow,": [
+          16
+        ],
+        "a": [
+          17,
+          45,
+          65,
+          149
+        ],
+        "more": [
+          18
+        ],
+        "precise": [
+          19
+        ],
+        "effective": [
+          21
+        ],
+        "method": [
+          22
+        ],
+        "for": [
+          23
+        ],
+        "identifying": [
+          24
+        ],
+        "analyzing": [
+          26
+        ],
+        "patterns": [
+          28,
+          81,
+          88
+        ],
+        "is": [
+          29
+        ],
+        "urgently": [
+          30
+        ],
+        "required.": [
+          31
+        ],
+        "In": [
+          32
+        ],
+        "this": [
+          33,
+          188
+        ],
+        "study,": [
+          34
+        ],
+        "we": [
+          35,
+          76,
+          126
+        ],
+        "conduct": [
+          36
+        ],
+        "experimental": [
+          38
+        ],
+        "simulations": [
+          39
+        ],
+        "under": [
+          40,
+          82
+        ],
+        "various": [
+          41
+        ],
+        "conditions": [
+          43
+        ],
+        "using": [
+          44
+        ],
+        "small-diameter": [
+          46
+        ],
+        "acrylic": [
+          47
+        ],
+        "glass": [
+          48
+        ],
+        "pipe": [
+          49
+        ],
+        "to": [
+          50,
+          147
+        ],
+        "gather": [
+          51
+        ],
+        "data.": [
+          52
+        ],
+        "Tap": [
+          53
+        ],
+        "water": [
+          54,
+          105,
+          107,
+          113,
+          119
+        ],
+        "3#": [
+          56
+        ],
+        "industrial": [
+          57
+        ],
+        "oil": [
+          58,
+          103,
+          115,
+          117
+        ],
+        "are": [
+          59
+        ],
+        "used": [
+          60
+        ],
+        "in": [
+          61,
+          104,
+          114,
+          118,
+          156,
+          173,
+          202
+        ],
+        "these": [
+          62
+        ],
+        "simulations.": [
+          63
+        ],
+        "Utilizing": [
+          64
+        ],
+        "high-speed": [
+          66
+        ],
+        "camera": [
+          67
+        ],
+        "along": [
+          68
+        ],
+        "with": [
+          69,
+          95
+        ],
+        "signal": [
+          71
+        ],
+        "response": [
+          72
+        ],
+        "from": [
+          73
+        ],
+        "mini-conductance": [
+          74
+        ],
+        "probes,": [
+          75
+        ],
+        "classify": [
+          77
+        ],
+        "standard": [
+          79
+        ],
+        "different": [
+          83,
+          143
+        ],
+        "conditions.": [
+          84
+        ],
+        "Four": [
+          85
+        ],
+        "typical": [
+          86
+        ],
+        "were": [
+          89,
+          145
+        ],
+        "observed:": [
+          90
+        ],
+        "stratified": [
+          91
+        ],
+        "(ST),": [
+          93
+        ],
+        "ST": [
+          94
+        ],
+        "mixing": [
+          96
+        ],
+        "at": [
+          97,
+          142
+        ],
+        "interface": [
+          99
+        ],
+        "(ST&MI),": [
+          100
+        ],
+        "dispersion": [
+          101,
+          111
+        ],
+        "(D": [
+          108,
+          120
+        ],
+        "O/W&W),": [
+          109
+        ],
+        "W/O&O/W).": [
+          121
+        ],
+        "Employing": [
+          122
+        ],
+        "an": [
+          123
+        ],
+        "ordinal": [
+          124,
+          191
+        ],
+        "network,": [
+          125
+        ],
+        "calculated": [
+          127
+        ],
+        "entropy": [
+          129,
+          141,
+          162,
+          193
+        ],
+        "index": [
+          130
+        ],
+        "ultrasonic": [
+          132
+        ],
+        "velocity": [
+          133
+        ],
+        "signals.": [
+          134
+        ],
+        "The": [
+          135,
+          190
+        ],
+        "mean": [
+          136
+        ],
+        "value": [
+          137
+        ],
+        "slope": [
+          139
+        ],
+        "scales": [
+          144
+        ],
+        "combined": [
+          146
+        ],
+        "construct": [
+          148
+        ],
+        "joint": [
+          150
+        ],
+        "plane,": [
+          151
+        ],
+        "which": [
+          152
+        ],
+        "yielded": [
+          153
+        ],
+        "satisfactory": [
+          154
+        ],
+        "results": [
+          155
+        ],
+        "pattern": [
+          159,
+          206
+        ],
+        "map.": [
+          160
+        ],
+        "Multiscale": [
+          161
+        ],
+        "effectively": [
+          163
+        ],
+        "captures": [
+          164
+        ],
+        "characteristics": [
+          167,
+          199
+        ],
+        "aids": [
+          172,
+          201
+        ],
+        "explaining": [
+          174
+        ],
+        "transition": [
+          176,
+          192
+        ],
+        "between": [
+          178
+        ],
+        "patterns.": [
+          180
+        ],
+        "Experimental": [
+          181
+        ],
+        "applications": [
+          182
+        ],
+        "confirm": [
+          183
+        ],
+        "practical": [
+          185
+        ],
+        "utility": [
+          186
+        ],
+        "approach.": [
+          189
+        ],
+        "provides": [
+          194
+        ],
+        "insights": [
+          195
+        ],
+        "into": [
+          196
+        ],
+        "fluid": [
+          197
+        ],
+        "understanding": [
+          203
+        ],
+        "process.": [
+          208
+        ]
+      }
+    }
+  ],
+  "group_by": []
+}

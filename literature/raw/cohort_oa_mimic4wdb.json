@@ -1,0 +1,560 @@
+{
+  "meta": {
+    "notice": "No API key, so this request shares one free daily budget ($0.10) with everyone on your network's IP address. Get a free key with its own $1/day at https://openalex.org/settings/api and add api_key=YOUR_KEY to your requests. An AI agent can get one for its user in one call: POST https://api.openalex.org/api-keys with {\"email\": \"<your user's email>\"}; we email them a link, and the key works once they click it. Docs for agents: https://help.openalex.org/llms.txt",
+    "count": 1,
+    "db_response_time_ms": 17,
+    "page": 1,
+    "per_page": 5,
+    "groups_count": null,
+    "x_query": {
+      "oql": "get works with (MIMIC-IV Waveform Database) in the title",
+      "x_new_oql": "get works with (MIMIC-IV Waveform Database) in the title",
+      "oqo": {
+        "get_rows": "works",
+        "filter_rows": [
+          {
+            "column_id": "display_name.search",
+            "value": "MIMIC-IV Waveform Database",
+            "operator": "has"
+          }
+        ]
+      },
+      "url": "/works?filter=display_name.search:MIMIC-IV Waveform Database&per_page=5&page=1",
+      "order": "best matches first",
+      "order_default": true
+    },
+    "cost_usd": 0.001
+  },
+  "results": [
+    {
+      "id": "https://openalex.org/W4393562198",
+      "doi": "https://doi.org/10.5281/zenodo.8370570",
+      "display_name": "QUMPHY MIMIC IV Waveform Database PPG formatted",
+      "publication_year": 2023,
+      "cited_by_count": 0,
+      "primary_location": {
+        "id": "pmh:oai:zenodo.org:8370571",
+        "doi": null,
+        "is_oa": true,
+        "landing_page_url": "https://zenodo.org/record/8370571",
+        "pdf_url": null,
+        "source": {
+          "id": "https://openalex.org/S4306400562",
+          "display_name": "Zenodo (CERN European Organization for Nuclear Research)",
+          "issn_l": null,
+          "issn": null,
+          "is_oa": true,
+          "is_in_doaj": false,
+          "is_core": false,
+          "listed_in": [],
+          "host_organization": "https://openalex.org/I67311998",
+          "host_organization_name": "European Organization for Nuclear Research",
+          "host_organization_lineage": [
+            "https://openalex.org/I67311998"
+          ],
+          "host_organization_lineage_names": [],
+          "type": "repository"
+        },
+        "license": "cc-by",
+        "license_id": "https://openalex.org/licenses/cc-by",
+        "version": "submittedVersion",
+        "is_accepted": false,
+        "is_published": false,
+        "raw_source_name": "",
+        "raw_type": "dataset"
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5029823695",
+            "display_name": "Nando Hegemann",
+            "orcid": "https://orcid.org/0000-0003-3953-9006",
+            "observed_orcids": [
+              "https://orcid.org/0000-0003-3953-9006"
+            ]
+          },
+          "institutions": [
+            {
+              "id": "https://openalex.org/I1285933455",
+              "display_name": "Physikalisch-Technische Bundesanstalt",
+              "ror": "https://ror.org/05r3f7h03",
+              "country_code": "DE",
+              "type": "government",
+              "lineage": [
+                "https://openalex.org/I1285933455",
+                "https://openalex.org/I4210136623"
+              ]
+            },
+            {
+              "id": "https://openalex.org/I1330165540",
+              "display_name": "Federal Institute For Materials Research and Testing",
+              "ror": "https://ror.org/03x516a66",
+              "country_code": "DE",
+              "type": "facility",
+              "lineage": [
+                "https://openalex.org/I1330165540"
+              ]
+            }
+          ],
+          "countries": [
+            "DE"
+          ],
+          "is_corresponding": true,
+          "contributor_roles": [],
+          "raw_author_name": "Hegemann, Nando",
+          "raw_affiliation_strings": [
+            "Physikalisch-Technische Bundesanstalt"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Physikalisch-Technische Bundesanstalt",
+              "institution_ids": [
+                "https://openalex.org/I1285933455",
+                "https://openalex.org/I1330165540"
+              ]
+            }
+          ]
+        }
+      ],
+      "ids": {
+        "openalex": "https://openalex.org/W4393562198",
+        "doi": "https://doi.org/10.5281/zenodo.8370570"
+      },
+      "abstract_inverted_index": {
+        "Derivative": [
+          0
+        ],
+        "of": [
+          1,
+          21,
+          72,
+          144
+        ],
+        "the": [
+          2,
+          44,
+          69,
+          90,
+          102,
+          120,
+          137,
+          151,
+          167,
+          172,
+          177
+        ],
+        "MIMIC": [
+          3
+        ],
+        "IV": [
+          4
+        ],
+        "Waveform": [
+          5
+        ],
+        "Database": [
+          6
+        ],
+        "formatted": [
+          7,
+          108
+        ],
+        "to": [
+          8,
+          67
+        ],
+        "be": [
+          9
+        ],
+        "suitable": [
+          10
+        ],
+        "for": [
+          11,
+          75,
+          129
+        ],
+        "machine": [
+          12
+        ],
+        "learning.": [
+          13
+        ],
+        "Formatting": [
+          14
+        ],
+        "All": [
+          15
+        ],
+        "records": [
+          16
+        ],
+        "are": [
+          17,
+          28,
+          39,
+          58,
+          65,
+          80,
+          110,
+          124
+        ],
+        "split": [
+          18,
+          81,
+          111,
+          125
+        ],
+        "into": [
+          19,
+          82,
+          112,
+          126
+        ],
+        "intervals": [
+          20
+        ],
+        "roughly": [
+          22
+        ],
+        "60": [
+          23,
+          32
+        ],
+        "seconds.": [
+          24
+        ],
+        "The": [
+          25,
+          35,
+          142
+        ],
+        "parameter": [
+          26,
+          92
+        ],
+        "values": [
+          27
+        ],
+        "averaged": [
+          29,
+          91
+        ],
+        "over": [
+          30
+        ],
+        "each": [
+          31
+        ],
+        "second": [
+          33
+        ],
+        "interval.": [
+          34
+        ],
+        "PPG": [
+          36,
+          49,
+          60,
+          96
+        ],
+        "signal": [
+          37,
+          63,
+          97,
+          104
+        ],
+        "data": [
+          38,
+          53,
+          57,
+          73,
+          79,
+          98,
+          109,
+          117,
+          122
+        ],
+        "unprocessed,": [
+          40
+        ],
+        "i.e.": [
+          41
+        ],
+        "as": [
+          42
+        ],
+        "in": [
+          43
+        ],
+        "original": [
+          45
+        ],
+        "dataset.": [
+          46
+        ],
+        "Intervals": [
+          47
+        ],
+        "with": [
+          48
+        ],
+        "signals": [
+          50,
+          61
+        ],
+        "containing": [
+          51,
+          89,
+          95,
+          101
+        ],
+        "missing": [
+          52
+        ],
+        "or": [
+          54
+        ],
+        "large": [
+          55
+        ],
+        "constant": [
+          56
+        ],
+        "excluded.": [
+          59
+        ],
+        "and": [
+          62,
+          99,
+          115,
+          175,
+          183
+        ],
+        "times": [
+          64
+        ],
+        "truncated": [
+          66
+        ],
+        "have": [
+          68
+        ],
+        "same": [
+          70
+        ],
+        "amount": [
+          71
+        ],
+        "points": [
+          74
+        ],
+        "all": [
+          76
+        ],
+        "records.": [
+          77
+        ],
+        "Formatted": [
+          78
+        ],
+        "3": [
+          83
+        ],
+        "different": [
+          84
+        ],
+        "file": [
+          85
+        ],
+        "types,": [
+          86
+        ],
+        "namely": [
+          87
+        ],
+        "*_n.csv": [
+          88
+        ],
+        "values,": [
+          93
+        ],
+        "*_s.npy": [
+          94
+        ],
+        "*_t.npy": [
+          100
+        ],
+        "respective": [
+          103
+        ],
+        "measurement": [
+          105
+        ],
+        "times.": [
+          106
+        ],
+        "Moreover,": [
+          107
+        ],
+        "trainXX_*,": [
+          113
+        ],
+        "validation_*": [
+          114
+        ],
+        "test_*": [
+          116
+        ],
+        "files,": [
+          118
+        ],
+        "where": [
+          119
+        ],
+        "training": [
+          121
+        ],
+        "trainXX_*": [
+          123
+        ],
+        "multiple": [
+          127
+        ],
+        "files": [
+          128
+        ],
+        "easier": [
+          130
+        ],
+        "handling.": [
+          131
+        ],
+        "This": [
+          132,
+          159
+        ],
+        "dataset": [
+          133,
+          146
+        ],
+        "was": [
+          134
+        ],
+        "created": [
+          135
+        ],
+        "using": [
+          136
+        ],
+        "following": [
+          138
+        ],
+        "code:": [
+          139
+        ],
+        "https://gitlab.com/qumphy/wp1-benchmark-data-conversion": [
+          140
+        ],
+        "Funding": [
+          141
+        ],
+        "creation": [
+          143
+        ],
+        "this": [
+          145
+        ],
+        "has": [
+          147,
+          163
+        ],
+        "been": [
+          148
+        ],
+        "supported": [
+          149
+        ],
+        "by": [
+          150,
+          171
+        ],
+        "European": [
+          152,
+          178
+        ],
+        "Partnership": [
+          153
+        ],
+        "on": [
+          154
+        ],
+        "Metrology": [
+          155
+        ],
+        "programme": [
+          156,
+          169
+        ],
+        "22HLT01": [
+          157
+        ],
+        "QUMPHY.": [
+          158
+        ],
+        "project": [
+          160
+        ],
+        "(22HTL01": [
+          161
+        ],
+        "QUMPHY)": [
+          162
+        ],
+        "received": [
+          164
+        ],
+        "funding": [
+          165
+        ],
+        "from": [
+          166,
+          176
+        ],
+        "EMPIR": [
+          168
+        ],
+        "cofinanced": [
+          170
+        ],
+        "Participating": [
+          173
+        ],
+        "States": [
+          174
+        ],
+        "Union\u2019s": [
+          179
+        ],
+        "Horizon": [
+          180
+        ],
+        "2020": [
+          181
+        ],
+        "research": [
+          182
+        ],
+        "innovation": [
+          184
+        ],
+        "programme.": [
+          185
+        ]
+      }
+    }
+  ],
+  "group_by": []
+}

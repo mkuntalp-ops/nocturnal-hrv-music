@@ -1,0 +1,26 @@
+group,variable,n,n_missing,pct_missing
+Clinical covariate (M0),age,563,0,0.0
+Clinical covariate (M0),female,563,0,0.0
+Clinical covariate (M0),nyha3,563,0,0.0
+Clinical covariate (M0),lvef,563,2,0.4
+Clinical covariate (M0),ischemic,563,0,0.0
+Clinical covariate (M0),diabetes,563,0,0.0
+Clinical covariate (M0),log_creatinine,563,1,0.2
+Clinical covariate (M0),sodium,563,1,0.2
+Clinical covariate (M0),beta_blocker,563,0,0.0
+Clinical covariate (M0),amiodarone,563,0,0.0
+Clinical covariate (M0),log_ntprobnp,563,54,9.6
+Linear HRV (M0),mean_rr,563,0,0.0
+Linear HRV (M0),sdnn,563,0,0.0
+Linear HRV (M0),rmssd,563,0,0.0
+Linear HRV (M0),lf_hf_ratio,563,0,0.0
+Nonlinear HRV (M1),ccm,563,0,0.0
+Nonlinear HRV (M1),porta_pi,563,0,0.0
+Nonlinear HRV (M1),guzik_gi,563,0,0.0
+Nonlinear HRV (M1),sampen,563,0,0.0
+Nonlinear HRV (M1),dfa_alpha1,563,0,0.0
+Nonlinear HRV (M1),dc,563,0,0.0
+Nonlinear HRV (M1),sf_lf,563,0,0.0
+Index,pfc_rms_multi,563,0,0.0
+Index,otia_jsd,563,0,0.0
+Any model variable,(any of the above),563,55,9.8

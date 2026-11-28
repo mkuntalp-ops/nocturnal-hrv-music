@@ -1,0 +1,4865 @@
+{
+  "meta": {
+    "notice": "No API key, so this request shares one free daily budget ($0.10) with everyone on your network's IP address. Get a free key with its own $1/day at https://openalex.org/settings/api and add api_key=YOUR_KEY to your requests. An AI agent can get one for its user in one call: POST https://api.openalex.org/api-keys with {\"email\": \"<your user's email>\"}; we email them a link, and the key works once they click it. Docs for agents: https://help.openalex.org/llms.txt",
+    "count": 1076,
+    "db_response_time_ms": 347,
+    "page": 1,
+    "per_page": 10,
+    "groups_count": null,
+    "x_query": {
+      "oql": "get works with ((stemmed \"broken detailed balance\" OR stemmed \"curl flux\" OR stemmed \"probability flux\") AND (stemmed \"cardiac\" OR stemmed \"heart rate\" OR stemmed \"limit cycle\" OR stemmed \"oscillator\")) in the title, abstract, or full text, most cited first",
+      "x_new_oql": "get works with ((stemmed \"broken detailed balance\" OR stemmed \"curl flux\" OR stemmed \"probability flux\") AND (stemmed \"cardiac\" OR stemmed \"heart rate\" OR stemmed \"limit cycle\" OR stemmed \"oscillator\")) in the title, abstract, or full text, most cited first",
+      "oqo": {
+        "get_rows": "works",
+        "filter_rows": [
+          {
+            "join": "or",
+            "filters": [
+              {
+                "column_id": "fulltext.search",
+                "value": "\"broken detailed balance\"",
+                "operator": "has"
+              },
+              {
+                "column_id": "fulltext.search",
+                "value": "\"curl flux\"",
+                "operator": "has"
+              },
+              {
+                "column_id": "fulltext.search",
+                "value": "\"probability flux\"",
+                "operator": "has"
+              }
+            ]
+          },
+          {
+            "join": "or",
+            "filters": [
+              {
+                "column_id": "fulltext.search",
+                "value": "\"cardiac\"",
+                "operator": "has"
+              },
+              {
+                "column_id": "fulltext.search",
+                "value": "\"heart rate\"",
+                "operator": "has"
+              },
+              {
+                "column_id": "fulltext.search",
+                "value": "\"limit cycle\"",
+                "operator": "has"
+              },
+              {
+                "column_id": "fulltext.search",
+                "value": "\"oscillator\"",
+                "operator": "has"
+              }
+            ]
+          }
+        ],
+        "sort_by": [
+          {
+            "column_id": "cited_by_count",
+            "direction": "desc"
+          }
+        ]
+      },
+      "url": "/works?filter=fulltext.search:%22broken detailed balance%22|%22curl flux%22|%22probability flux%22,fulltext.search:%22cardiac%22|%22heart rate%22|%22limit cycle%22|%22oscillator%22&sort=cited_by_count:desc&per_page=10&page=1",
+      "order": "most cited first",
+      "order_default": false
+    },
+    "cost_usd": 0.001
+  },
+  "results": [
+    {
+      "id": "https://openalex.org/W2102277728",
+      "doi": "https://doi.org/10.1088/0034-4885/75/12/126001",
+      "display_name": "Stochastic thermodynamics, fluctuation theorems and molecular machines",
+      "publication_year": 2012,
+      "cited_by_count": 4153,
+      "primary_location": {
+        "id": "doi:10.1088/0034-4885/75/12/126001",
+        "doi": "https://doi.org/10.1088/0034-4885/75/12/126001",
+        "is_oa": true,
+        "landing_page_url": "https://doi.org/10.1088/0034-4885/75/12/126001",
+        "pdf_url": "https://iopscience.iop.org/article/10.1088/0034-4885/75/12/126001/pdf",
+        "source": {
+          "id": "https://openalex.org/S105282323",
+          "display_name": "Reports on Progress in Physics",
+          "issn_l": "0034-4885",
+          "issn": [
+            "0034-4885",
+            "1361-6633"
+          ],
+          "is_oa": false,
+          "is_in_doaj": false,
+          "is_core": true,
+          "listed_in": [
+            "anvur-scientific",
+            "cwts-core",
+            "dongbi-b",
+            "jufo-3",
+            "medline",
+            "norway-2",
+            "poland-200",
+            "russia-white-list-1"
+          ],
+          "host_organization": "https://openalex.org/P4310320083",
+          "host_organization_name": "IOP Publishing",
+          "host_organization_lineage": [
+            "https://openalex.org/P4310320083",
+            "https://openalex.org/P4310311669"
+          ],
+          "host_organization_lineage_names": [
+            "IOP Publishing",
+            "Institute of Physics"
+          ],
+          "type": "journal"
+        },
+        "license": null,
+        "license_id": null,
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "Reports on Progress in Physics",
+        "raw_type": "journal-article"
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5080004413",
+            "display_name": "Udo Seifert",
+            "orcid": "https://orcid.org/0000-0002-9271-6190",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-9271-6190"
+            ]
+          },
+          "institutions": [
+            {
+              "id": "https://openalex.org/I100066346",
+              "display_name": "University of Stuttgart",
+              "ror": "https://ror.org/04vnq7t77",
+              "country_code": "DE",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I100066346"
+              ]
+            }
+          ],
+          "countries": [
+            "DE"
+          ],
+          "is_corresponding": true,
+          "contributor_roles": [],
+          "raw_author_name": "Udo Seifert",
+          "raw_affiliation_strings": [
+            "II. Institut f\u00fcr Theoretische Physik, Universit\u00e4t Stuttgart, 70550 Stuttgart, Germany"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "II. Institut f\u00fcr Theoretische Physik, Universit\u00e4t Stuttgart, 70550 Stuttgart, Germany",
+              "institution_ids": [
+                "https://openalex.org/I100066346"
+              ]
+            }
+          ]
+        }
+      ],
+      "ids": {
+        "openalex": "https://openalex.org/W2102277728",
+        "doi": "https://doi.org/10.1088/0034-4885/75/12/126001",
+        "mag": "2102277728",
+        "pmid": "https://pubmed.ncbi.nlm.nih.gov/23168354",
+        "arxiv": "https://arxiv.org/abs/1205.4176"
+      },
+      "abstract_inverted_index": {
+        "Stochastic": [
+          0
+        ],
+        "thermodynamics": [
+          1,
+          15
+        ],
+        "as": [
+          2,
+          17,
+          118,
+          245,
+          252
+        ],
+        "reviewed": [
+          3
+        ],
+        "here": [
+          4,
+          143
+        ],
+        "systematically": [
+          5,
+          230
+        ],
+        "provides": [
+          6
+        ],
+        "a": [
+          7,
+          36,
+          86,
+          98,
+          113,
+          119,
+          125,
+          145,
+          184,
+          256,
+          261
+        ],
+        "framework": [
+          8,
+          258
+        ],
+        "for": [
+          9,
+          156,
+          236
+        ],
+        "extending": [
+          10
+        ],
+        "the": [
+          11,
+          24,
+          105,
+          153,
+          164,
+          167,
+          170,
+          206,
+          213,
+          232
+        ],
+        "notions": [
+          12
+        ],
+        "of": [
+          13,
+          26,
+          29,
+          48,
+          116,
+          166,
+          172,
+          194,
+          208,
+          239,
+          264
+        ],
+        "classical": [
+          14
+        ],
+        "such": [
+          16,
+          84,
+          244,
+          251
+        ],
+        "work,": [
+          18,
+          157
+        ],
+        "heat": [
+          19,
+          46,
+          158,
+          249
+        ],
+        "and": [
+          20,
+          66,
+          76,
+          131,
+          136,
+          159,
+          169,
+          192,
+          212,
+          217,
+          248
+        ],
+        "entropy": [
+          21,
+          160,
+          189,
+          265
+        ],
+        "production": [
+          22,
+          161
+        ],
+        "to": [
+          23,
+          42
+        ],
+        "level": [
+          25,
+          107
+        ],
+        "individual": [
+          27
+        ],
+        "trajectories": [
+          28
+        ],
+        "well-defined": [
+          30
+        ],
+        "non-equilibrium": [
+          31,
+          37,
+          173,
+          176
+        ],
+        "ensembles.": [
+          32
+        ],
+        "It": [
+          33
+        ],
+        "applies": [
+          34
+        ],
+        "whenever": [
+          35
+        ],
+        "process": [
+          38
+        ],
+        "is": [
+          39
+        ],
+        "still": [
+          40
+        ],
+        "coupled": [
+          41
+        ],
+        "one": [
+          43,
+          149
+        ],
+        "(or": [
+          44
+        ],
+        "several)": [
+          45
+        ],
+        "bath(s)": [
+          47
+        ],
+        "constant": [
+          49
+        ],
+        "temperature.": [
+          50
+        ],
+        "Paradigmatic": [
+          51
+        ],
+        "systems": [
+          52
+        ],
+        "are": [
+          53,
+          141
+        ],
+        "single": [
+          54,
+          70,
+          80
+        ],
+        "colloidal": [
+          55
+        ],
+        "particles": [
+          56
+        ],
+        "in": [
+          57,
+          62,
+          69,
+          144,
+          203,
+          221
+        ],
+        "time-dependent": [
+          58
+        ],
+        "laser": [
+          59
+        ],
+        "traps,": [
+          60
+        ],
+        "polymers": [
+          61
+        ],
+        "external": [
+          63
+        ],
+        "flow,": [
+          64
+        ],
+        "enzymes": [
+          65
+        ],
+        "molecular": [
+          67,
+          240,
+          246
+        ],
+        "motors": [
+          68
+        ],
+        "molecule": [
+          71
+        ],
+        "assays,": [
+          72
+        ],
+        "small": [
+          73
+        ],
+        "biochemical": [
+          74
+        ],
+        "networks": [
+          75
+        ],
+        "thermoelectric": [
+          77,
+          253
+        ],
+        "devices": [
+          78
+        ],
+        "involving": [
+          79,
+          188
+        ],
+        "electron": [
+          81
+        ],
+        "transport.": [
+          82
+        ],
+        "For": [
+          83,
+          97,
+          175
+        ],
+        "systems,": [
+          85
+        ],
+        "first-law": [
+          87
+        ],
+        "like": [
+          88,
+          183
+        ],
+        "energy": [
+          89
+        ],
+        "balance": [
+          90,
+          127
+        ],
+        "can": [
+          91,
+          227
+        ],
+        "be": [
+          92,
+          228
+        ],
+        "identified": [
+          93
+        ],
+        "along": [
+          94
+        ],
+        "fluctuating": [
+          95
+        ],
+        "trajectories.": [
+          96
+        ],
+        "basic": [
+          99
+        ],
+        "Markovian": [
+          100
+        ],
+        "dynamics": [
+          101
+        ],
+        "implemented": [
+          102
+        ],
+        "either": [
+          103
+        ],
+        "on": [
+          104,
+          112,
+          129,
+          163,
+          260
+        ],
+        "continuum": [
+          106
+        ],
+        "with": [
+          108
+        ],
+        "Langevin": [
+          109
+        ],
+        "equations": [
+          110
+        ],
+        "or": [
+          111
+        ],
+        "discrete": [
+          114
+        ],
+        "set": [
+          115
+        ],
+        "states": [
+          117,
+          202
+        ],
+        "master": [
+          120,
+          150
+        ],
+        "equation,": [
+          121
+        ],
+        "thermodynamic": [
+          122
+        ],
+        "consistency": [
+          123
+        ],
+        "imposes": [
+          124
+        ],
+        "local-detailed": [
+          126
+        ],
+        "constraint": [
+          128
+        ],
+        "noise": [
+          130
+        ],
+        "rates,": [
+          132
+        ],
+        "respectively.": [
+          133
+        ],
+        "Various": [
+          134
+        ],
+        "integral": [
+          135
+        ],
+        "detailed": [
+          137
+        ],
+        "fluctuation": [
+          138
+        ],
+        "theorems,": [
+          139
+        ],
+        "which": [
+          140
+        ],
+        "derived": [
+          142
+        ],
+        "unifying": [
+          146
+        ],
+        "approach": [
+          147
+        ],
+        "from": [
+          148
+        ],
+        "theorem,": [
+          151
+        ],
+        "constrain": [
+          152
+        ],
+        "probability": [
+          154
+        ],
+        "distributions": [
+          155
+        ],
+        "depending": [
+          162
+        ],
+        "nature": [
+          165
+        ],
+        "system": [
+          168
+        ],
+        "choice": [
+          171
+        ],
+        "conditions.": [
+          174
+        ],
+        "steady": [
+          177
+        ],
+        "states,": [
+          178
+        ],
+        "particularly": [
+          179
+        ],
+        "strong": [
+          180
+        ],
+        "results": [
+          181
+        ],
+        "hold": [
+          182
+        ],
+        "generalized": [
+          185
+        ],
+        "fluctuation-dissipation": [
+          186
+        ],
+        "theorem": [
+          187
+        ],
+        "production.": [
+          190,
+          266
+        ],
+        "Ramifications": [
+          191
+        ],
+        "applications": [
+          193
+        ],
+        "these": [
+          195
+        ],
+        "concepts": [
+          196
+        ],
+        "include": [
+          197
+        ],
+        "optimal": [
+          198
+        ],
+        "driving": [
+          199
+        ],
+        "between": [
+          200,
+          215
+        ],
+        "specified": [
+          201
+        ],
+        "finite": [
+          204
+        ],
+        "time,": [
+          205
+        ],
+        "role": [
+          207
+        ],
+        "measurement-based": [
+          209
+        ],
+        "feedback": [
+          210
+        ],
+        "processes": [
+          211
+        ],
+        "relation": [
+          214
+        ],
+        "dissipation": [
+          216
+        ],
+        "irreversibility.": [
+          218
+        ],
+        "Efficiency": [
+          219
+        ],
+        "and,": [
+          220
+        ],
+        "particular,": [
+          222
+        ],
+        "efficiency": [
+          223
+        ],
+        "at": [
+          224
+        ],
+        "maximum": [
+          225
+        ],
+        "power": [
+          226
+        ],
+        "discussed": [
+          229
+        ],
+        "beyond": [
+          231
+        ],
+        "linear": [
+          233
+        ],
+        "response": [
+          234
+        ],
+        "regime": [
+          235
+        ],
+        "two": [
+          237
+        ],
+        "classes": [
+          238
+        ],
+        "machines,": [
+          241
+        ],
+        "isothermal": [
+          242
+        ],
+        "ones": [
+          243
+        ],
+        "motors,": [
+          247
+        ],
+        "engines": [
+          250
+        ],
+        "devices,": [
+          254
+        ],
+        "using": [
+          255
+        ],
+        "common": [
+          257
+        ],
+        "based": [
+          259
+        ],
+        "cycle": [
+          262
+        ],
+        "decomposition": [
+          263
+        ]
+      }
+    },
+    {
+      "id": "https://openalex.org/W2810743122",
+      "doi": "https://doi.org/10.1016/j.physrep.2006.03.001",
+      "display_name": "Universality in few-body systems with large scattering length",
+      "publication_year": 2006,
+      "cited_by_count": 1574,
+      "primary_location": {
+        "id": "doi:10.1016/j.physrep.2006.03.001",
+        "doi": "https://doi.org/10.1016/j.physrep.2006.03.001",
+        "is_oa": false,
+        "landing_page_url": "https://doi.org/10.1016/j.physrep.2006.03.001",
+        "pdf_url": null,
+        "source": {
+          "id": "https://openalex.org/S48633963",
+          "display_name": "Physics Reports",
+          "issn_l": "0370-1573",
+          "issn": [
+            "0370-1573",
+            "1873-6270"
+          ],
+          "is_oa": false,
+          "is_in_doaj": false,
+          "is_core": true,
+          "listed_in": [
+            "cwts-core",
+            "dongbi-b",
+            "jufo-3",
+            "norway-2",
+            "poland-200",
+            "russia-white-list-1"
+          ],
+          "host_organization": "https://openalex.org/P4310320990",
+          "host_organization_name": "Elsevier BV",
+          "host_organization_lineage": [
+            "https://openalex.org/P4310320990"
+          ],
+          "host_organization_lineage_names": [
+            "Elsevier BV"
+          ],
+          "type": "journal"
+        },
+        "license": null,
+        "license_id": null,
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "Physics Reports",
+        "raw_type": "journal-article"
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5110768208",
+            "display_name": "Eric Braaten",
+            "orcid": "https://orcid.org/0000-0003-0498-5639",
+            "observed_orcids": [
+              "https://orcid.org/0000-0003-0498-5639"
+            ]
+          },
+          "institutions": [
+            {
+              "id": "https://openalex.org/I52357470",
+              "display_name": "The Ohio State University",
+              "ror": "https://ror.org/00rs6vg23",
+              "country_code": "US",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I52357470"
+              ]
+            }
+          ],
+          "countries": [
+            "US"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Eric Braaten",
+          "raw_affiliation_strings": [
+            "Department of Physics, The Ohio State University, Columbus, OH 43210, USA"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Department of Physics, The Ohio State University, Columbus, OH 43210, USA",
+              "institution_ids": [
+                "https://openalex.org/I52357470"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "last",
+          "author": {
+            "id": "https://openalex.org/A5014771557",
+            "display_name": "H.\u2010W. Hammer",
+            "orcid": "https://orcid.org/0000-0002-2318-0644",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-2318-0644"
+            ]
+          },
+          "institutions": [
+            {
+              "id": "https://openalex.org/I135140700",
+              "display_name": "University of Bonn",
+              "ror": "https://ror.org/041nas322",
+              "country_code": "DE",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I135140700"
+              ]
+            },
+            {
+              "id": "https://openalex.org/I201448701",
+              "display_name": "University of Washington",
+              "ror": "https://ror.org/00cvxb145",
+              "country_code": "US",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I201448701"
+              ]
+            }
+          ],
+          "countries": [
+            "DE",
+            "US"
+          ],
+          "is_corresponding": true,
+          "contributor_roles": [],
+          "raw_author_name": "H.-W. Hammer",
+          "raw_affiliation_strings": [
+            "Helmholtz-Institut f\u00fcr Strahlen- und Kernphysik, Universit\u00e4t Bonn, 53115 Bonn, Germany",
+            "Institute for Nuclear Theory, University of Washington, Seattle, WA 98195, USA"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Helmholtz-Institut f\u00fcr Strahlen- und Kernphysik, Universit\u00e4t Bonn, 53115 Bonn, Germany",
+              "institution_ids": [
+                "https://openalex.org/I135140700"
+              ]
+            },
+            {
+              "raw_affiliation_string": "Institute for Nuclear Theory, University of Washington, Seattle, WA 98195, USA",
+              "institution_ids": [
+                "https://openalex.org/I201448701"
+              ]
+            }
+          ]
+        }
+      ],
+      "ids": {
+        "openalex": "https://openalex.org/W2810743122",
+        "doi": "https://doi.org/10.1016/j.physrep.2006.03.001",
+        "mag": "2810743122",
+        "arxiv": "https://arxiv.org/abs/cond-mat/0410417"
+      },
+      "abstract_inverted_index": null
+    },
+    {
+      "id": "https://openalex.org/W2111167674",
+      "doi": "https://doi.org/10.1016/s0006-3495(01)75949-8",
+      "display_name": "Stochasticity in Transcriptional Regulation: Origins, Consequences, and Mathematical Representations",
+      "publication_year": 2001,
+      "cited_by_count": 994,
+      "primary_location": {
+        "id": "doi:10.1016/s0006-3495(01)75949-8",
+        "doi": "https://doi.org/10.1016/s0006-3495(01)75949-8",
+        "is_oa": true,
+        "landing_page_url": "https://doi.org/10.1016/s0006-3495(01)75949-8",
+        "pdf_url": "http://www.cell.com/article/S0006349501759498/pdf",
+        "source": {
+          "id": "https://openalex.org/S98085912",
+          "display_name": "Biophysical Journal",
+          "issn_l": "0006-3495",
+          "issn": [
+            "0006-3495",
+            "1542-0086"
+          ],
+          "is_oa": false,
+          "is_in_doaj": false,
+          "is_core": true,
+          "listed_in": [
+            "anvur-scientific",
+            "cwts-core",
+            "dongbi-a",
+            "jufo-2",
+            "ki-jl-1",
+            "medline",
+            "norway-1",
+            "poland-100",
+            "russia-white-list-2"
+          ],
+          "host_organization": "https://openalex.org/P4310320990",
+          "host_organization_name": "Elsevier BV",
+          "host_organization_lineage": [
+            "https://openalex.org/P4310320990"
+          ],
+          "host_organization_lineage_names": [
+            "Elsevier BV"
+          ],
+          "type": "journal"
+        },
+        "license": null,
+        "license_id": null,
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "Biophysical Journal",
+        "raw_type": "journal-article"
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5047959968",
+            "display_name": "Thomas B. Kepler",
+            "orcid": "https://orcid.org/0000-0002-1383-6865",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-1383-6865"
+            ]
+          },
+          "institutions": [
+            {
+              "id": "https://openalex.org/I1308548392",
+              "display_name": "Santa Fe Institute",
+              "ror": "https://ror.org/01arysc35",
+              "country_code": "US",
+              "type": "nonprofit",
+              "lineage": [
+                "https://openalex.org/I1308548392"
+              ]
+            },
+            {
+              "id": "https://openalex.org/I137902535",
+              "display_name": "North Carolina State University",
+              "ror": "https://ror.org/04tj63d06",
+              "country_code": "US",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I137902535"
+              ]
+            }
+          ],
+          "countries": [
+            "US"
+          ],
+          "is_corresponding": true,
+          "contributor_roles": [],
+          "raw_author_name": "Thomas B. Kepler",
+          "raw_affiliation_strings": [
+            "Santa Fe Institute, Santa Fe, New Mexico 87501, USA. kepler@santafe.edu",
+            "Santa Fe Institute, Santa Fe, New Mexico 87501, North Carolina State University, Raleigh, North Carolina 27695 USA"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Santa Fe Institute, Santa Fe, New Mexico 87501, USA. kepler@santafe.edu",
+              "institution_ids": [
+                "https://openalex.org/I1308548392"
+              ]
+            },
+            {
+              "raw_affiliation_string": "Santa Fe Institute, Santa Fe, New Mexico 87501, North Carolina State University, Raleigh, North Carolina 27695 USA",
+              "institution_ids": [
+                "https://openalex.org/I1308548392",
+                "https://openalex.org/I137902535"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "last",
+          "author": {
+            "id": "https://openalex.org/A5002387944",
+            "display_name": "Timothy C. Elston",
+            "orcid": "https://orcid.org/0000-0002-4601-2117",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-4601-2117"
+            ]
+          },
+          "institutions": [
+            {
+              "id": "https://openalex.org/I137902535",
+              "display_name": "North Carolina State University",
+              "ror": "https://ror.org/04tj63d06",
+              "country_code": "US",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I137902535"
+              ]
+            }
+          ],
+          "countries": [
+            "US"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Timothy C. Elston",
+          "raw_affiliation_strings": [
+            "Biomathematics Graduate Program, Department of Statistics, North Carolina State University, Raleigh, North Carolina 27695 USA"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Biomathematics Graduate Program, Department of Statistics, North Carolina State University, Raleigh, North Carolina 27695 USA",
+              "institution_ids": [
+                "https://openalex.org/I137902535"
+              ]
+            }
+          ]
+        }
+      ],
+      "ids": {
+        "openalex": "https://openalex.org/W2111167674",
+        "doi": "https://doi.org/10.1016/s0006-3495(01)75949-8",
+        "mag": "2111167674",
+        "pmid": "https://pubmed.ncbi.nlm.nih.gov/11720979",
+        "pmcid": "https://www.ncbi.nlm.nih.gov/pmc/articles/1301773"
+      },
+      "abstract_inverted_index": null
+    },
+    {
+      "id": "https://openalex.org/W3151684234",
+      "doi": "https://doi.org/10.1038/s41586-021-03375-9",
+      "display_name": "Non-reciprocal phase transitions",
+      "publication_year": 2021,
+      "cited_by_count": 834,
+      "primary_location": {
+        "id": "doi:10.1038/s41586-021-03375-9",
+        "doi": "https://doi.org/10.1038/s41586-021-03375-9",
+        "is_oa": false,
+        "landing_page_url": "https://doi.org/10.1038/s41586-021-03375-9",
+        "pdf_url": null,
+        "source": {
+          "id": "https://openalex.org/S137773608",
+          "display_name": "Nature",
+          "issn_l": "0028-0836",
+          "issn": [
+            "0028-0836",
+            "1476-4687"
+          ],
+          "is_oa": false,
+          "is_in_doaj": false,
+          "is_core": true,
+          "listed_in": [
+            "anvur-class-a",
+            "anvur-scientific",
+            "cwts-core",
+            "dongbi-a",
+            "doyens",
+            "erih-plus",
+            "jufo-3",
+            "ki-jl-3",
+            "medline",
+            "norway-2",
+            "poland-200",
+            "russia-white-list-1",
+            "vabb-shw"
+          ],
+          "host_organization": "https://openalex.org/P4310319908",
+          "host_organization_name": "Nature Portfolio",
+          "host_organization_lineage": [
+            "https://openalex.org/P4310319908",
+            "https://openalex.org/P4310319965"
+          ],
+          "host_organization_lineage_names": [
+            "Nature Portfolio",
+            "Springer Nature"
+          ],
+          "type": "journal"
+        },
+        "license": null,
+        "license_id": null,
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "Nature",
+        "raw_type": "journal-article"
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5073783651",
+            "display_name": "Michel Fruchart",
+            "orcid": null,
+            "observed_orcids": []
+          },
+          "institutions": [
+            {
+              "id": "https://openalex.org/I40347166",
+              "display_name": "University of Chicago",
+              "ror": "https://ror.org/024mw5h28",
+              "country_code": "US",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I40347166"
+              ]
+            }
+          ],
+          "countries": [
+            "US"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Michel Fruchart",
+          "raw_affiliation_strings": [
+            "James Franck Institute and Department of Physics, University of Chicago, Chicago, IL, USA"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "James Franck Institute and Department of Physics, University of Chicago, Chicago, IL, USA",
+              "institution_ids": [
+                "https://openalex.org/I40347166"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": null,
+            "display_name": "Ryo Hanai",
+            "orcid": null,
+            "observed_orcids": []
+          },
+          "institutions": [
+            {
+              "id": "https://openalex.org/I40347166",
+              "display_name": "University of Chicago",
+              "ror": "https://ror.org/024mw5h28",
+              "country_code": "US",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I40347166"
+              ]
+            },
+            {
+              "id": "https://openalex.org/I98285908",
+              "display_name": "The University of Osaka",
+              "ror": "https://ror.org/035t8zc32",
+              "country_code": "JP",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I98285908"
+              ]
+            }
+          ],
+          "countries": [
+            "JP",
+            "US"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Ryo Hanai",
+          "raw_affiliation_strings": [
+            "Department of Physics, Osaka University, Toyonaka, Japan",
+            "James Franck Institute and Department of Physics, University of Chicago, Chicago, IL, USA",
+            "Pritzker School of Molecular Engineering, University of Chicago, Chicago, IL, USA"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Department of Physics, Osaka University, Toyonaka, Japan",
+              "institution_ids": [
+                "https://openalex.org/I98285908"
+              ]
+            },
+            {
+              "raw_affiliation_string": "James Franck Institute and Department of Physics, University of Chicago, Chicago, IL, USA",
+              "institution_ids": [
+                "https://openalex.org/I40347166"
+              ]
+            },
+            {
+              "raw_affiliation_string": "Pritzker School of Molecular Engineering, University of Chicago, Chicago, IL, USA",
+              "institution_ids": [
+                "https://openalex.org/I40347166"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5073368437",
+            "display_name": "P. B. Littlewood",
+            "orcid": "https://orcid.org/0000-0003-0282-9325",
+            "observed_orcids": [
+              "https://orcid.org/0000-0003-0282-9325"
+            ]
+          },
+          "institutions": [
+            {
+              "id": "https://openalex.org/I40347166",
+              "display_name": "University of Chicago",
+              "ror": "https://ror.org/024mw5h28",
+              "country_code": "US",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I40347166"
+              ]
+            }
+          ],
+          "countries": [
+            "US"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Peter B. Littlewood",
+          "raw_affiliation_strings": [
+            "James Franck Institute and Department of Physics, University of Chicago, Chicago, IL, USA"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "James Franck Institute and Department of Physics, University of Chicago, Chicago, IL, USA",
+              "institution_ids": [
+                "https://openalex.org/I40347166"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "last",
+          "author": {
+            "id": "https://openalex.org/A5061524700",
+            "display_name": "Vincenzo Vitelli",
+            "orcid": "https://orcid.org/0000-0001-6328-8783",
+            "observed_orcids": [
+              "https://orcid.org/0000-0001-6328-8783"
+            ]
+          },
+          "institutions": [
+            {
+              "id": "https://openalex.org/I40347166",
+              "display_name": "University of Chicago",
+              "ror": "https://ror.org/024mw5h28",
+              "country_code": "US",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I40347166"
+              ]
+            }
+          ],
+          "countries": [
+            "US"
+          ],
+          "is_corresponding": true,
+          "contributor_roles": [],
+          "raw_author_name": "Vincenzo Vitelli",
+          "raw_affiliation_strings": [
+            "James Franck Institute and Department of Physics, University of Chicago, Chicago, IL, USA. vitelli@uchicago.edu",
+            "Kadanoff Center for Theoretical Physics, University of Chicago, Chicago, IL, USA. vitelli@uchicago.edu"
+          ],
+          "raw_orcid": "https://orcid.org/0000-0001-6328-8783",
+          "affiliations": [
+            {
+              "raw_affiliation_string": "James Franck Institute and Department of Physics, University of Chicago, Chicago, IL, USA. vitelli@uchicago.edu",
+              "institution_ids": [
+                "https://openalex.org/I40347166"
+              ]
+            },
+            {
+              "raw_affiliation_string": "Kadanoff Center for Theoretical Physics, University of Chicago, Chicago, IL, USA. vitelli@uchicago.edu",
+              "institution_ids": [
+                "https://openalex.org/I40347166"
+              ]
+            }
+          ]
+        }
+      ],
+      "ids": {
+        "openalex": "https://openalex.org/W3151684234",
+        "doi": "https://doi.org/10.1038/s41586-021-03375-9",
+        "mag": "3151684234",
+        "pmid": "https://pubmed.ncbi.nlm.nih.gov/33854249",
+        "arxiv": "https://arxiv.org/abs/2003.13176"
+      },
+      "abstract_inverted_index": null
+    },
+    {
+      "id": "https://openalex.org/W1978514520",
+      "doi": "https://doi.org/10.1103/revmodphys.85.135",
+      "display_name": "Stochastic models of intracellular transport",
+      "publication_year": 2013,
+      "cited_by_count": 722,
+      "primary_location": {
+        "id": "doi:10.1103/revmodphys.85.135",
+        "doi": "https://doi.org/10.1103/revmodphys.85.135",
+        "is_oa": false,
+        "landing_page_url": "https://doi.org/10.1103/revmodphys.85.135",
+        "pdf_url": null,
+        "source": {
+          "id": "https://openalex.org/S73260565",
+          "display_name": "Reviews of Modern Physics",
+          "issn_l": "0034-6861",
+          "issn": [
+            "0034-6861",
+            "1538-4527",
+            "1539-0756"
+          ],
+          "is_oa": false,
+          "is_in_doaj": false,
+          "is_core": true,
+          "listed_in": [
+            "cwts-core",
+            "dongbi-a",
+            "jufo-3",
+            "norway-2",
+            "poland-200",
+            "russia-white-list-1"
+          ],
+          "host_organization": "https://openalex.org/P4310320261",
+          "host_organization_name": "American Physical Society",
+          "host_organization_lineage": [
+            "https://openalex.org/P4310320261"
+          ],
+          "host_organization_lineage_names": [
+            "American Physical Society"
+          ],
+          "type": "journal"
+        },
+        "license": "public-domain",
+        "license_id": "https://openalex.org/licenses/public-domain",
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "Reviews of Modern Physics",
+        "raw_type": "journal-article"
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5013056878",
+            "display_name": "Paul C. Bressloff",
+            "orcid": "https://orcid.org/0000-0002-7714-9853",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-7714-9853"
+            ]
+          },
+          "institutions": [
+            {
+              "id": "https://openalex.org/I223532165",
+              "display_name": "University of Utah",
+              "ror": "https://ror.org/03r0ha626",
+              "country_code": "US",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I223532165"
+              ]
+            },
+            {
+              "id": "https://openalex.org/I40120149",
+              "display_name": "University of Oxford",
+              "ror": "https://ror.org/052gg0110",
+              "country_code": "GB",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I40120149"
+              ]
+            }
+          ],
+          "countries": [
+            "GB",
+            "US"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Paul C. Bressloff",
+          "raw_affiliation_strings": [
+            "Department of Mathematics, University of Utah, 155 South 1400 East, Salt Lake City, Utah 84112, USA",
+            "Mathematical Institute, University of Oxford, 94\u201396 St. Giles\u2019, Oxford, OX1 3LS United Kingdom"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Department of Mathematics, University of Utah, 155 South 1400 East, Salt Lake City, Utah 84112, USA",
+              "institution_ids": [
+                "https://openalex.org/I223532165"
+              ]
+            },
+            {
+              "raw_affiliation_string": "Mathematical Institute, University of Oxford, 94\u201396 St. Giles\u2019, Oxford, OX1 3LS United Kingdom",
+              "institution_ids": [
+                "https://openalex.org/I40120149"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "last",
+          "author": {
+            "id": "https://openalex.org/A5027313402",
+            "display_name": "Jay Newby",
+            "orcid": "https://orcid.org/0000-0001-9988-2020",
+            "observed_orcids": [
+              "https://orcid.org/0000-0001-9988-2020"
+            ]
+          },
+          "institutions": [
+            {
+              "id": "https://openalex.org/I40120149",
+              "display_name": "University of Oxford",
+              "ror": "https://ror.org/052gg0110",
+              "country_code": "GB",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I40120149"
+              ]
+            }
+          ],
+          "countries": [
+            "GB"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Jay M. Newby",
+          "raw_affiliation_strings": [
+            "Mathematical Institute, University of Oxford, 94\u201396 St. Giles\u2019, Oxford, OX1 3LS United Kingdom"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Mathematical Institute, University of Oxford, 94\u201396 St. Giles\u2019, Oxford, OX1 3LS United Kingdom",
+              "institution_ids": [
+                "https://openalex.org/I40120149"
+              ]
+            }
+          ]
+        }
+      ],
+      "ids": {
+        "openalex": "https://openalex.org/W1978514520",
+        "doi": "https://doi.org/10.1103/revmodphys.85.135",
+        "mag": "1978514520"
+      },
+      "abstract_inverted_index": {
+        "The": [
+          0
+        ],
+        "interior": [
+          1
+        ],
+        "of": [
+          2,
+          51,
+          54,
+          72,
+          105,
+          110,
+          118,
+          143,
+          182
+        ],
+        "a": [
+          3,
+          7,
+          13,
+          102,
+          126
+        ],
+        "living": [
+          4
+        ],
+        "cell": [
+          5
+        ],
+        "is": [
+          6,
+          20,
+          89,
+          113
+        ],
+        "crowded,": [
+          8
+        ],
+        "heterogenuous,": [
+          9
+        ],
+        "fluctuating": [
+          10
+        ],
+        "environment.": [
+          11
+        ],
+        "Hence,": [
+          12
+        ],
+        "major": [
+          14
+        ],
+        "challenge": [
+          15
+        ],
+        "in": [
+          16,
+          49,
+          69,
+          92
+        ],
+        "modeling": [
+          17
+        ],
+        "intracellular": [
+          18,
+          36,
+          111
+        ],
+        "transport": [
+          19,
+          45,
+          64,
+          112
+        ],
+        "to": [
+          21,
+          83,
+          95,
+          125
+        ],
+        "analyze": [
+          22
+        ],
+        "stochastic": [
+          23
+        ],
+        "processes": [
+          24
+        ],
+        "within": [
+          25
+        ],
+        "complex": [
+          26,
+          97
+        ],
+        "environments.": [
+          27
+        ],
+        "Broadly": [
+          28
+        ],
+        "speaking,": [
+          29
+        ],
+        "there": [
+          30
+        ],
+        "are": [
+          31,
+          138,
+          163
+        ],
+        "two": [
+          32
+        ],
+        "basic": [
+          33
+        ],
+        "mechanisms": [
+          34
+        ],
+        "for": [
+          35
+        ],
+        "transport:": [
+          37
+        ],
+        "passive": [
+          38
+        ],
+        "diffusion": [
+          39,
+          124,
+          137
+        ],
+        "and": [
+          40,
+          76,
+          108,
+          130,
+          135,
+          160,
+          179
+        ],
+        "motor-driven": [
+          41
+        ],
+        "active": [
+          42,
+          63,
+          144
+        ],
+        "transport.": [
+          43
+        ],
+        "Diffusive": [
+          44
+        ],
+        "can": [
+          46,
+          77
+        ],
+        "be": [
+          47,
+          78,
+          84
+        ],
+        "formulated": [
+          48
+        ],
+        "terms": [
+          50
+        ],
+        "the": [
+          52,
+          60,
+          70,
+          116,
+          141,
+          180
+        ],
+        "motion": [
+          53
+        ],
+        "an": [
+          55
+        ],
+        "overdamped": [
+          56
+        ],
+        "Brownian": [
+          57,
+          146
+        ],
+        "particle.": [
+          58
+        ],
+        "On": [
+          59
+        ],
+        "other": [
+          61
+        ],
+        "hand,": [
+          62
+        ],
+        "requires": [
+          65
+        ],
+        "chemical": [
+          66
+        ],
+        "energy,": [
+          67
+        ],
+        "usually": [
+          68
+        ],
+        "form": [
+          71
+        ],
+        "adenosine": [
+          73
+        ],
+        "triphosphate": [
+          74
+        ],
+        "hydrolysis,": [
+          75
+        ],
+        "direction": [
+          79
+        ],
+        "specific,": [
+          80
+        ],
+        "allowing": [
+          81
+        ],
+        "biomolecules": [
+          82
+        ],
+        "transported": [
+          85
+        ],
+        "long": [
+          86
+        ],
+        "distances;": [
+          87
+        ],
+        "this": [
+          88,
+          100
+        ],
+        "particularly": [
+          90
+        ],
+        "important": [
+          91
+        ],
+        "neurons": [
+          93
+        ],
+        "due": [
+          94
+        ],
+        "their": [
+          96
+        ],
+        "geometry.": [
+          98
+        ],
+        "In": [
+          99,
+          115,
+          140
+        ],
+        "review": [
+          101
+        ],
+        "wide": [
+          103
+        ],
+        "range": [
+          104
+        ],
+        "analytical": [
+          106
+        ],
+        "methods": [
+          107
+        ],
+        "models": [
+          109
+        ],
+        "presented.": [
+          114
+        ],
+        "case": [
+          117,
+          142
+        ],
+        "diffusive": [
+          119
+        ],
+        "transport,": [
+          120,
+          145,
+          170,
+          174
+        ],
+        "narrow": [
+          121
+        ],
+        "escape": [
+          122
+        ],
+        "problems,": [
+          123
+        ],
+        "small": [
+          127
+        ],
+        "target,": [
+          128
+        ],
+        "confined": [
+          129
+        ],
+        "single-file": [
+          131
+        ],
+        "diffusion,": [
+          132,
+          172
+        ],
+        "homogenization": [
+          133
+        ],
+        "theory,": [
+          134
+        ],
+        "fractional": [
+          136
+        ],
+        "considered.": [
+          139,
+          164
+        ],
+        "ratchets,": [
+          147
+        ],
+        "random": [
+          148,
+          153
+        ],
+        "walk": [
+          149
+        ],
+        "models,": [
+          150
+        ],
+        "exclusion": [
+          151
+        ],
+        "processes,": [
+          152,
+          156
+        ],
+        "intermittent": [
+          154
+        ],
+        "search": [
+          155
+        ],
+        "quasi-steady-state": [
+          157
+        ],
+        "reduction": [
+          158
+        ],
+        "methods,": [
+          159
+        ],
+        "mean-field": [
+          161
+        ],
+        "approximations": [
+          162
+        ],
+        "Applications": [
+          165
+        ],
+        "include": [
+          166
+        ],
+        "receptor": [
+          167
+        ],
+        "trafficking,": [
+          168,
+          178
+        ],
+        "axonal": [
+          169
+        ],
+        "membrane": [
+          171
+        ],
+        "nuclear": [
+          173
+        ],
+        "protein-DNA": [
+          175
+        ],
+        "interactions,": [
+          176
+        ],
+        "virus": [
+          177
+        ],
+        "self-organization": [
+          181
+        ],
+        "subcellular": [
+          183
+        ],
+        "structures.": [
+          184
+        ]
+      }
+    },
+    {
+      "id": "https://openalex.org/W2141166794",
+      "doi": "https://doi.org/10.1523/jneurosci.23-37-11628.2003",
+      "display_name": "How Spike Generation Mechanisms Determine the Neuronal Response to Fluctuating Inputs",
+      "publication_year": 2003,
+      "cited_by_count": 708,
+      "primary_location": {
+        "id": "doi:10.1523/jneurosci.23-37-11628.2003",
+        "doi": "https://doi.org/10.1523/jneurosci.23-37-11628.2003",
+        "is_oa": true,
+        "landing_page_url": "https://doi.org/10.1523/jneurosci.23-37-11628.2003",
+        "pdf_url": "https://www.jneurosci.org/content/jneuro/23/37/11628.full.pdf",
+        "source": {
+          "id": "https://openalex.org/S5555990",
+          "display_name": "Journal of Neuroscience",
+          "issn_l": "0270-6474",
+          "issn": [
+            "0270-6474",
+            "1529-2401"
+          ],
+          "is_oa": false,
+          "is_in_doaj": false,
+          "is_core": true,
+          "listed_in": [
+            "anvur-class-a",
+            "anvur-scientific",
+            "cwts-core",
+            "dongbi-b",
+            "doyens",
+            "jufo-3",
+            "ki-jl-2",
+            "medline",
+            "norway-2",
+            "poland-140",
+            "russia-white-list-1",
+            "vabb-shw"
+          ],
+          "host_organization": "https://openalex.org/P4310319739",
+          "host_organization_name": "Society for Neuroscience",
+          "host_organization_lineage": [
+            "https://openalex.org/P4310319739"
+          ],
+          "host_organization_lineage_names": [
+            "Society for Neuroscience"
+          ],
+          "type": "journal"
+        },
+        "license": null,
+        "license_id": null,
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "The Journal of Neuroscience",
+        "raw_type": "journal-article"
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5062380694",
+            "display_name": "Nicolas Fourcaud\u2010Trocm\u00e9",
+            "orcid": "https://orcid.org/0000-0002-2211-7547",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-2211-7547"
+            ]
+          },
+          "institutions": [
+            {
+              "id": "https://openalex.org/I1294671590",
+              "display_name": "Centre National de la Recherche Scientifique",
+              "ror": "https://ror.org/02feahw73",
+              "country_code": "FR",
+              "type": "government",
+              "lineage": [
+                "https://openalex.org/I1294671590"
+              ]
+            },
+            {
+              "id": "https://openalex.org/I4210113260",
+              "display_name": "Centre de Neurophysique Physiologie et Pathologie",
+              "ror": "https://ror.org/026pjf520",
+              "country_code": "FR",
+              "type": "facility",
+              "lineage": [
+                "https://openalex.org/I1294671590",
+                "https://openalex.org/I204730241",
+                "https://openalex.org/I4210096427",
+                "https://openalex.org/I4210113260"
+              ]
+            },
+            {
+              "id": "https://openalex.org/I4387156284",
+              "display_name": "Universit\u00e9 Paris Descartes",
+              "ror": "https://ror.org/0220k9r37",
+              "country_code": "FR",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I204730241",
+                "https://openalex.org/I4387156284"
+              ]
+            }
+          ],
+          "countries": [
+            "FR"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Nicolas Fourcaud-Trocm\u00e9",
+          "raw_affiliation_strings": [
+            "Centre National de la Recherche Scientifique Unit\u00e9 Mixte de Recherche 8119, Neurophysique et Physiologie du Syst\u00e8me Moteur, Unit\u00e9 de Formation et de Recherche Biom\u00e9dicale, Universit\u00e9 Paris 5 Ren\u00e9 Descartes, 75270 Paris Cedex 06, France"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Centre National de la Recherche Scientifique Unit\u00e9 Mixte de Recherche 8119, Neurophysique et Physiologie du Syst\u00e8me Moteur, Unit\u00e9 de Formation et de Recherche Biom\u00e9dicale, Universit\u00e9 Paris 5 Ren\u00e9 Descartes, 75270 Paris Cedex 06, France",
+              "institution_ids": [
+                "https://openalex.org/I1294671590",
+                "https://openalex.org/I4210113260",
+                "https://openalex.org/I4387156284"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5004055821",
+            "display_name": "David Hansel",
+            "orcid": "https://orcid.org/0000-0002-1352-6592",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-1352-6592"
+            ]
+          },
+          "institutions": [
+            {
+              "id": "https://openalex.org/I1294671590",
+              "display_name": "Centre National de la Recherche Scientifique",
+              "ror": "https://ror.org/02feahw73",
+              "country_code": "FR",
+              "type": "government",
+              "lineage": [
+                "https://openalex.org/I1294671590"
+              ]
+            },
+            {
+              "id": "https://openalex.org/I4210113260",
+              "display_name": "Centre de Neurophysique Physiologie et Pathologie",
+              "ror": "https://ror.org/026pjf520",
+              "country_code": "FR",
+              "type": "facility",
+              "lineage": [
+                "https://openalex.org/I1294671590",
+                "https://openalex.org/I204730241",
+                "https://openalex.org/I4210096427",
+                "https://openalex.org/I4210113260"
+              ]
+            },
+            {
+              "id": "https://openalex.org/I4387156284",
+              "display_name": "Universit\u00e9 Paris Descartes",
+              "ror": "https://ror.org/0220k9r37",
+              "country_code": "FR",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I204730241",
+                "https://openalex.org/I4387156284"
+              ]
+            }
+          ],
+          "countries": [
+            "FR"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "David Hansel",
+          "raw_affiliation_strings": [
+            "Centre National de la Recherche Scientifique Unit\u00e9 Mixte de Recherche 8119, Neurophysique et Physiologie du Syst\u00e8me Moteur, Unit\u00e9 de Formation et de Recherche Biom\u00e9dicale, Universit\u00e9 Paris 5 Ren\u00e9 Descartes, 75270 Paris Cedex 06, France"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Centre National de la Recherche Scientifique Unit\u00e9 Mixte de Recherche 8119, Neurophysique et Physiologie du Syst\u00e8me Moteur, Unit\u00e9 de Formation et de Recherche Biom\u00e9dicale, Universit\u00e9 Paris 5 Ren\u00e9 Descartes, 75270 Paris Cedex 06, France",
+              "institution_ids": [
+                "https://openalex.org/I1294671590",
+                "https://openalex.org/I4210113260",
+                "https://openalex.org/I4387156284"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5038548766",
+            "display_name": "Carl van Vreeswijk",
+            "orcid": null,
+            "observed_orcids": []
+          },
+          "institutions": [
+            {
+              "id": "https://openalex.org/I1294671590",
+              "display_name": "Centre National de la Recherche Scientifique",
+              "ror": "https://ror.org/02feahw73",
+              "country_code": "FR",
+              "type": "government",
+              "lineage": [
+                "https://openalex.org/I1294671590"
+              ]
+            },
+            {
+              "id": "https://openalex.org/I4210113260",
+              "display_name": "Centre de Neurophysique Physiologie et Pathologie",
+              "ror": "https://ror.org/026pjf520",
+              "country_code": "FR",
+              "type": "facility",
+              "lineage": [
+                "https://openalex.org/I1294671590",
+                "https://openalex.org/I204730241",
+                "https://openalex.org/I4210096427",
+                "https://openalex.org/I4210113260"
+              ]
+            },
+            {
+              "id": "https://openalex.org/I4387156284",
+              "display_name": "Universit\u00e9 Paris Descartes",
+              "ror": "https://ror.org/0220k9r37",
+              "country_code": "FR",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I204730241",
+                "https://openalex.org/I4387156284"
+              ]
+            }
+          ],
+          "countries": [
+            "FR"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Carl van Vreeswijk",
+          "raw_affiliation_strings": [
+            "Centre National de la Recherche Scientifique Unit\u00e9 Mixte de Recherche 8119, Neurophysique et Physiologie du Syst\u00e8me Moteur, Unit\u00e9 de Formation et de Recherche Biom\u00e9dicale, Universit\u00e9 Paris 5 Ren\u00e9 Descartes, 75270 Paris Cedex 06, France"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Centre National de la Recherche Scientifique Unit\u00e9 Mixte de Recherche 8119, Neurophysique et Physiologie du Syst\u00e8me Moteur, Unit\u00e9 de Formation et de Recherche Biom\u00e9dicale, Universit\u00e9 Paris 5 Ren\u00e9 Descartes, 75270 Paris Cedex 06, France",
+              "institution_ids": [
+                "https://openalex.org/I1294671590",
+                "https://openalex.org/I4210113260",
+                "https://openalex.org/I4387156284"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "last",
+          "author": {
+            "id": "https://openalex.org/A5047235486",
+            "display_name": "Nicolas Brunel",
+            "orcid": "https://orcid.org/0000-0002-2272-3248",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-2272-3248"
+            ]
+          },
+          "institutions": [
+            {
+              "id": "https://openalex.org/I1294671590",
+              "display_name": "Centre National de la Recherche Scientifique",
+              "ror": "https://ror.org/02feahw73",
+              "country_code": "FR",
+              "type": "government",
+              "lineage": [
+                "https://openalex.org/I1294671590"
+              ]
+            },
+            {
+              "id": "https://openalex.org/I4210113260",
+              "display_name": "Centre de Neurophysique Physiologie et Pathologie",
+              "ror": "https://ror.org/026pjf520",
+              "country_code": "FR",
+              "type": "facility",
+              "lineage": [
+                "https://openalex.org/I1294671590",
+                "https://openalex.org/I204730241",
+                "https://openalex.org/I4210096427",
+                "https://openalex.org/I4210113260"
+              ]
+            },
+            {
+              "id": "https://openalex.org/I4387156284",
+              "display_name": "Universit\u00e9 Paris Descartes",
+              "ror": "https://ror.org/0220k9r37",
+              "country_code": "FR",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I204730241",
+                "https://openalex.org/I4387156284"
+              ]
+            }
+          ],
+          "countries": [
+            "FR"
+          ],
+          "is_corresponding": true,
+          "contributor_roles": [],
+          "raw_author_name": "Nicolas Brunel",
+          "raw_affiliation_strings": [
+            "Centre National de la Recherche Scientifique Unit\u00e9 Mixte de Recherche 8119, Neurophysique et Physiologie du Syst\u00e8me Moteur, Unit\u00e9 de Formation et de Recherche Biom\u00e9dicale, Universit\u00e9 Paris 5 Ren\u00e9 Descartes, 75270 Paris Cedex 06, France"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Centre National de la Recherche Scientifique Unit\u00e9 Mixte de Recherche 8119, Neurophysique et Physiologie du Syst\u00e8me Moteur, Unit\u00e9 de Formation et de Recherche Biom\u00e9dicale, Universit\u00e9 Paris 5 Ren\u00e9 Descartes, 75270 Paris Cedex 06, France",
+              "institution_ids": [
+                "https://openalex.org/I1294671590",
+                "https://openalex.org/I4210113260",
+                "https://openalex.org/I4387156284"
+              ]
+            }
+          ]
+        }
+      ],
+      "ids": {
+        "openalex": "https://openalex.org/W2141166794",
+        "doi": "https://doi.org/10.1523/jneurosci.23-37-11628.2003",
+        "mag": "2141166794",
+        "pmid": "https://pubmed.ncbi.nlm.nih.gov/14684865",
+        "pmcid": "https://www.ncbi.nlm.nih.gov/pmc/articles/6740955"
+      },
+      "abstract_inverted_index": {
+        "This": [
+          0
+        ],
+        "study": [
+          1,
+          205
+        ],
+        "examines": [
+          2
+        ],
+        "the": [
+          3,
+          16,
+          53,
+          64,
+          96,
+          102,
+          109,
+          114,
+          125,
+          131,
+          142,
+          145,
+          153,
+          158,
+          178,
+          195,
+          219
+        ],
+        "ability": [
+          4
+        ],
+        "of": [
+          5,
+          20,
+          40,
+          46,
+          55,
+          144,
+          185,
+          197,
+          214
+        ],
+        "neurons": [
+          6,
+          42,
+          223
+        ],
+        "to": [
+          7,
+          80,
+          152
+        ],
+        "track": [
+          8,
+          225
+        ],
+        "temporally": [
+          9
+        ],
+        "varying": [
+          10
+        ],
+        "inputs,": [
+          11
+        ],
+        "namely": [
+          12
+        ],
+        "by": [
+          13,
+          25,
+          165
+        ],
+        "investigating": [
+          14
+        ],
+        "how": [
+          15,
+          207
+        ],
+        "instantaneous": [
+          17
+        ],
+        "firing": [
+          18,
+          97,
+          133
+        ],
+        "rate": [
+          19,
+          134
+        ],
+        "a": [
+          21,
+          26,
+          30,
+          68,
+          81,
+          136,
+          174,
+          186,
+          198
+        ],
+        "neuron": [
+          22,
+          65
+        ],
+        "is": [
+          23,
+          74
+        ],
+        "modulated": [
+          24
+        ],
+        "noisy": [
+          27
+        ],
+        "input": [
+          28
+        ],
+        "with": [
+          29,
+          34,
+          95,
+          221
+        ],
+        "small": [
+          31
+        ],
+        "sinusoidal": [
+          32
+        ],
+        "component": [
+          33
+        ],
+        "frequency": [
+          35,
+          91
+        ],
+        "(f).": [
+          36
+        ],
+        "Using": [
+          37,
+          169
+        ],
+        "numerical": [
+          38
+        ],
+        "simulations": [
+          39
+        ],
+        "conductance-based": [
+          41,
+          119,
+          187,
+          200
+        ],
+        "and": [
+          43,
+          124,
+          135
+        ],
+        "analytical": [
+          44
+        ],
+        "calculations": [
+          45
+        ],
+        "one-variable": [
+          47,
+          176
+        ],
+        "nonlinear": [
+          48
+        ],
+        "integrate-and-fire": [
+          49,
+          180
+        ],
+        "neurons,": [
+          50
+        ],
+        "we": [
+          51,
+          172
+        ],
+        "characterized": [
+          52
+        ],
+        "dependence": [
+          54
+        ],
+        "this": [
+          56,
+          170,
+          192
+        ],
+        "modulation": [
+          57,
+          72,
+          103
+        ],
+        "on": [
+          58,
+          113,
+          130
+        ],
+        "f.": [
+          59
+        ],
+        "For": [
+          60,
+          99,
+          118
+        ],
+        "sufficiently": [
+          61
+        ],
+        "high": [
+          62
+        ],
+        "noise,": [
+          63
+        ],
+        "acts": [
+          66
+        ],
+        "as": [
+          67,
+          106,
+          182
+        ],
+        "low-pass": [
+          69
+        ],
+        "filter.": [
+          70
+        ],
+        "The": [
+          71,
+          89
+        ],
+        "amplitude": [
+          73,
+          104
+        ],
+        "approximately": [
+          75
+        ],
+        "constant": [
+          76
+        ],
+        "for": [
+          77
+        ],
+        "frequencies": [
+          78
+        ],
+        "up": [
+          79
+        ],
+        "cutoff": [
+          82,
+          90
+        ],
+        "frequency,": [
+          83
+        ],
+        "fc,": [
+          84
+        ],
+        "after": [
+          85
+        ],
+        "which": [
+          86,
+          140,
+          222
+        ],
+        "it": [
+          87
+        ],
+        "decays.": [
+          88
+        ],
+        "increases": [
+          92
+        ],
+        "almost": [
+          93
+        ],
+        "linearly": [
+          94
+        ],
+        "rate.": [
+          98
+        ],
+        "higher": [
+          100
+        ],
+        "frequencies,": [
+          101
+        ],
+        "decays": [
+          105
+        ],
+        "C/falpha,": [
+          107
+        ],
+        "where": [
+          108
+        ],
+        "power": [
+          110
+        ],
+        "alpha": [
+          111,
+          121
+        ],
+        "depends": [
+          112,
+          128
+        ],
+        "spike": [
+          115,
+          137,
+          146
+        ],
+        "initiation": [
+          116
+        ],
+        "mechanism.": [
+          117
+        ],
+        "models,": [
+          120
+        ],
+        "=": [
+          122
+        ],
+        "1,": [
+          123
+        ],
+        "prefactor": [
+          126
+        ],
+        "C": [
+          127
+        ],
+        "solely": [
+          129
+        ],
+        "average": [
+          132
+        ],
+        "\"slope": [
+          138
+        ],
+        "factor,\"": [
+          139
+        ],
+        "determines": [
+          141,
+          218
+        ],
+        "sharpness": [
+          143
+        ],
+        "initiation.": [
+          147
+        ],
+        "These": [
+          148
+        ],
+        "results": [
+          149
+        ],
+        "are": [
+          150
+        ],
+        "attributable": [
+          151
+        ],
+        "fact": [
+          154
+        ],
+        "that": [
+          155,
+          191
+        ],
+        "near": [
+          156
+        ],
+        "threshold,": [
+          157
+        ],
+        "sodium": [
+          159,
+          216
+        ],
+        "activation": [
+          160
+        ],
+        "variable": [
+          161
+        ],
+        "can": [
+          162,
+          224
+        ],
+        "be": [
+          163
+        ],
+        "approximated": [
+          164
+        ],
+        "an": [
+          166,
+          183,
+          208
+        ],
+        "exponential": [
+          167
+        ],
+        "function.": [
+          168
+        ],
+        "feature,": [
+          171
+        ],
+        "propose": [
+          173
+        ],
+        "simplified": [
+          175
+        ],
+        "model,": [
+          177
+        ],
+        "\"exponential": [
+          179
+        ],
+        "neuron,\"": [
+          181
+        ],
+        "approximation": [
+          184
+        ],
+        "model.": [
+          188
+        ],
+        "We": [
+          189
+        ],
+        "show": [
+          190
+        ],
+        "model": [
+          193,
+          201
+        ],
+        "reproduces": [
+          194
+        ],
+        "dynamics": [
+          196
+        ],
+        "simple": [
+          199
+        ],
+        "extremely": [
+          202
+        ],
+        "well.": [
+          203
+        ],
+        "Our": [
+          204
+        ],
+        "shows": [
+          206
+        ],
+        "intrinsic": [
+          209
+        ],
+        "neuronal": [
+          210
+        ],
+        "property": [
+          211
+        ],
+        "(the": [
+          212
+        ],
+        "characteristics": [
+          213
+        ],
+        "fast": [
+          215
+        ],
+        "channels)": [
+          217
+        ],
+        "speed": [
+          220
+        ],
+        "changes": [
+          226
+        ],
+        "in": [
+          227
+        ],
+        "input.": [
+          228
+        ]
+      }
+    },
+    {
+      "id": "https://openalex.org/W2156492795",
+      "doi": "https://doi.org/10.1088/0034-4885/74/11/116601",
+      "display_name": "Non-equilibrium statistical mechanics: from a paradigmatic model to biological transport",
+      "publication_year": 2011,
+      "cited_by_count": 572,
+      "primary_location": {
+        "id": "doi:10.1088/0034-4885/74/11/116601",
+        "doi": "https://doi.org/10.1088/0034-4885/74/11/116601",
+        "is_oa": true,
+        "landing_page_url": "https://doi.org/10.1088/0034-4885/74/11/116601",
+        "pdf_url": "https://iopscience.iop.org/article/10.1088/0034-4885/74/11/116601/pdf",
+        "source": {
+          "id": "https://openalex.org/S105282323",
+          "display_name": "Reports on Progress in Physics",
+          "issn_l": "0034-4885",
+          "issn": [
+            "0034-4885",
+            "1361-6633"
+          ],
+          "is_oa": false,
+          "is_in_doaj": false,
+          "is_core": true,
+          "listed_in": [
+            "anvur-scientific",
+            "cwts-core",
+            "dongbi-b",
+            "jufo-3",
+            "medline",
+            "norway-2",
+            "poland-200",
+            "russia-white-list-1"
+          ],
+          "host_organization": "https://openalex.org/P4310320083",
+          "host_organization_name": "IOP Publishing",
+          "host_organization_lineage": [
+            "https://openalex.org/P4310320083",
+            "https://openalex.org/P4310311669"
+          ],
+          "host_organization_lineage_names": [
+            "IOP Publishing",
+            "Institute of Physics"
+          ],
+          "type": "journal"
+        },
+        "license": null,
+        "license_id": null,
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "Reports on Progress in Physics",
+        "raw_type": "journal-article"
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5044310323",
+            "display_name": "Tom Chou",
+            "orcid": "https://orcid.org/0000-0003-0785-6349",
+            "observed_orcids": [
+              "https://orcid.org/0000-0003-0785-6349"
+            ]
+          },
+          "institutions": [
+            {
+              "id": "https://openalex.org/I161318765",
+              "display_name": "University of California, Los Angeles",
+              "ror": "https://ror.org/046rm7j60",
+              "country_code": "US",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I161318765"
+              ]
+            }
+          ],
+          "countries": [
+            "US"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "T Chou",
+          "raw_affiliation_strings": [
+            "Departments of Biomathematics and Mathematics, UCLA, Los Angeles, CA 90095-1766, USA"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Departments of Biomathematics and Mathematics, UCLA, Los Angeles, CA 90095-1766, USA",
+              "institution_ids": [
+                "https://openalex.org/I161318765"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5109544566",
+            "display_name": "Kirone Mallick",
+            "orcid": "https://orcid.org/0009-0006-1469-1465",
+            "observed_orcids": [
+              "https://orcid.org/0009-0006-1469-1465"
+            ]
+          },
+          "institutions": [
+            {
+              "id": "https://openalex.org/I2738703131",
+              "display_name": "Commissariat \u00e0 l'\u00c9nergie Atomique et aux \u00c9nergies Alternatives",
+              "ror": "https://ror.org/00jjx8s55",
+              "country_code": "FR",
+              "type": "government",
+              "lineage": [
+                "https://openalex.org/I2738703131"
+              ]
+            },
+            {
+              "id": "https://openalex.org/I2801360556",
+              "display_name": "CEA Paris-Saclay - Etablissement de Saclay",
+              "ror": "https://ror.org/01fv25t22",
+              "country_code": "FR",
+              "type": "facility",
+              "lineage": [
+                "https://openalex.org/I2738703131",
+                "https://openalex.org/I277688954",
+                "https://openalex.org/I2801360556",
+                "https://openalex.org/I4210128565"
+              ]
+            },
+            {
+              "id": "https://openalex.org/I4210163633",
+              "display_name": "Institut de Physique Th\u00e9orique",
+              "ror": "https://ror.org/058rvd314",
+              "country_code": "FR",
+              "type": "government",
+              "lineage": [
+                "https://openalex.org/I1294671590",
+                "https://openalex.org/I2738703131",
+                "https://openalex.org/I4210098836",
+                "https://openalex.org/I4210113668",
+                "https://openalex.org/I4210163633"
+              ]
+            }
+          ],
+          "countries": [
+            "FR"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "K Mallick",
+          "raw_affiliation_strings": [
+            "Institut de Physique Th\u00e9orique, CEA Saclay, 91191 Gif-sur-Yvette Cedex, France"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Institut de Physique Th\u00e9orique, CEA Saclay, 91191 Gif-sur-Yvette Cedex, France",
+              "institution_ids": [
+                "https://openalex.org/I2738703131",
+                "https://openalex.org/I2801360556",
+                "https://openalex.org/I4210163633"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "last",
+          "author": {
+            "id": "https://openalex.org/A5028439367",
+            "display_name": "Royce K. P. Zia",
+            "orcid": "https://orcid.org/0000-0002-0489-2937",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-0489-2937"
+            ]
+          },
+          "institutions": [
+            {
+              "id": "https://openalex.org/I859038795",
+              "display_name": "Virginia Tech",
+              "ror": "https://ror.org/02smfhw86",
+              "country_code": "US",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I859038795"
+              ]
+            }
+          ],
+          "countries": [
+            "US"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "R K P Zia",
+          "raw_affiliation_strings": [
+            "Department of Physics, Virginia Tech, Blacksburg, VA 24061, USA"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Department of Physics, Virginia Tech, Blacksburg, VA 24061, USA",
+              "institution_ids": [
+                "https://openalex.org/I859038795"
+              ]
+            }
+          ]
+        }
+      ],
+      "ids": {
+        "openalex": "https://openalex.org/W2156492795",
+        "doi": "https://doi.org/10.1088/0034-4885/74/11/116601",
+        "mag": "2156492795",
+        "arxiv": "https://arxiv.org/abs/1110.1783"
+      },
+      "abstract_inverted_index": {
+        "Unlike": [
+          0
+        ],
+        "equilibrium": [
+          1,
+          148
+        ],
+        "statistical": [
+          2,
+          15,
+          149
+        ],
+        "mechanics,": [
+          3
+        ],
+        "with": [
+          4
+        ],
+        "its": [
+          5
+        ],
+        "well-established": [
+          6
+        ],
+        "foundations,": [
+          7
+        ],
+        "a": [
+          8,
+          81,
+          120,
+          134,
+          190
+        ],
+        "similar": [
+          9
+        ],
+        "widely": [
+          10
+        ],
+        "accepted": [
+          11
+        ],
+        "framework": [
+          12
+        ],
+        "for": [
+          13,
+          94,
+          137,
+          147,
+          157,
+          197
+        ],
+        "non-equilibrium": [
+          14
+        ],
+        "mechanics": [
+          16
+        ],
+        "(NESM)": [
+          17
+        ],
+        "remains": [
+          18
+        ],
+        "elusive.": [
+          19
+        ],
+        "Here,": [
+          20
+        ],
+        "we": [
+          21,
+          48,
+          188
+        ],
+        "review": [
+          22,
+          90,
+          189
+        ],
+        "some": [
+          23,
+          33
+        ],
+        "of": [
+          24,
+          34,
+          44,
+          52,
+          55,
+          84,
+          119,
+          183,
+          192,
+          203
+        ],
+        "the": [
+          25,
+          35,
+          42,
+          53,
+          70,
+          125,
+          141,
+          143,
+          154,
+          158,
+          181
+        ],
+        "many": [
+          26
+        ],
+        "recent": [
+          27
+        ],
+        "activities": [
+          28
+        ],
+        "on": [
+          29,
+          32,
+          101
+        ],
+        "NESM,": [
+          30,
+          138
+        ],
+        "focusing": [
+          31
+        ],
+        "fundamental": [
+          36
+        ],
+        "issues": [
+          37
+        ],
+        "and": [
+          38,
+          185,
+          201
+        ],
+        "general": [
+          39,
+          50
+        ],
+        "aspects.": [
+          40
+        ],
+        "Using": [
+          41
+        ],
+        "language": [
+          43
+        ],
+        "stochastic": [
+          45
+        ],
+        "Markov": [
+          46
+        ],
+        "processes,": [
+          47
+        ],
+        "emphasize": [
+          49
+        ],
+        "properties": [
+          51
+        ],
+        "evolution": [
+          54
+        ],
+        "configurational": [
+          56
+        ],
+        "probabilities,": [
+          57
+        ],
+        "as": [
+          58,
+          133
+        ],
+        "described": [
+          59
+        ],
+        "by": [
+          60
+        ],
+        "master": [
+          61
+        ],
+        "equations.": [
+          62
+        ],
+        "Of": [
+          63
+        ],
+        "particular": [
+          64
+        ],
+        "interest": [
+          65
+        ],
+        "are": [
+          66,
+          195,
+          207
+        ],
+        "systems": [
+          67,
+          77,
+          175
+        ],
+        "in": [
+          68,
+          86,
+          168,
+          176
+        ],
+        "which": [
+          69,
+          161
+        ],
+        "dynamics": [
+          71
+        ],
+        "violates": [
+          72
+        ],
+        "detailed": [
+          73,
+          116
+        ],
+        "balance,": [
+          74
+        ],
+        "since": [
+          75
+        ],
+        "such": [
+          76,
+          96
+        ],
+        "serve": [
+          78
+        ],
+        "to": [
+          79,
+          105,
+          108,
+          163,
+          170,
+          174,
+          180
+        ],
+        "model": [
+          80,
+          136,
+          145
+        ],
+        "wide": [
+          82
+        ],
+        "variety": [
+          83
+        ],
+        "phenomena": [
+          85
+        ],
+        "nature.": [
+          87,
+          177
+        ],
+        "We": [
+          88,
+          114
+        ],
+        "next": [
+          89
+        ],
+        "two": [
+          91
+        ],
+        "distinct": [
+          92
+        ],
+        "approaches": [
+          93
+        ],
+        "investigating": [
+          95
+        ],
+        "problems.": [
+          97
+        ],
+        "One": [
+          98
+        ],
+        "approach": [
+          99
+        ],
+        "focuses": [
+          100
+        ],
+        "models": [
+          102,
+          193,
+          206
+        ],
+        "sufficiently": [
+          103
+        ],
+        "simple": [
+          104,
+          205
+        ],
+        "allow": [
+          106
+        ],
+        "us": [
+          107
+        ],
+        "find": [
+          109
+        ],
+        "exact,": [
+          110
+        ],
+        "analytic,": [
+          111
+        ],
+        "non-trivial": [
+          112
+        ],
+        "results.": [
+          113
+        ],
+        "provide": [
+          115
+        ],
+        "mathematical": [
+          117
+        ],
+        "analyses": [
+          118
+        ],
+        "one-dimensional": [
+          121
+        ],
+        "continuous-time": [
+          122
+        ],
+        "lattice": [
+          123
+        ],
+        "gas,": [
+          124
+        ],
+        "totally": [
+          126
+        ],
+        "asymmetric": [
+          127
+        ],
+        "exclusion": [
+          128
+        ],
+        "process.": [
+          129
+        ],
+        "It": [
+          130,
+          151
+        ],
+        "is": [
+          131,
+          152
+        ],
+        "regarded": [
+          132
+        ],
+        "paradigmatic": [
+          135
+        ],
+        "much": [
+          139
+        ],
+        "like": [
+          140
+        ],
+        "role": [
+          142
+        ],
+        "Ising": [
+          144
+        ],
+        "played": [
+          146
+        ],
+        "mechanics.": [
+          150
+        ],
+        "also": [
+          153,
+          208
+        ],
+        "starting": [
+          155
+        ],
+        "point": [
+          156
+        ],
+        "second": [
+          159
+        ],
+        "approach,": [
+          160
+        ],
+        "attempts": [
+          162
+        ],
+        "include": [
+          164
+        ],
+        "more": [
+          165,
+          172
+        ],
+        "realistic": [
+          166
+        ],
+        "ingredients": [
+          167
+        ],
+        "order": [
+          169
+        ],
+        "be": [
+          171
+        ],
+        "applicable": [
+          173
+        ],
+        "Restricting": [
+          178
+        ],
+        "ourselves": [
+          179
+        ],
+        "area": [
+          182
+        ],
+        "biophysics": [
+          184
+        ],
+        "cellular": [
+          186
+        ],
+        "biology,": [
+          187
+        ],
+        "number": [
+          191
+        ],
+        "that": [
+          194
+        ],
+        "relevant": [
+          196
+        ],
+        "transport": [
+          198
+        ],
+        "phenomena.": [
+          199
+        ],
+        "Successes": [
+          200
+        ],
+        "limitations": [
+          202
+        ],
+        "these": [
+          204
+        ],
+        "highlighted.": [
+          209
+        ]
+      }
+    },
+    {
+      "id": "https://openalex.org/W4252971871",
+      "doi": "https://doi.org/10.1088/2053-2571/ab21c6",
+      "display_name": "Quantum Thermodynamics: An introduction to the thermodynamics of quantum information",
+      "publication_year": 2019,
+      "cited_by_count": 517,
+      "primary_location": {
+        "id": "doi:10.1088/2053-2571/ab21c6",
+        "doi": "https://doi.org/10.1088/2053-2571/ab21c6",
+        "is_oa": false,
+        "landing_page_url": "https://doi.org/10.1088/2053-2571/ab21c6",
+        "pdf_url": null,
+        "source": {
+          "id": "https://openalex.org/S4306463634",
+          "display_name": "Morgan & Claypool Publishers eBooks",
+          "issn_l": null,
+          "issn": null,
+          "is_oa": false,
+          "is_in_doaj": false,
+          "is_core": false,
+          "listed_in": [],
+          "host_organization": "https://openalex.org/P4310322570",
+          "host_organization_name": "Morgan & Claypool Publishers",
+          "host_organization_lineage": [
+            "https://openalex.org/P4310322570"
+          ],
+          "host_organization_lineage_names": [
+            "Morgan & Claypool Publishers"
+          ],
+          "type": "ebook platform"
+        },
+        "license": null,
+        "license_id": null,
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": null,
+        "raw_type": "monograph"
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5089720386",
+            "display_name": "Sebastian Deffner",
+            "orcid": "https://orcid.org/0000-0003-0504-6932",
+            "observed_orcids": [
+              "https://orcid.org/0000-0003-0504-6932"
+            ]
+          },
+          "institutions": [
+            {
+              "id": "https://openalex.org/I79272384",
+              "display_name": "University of Maryland, Baltimore County",
+              "ror": "https://ror.org/02qskvh78",
+              "country_code": "US",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I79272384"
+              ]
+            }
+          ],
+          "countries": [
+            "US"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Sebastian Deffner",
+          "raw_affiliation_strings": [
+            "University of Maryland, Baltimore County (UMBC), Baltimore, Maryland, USA"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "University of Maryland, Baltimore County (UMBC), Baltimore, Maryland, USA",
+              "institution_ids": [
+                "https://openalex.org/I79272384"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "last",
+          "author": {
+            "id": "https://openalex.org/A5069032511",
+            "display_name": "Steve Campbell",
+            "orcid": "https://orcid.org/0000-0002-3427-9113",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-3427-9113"
+            ]
+          },
+          "institutions": [
+            {
+              "id": "https://openalex.org/I205274468",
+              "display_name": "Trinity College Dublin",
+              "ror": "https://ror.org/02tyrky19",
+              "country_code": "IE",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I205274468"
+              ]
+            }
+          ],
+          "countries": [
+            "IE"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Steve Campbell",
+          "raw_affiliation_strings": [
+            "Trinity College, Dublin, Ireland"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Trinity College, Dublin, Ireland",
+              "institution_ids": [
+                "https://openalex.org/I205274468"
+              ]
+            }
+          ]
+        }
+      ],
+      "ids": {
+        "openalex": "https://openalex.org/W4252971871",
+        "doi": "https://doi.org/10.1088/2053-2571/ab21c6",
+        "mag": "3027757281",
+        "arxiv": "https://arxiv.org/abs/1907.01596"
+      },
+      "abstract_inverted_index": {
+        "This": [
+          0
+        ],
+        "book": [
+          1
+        ],
+        "provides": [
+          2,
+          50
+        ],
+        "an": [
+          3
+        ],
+        "introduction": [
+          4
+        ],
+        "to": [
+          5,
+          18,
+          102
+        ],
+        "the": [
+          6,
+          55,
+          82,
+          92,
+          100
+        ],
+        "emerging": [
+          7
+        ],
+        "field": [
+          8
+        ],
+        "of": [
+          9,
+          44,
+          54,
+          57,
+          94
+        ],
+        "quantum": [
+          10,
+          19,
+          25,
+          30,
+          45,
+          62,
+          95
+        ],
+        "thermodynamics,": [
+          11
+        ],
+        "with": [
+          12,
+          40
+        ],
+        "particular": [
+          13
+        ],
+        "focus": [
+          14
+        ],
+        "on": [
+          15
+        ],
+        "its": [
+          16,
+          22,
+          61
+        ],
+        "relation": [
+          17
+        ],
+        "information": [
+          20,
+          96
+        ],
+        "and": [
+          21,
+          27,
+          47,
+          60,
+          77,
+          98,
+          110
+        ],
+        "implications": [
+          23
+        ],
+        "for": [
+          24
+        ],
+        "computers": [
+          26
+        ],
+        "next": [
+          28
+        ],
+        "generation": [
+          29
+        ],
+        "technologies.": [
+          31
+        ],
+        "The": [
+          32
+        ],
+        "text,": [
+          33
+        ],
+        "aimed": [
+          34
+        ],
+        "at": [
+          35
+        ],
+        "graduate": [
+          36
+        ],
+        "level": [
+          37
+        ],
+        "physics": [
+          38
+        ],
+        "students": [
+          39
+        ],
+        "a": [
+          41,
+          51
+        ],
+        "working": [
+          42,
+          83
+        ],
+        "knowledge": [
+          43
+        ],
+        "mechanics": [
+          46
+        ],
+        "statistical": [
+          48
+        ],
+        "physics,": [
+          49
+        ],
+        "brief": [
+          52
+        ],
+        "overview": [
+          53
+        ],
+        "development": [
+          56
+        ],
+        "classical": [
+          58
+        ],
+        "thermodynamics": [
+          59,
+          93
+        ],
+        "formulation": [
+          63
+        ],
+        "in": [
+          64,
+          107
+        ],
+        "Chapter": [
+          65,
+          67,
+          89
+        ],
+        "1.": [
+          66
+        ],
+        "2": [
+          68
+        ],
+        "then": [
+          69
+        ],
+        "explores": [
+          70,
+          91
+        ],
+        "typical": [
+          71
+        ],
+        "thermodynamic": [
+          72
+        ],
+        "settings,": [
+          73
+        ],
+        "such": [
+          74
+        ],
+        "as": [
+          75
+        ],
+        "cycles": [
+          76
+        ],
+        "work": [
+          78
+        ],
+        "extraction": [
+          79
+        ],
+        "protocols,": [
+          80
+        ],
+        "when": [
+          81
+        ],
+        "material": [
+          84
+        ],
+        "is": [
+          85
+        ],
+        "genuinely": [
+          86
+        ],
+        "quantum.": [
+          87
+        ],
+        "Finally,": [
+          88
+        ],
+        "3": [
+          90
+        ],
+        "processing": [
+          97
+        ],
+        "introduces": [
+          99
+        ],
+        "reader": [
+          101
+        ],
+        "some": [
+          103
+        ],
+        "more": [
+          104
+        ],
+        "state-of-the-art": [
+          105
+        ],
+        "topics": [
+          106
+        ],
+        "this": [
+          108
+        ],
+        "exciting": [
+          109
+        ],
+        "rapidly": [
+          111
+        ],
+        "developing": [
+          112
+        ],
+        "research": [
+          113
+        ],
+        "field.": [
+          114
+        ]
+      }
+    },
+    {
+      "id": "https://openalex.org/W1996559499",
+      "doi": "https://doi.org/10.1103/revmodphys.79.829",
+      "display_name": "Spatiotemporal order out of noise",
+      "publication_year": 2007,
+      "cited_by_count": 517,
+      "primary_location": {
+        "id": "doi:10.1103/revmodphys.79.829",
+        "doi": "https://doi.org/10.1103/revmodphys.79.829",
+        "is_oa": false,
+        "landing_page_url": "https://doi.org/10.1103/revmodphys.79.829",
+        "pdf_url": null,
+        "source": {
+          "id": "https://openalex.org/S73260565",
+          "display_name": "Reviews of Modern Physics",
+          "issn_l": "0034-6861",
+          "issn": [
+            "0034-6861",
+            "1538-4527",
+            "1539-0756"
+          ],
+          "is_oa": false,
+          "is_in_doaj": false,
+          "is_core": true,
+          "listed_in": [
+            "cwts-core",
+            "dongbi-a",
+            "jufo-3",
+            "norway-2",
+            "poland-200",
+            "russia-white-list-1"
+          ],
+          "host_organization": "https://openalex.org/P4310320261",
+          "host_organization_name": "American Physical Society",
+          "host_organization_lineage": [
+            "https://openalex.org/P4310320261"
+          ],
+          "host_organization_lineage_names": [
+            "American Physical Society"
+          ],
+          "type": "journal"
+        },
+        "license": null,
+        "license_id": null,
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "Reviews of Modern Physics",
+        "raw_type": "journal-article"
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5016938143",
+            "display_name": "Francesc Sagu\u00e9s",
+            "orcid": "https://orcid.org/0000-0002-2956-5676",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-2956-5676"
+            ]
+          },
+          "institutions": [
+            {
+              "id": "https://openalex.org/I71999127",
+              "display_name": "Universitat de Barcelona",
+              "ror": "https://ror.org/021018s57",
+              "country_code": "ES",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I71999127"
+              ]
+            }
+          ],
+          "countries": [
+            "ES"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Francesc Sagu\u00e9s",
+          "raw_affiliation_strings": [
+            "Departament de Qu\u00edmica F\u00edsica, Universitat de Barcelona, Diagonal 647, 08028 Barcelona, Spain"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Departament de Qu\u00edmica F\u00edsica, Universitat de Barcelona, Diagonal 647, 08028 Barcelona, Spain",
+              "institution_ids": [
+                "https://openalex.org/I71999127"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5060810097",
+            "display_name": "Jos\u00e9 Mar\u00eda Sancho",
+            "orcid": "https://orcid.org/0000-0003-3754-2391",
+            "observed_orcids": [
+              "https://orcid.org/0000-0003-3754-2391"
+            ]
+          },
+          "institutions": [
+            {
+              "id": "https://openalex.org/I71999127",
+              "display_name": "Universitat de Barcelona",
+              "ror": "https://ror.org/021018s57",
+              "country_code": "ES",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I71999127"
+              ]
+            }
+          ],
+          "countries": [
+            "ES"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Jos\u00e9 M. Sancho",
+          "raw_affiliation_strings": [
+            "Departament de Qu\u00edmica F\u00edsica, Universitat de Barcelona, Diagonal 647, 08028 Barcelona, Spain",
+            "Departament d\u2019Estructura i Constituents de la Mat\u00e8ria, Universitat de Barcelona, Diagonal 647, 08028 Barcelona, Spain"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Departament de Qu\u00edmica F\u00edsica, Universitat de Barcelona, Diagonal 647, 08028 Barcelona, Spain",
+              "institution_ids": [
+                "https://openalex.org/I71999127"
+              ]
+            },
+            {
+              "raw_affiliation_string": "Departament d\u2019Estructura i Constituents de la Mat\u00e8ria, Universitat de Barcelona, Diagonal 647, 08028 Barcelona, Spain",
+              "institution_ids": [
+                "https://openalex.org/I71999127"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "last",
+          "author": {
+            "id": "https://openalex.org/A5054261070",
+            "display_name": "Jordi Garc\u00eda\u2010Ojalvo",
+            "orcid": "https://orcid.org/0000-0002-3716-7520",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-3716-7520"
+            ]
+          },
+          "institutions": [
+            {
+              "id": "https://openalex.org/I71999127",
+              "display_name": "Universitat de Barcelona",
+              "ror": "https://ror.org/021018s57",
+              "country_code": "ES",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I71999127"
+              ]
+            },
+            {
+              "id": "https://openalex.org/I9617848",
+              "display_name": "Universitat Polit\u00e8cnica de Catalunya",
+              "ror": "https://ror.org/03mb6wj31",
+              "country_code": "ES",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I9617848"
+              ]
+            }
+          ],
+          "countries": [
+            "ES"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Jordi Garc\u00eda-Ojalvo",
+          "raw_affiliation_strings": [
+            "Departament de F\u00edsica i Enginyeria Nuclear, Universitat Polit\u00e8cnica de Catalunya, Colom 11, 08222 Terrassa, Spain",
+            "Departament de Qu\u00edmica F\u00edsica, Universitat de Barcelona, Diagonal 647, 08028 Barcelona, Spain"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Departament de F\u00edsica i Enginyeria Nuclear, Universitat Polit\u00e8cnica de Catalunya, Colom 11, 08222 Terrassa, Spain",
+              "institution_ids": [
+                "https://openalex.org/I9617848"
+              ]
+            },
+            {
+              "raw_affiliation_string": "Departament de Qu\u00edmica F\u00edsica, Universitat de Barcelona, Diagonal 647, 08028 Barcelona, Spain",
+              "institution_ids": [
+                "https://openalex.org/I71999127"
+              ]
+            }
+          ]
+        }
+      ],
+      "ids": {
+        "openalex": "https://openalex.org/W1996559499",
+        "doi": "https://doi.org/10.1103/revmodphys.79.829",
+        "mag": "1996559499"
+      },
+      "abstract_inverted_index": {
+        "Natural": [
+          0
+        ],
+        "systems": [
+          1,
+          73
+        ],
+        "are": [
+          2,
+          113,
+          157,
+          174
+        ],
+        "undeniably": [
+          3
+        ],
+        "subject": [
+          4
+        ],
+        "to": [
+          5,
+          22,
+          55
+        ],
+        "random": [
+          6
+        ],
+        "fluctuations,": [
+          7
+        ],
+        "arising": [
+          8,
+          153
+        ],
+        "from": [
+          9,
+          116
+        ],
+        "either": [
+          10
+        ],
+        "environmental": [
+          11
+        ],
+        "variability": [
+          12
+        ],
+        "or": [
+          13
+        ],
+        "thermal": [
+          14
+        ],
+        "effects.": [
+          15,
+          118
+        ],
+        "The": [
+          16,
+          119
+        ],
+        "consideration": [
+          17
+        ],
+        "of": [
+          18,
+          36,
+          77,
+          84,
+          91,
+          127,
+          135,
+          143,
+          150,
+          155,
+          171
+        ],
+        "those": [
+          19
+        ],
+        "fluctuations": [
+          20,
+          48
+        ],
+        "supposes": [
+          21
+        ],
+        "deal": [
+          23
+        ],
+        "with": [
+          24,
+          51,
+          74
+        ],
+        "noisy": [
+          25,
+          47
+        ],
+        "quantities": [
+          26
+        ],
+        "whose": [
+          27
+        ],
+        "variance": [
+          28
+        ],
+        "might": [
+          29
+        ],
+        "at": [
+          30
+        ],
+        "times": [
+          31
+        ],
+        "be": [
+          32
+        ],
+        "a": [
+          33,
+          68
+        ],
+        "sizable": [
+          34
+        ],
+        "fraction": [
+          35
+        ],
+        "their": [
+          37
+        ],
+        "mean": [
+          38
+        ],
+        "levels.": [
+          39
+        ],
+        "It": [
+          40
+        ],
+        "is": [
+          41,
+          89,
+          130
+        ],
+        "known": [
+          42
+        ],
+        "that,": [
+          43
+        ],
+        "under": [
+          44
+        ],
+        "these": [
+          45,
+          117,
+          128,
+          172
+        ],
+        "conditions,": [
+          46
+        ],
+        "can": [
+          49
+        ],
+        "interact": [
+          50
+        ],
+        "the": [
+          52,
+          64,
+          82,
+          92,
+          125,
+          133,
+          163,
+          168
+        ],
+        "system's": [
+          53
+        ],
+        "nonlinearities": [
+          54
+        ],
+        "render": [
+          56
+        ],
+        "counterintuitive": [
+          57
+        ],
+        "behavior,": [
+          58
+        ],
+        "in": [
+          59,
+          63,
+          103,
+          124,
+          167
+        ],
+        "which": [
+          60,
+          95
+        ],
+        "an": [
+          61
+        ],
+        "increase": [
+          62
+        ],
+        "noise": [
+          65,
+          96,
+          156
+        ],
+        "level": [
+          66
+        ],
+        "produces": [
+          67
+        ],
+        "more": [
+          69
+        ],
+        "regular": [
+          70
+        ],
+        "behavior.": [
+          71
+        ],
+        "In": [
+          72
+        ],
+        "spatial": [
+          75
+        ],
+        "degrees": [
+          76
+        ],
+        "freedom,": [
+          78
+        ],
+        "this": [
+          79
+        ],
+        "regularity": [
+          80
+        ],
+        "takes": [
+          81
+        ],
+        "form": [
+          83
+        ],
+        "spatiotemporal": [
+          85,
+          111
+        ],
+        "order.": [
+          86
+        ],
+        "An": [
+          87
+        ],
+        "overview": [
+          88
+        ],
+        "presented": [
+          90
+        ],
+        "mechanisms": [
+          93
+        ],
+        "through": [
+          94
+        ],
+        "induces,": [
+          97
+        ],
+        "enhances,": [
+          98
+        ],
+        "and": [
+          99,
+          105,
+          109,
+          140,
+          160
+        ],
+        "sustains": [
+          100
+        ],
+        "ordered": [
+          101
+        ],
+        "behavior": [
+          102,
+          152
+        ],
+        "passive": [
+          104
+        ],
+        "active": [
+          106
+        ],
+        "nonlinear": [
+          107
+        ],
+        "media,": [
+          108
+        ],
+        "different": [
+          110
+        ],
+        "phenomena": [
+          112
+        ],
+        "described": [
+          114
+        ],
+        "resulting": [
+          115
+        ],
+        "general": [
+          120
+        ],
+        "theoretical": [
+          121
+        ],
+        "framework": [
+          122
+        ],
+        "used": [
+          123
+        ],
+        "analysis": [
+          126
+        ],
+        "effects": [
+          129
+        ],
+        "reviewed,": [
+          131
+        ],
+        "encompassing": [
+          132
+        ],
+        "theory": [
+          134
+        ],
+        "stochastic": [
+          136,
+          145
+        ],
+        "partial": [
+          137
+        ],
+        "differential": [
+          138,
+          146
+        ],
+        "equations": [
+          139
+        ],
+        "coupled": [
+          141
+        ],
+        "sets": [
+          142
+        ],
+        "ordinary": [
+          144
+        ],
+        "equations.": [
+          147
+        ],
+        "Experimental": [
+          148
+        ],
+        "observations": [
+          149
+        ],
+        "self-organized": [
+          151
+        ],
+        "out": [
+          154
+        ],
+        "also": [
+          158
+        ],
+        "described,": [
+          159
+        ],
+        "details": [
+          161
+        ],
+        "on": [
+          162
+        ],
+        "numerical": [
+          164
+        ],
+        "algorithms": [
+          165
+        ],
+        "needed": [
+          166
+        ],
+        "computer": [
+          169
+        ],
+        "simulation": [
+          170
+        ],
+        "problems": [
+          173
+        ],
+        "given.": [
+          175
+        ]
+      }
+    },
+    {
+      "id": "https://openalex.org/W3090552914",
+      "doi": "https://doi.org/10.1038/s42254-022-00445-3",
+      "display_name": "Topological active matter",
+      "publication_year": 2022,
+      "cited_by_count": 494,
+      "primary_location": {
+        "id": "doi:10.1038/s42254-022-00445-3",
+        "doi": "https://doi.org/10.1038/s42254-022-00445-3",
+        "is_oa": false,
+        "landing_page_url": "https://doi.org/10.1038/s42254-022-00445-3",
+        "pdf_url": null,
+        "source": {
+          "id": "https://openalex.org/S4210234670",
+          "display_name": "Nature Reviews Physics",
+          "issn_l": "2522-5820",
+          "issn": [
+            "2522-5820"
+          ],
+          "is_oa": false,
+          "is_in_doaj": false,
+          "is_core": true,
+          "listed_in": [
+            "cwts-core",
+            "dongbi-a",
+            "jufo-2",
+            "norway-1",
+            "poland-20",
+            "russia-white-list-1"
+          ],
+          "host_organization": "https://openalex.org/P4310319908",
+          "host_organization_name": "Nature Portfolio",
+          "host_organization_lineage": [
+            "https://openalex.org/P4310319908",
+            "https://openalex.org/P4310319965"
+          ],
+          "host_organization_lineage_names": [
+            "Nature Portfolio",
+            "Springer Nature"
+          ],
+          "type": "journal"
+        },
+        "license": null,
+        "license_id": null,
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "Nature Reviews Physics",
+        "raw_type": "journal-article"
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5101681078",
+            "display_name": "Suraj Shankar",
+            "orcid": "https://orcid.org/0000-0002-4615-975X",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-4615-975X"
+            ]
+          },
+          "institutions": [
+            {
+              "id": "https://openalex.org/I136199984",
+              "display_name": "Harvard University",
+              "ror": "https://ror.org/03vek6s52",
+              "country_code": "US",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I136199984"
+              ]
+            }
+          ],
+          "countries": [
+            "US"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Suraj Shankar",
+          "raw_affiliation_strings": [
+            "Department of Physics, Harvard University, Cambridge, MA, USA"
+          ],
+          "raw_orcid": "https://orcid.org/0000-0002-4615-975X",
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Department of Physics, Harvard University, Cambridge, MA, USA",
+              "institution_ids": [
+                "https://openalex.org/I136199984"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5028079821",
+            "display_name": "Anton Souslov",
+            "orcid": "https://orcid.org/0000-0001-7735-100X",
+            "observed_orcids": [
+              "https://orcid.org/0000-0001-7735-100X"
+            ]
+          },
+          "institutions": [
+            {
+              "id": "https://openalex.org/I51601045",
+              "display_name": "University of Bath",
+              "ror": "https://ror.org/002h8g185",
+              "country_code": "GB",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I51601045"
+              ]
+            }
+          ],
+          "countries": [
+            "GB"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Anton Souslov",
+          "raw_affiliation_strings": [
+            "Department of Physics, University of Bath, Bath, UK"
+          ],
+          "raw_orcid": "https://orcid.org/0000-0001-7735-100X",
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Department of Physics, University of Bath, Bath, UK",
+              "institution_ids": [
+                "https://openalex.org/I51601045"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5026813119",
+            "display_name": "Mark J. Bowick",
+            "orcid": "https://orcid.org/0000-0003-1716-2754",
+            "observed_orcids": [
+              "https://orcid.org/0000-0003-1716-2754"
+            ]
+          },
+          "institutions": [
+            {
+              "id": "https://openalex.org/I154570441",
+              "display_name": "University of California, Santa Barbara",
+              "ror": "https://ror.org/02t274463",
+              "country_code": "US",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I154570441"
+              ]
+            },
+            {
+              "id": "https://openalex.org/I4405259940",
+              "display_name": "Kavli Institute for Theoretical Physics",
+              "ror": "https://ror.org/02yt0vw44",
+              "country_code": "US",
+              "type": "nonprofit",
+              "lineage": [
+                "https://openalex.org/I154570441",
+                "https://openalex.org/I4405259940"
+              ]
+            }
+          ],
+          "countries": [
+            "US"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Mark J. Bowick",
+          "raw_affiliation_strings": [
+            "Kavli Institute for Theoretical Physics, University of California, Santa Barbara, Santa Barbara, CA, USA"
+          ],
+          "raw_orcid": "https://orcid.org/0000-0003-1716-2754",
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Kavli Institute for Theoretical Physics, University of California, Santa Barbara, Santa Barbara, CA, USA",
+              "institution_ids": [
+                "https://openalex.org/I154570441",
+                "https://openalex.org/I4405259940"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5009058221",
+            "display_name": "Maria Cristina Marchetti",
+            "orcid": "https://orcid.org/0000-0003-3583-4999",
+            "observed_orcids": [
+              "https://orcid.org/0000-0003-3583-4999"
+            ]
+          },
+          "institutions": [
+            {
+              "id": "https://openalex.org/I154570441",
+              "display_name": "University of California, Santa Barbara",
+              "ror": "https://ror.org/02t274463",
+              "country_code": "US",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I154570441"
+              ]
+            }
+          ],
+          "countries": [
+            "US"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "M. Cristina Marchetti",
+          "raw_affiliation_strings": [
+            "Department of Physics, University of California, Santa Barbara, Santa Barbara, CA, USA"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Department of Physics, University of California, Santa Barbara, Santa Barbara, CA, USA",
+              "institution_ids": [
+                "https://openalex.org/I154570441"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "last",
+          "author": {
+            "id": "https://openalex.org/A5061524700",
+            "display_name": "Vincenzo Vitelli",
+            "orcid": "https://orcid.org/0000-0001-6328-8783",
+            "observed_orcids": [
+              "https://orcid.org/0000-0001-6328-8783"
+            ]
+          },
+          "institutions": [
+            {
+              "id": "https://openalex.org/I40347166",
+              "display_name": "University of Chicago",
+              "ror": "https://ror.org/024mw5h28",
+              "country_code": "US",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I40347166"
+              ]
+            }
+          ],
+          "countries": [
+            "US"
+          ],
+          "is_corresponding": true,
+          "contributor_roles": [],
+          "raw_author_name": "Vincenzo Vitelli",
+          "raw_affiliation_strings": [
+            "Department of Physics, The University of Chicago, Chicago, IL, USA",
+            "James Franck Institute, The University of Chicago, Chicago, IL, USA",
+            "Kadanoff Center for Theoretical Physics, The University of Chicago, Chicago, IL, USA"
+          ],
+          "raw_orcid": "https://orcid.org/0000-0001-6328-8783",
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Department of Physics, The University of Chicago, Chicago, IL, USA",
+              "institution_ids": [
+                "https://openalex.org/I40347166"
+              ]
+            },
+            {
+              "raw_affiliation_string": "James Franck Institute, The University of Chicago, Chicago, IL, USA",
+              "institution_ids": [
+                "https://openalex.org/I40347166"
+              ]
+            },
+            {
+              "raw_affiliation_string": "Kadanoff Center for Theoretical Physics, The University of Chicago, Chicago, IL, USA",
+              "institution_ids": [
+                "https://openalex.org/I40347166"
+              ]
+            }
+          ]
+        }
+      ],
+      "ids": {
+        "openalex": "https://openalex.org/W3090552914",
+        "doi": "https://doi.org/10.1038/s42254-022-00445-3",
+        "mag": "3090552914",
+        "arxiv": "https://arxiv.org/abs/2010.00364"
+      },
+      "abstract_inverted_index": null
+    }
+  ],
+  "group_by": []
+}

@@ -1,0 +1,9 @@
+step,n,n_events
+all_subjects,992,266
+holter_available_and_record_present,936,253
+sinus_holter_rhythm,651,153
+no_pacemaker_crt_unknown_device,635,149
+night_span_in_recording,634,149
+min_2_clean_night_windows,563,126
+consistent_outcome,563,126
+complete_case,508,116

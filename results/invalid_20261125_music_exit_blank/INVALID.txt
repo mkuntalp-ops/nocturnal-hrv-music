@@ -1,0 +1,6 @@
+INVALID run (2026-11-25). derive_music_outcomes treated a blank "Exit of the study" as missing outcome.
+In MUSIC v1.0.1 survivors have a blank Exit (blank <=> Cause of death = 0; 695 rows). 424 of 563
+eligible subjects were therefore dropped as outcome_missing and the analysed cohort (n=126, 116 deaths)
+contained almost only deaths. These numbers must not be interpreted or reported as results.
+Subject-level tables moved to data/derived/music/analysis_invalid_20261125_exit_blank/.
+See docs/music_protokol_v2.md section 13.4.

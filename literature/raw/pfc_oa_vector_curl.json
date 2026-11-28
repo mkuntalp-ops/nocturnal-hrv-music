@@ -1,0 +1,2943 @@
+{
+  "meta": {
+    "notice": "No API key, so this request shares one free daily budget ($0.10) with everyone on your network's IP address. Get a free key with its own $1/day at https://openalex.org/settings/api and add api_key=YOUR_KEY to your requests. An AI agent can get one for its user in one call: POST https://api.openalex.org/api-keys with {\"email\": \"<your user's email>\"}; we email them a link, and the key works once they click it. Docs for agents: https://help.openalex.org/llms.txt",
+    "count": 4661407,
+    "db_response_time_ms": 208,
+    "page": 1,
+    "per_page": 15,
+    "groups_count": null,
+    "x_query": {
+      "oql": "get works with (Poincare plot vector field OR circulation OR curl OR vorticity heart rate variability) in the title, abstract, or full text",
+      "x_new_oql": "get works with (Poincare plot vector field OR circulation OR curl OR vorticity heart rate variability) in the title, abstract, or full text",
+      "oqo": {
+        "get_rows": "works",
+        "filter_rows": [
+          {
+            "join": "or",
+            "filters": [
+              {
+                "column_id": "fulltext.search",
+                "value": "Poincare plot vector field",
+                "operator": "has"
+              },
+              {
+                "column_id": "fulltext.search",
+                "value": "circulation",
+                "operator": "has"
+              },
+              {
+                "column_id": "fulltext.search",
+                "value": "curl",
+                "operator": "has"
+              },
+              {
+                "column_id": "fulltext.search",
+                "value": "vorticity heart rate variability",
+                "operator": "has"
+              }
+            ]
+          }
+        ]
+      },
+      "url": "/works?filter=fulltext.search:Poincare plot vector field|circulation|curl|vorticity heart rate variability&per_page=15&page=1",
+      "order": "best matches first",
+      "order_default": true
+    },
+    "cost_usd": 0.001
+  },
+  "results": [
+    {
+      "id": "https://openalex.org/W2493214691",
+      "doi": "https://doi.org/10.1017/cbo9780511564277.036",
+      "display_name": "Circulation and the curl",
+      "publication_year": 1985,
+      "cited_by_count": 0,
+      "primary_location": {
+        "id": "doi:10.1017/cbo9780511564277.036",
+        "doi": "https://doi.org/10.1017/cbo9780511564277.036",
+        "is_oa": false,
+        "landing_page_url": "https://doi.org/10.1017/cbo9780511564277.036",
+        "pdf_url": null,
+        "source": {
+          "id": "https://openalex.org/S4306462995",
+          "display_name": "Cambridge University Press eBooks",
+          "issn_l": null,
+          "issn": null,
+          "is_oa": false,
+          "is_in_doaj": false,
+          "is_core": false,
+          "listed_in": [],
+          "host_organization": "https://openalex.org/P4310311721",
+          "host_organization_name": "Cambridge University Press",
+          "host_organization_lineage": [
+            "https://openalex.org/P4310311721",
+            "https://openalex.org/P4310311702"
+          ],
+          "host_organization_lineage_names": [
+            "Cambridge University Press",
+            "University of Cambridge"
+          ],
+          "type": "ebook platform"
+        },
+        "license": null,
+        "license_id": null,
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "Introduction to Physical Mathematics",
+        "raw_type": "book-chapter"
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5107809487",
+            "display_name": "Philip G. Harper",
+            "orcid": null,
+            "observed_orcids": []
+          },
+          "institutions": [],
+          "countries": [],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "P.G. Harper",
+          "raw_affiliation_strings": [],
+          "raw_orcid": null,
+          "affiliations": []
+        },
+        {
+          "author_position": "last",
+          "author": {
+            "id": "https://openalex.org/A5086101101",
+            "display_name": "Denis L. Weaire",
+            "orcid": null,
+            "observed_orcids": []
+          },
+          "institutions": [],
+          "countries": [],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "D. L. Weaire",
+          "raw_affiliation_strings": [],
+          "raw_orcid": null,
+          "affiliations": []
+        }
+      ],
+      "ids": {
+        "openalex": "https://openalex.org/W2493214691",
+        "doi": "https://doi.org/10.1017/cbo9780511564277.036",
+        "mag": "2493214691"
+      },
+      "abstract_inverted_index": null
+    },
+    {
+      "id": "https://openalex.org/W2145737093",
+      "doi": "https://doi.org/10.1029/jz072i024p06155",
+      "display_name": "Horizontal transport in a rotating basin of parabolic depth profile",
+      "publication_year": 1967,
+      "cited_by_count": 26,
+      "primary_location": {
+        "id": "doi:10.1029/jz072i024p06155",
+        "doi": "https://doi.org/10.1029/jz072i024p06155",
+        "is_oa": false,
+        "landing_page_url": "https://doi.org/10.1029/jz072i024p06155",
+        "pdf_url": null,
+        "source": {
+          "id": "https://openalex.org/S207178839",
+          "display_name": "Journal of Geophysical Research Atmospheres",
+          "issn_l": "0148-0227",
+          "issn": [
+            "0148-0227",
+            "2156-2202",
+            "2169-897X",
+            "2169-8996"
+          ],
+          "is_oa": false,
+          "is_in_doaj": false,
+          "is_core": true,
+          "listed_in": [
+            "anvur-scientific",
+            "cwts-core",
+            "dongbi-b",
+            "jufo-2",
+            "ki-jl-1",
+            "norway-2",
+            "poland-100",
+            "poland-140",
+            "russia-white-list-1",
+            "vabb-shw"
+          ],
+          "host_organization": "https://openalex.org/P4310315809",
+          "host_organization_name": "American Geophysical Union",
+          "host_organization_lineage": [
+            "https://openalex.org/P4310315809"
+          ],
+          "host_organization_lineage_names": [
+            "American Geophysical Union"
+          ],
+          "type": "journal"
+        },
+        "license": null,
+        "license_id": null,
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "Journal of Geophysical Research",
+        "raw_type": "journal-article"
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5055673061",
+            "display_name": "Gene E. Birchfield",
+            "orcid": null,
+            "observed_orcids": []
+          },
+          "institutions": [],
+          "countries": [],
+          "is_corresponding": true,
+          "contributor_roles": [],
+          "raw_author_name": "G. E. Birchfield",
+          "raw_affiliation_strings": [],
+          "raw_orcid": null,
+          "affiliations": []
+        }
+      ],
+      "ids": {
+        "openalex": "https://openalex.org/W2145737093",
+        "doi": "https://doi.org/10.1029/jz072i024p06155",
+        "mag": "2145737093"
+      },
+      "abstract_inverted_index": {
+        "Horizontal": [
+          0
+        ],
+        "transports": [
+          1
+        ],
+        "in": [
+          2,
+          35,
+          46,
+          81,
+          97
+        ],
+        "a": [
+          3,
+          16,
+          43,
+          50,
+          59,
+          65,
+          72,
+          77,
+          91
+        ],
+        "rotating": [
+          4
+        ],
+        "parabolic": [
+          5
+        ],
+        "basin": [
+          6
+        ],
+        "are": [
+          7
+        ],
+        "found": [
+          8
+        ],
+        "for": [
+          9,
+          71
+        ],
+        "three": [
+          10
+        ],
+        "elementary": [
+          11
+        ],
+        "steady": [
+          12
+        ],
+        "stress": [
+          13,
+          51,
+          73,
+          110
+        ],
+        "fields.": [
+          14
+        ],
+        "For": [
+          15,
+          49,
+          90
+        ],
+        "uniform": [
+          17,
+          109
+        ],
+        "stress,": [
+          18,
+          41,
+          94
+        ],
+        "the": [
+          19,
+          28,
+          36,
+          39,
+          47,
+          55,
+          69,
+          82,
+          95,
+          98,
+          103,
+          108
+        ],
+        "circulation": [
+          20
+        ],
+        "consists": [
+          21
+        ],
+        "of": [
+          22,
+          38
+        ],
+        "two": [
+          23
+        ],
+        "vortices": [
+          24
+        ],
+        "so": [
+          25
+        ],
+        "arranged": [
+          26
+        ],
+        "that": [
+          27
+        ],
+        "inshore": [
+          29
+        ],
+        "transport": [
+          30,
+          57,
+          96
+        ],
+        "is": [
+          31,
+          58,
+          100
+        ],
+        "more": [
+          32
+        ],
+        "or": [
+          33
+        ],
+        "less": [
+          34
+        ],
+        "direction": [
+          37
+        ],
+        "surface": [
+          40,
+          93
+        ],
+        "with": [
+          42,
+          52,
+          63,
+          74,
+          84
+        ],
+        "return": [
+          44
+        ],
+        "flow": [
+          45
+        ],
+        "interior.": [
+          48
+        ],
+        "constant": [
+          53,
+          75
+        ],
+        "curl,": [
+          54
+        ],
+        "interior": [
+          56,
+          99
+        ],
+        "large": [
+          60
+        ],
+        "symmetric": [
+          61
+        ],
+        "vortex,": [
+          62
+        ],
+        "possibly": [
+          64
+        ],
+        "weak": [
+          66,
+          78,
+          85
+        ],
+        "countercurrent": [
+          67
+        ],
+        "near": [
+          68,
+          88,
+          106
+        ],
+        "shore;": [
+          70
+        ],
+        "divergence,": [
+          76
+        ],
+        "vortex": [
+          79
+        ],
+        "occurs": [
+          80
+        ],
+        "interior,": [
+          83
+        ],
+        "countercurrents": [
+          86
+        ],
+        "occurring": [
+          87
+        ],
+        "shore.": [
+          89
+        ],
+        "combined": [
+          92
+        ],
+        "dominated": [
+          101
+        ],
+        "by": [
+          102
+        ],
+        "curl": [
+          104
+        ],
+        "component;": [
+          105
+        ],
+        "shore": [
+          107
+        ],
+        "component": [
+          111
+        ],
+        "may": [
+          112
+        ],
+        "be": [
+          113
+        ],
+        "equally": [
+          114
+        ],
+        "important.": [
+          115
+        ]
+      }
+    },
+    {
+      "id": "https://openalex.org/W104742133",
+      "doi": "https://doi.org/10.1007/978-0-387-09504-2_14",
+      "display_name": "Line Integral and Curl",
+      "publication_year": 2008,
+      "cited_by_count": 0,
+      "primary_location": {
+        "id": "doi:10.1007/978-0-387-09504-2_14",
+        "doi": "https://doi.org/10.1007/978-0-387-09504-2_14",
+        "is_oa": false,
+        "landing_page_url": "https://doi.org/10.1007/978-0-387-09504-2_14",
+        "pdf_url": null,
+        "source": {
+          "id": "https://openalex.org/S4306463937",
+          "display_name": "Springer eBooks",
+          "issn_l": null,
+          "issn": null,
+          "is_oa": false,
+          "is_in_doaj": false,
+          "is_core": false,
+          "listed_in": [],
+          "host_organization": "https://openalex.org/P4310319965",
+          "host_organization_name": "Springer Nature",
+          "host_organization_lineage": [
+            "https://openalex.org/P4310319965"
+          ],
+          "host_organization_lineage_names": [
+            "Springer Nature"
+          ],
+          "type": "ebook platform"
+        },
+        "license": null,
+        "license_id": null,
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "Mathematical Methods",
+        "raw_type": "book-chapter"
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5065648859",
+            "display_name": "Sadri Hassani",
+            "orcid": null,
+            "observed_orcids": []
+          },
+          "institutions": [
+            {
+              "id": "https://openalex.org/I47301684",
+              "display_name": "Illinois State University",
+              "ror": "https://ror.org/050kcr883",
+              "country_code": "US",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I47301684"
+              ]
+            }
+          ],
+          "countries": [
+            "US"
+          ],
+          "is_corresponding": true,
+          "contributor_roles": [],
+          "raw_author_name": "Sadri Hassani",
+          "raw_affiliation_strings": [
+            "IIlinois State University, Normal, USA"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "IIlinois State University, Normal, USA",
+              "institution_ids": [
+                "https://openalex.org/I47301684"
+              ]
+            }
+          ]
+        }
+      ],
+      "ids": {
+        "openalex": "https://openalex.org/W104742133",
+        "doi": "https://doi.org/10.1007/978-0-387-09504-2_14",
+        "mag": "104742133"
+      },
+      "abstract_inverted_index": null
+    },
+    {
+      "id": "https://openalex.org/W574949706",
+      "doi": null,
+      "display_name": "Line integrals and curl",
+      "publication_year": 1982,
+      "cited_by_count": 0,
+      "primary_location": {
+        "id": "mag:574949706",
+        "doi": null,
+        "is_oa": false,
+        "landing_page_url": "http://ci.nii.ac.jp/ncid/BA22660572",
+        "pdf_url": null,
+        "source": {
+          "id": "https://openalex.org/S4306471295",
+          "display_name": "GEMCO eBooks",
+          "issn_l": null,
+          "issn": null,
+          "is_oa": false,
+          "is_in_doaj": false,
+          "is_core": false,
+          "listed_in": [],
+          "host_organization": null,
+          "host_organization_name": null,
+          "host_organization_lineage": [],
+          "host_organization_lineage_names": [],
+          "type": "ebook platform"
+        },
+        "license": null,
+        "license_id": null,
+        "version": null,
+        "is_accepted": false,
+        "is_published": false,
+        "raw_source_name": "GEMCO eBooks",
+        "raw_type": null
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5006991049",
+            "display_name": "Glqn Thomas",
+            "orcid": null,
+            "observed_orcids": []
+          },
+          "institutions": [],
+          "countries": [],
+          "is_corresponding": true,
+          "contributor_roles": [],
+          "raw_author_name": "Glqn Thomas",
+          "raw_affiliation_strings": [],
+          "raw_orcid": null,
+          "affiliations": []
+        }
+      ],
+      "ids": {
+        "openalex": "https://openalex.org/W574949706",
+        "mag": "574949706"
+      },
+      "abstract_inverted_index": null
+    },
+    {
+      "id": "https://openalex.org/W4416844501",
+      "doi": "https://doi.org/10.1142/9789819811519_0011",
+      "display_name": "Fields, Fluids, Line Integrals, and Curl",
+      "publication_year": 2025,
+      "cited_by_count": 0,
+      "primary_location": {
+        "id": "doi:10.1142/9789819811519_0011",
+        "doi": "https://doi.org/10.1142/9789819811519_0011",
+        "is_oa": false,
+        "landing_page_url": "https://doi.org/10.1142/9789819811519_0011",
+        "pdf_url": null,
+        "source": {
+          "id": "https://openalex.org/S4306464320",
+          "display_name": "WORLD SCIENTIFIC eBooks",
+          "issn_l": null,
+          "issn": null,
+          "is_oa": false,
+          "is_in_doaj": false,
+          "is_core": false,
+          "listed_in": [],
+          "host_organization": "https://openalex.org/P4310319815",
+          "host_organization_name": "World Scientific",
+          "host_organization_lineage": [
+            "https://openalex.org/P4310319815"
+          ],
+          "host_organization_lineage_names": [
+            "World Scientific"
+          ],
+          "type": "ebook platform"
+        },
+        "license": null,
+        "license_id": null,
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "A Problem-Based Introduction to Special and General Relativity",
+        "raw_type": "book-chapter"
+      },
+      "authorships": [],
+      "ids": {
+        "openalex": "https://openalex.org/W4416844501",
+        "doi": "https://doi.org/10.1142/9789819811519_0011"
+      },
+      "abstract_inverted_index": null
+    },
+    {
+      "id": "https://openalex.org/W2078835239",
+      "doi": "https://doi.org/10.4028/www.scientific.net/amr.971-973.353",
+      "display_name": "An Investigation on the Lift Mechanism of Flapping-Wing Air Vehicle",
+      "publication_year": 2014,
+      "cited_by_count": 2,
+      "primary_location": {
+        "id": "doi:10.4028/www.scientific.net/amr.971-973.353",
+        "doi": "https://doi.org/10.4028/www.scientific.net/amr.971-973.353",
+        "is_oa": false,
+        "landing_page_url": "https://doi.org/10.4028/www.scientific.net/amr.971-973.353",
+        "pdf_url": null,
+        "source": {
+          "id": "https://openalex.org/S67425620",
+          "display_name": "Advanced materials research",
+          "issn_l": "1022-6680",
+          "issn": [
+            "1022-6680",
+            "1662-8985"
+          ],
+          "is_oa": false,
+          "is_in_doaj": false,
+          "is_core": true,
+          "listed_in": [
+            "cwts-core",
+            "jufo-1",
+            "norway-1"
+          ],
+          "host_organization": "https://openalex.org/P4310317839",
+          "host_organization_name": "Trans Tech Publications",
+          "host_organization_lineage": [
+            "https://openalex.org/P4310317839"
+          ],
+          "host_organization_lineage_names": [
+            "Trans Tech Publications"
+          ],
+          "type": "journal"
+        },
+        "license": null,
+        "license_id": null,
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "Advanced Materials Research",
+        "raw_type": "journal-article"
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5022735755",
+            "display_name": "Feng Bao",
+            "orcid": "https://orcid.org/0000-0002-5721-9551",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-5721-9551"
+            ]
+          },
+          "institutions": [
+            {
+              "id": "https://openalex.org/I191208505",
+              "display_name": "Xiamen University",
+              "ror": "https://ror.org/00mcjh785",
+              "country_code": "CN",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I191208505"
+              ]
+            }
+          ],
+          "countries": [
+            "CN"
+          ],
+          "is_corresponding": true,
+          "contributor_roles": [],
+          "raw_author_name": "Feng Bao",
+          "raw_affiliation_strings": [
+            "Xiamen University"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Xiamen University",
+              "institution_ids": [
+                "https://openalex.org/I191208505"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5055977841",
+            "display_name": "Jin Wen Yang",
+            "orcid": null,
+            "observed_orcids": []
+          },
+          "institutions": [
+            {
+              "id": "https://openalex.org/I191208505",
+              "display_name": "Xiamen University",
+              "ror": "https://ror.org/00mcjh785",
+              "country_code": "CN",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I191208505"
+              ]
+            }
+          ],
+          "countries": [
+            "CN"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Jin Wen Yang",
+          "raw_affiliation_strings": [
+            "Xiamen University"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Xiamen University",
+              "institution_ids": [
+                "https://openalex.org/I191208505"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5103282030",
+            "display_name": "Qi Yang",
+            "orcid": "https://orcid.org/0000-0002-5042-4069",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-5042-4069"
+            ]
+          },
+          "institutions": [
+            {
+              "id": "https://openalex.org/I191208505",
+              "display_name": "Xiamen University",
+              "ror": "https://ror.org/00mcjh785",
+              "country_code": "CN",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I191208505"
+              ]
+            }
+          ],
+          "countries": [
+            "CN"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Qi Yang",
+          "raw_affiliation_strings": [
+            "Xiamen University"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Xiamen University",
+              "institution_ids": [
+                "https://openalex.org/I191208505"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "last",
+          "author": {
+            "id": null,
+            "display_name": "Xiang Xiang Fu",
+            "orcid": null,
+            "observed_orcids": []
+          },
+          "institutions": [
+            {
+              "id": "https://openalex.org/I191208505",
+              "display_name": "Xiamen University",
+              "ror": "https://ror.org/00mcjh785",
+              "country_code": "CN",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I191208505"
+              ]
+            }
+          ],
+          "countries": [
+            "CN"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Xiang Xiang Fu",
+          "raw_affiliation_strings": [
+            "Xiamen University"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Xiamen University",
+              "institution_ids": [
+                "https://openalex.org/I191208505"
+              ]
+            }
+          ]
+        }
+      ],
+      "ids": {
+        "openalex": "https://openalex.org/W2078835239",
+        "doi": "https://doi.org/10.4028/www.scientific.net/amr.971-973.353",
+        "mag": "2078835239"
+      },
+      "abstract_inverted_index": {
+        "This": [
+          0
+        ],
+        "paper": [
+          1
+        ],
+        "deals": [
+          2
+        ],
+        "with": [
+          3,
+          15,
+          130
+        ],
+        "the": [
+          4,
+          19,
+          39,
+          47,
+          55,
+          69,
+          87,
+          92,
+          102,
+          115,
+          120,
+          131,
+          135
+        ],
+        "aerodynamical": [
+          5
+        ],
+        "problems": [
+          6
+        ],
+        "of": [
+          7,
+          23,
+          57,
+          60,
+          83,
+          89,
+          94,
+          98,
+          105,
+          112,
+          125,
+          133,
+          137
+        ],
+        "rigid": [
+          8,
+          48
+        ],
+        "flapping": [
+          9,
+          49,
+          90,
+          106,
+          113,
+          141,
+          143
+        ],
+        "wing": [
+          10,
+          50
+        ],
+        "at": [
+          11
+        ],
+        "low": [
+          12
+        ],
+        "Reynolds": [
+          13
+        ],
+        "numbers": [
+          14
+        ],
+        "emphasis": [
+          16
+        ],
+        "on": [
+          17
+        ],
+        "investigating": [
+          18
+        ],
+        "lift": [
+          20,
+          40,
+          53,
+          121
+        ],
+        "generation": [
+          21,
+          41,
+          104
+        ],
+        "mechanism": [
+          22
+        ],
+        "simplified": [
+          24
+        ],
+        "ornithopter.": [
+          25
+        ],
+        "Theoretical": [
+          26
+        ],
+        "analysis": [
+          27
+        ],
+        "and": [
+          28,
+          37,
+          78
+        ],
+        "Particle": [
+          29
+        ],
+        "Image": [
+          30
+        ],
+        "Velocimetry": [
+          31
+        ],
+        "(PIV)": [
+          32
+        ],
+        "were": [
+          33,
+          74
+        ],
+        "conducted": [
+          34
+        ],
+        "to": [
+          35,
+          119
+        ],
+        "analyze": [
+          36
+        ],
+        "verify": [
+          38
+        ],
+        "conditions.": [
+          42
+        ],
+        "The": [
+          43,
+          81,
+          96,
+          123
+        ],
+        "results": [
+          44
+        ],
+        "revealed": [
+          45
+        ],
+        "that": [
+          46,
+          86,
+          101,
+          111
+        ],
+        "will": [
+          51,
+          127
+        ],
+        "generate": [
+          52
+        ],
+        "under": [
+          54
+        ],
+        "conditions": [
+          56
+        ],
+        "both": [
+          58
+        ],
+        "angle": [
+          59,
+          132
+        ],
+        "attack\u03b1and": [
+          61
+        ],
+        "free": [
+          62,
+          138
+        ],
+        "incoming": [
+          63
+        ],
+        "flow": [
+          64
+        ],
+        "velocityvwere": [
+          65
+        ],
+        "not": [
+          66
+        ],
+        "zero.": [
+          67
+        ],
+        "With": [
+          68
+        ],
+        "wings": [
+          70
+        ],
+        "flapped": [
+          71
+        ],
+        "periodically,": [
+          72
+        ],
+        "there": [
+          73
+        ],
+        "votexes": [
+          75
+        ],
+        "formed,": [
+          76
+        ],
+        "developed": [
+          77
+        ],
+        "shedding": [
+          79
+        ],
+        "alternately.": [
+          80
+        ],
+        "calculation": [
+          82
+        ],
+        "curl": [
+          84
+        ],
+        "demonstrated": [
+          85
+        ],
+        "greater": [
+          88,
+          93,
+          109
+        ],
+        "speed,": [
+          91
+        ],
+        "curl.": [
+          95
+        ],
+        "statistic": [
+          97
+        ],
+        "circulation": [
+          99,
+          103,
+          116,
+          126
+        ],
+        "suggested": [
+          100
+        ],
+        "down": [
+          107
+        ],
+        "was": [
+          108
+        ],
+        "than": [
+          110
+        ],
+        "up,": [
+          114
+        ],
+        "difference": [
+          117,
+          124
+        ],
+        "contributed": [
+          118
+        ],
+        "generation.": [
+          122
+        ],
+        "increase": [
+          128
+        ],
+        "along": [
+          129
+        ],
+        "attack\u03b1in": [
+          134
+        ],
+        "circumstances": [
+          136
+        ],
+        "stream": [
+          139
+        ],
+        "velocityvand": [
+          140
+        ],
+        "speed\u03c0and": [
+          142
+        ],
+        "amplitude\u03a6matched": [
+          144
+        ],
+        "well.": [
+          145
+        ]
+      }
+    },
+    {
+      "id": "https://openalex.org/W2768894758",
+      "doi": "https://doi.org/10.1016/b978-1-4831-6785-5.50011-1",
+      "display_name": "VECTOR FIELD THEORY (2)",
+      "publication_year": 1966,
+      "cited_by_count": 0,
+      "primary_location": {
+        "id": "doi:10.1016/b978-1-4831-6785-5.50011-1",
+        "doi": "https://doi.org/10.1016/b978-1-4831-6785-5.50011-1",
+        "is_oa": false,
+        "landing_page_url": "https://doi.org/10.1016/b978-1-4831-6785-5.50011-1",
+        "pdf_url": null,
+        "source": {
+          "id": "https://openalex.org/S4306463230",
+          "display_name": "Elsevier eBooks",
+          "issn_l": null,
+          "issn": null,
+          "is_oa": false,
+          "is_in_doaj": false,
+          "is_core": false,
+          "listed_in": [],
+          "host_organization": "https://openalex.org/P4310320990",
+          "host_organization_name": "Elsevier BV",
+          "host_organization_lineage": [
+            "https://openalex.org/P4310320990"
+          ],
+          "host_organization_lineage_names": [
+            "Elsevier BV"
+          ],
+          "type": "ebook platform"
+        },
+        "license": null,
+        "license_id": null,
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "Advanced Calculus and Vector Field Theory",
+        "raw_type": "book-chapter"
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5088590748",
+            "display_name": "Kathleen M. Urwin",
+            "orcid": null,
+            "observed_orcids": []
+          },
+          "institutions": [],
+          "countries": [],
+          "is_corresponding": true,
+          "contributor_roles": [],
+          "raw_author_name": "KATHLEEN M. URWIN",
+          "raw_affiliation_strings": [
+            "Department of Mathematics, Battersea College of Technology"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Department of Mathematics, Battersea College of Technology",
+              "institution_ids": []
+            }
+          ]
+        }
+      ],
+      "ids": {
+        "openalex": "https://openalex.org/W2768894758",
+        "doi": "https://doi.org/10.1016/b978-1-4831-6785-5.50011-1",
+        "mag": "2768894758"
+      },
+      "abstract_inverted_index": null
+    },
+    {
+      "id": "https://openalex.org/W4247365568",
+      "doi": "https://doi.org/10.1142/9789811222573_0003",
+      "display_name": "CIRCULATION AND GREEN\u2019S THEOREM",
+      "publication_year": 2020,
+      "cited_by_count": 0,
+      "primary_location": {
+        "id": "doi:10.1142/9789811222573_0003",
+        "doi": "https://doi.org/10.1142/9789811222573_0003",
+        "is_oa": false,
+        "landing_page_url": "https://doi.org/10.1142/9789811222573_0003",
+        "pdf_url": null,
+        "source": {
+          "id": "https://openalex.org/S4306464320",
+          "display_name": "WORLD SCIENTIFIC eBooks",
+          "issn_l": null,
+          "issn": null,
+          "is_oa": false,
+          "is_in_doaj": false,
+          "is_core": false,
+          "listed_in": [],
+          "host_organization": "https://openalex.org/P4310319815",
+          "host_organization_name": "World Scientific",
+          "host_organization_lineage": [
+            "https://openalex.org/P4310319815"
+          ],
+          "host_organization_lineage_names": [
+            "World Scientific"
+          ],
+          "type": "ebook platform"
+        },
+        "license": null,
+        "license_id": null,
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "Basic Insights in Vector Calculus",
+        "raw_type": "book-chapter"
+      },
+      "authorships": [],
+      "ids": {
+        "openalex": "https://openalex.org/W4247365568",
+        "doi": "https://doi.org/10.1142/9789811222573_0003"
+      },
+      "abstract_inverted_index": null
+    },
+    {
+      "id": "https://openalex.org/W3022904051",
+      "doi": "https://doi.org/10.1016/b978-0-12-386911-1.00002-1",
+      "display_name": "Vector Calculus",
+      "publication_year": 2012,
+      "cited_by_count": 0,
+      "primary_location": {
+        "id": "doi:10.1016/b978-0-12-386911-1.00002-1",
+        "doi": "https://doi.org/10.1016/b978-0-12-386911-1.00002-1",
+        "is_oa": false,
+        "landing_page_url": "https://doi.org/10.1016/b978-0-12-386911-1.00002-1",
+        "pdf_url": null,
+        "source": {
+          "id": "https://openalex.org/S4306463230",
+          "display_name": "Elsevier eBooks",
+          "issn_l": null,
+          "issn": null,
+          "is_oa": false,
+          "is_in_doaj": false,
+          "is_core": false,
+          "listed_in": [],
+          "host_organization": "https://openalex.org/P4310320990",
+          "host_organization_name": "Elsevier BV",
+          "host_organization_lineage": [
+            "https://openalex.org/P4310320990"
+          ],
+          "host_organization_lineage_names": [
+            "Elsevier BV"
+          ],
+          "type": "ebook platform"
+        },
+        "license": null,
+        "license_id": null,
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "Mathematical Physics with Partial Differential Equations",
+        "raw_type": "book-chapter"
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5067642375",
+            "display_name": "James R. Kirkwood",
+            "orcid": null,
+            "observed_orcids": []
+          },
+          "institutions": [
+            {
+              "id": "https://openalex.org/I2125089",
+              "display_name": "Sweet Briar College",
+              "ror": "https://ror.org/05e3rkh95",
+              "country_code": "US",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I2125089"
+              ]
+            }
+          ],
+          "countries": [
+            "US"
+          ],
+          "is_corresponding": true,
+          "contributor_roles": [],
+          "raw_author_name": "James R. Kirkwood",
+          "raw_affiliation_strings": [
+            "Sweet Briar College"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Sweet Briar College",
+              "institution_ids": [
+                "https://openalex.org/I2125089"
+              ]
+            }
+          ]
+        }
+      ],
+      "ids": {
+        "openalex": "https://openalex.org/W3022904051",
+        "doi": "https://doi.org/10.1016/b978-0-12-386911-1.00002-1",
+        "mag": "3022904051"
+      },
+      "abstract_inverted_index": null
+    },
+    {
+      "id": "https://openalex.org/W4246306098",
+      "doi": "https://doi.org/10.1016/b978-0-12-814759-7.00002-8",
+      "display_name": "Vector Calculus",
+      "publication_year": 2018,
+      "cited_by_count": 0,
+      "primary_location": {
+        "id": "doi:10.1016/b978-0-12-814759-7.00002-8",
+        "doi": "https://doi.org/10.1016/b978-0-12-814759-7.00002-8",
+        "is_oa": false,
+        "landing_page_url": "https://doi.org/10.1016/b978-0-12-814759-7.00002-8",
+        "pdf_url": null,
+        "source": {
+          "id": "https://openalex.org/S4306463230",
+          "display_name": "Elsevier eBooks",
+          "issn_l": null,
+          "issn": null,
+          "is_oa": false,
+          "is_in_doaj": false,
+          "is_core": false,
+          "listed_in": [],
+          "host_organization": "https://openalex.org/P4310320990",
+          "host_organization_name": "Elsevier BV",
+          "host_organization_lineage": [
+            "https://openalex.org/P4310320990"
+          ],
+          "host_organization_lineage_names": [
+            "Elsevier BV"
+          ],
+          "type": "ebook platform"
+        },
+        "license": null,
+        "license_id": null,
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "Mathematical Physics with Partial Differential Equations",
+        "raw_type": "book-chapter"
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": null,
+            "display_name": "James Kirkwood",
+            "orcid": null,
+            "observed_orcids": []
+          },
+          "institutions": [
+            {
+              "id": "https://openalex.org/I2125089",
+              "display_name": "Sweet Briar College",
+              "ror": "https://ror.org/05e3rkh95",
+              "country_code": "US",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I2125089"
+              ]
+            }
+          ],
+          "countries": [
+            "US"
+          ],
+          "is_corresponding": true,
+          "contributor_roles": [],
+          "raw_author_name": "James Kirkwood",
+          "raw_affiliation_strings": [
+            "Professor of Mathematical Sciences, Sweet Briar College, Sweet Briar, VA, USA"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Professor of Mathematical Sciences, Sweet Briar College, Sweet Briar, VA, USA",
+              "institution_ids": [
+                "https://openalex.org/I2125089"
+              ]
+            }
+          ]
+        }
+      ],
+      "ids": {
+        "openalex": "https://openalex.org/W4246306098",
+        "doi": "https://doi.org/10.1016/b978-0-12-814759-7.00002-8"
+      },
+      "abstract_inverted_index": null
+    },
+    {
+      "id": "https://openalex.org/W2523791424",
+      "doi": null,
+      "display_name": "Rotationnel d'un champ vectoriel - Circulation et rotationnel 3",
+      "publication_year": 2016,
+      "cited_by_count": 0,
+      "primary_location": {
+        "id": "mag:2523791424",
+        "doi": null,
+        "is_oa": false,
+        "landing_page_url": "https://unspod.unice.fr/video/4203-rotationnel-dun-champ-vectoriel-circulation-et-rotationnel-3/",
+        "pdf_url": null,
+        "source": null,
+        "license": null,
+        "license_id": null,
+        "version": null,
+        "is_accepted": false,
+        "is_published": false,
+        "raw_source_name": null,
+        "raw_type": null
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5084468241",
+            "display_name": "Iannis Aliferis",
+            "orcid": "https://orcid.org/0000-0001-9017-7587",
+            "observed_orcids": [
+              "https://orcid.org/0000-0001-9017-7587"
+            ]
+          },
+          "institutions": [],
+          "countries": [],
+          "is_corresponding": true,
+          "contributor_roles": [],
+          "raw_author_name": "Iannis Aliferis",
+          "raw_affiliation_strings": [],
+          "raw_orcid": null,
+          "affiliations": []
+        }
+      ],
+      "ids": {
+        "openalex": "https://openalex.org/W2523791424",
+        "mag": "2523791424"
+      },
+      "abstract_inverted_index": {
+        "Capsule": [
+          0
+        ],
+        "Circulation": [
+          1
+        ],
+        "et": [
+          2
+        ],
+        "rotationnel,": [
+          3
+        ],
+        "rotationnel": [
+          4
+        ],
+        "d'un": [
+          5
+        ],
+        "champ": [
+          6
+        ],
+        "vectoriel.": [
+          7
+        ],
+        "Cours": [
+          8
+        ],
+        "de": [
+          9
+        ],
+        "Iannis": [
+          10
+        ],
+        "Aliferis,": [
+          11
+        ],
+        "Polytech": [
+          12
+        ],
+        "Nice.": [
+          13
+        ]
+      }
+    },
+    {
+      "id": "https://openalex.org/W7166550499",
+      "doi": "https://doi.org/10.1007/978-3-032-22896-3_6",
+      "display_name": "Stokes\u2019 Theorem",
+      "publication_year": 2026,
+      "cited_by_count": 0,
+      "primary_location": {
+        "id": "doi:10.1007/978-3-032-22896-3_6",
+        "doi": "https://doi.org/10.1007/978-3-032-22896-3_6",
+        "is_oa": false,
+        "landing_page_url": "https://doi.org/10.1007/978-3-032-22896-3_6",
+        "pdf_url": null,
+        "source": {
+          "id": "https://openalex.org/S4306463937",
+          "display_name": "Springer eBooks",
+          "issn_l": null,
+          "issn": null,
+          "is_oa": false,
+          "is_in_doaj": false,
+          "is_core": false,
+          "listed_in": [],
+          "host_organization": "https://openalex.org/P4310319965",
+          "host_organization_name": "Springer Nature",
+          "host_organization_lineage": [
+            "https://openalex.org/P4310319965"
+          ],
+          "host_organization_lineage_names": [
+            "Springer Nature"
+          ],
+          "type": "ebook platform"
+        },
+        "license": null,
+        "license_id": null,
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "A Problem-Solving Approach to Multi-variable Calculus",
+        "raw_type": "book-chapter"
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5015129861",
+            "display_name": "Farzin Asadi",
+            "orcid": "https://orcid.org/0000-0002-5928-0807",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-5928-0807"
+            ]
+          },
+          "institutions": [
+            {
+              "id": "https://openalex.org/I4210155103",
+              "display_name": "Ostim Technical University",
+              "ror": "https://ror.org/049xhb141",
+              "country_code": "TR",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I4210155103"
+              ]
+            }
+          ],
+          "countries": [
+            "TR"
+          ],
+          "is_corresponding": true,
+          "contributor_roles": [],
+          "raw_author_name": "Farzin Asadi",
+          "raw_affiliation_strings": [
+            "Department of Computer Engineering, OSTIM Technical University, Ankara, T\u00fcrkiye"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Department of Computer Engineering, OSTIM Technical University, Ankara, T\u00fcrkiye",
+              "institution_ids": [
+                "https://openalex.org/I4210155103"
+              ]
+            }
+          ]
+        }
+      ],
+      "ids": {
+        "openalex": "https://openalex.org/W7166550499",
+        "doi": "https://doi.org/10.1007/978-3-032-22896-3_6"
+      },
+      "abstract_inverted_index": null
+    },
+    {
+      "id": "https://openalex.org/W3211746655",
+      "doi": "https://doi.org/10.18127/j00338486-202107-17",
+      "display_name": "Vector fields created by Fourier transform of video signals",
+      "publication_year": 2021,
+      "cited_by_count": 0,
+      "primary_location": {
+        "id": "doi:10.18127/j00338486-202107-17",
+        "doi": "https://doi.org/10.18127/j00338486-202107-17",
+        "is_oa": false,
+        "landing_page_url": "https://doi.org/10.18127/j00338486-202107-17",
+        "pdf_url": null,
+        "source": {
+          "id": "https://openalex.org/S4210197785",
+          "display_name": "Radioengineering",
+          "issn_l": "0033-8486",
+          "issn": [
+            "0033-8486"
+          ],
+          "is_oa": false,
+          "is_in_doaj": false,
+          "is_core": false,
+          "listed_in": [
+            "russia-white-list-1"
+          ],
+          "host_organization": null,
+          "host_organization_name": null,
+          "host_organization_lineage": [],
+          "host_organization_lineage_names": [],
+          "type": "journal"
+        },
+        "license": null,
+        "license_id": null,
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "Radioengineering",
+        "raw_type": "journal-article"
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": null,
+            "display_name": "A.V. Bogoslovsky",
+            "orcid": null,
+            "observed_orcids": []
+          },
+          "institutions": [],
+          "countries": [],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "A.V. Bogoslovsky",
+          "raw_affiliation_strings": [],
+          "raw_orcid": null,
+          "affiliations": []
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5009824494",
+            "display_name": "Vladimir A. Sukharev",
+            "orcid": null,
+            "observed_orcids": []
+          },
+          "institutions": [],
+          "countries": [],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "V.A. Sukharev",
+          "raw_affiliation_strings": [],
+          "raw_orcid": null,
+          "affiliations": []
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5068351740",
+            "display_name": "I.V. Zhigulina",
+            "orcid": null,
+            "observed_orcids": []
+          },
+          "institutions": [],
+          "countries": [],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "I.V. Zhigulina",
+          "raw_affiliation_strings": [],
+          "raw_orcid": null,
+          "affiliations": []
+        },
+        {
+          "author_position": "last",
+          "author": {
+            "id": "https://openalex.org/A5001537495",
+            "display_name": "M.A. Pantyukhin",
+            "orcid": null,
+            "observed_orcids": []
+          },
+          "institutions": [],
+          "countries": [],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "M.A. Pantyukhin",
+          "raw_affiliation_strings": [],
+          "raw_orcid": null,
+          "affiliations": []
+        }
+      ],
+      "ids": {
+        "openalex": "https://openalex.org/W3211746655",
+        "doi": "https://doi.org/10.18127/j00338486-202107-17",
+        "mag": "3211746655"
+      },
+      "abstract_inverted_index": {
+        "The": [
+          0,
+          12
+        ],
+        "power": [
+          1,
+          78
+        ],
+        "spectrum": [
+          2,
+          14,
+          25,
+          56,
+          90,
+          102
+        ],
+        "and": [
+          3,
+          91,
+          110,
+          199
+        ],
+        "autocorrelation": [
+          4
+        ],
+        "are": [
+          5
+        ],
+        "widely": [
+          6
+        ],
+        "used": [
+          7,
+          27
+        ],
+        "in": [
+          8,
+          30,
+          64
+        ],
+        "video": [
+          9,
+          32
+        ],
+        "signals": [
+          10
+        ],
+        "processing.": [
+          11
+        ],
+        "phase-frequency": [
+          13
+        ],
+        "contains": [
+          15
+        ],
+        "more": [
+          16,
+          28
+        ],
+        "information": [
+          17
+        ],
+        "than": [
+          18
+        ],
+        "the": [
+          19,
+          23,
+          31,
+          40,
+          69,
+          77,
+          85,
+          88,
+          120,
+          135,
+          140,
+          147,
+          153,
+          161,
+          173,
+          184,
+          204
+        ],
+        "amplitude": [
+          20,
+          24,
+          93
+        ],
+        "spectrum.": [
+          21,
+          54,
+          79,
+          186
+        ],
+        "However,": [
+          22
+        ],
+        "is": [
+          26,
+          36,
+          57,
+          73,
+          170,
+          175
+        ],
+        "often": [
+          29
+        ],
+        "signal": [
+          33
+        ],
+        "process.": [
+          34
+        ],
+        "It": [
+          35
+        ],
+        "possible": [
+          37
+        ],
+        "to": [
+          38,
+          46,
+          60,
+          142,
+          151,
+          172,
+          203
+        ],
+        "combine": [
+          39
+        ],
+        "advantages": [
+          41
+        ],
+        "of": [
+          42,
+          87,
+          94,
+          122,
+          132,
+          146,
+          165,
+          183,
+          192,
+          197
+        ],
+        "these": [
+          43
+        ],
+        "two": [
+          44
+        ],
+        "spectra": [
+          45,
+          124
+        ],
+        "obtain": [
+          47
+        ],
+        "a": [
+          48,
+          61,
+          129
+        ],
+        "vector": [
+          49,
+          96,
+          115,
+          149,
+          181,
+          208
+        ],
+        "function": [
+          50
+        ],
+        "such": [
+          51
+        ],
+        "as": [
+          52,
+          74,
+          76,
+          105,
+          107
+        ],
+        "phase-energy": [
+          53
+        ],
+        "This": [
+          55
+        ],
+        "sensitive": [
+          58
+        ],
+        "even": [
+          59
+        ],
+        "small": [
+          62
+        ],
+        "difference": [
+          63
+        ],
+        "pixel": [
+          65
+        ],
+        "brightness": [
+          66,
+          166,
+          198
+        ],
+        "but": [
+          67
+        ],
+        "at": [
+          68
+        ],
+        "same": [
+          70
+        ],
+        "time": [
+          71
+        ],
+        "it": [
+          72,
+          112
+        ],
+        "stable": [
+          75
+        ],
+        "In": [
+          80
+        ],
+        "this": [
+          81
+        ],
+        "paper,": [
+          82
+        ],
+        "we": [
+          83,
+          188
+        ],
+        "explored": [
+          84,
+          179
+        ],
+        "properties": [
+          86
+        ],
+        "phase-power": [
+          89,
+          101,
+          123,
+          148,
+          185
+        ],
+        "related": [
+          92
+        ],
+        "partials": [
+          95
+        ],
+        "field.": [
+          97,
+          116
+        ],
+        "We": [
+          98,
+          117,
+          138,
+          158,
+          178
+        ],
+        "showed": [
+          99,
+          139
+        ],
+        "that": [
+          100,
+          125,
+          160
+        ],
+        "has": [
+          103
+        ],
+        "conservative": [
+          104
+        ],
+        "well": [
+          106
+        ],
+        "solenoidal": [
+          108,
+          144
+        ],
+        "components": [
+          109,
+          121,
+          210
+        ],
+        "so": [
+          111
+        ],
+        "creates": [
+          113
+        ],
+        "curl\u2019s": [
+          114
+        ],
+        "also": [
+          118
+        ],
+        "found": [
+          119
+        ],
+        "contain": [
+          126
+        ],
+        "pixels": [
+          127,
+          193
+        ],
+        "with": [
+          128,
+          194
+        ],
+        "different": [
+          130,
+          195
+        ],
+        "degree": [
+          131,
+          196
+        ],
+        "contrast": [
+          133
+        ],
+        "on": [
+          134,
+          207
+        ],
+        "uniform": [
+          136
+        ],
+        "background.": [
+          137
+        ],
+        "possibility": [
+          141
+        ],
+        "use": [
+          143
+        ],
+        "component": [
+          145
+        ],
+        "field": [
+          150,
+          156,
+          182
+        ],
+        "find": [
+          152
+        ],
+        "circulation": [
+          154,
+          162
+        ],
+        "(i.e.": [
+          155
+        ],
+        "work).": [
+          157
+        ],
+        "concluded": [
+          159
+        ],
+        "along": [
+          163
+        ],
+        "any": [
+          164
+        ],
+        "contour": [
+          167
+        ],
+        "constants,": [
+          168
+        ],
+        "which": [
+          169
+        ],
+        "symmetrical": [
+          171
+        ],
+        "origin,": [
+          174
+        ],
+        "equal": [
+          176
+        ],
+        "zero.": [
+          177
+        ],
+        "two-dimensional": [
+          180
+        ],
+        "Finally,": [
+          187
+        ],
+        "determined": [
+          189
+        ],
+        "an": [
+          190
+        ],
+        "effect": [
+          191
+        ],
+        "their": [
+          200
+        ],
+        "relative": [
+          201
+        ],
+        "position": [
+          202
+        ],
+        "image\u2019s": [
+          205
+        ],
+        "edges": [
+          206
+        ],
+        "field\u2019s": [
+          209
+        ],
+        "formation.": [
+          211
+        ]
+      }
+    },
+    {
+      "id": "https://openalex.org/W123989443",
+      "doi": "https://doi.org/10.7326/0003-4819-75-4-653_1",
+      "display_name": "Respiration and Circulation.",
+      "publication_year": 1971,
+      "cited_by_count": 474,
+      "primary_location": {
+        "id": "doi:10.7326/0003-4819-75-4-653_1",
+        "doi": "https://doi.org/10.7326/0003-4819-75-4-653_1",
+        "is_oa": false,
+        "landing_page_url": "https://doi.org/10.7326/0003-4819-75-4-653_1",
+        "pdf_url": null,
+        "source": {
+          "id": "https://openalex.org/S119722071",
+          "display_name": "Annals of Internal Medicine",
+          "issn_l": "0003-4819",
+          "issn": [
+            "0003-4819",
+            "1539-3704"
+          ],
+          "is_oa": false,
+          "is_in_doaj": false,
+          "is_core": true,
+          "listed_in": [
+            "anvur-scientific",
+            "cwts-core",
+            "dongbi-a",
+            "doyens",
+            "jufo-3",
+            "ki-jl-3",
+            "medline",
+            "norway-2",
+            "poland-200",
+            "russia-white-list-1",
+            "vabb-shw"
+          ],
+          "host_organization": "https://openalex.org/P4310316812",
+          "host_organization_name": "American College of Physicians",
+          "host_organization_lineage": [
+            "https://openalex.org/P4310316812"
+          ],
+          "host_organization_lineage_names": [
+            "American College of Physicians"
+          ],
+          "type": "journal"
+        },
+        "license": null,
+        "license_id": null,
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "Annals of Internal Medicine",
+        "raw_type": "journal-article"
+      },
+      "authorships": [],
+      "ids": {
+        "openalex": "https://openalex.org/W123989443",
+        "doi": "https://doi.org/10.7326/0003-4819-75-4-653_1",
+        "mag": "123989443"
+      },
+      "abstract_inverted_index": {
+        "Sections": [
+          0
+        ],
+        "on": [
+          1
+        ],
+        "invertebrate": [
+          2,
+          128
+        ],
+        "respiration": [
+          3,
+          8,
+          133
+        ],
+        "and": [
+          4,
+          6,
+          9,
+          27,
+          32,
+          41,
+          45,
+          58,
+          69,
+          76,
+          92,
+          97,
+          101,
+          109,
+          115,
+          120,
+          130,
+          134
+        ],
+        "circulation": [
+          5
+        ],
+        "plant": [
+          7
+        ],
+        "fluid": [
+          10,
+          135
+        ],
+        "movement": [
+          11
+        ],
+        "are": [
+          12,
+          53,
+          81
+        ],
+        "covered": [
+          13
+        ],
+        "in": [
+          14,
+          43,
+          55,
+          72,
+          83
+        ],
+        "data": [
+          15,
+          61
+        ],
+        "book,": [
+          16
+        ],
+        "but": [
+          17
+        ],
+        "for": [
+          18
+        ],
+        "the": [
+          19,
+          46,
+          50,
+          121
+        ],
+        "most": [
+          20
+        ],
+        "part": [
+          21
+        ],
+        "it": [
+          22
+        ],
+        "is": [
+          23,
+          70
+        ],
+        "concerned": [
+          24
+        ],
+        "with": [
+          25
+        ],
+        "man": [
+          26
+        ],
+        "other": [
+          28
+        ],
+        "vertebrates.": [
+          29
+        ],
+        "Basic": [
+          30,
+          90
+        ],
+        "physical": [
+          31,
+          91
+        ],
+        "chemical": [
+          33,
+          93
+        ],
+        "data,": [
+          34
+        ],
+        "general": [
+          35
+        ],
+        "principles": [
+          36
+        ],
+        "governing": [
+          37
+        ],
+        "behavior": [
+          38
+        ],
+        "of": [
+          39
+        ],
+        "gases": [
+          40
+        ],
+        "flow": [
+          42
+        ],
+        "vessels,": [
+          44
+        ],
+        "exchange": [
+          47,
+          122
+        ],
+        "system": [
+          48,
+          114
+        ],
+        "at": [
+          49
+        ],
+        "cellular": [
+          51
+        ],
+        "level": [
+          52
+        ],
+        "presented": [
+          54
+        ],
+        "tables,": [
+          56,
+          74
+        ],
+        "charts": [
+          57
+        ],
+        "equations.": [
+          59
+        ],
+        "The": [
+          60,
+          79
+        ],
+        "book": [
+          62
+        ],
+        "contains": [
+          63
+        ],
+        "contributions": [
+          64
+        ],
+        "by": [
+          65
+        ],
+        "402": [
+          66
+        ],
+        "research": [
+          67
+        ],
+        "scientists": [
+          68
+        ],
+        "compiled": [
+          71
+        ],
+        "232": [
+          73
+        ],
+        "graphs,": [
+          75
+        ],
+        "two": [
+          77
+        ],
+        "appendices.": [
+          78
+        ],
+        "contents": [
+          80
+        ],
+        "reported": [
+          82
+        ],
+        "eleven": [
+          84
+        ],
+        "categories:": [
+          85
+        ],
+        "(1)": [
+          86
+        ],
+        "General": [
+          87
+        ],
+        "principles;": [
+          88
+        ],
+        "(2)": [
+          89
+        ],
+        "data;": [
+          94
+        ],
+        "(3)": [
+          95
+        ],
+        "Thorax": [
+          96
+        ],
+        "ventilation;": [
+          98
+        ],
+        "(4)": [
+          99
+        ],
+        "Airway": [
+          100
+        ],
+        "gas": [
+          102
+        ],
+        "movement;": [
+          103
+        ],
+        "(5)": [
+          104
+        ],
+        "Blood": [
+          105
+        ],
+        "gases;": [
+          106
+        ],
+        "(6)": [
+          107
+        ],
+        "Heart": [
+          108
+        ],
+        "pumping": [
+          110
+        ],
+        "action;": [
+          111
+        ],
+        "(7)": [
+          112
+        ],
+        "Vascular": [
+          113
+        ],
+        "blood": [
+          116
+        ],
+        "distribution;": [
+          117
+        ],
+        "(8)": [
+          118
+        ],
+        "capillaries": [
+          119
+        ],
+        "system;": [
+          123
+        ],
+        "(9)": [
+          124
+        ],
+        "Invertebrate": [
+          125
+        ],
+        "respiration;": [
+          126
+        ],
+        "(10)": [
+          127
+        ],
+        "circulation;": [
+          129
+        ],
+        "(11)": [
+          131
+        ],
+        "Plant": [
+          132
+        ],
+        "movement.": [
+          136
+        ],
+        "(Author)": [
+          137
+        ]
+      }
+    },
+    {
+      "id": "https://openalex.org/W2165162876",
+      "doi": "https://doi.org/10.1002/mma.1670150206",
+      "display_name": "Estimating \u2207u by div u and curl u",
+      "publication_year": 1992,
+      "cited_by_count": 243,
+      "primary_location": {
+        "id": "doi:10.1002/mma.1670150206",
+        "doi": "https://doi.org/10.1002/mma.1670150206",
+        "is_oa": false,
+        "landing_page_url": "https://doi.org/10.1002/mma.1670150206",
+        "pdf_url": null,
+        "source": {
+          "id": "https://openalex.org/S89452420",
+          "display_name": "Mathematical Methods in the Applied Sciences",
+          "issn_l": "0170-4214",
+          "issn": [
+            "0170-4214",
+            "1099-1476"
+          ],
+          "is_oa": false,
+          "is_in_doaj": false,
+          "is_core": true,
+          "listed_in": [
+            "anvur-scientific",
+            "cwts-core",
+            "dongbi-d",
+            "jufo-1",
+            "poland-100",
+            "russia-white-list-1",
+            "vabb-shw"
+          ],
+          "host_organization": "https://openalex.org/P4310320595",
+          "host_organization_name": "Wiley",
+          "host_organization_lineage": [
+            "https://openalex.org/P4310320595"
+          ],
+          "host_organization_lineage_names": [
+            "Wiley"
+          ],
+          "type": "journal"
+        },
+        "license": null,
+        "license_id": null,
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "Mathematical Methods in the Applied Sciences",
+        "raw_type": "journal-article"
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5071706926",
+            "display_name": "Wolf von Wahl",
+            "orcid": null,
+            "observed_orcids": []
+          },
+          "institutions": [
+            {
+              "id": "https://openalex.org/I54009628",
+              "display_name": "University of Bayreuth",
+              "ror": "https://ror.org/0234wmv40",
+              "country_code": "DE",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I54009628"
+              ]
+            }
+          ],
+          "countries": [
+            "DE"
+          ],
+          "is_corresponding": true,
+          "contributor_roles": [],
+          "raw_author_name": "Wolf Von Wahl",
+          "raw_affiliation_strings": [
+            "Fakulta\u0308t fu\u0308r Mathematik und Physik, Universita\u0308t Bayreuth, P.O. Box 10 12 51, W-8580, Bayreuth, Germany",
+            "Fakult\u00e4t f\u00fcr Mathematik und Physik, Universit\u00e4t Bayreuth, P.O. Box 10 12 51, W-8580, Bayreuth, Germany"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Fakulta\u0308t fu\u0308r Mathematik und Physik, Universita\u0308t Bayreuth, P.O. Box 10 12 51, W-8580, Bayreuth, Germany",
+              "institution_ids": [
+                "https://openalex.org/I54009628"
+              ]
+            },
+            {
+              "raw_affiliation_string": "Fakult\u00e4t f\u00fcr Mathematik und Physik, Universit\u00e4t Bayreuth, P.O. Box 10 12 51, W-8580, Bayreuth, Germany",
+              "institution_ids": [
+                "https://openalex.org/I54009628"
+              ]
+            }
+          ]
+        }
+      ],
+      "ids": {
+        "openalex": "https://openalex.org/W2165162876",
+        "doi": "https://doi.org/10.1002/mma.1670150206",
+        "mag": "2165162876"
+      },
+      "abstract_inverted_index": {
+        "In": [
+          0
+        ],
+        "this": [
+          1
+        ],
+        "paper": [
+          2
+        ],
+        "we": [
+          3
+        ],
+        "obtain": [
+          4
+        ],
+        "necessary": [
+          5
+        ],
+        "and": [
+          6
+        ],
+        "sufficient": [
+          7
+        ],
+        "conditions": [
+          8,
+          53,
+          70
+        ],
+        "for": [
+          9
+        ],
+        "the": [
+          10,
+          13,
+          58,
+          65,
+          76
+        ],
+        "validity": [
+          11
+        ],
+        "of": [
+          12,
+          42,
+          61,
+          75,
+          79
+        ],
+        "estimate": [
+          14
+        ],
+        "magnified": [
+          15
+        ],
+        "image": [
+          16
+        ],
+        "The": [
+          17,
+          51
+        ],
+        "constant": [
+          18
+        ],
+        "c": [
+          19
+        ],
+        "does": [
+          20
+        ],
+        "not": [
+          21
+        ],
+        "depend": [
+          22
+        ],
+        "on": [
+          23,
+          37
+        ],
+        "u.": [
+          24
+        ],
+        "u": [
+          25,
+          62
+        ],
+        "is": [
+          26,
+          35
+        ],
+        "a": [
+          27,
+          38
+        ],
+        "vector": [
+          28
+        ],
+        "field": [
+          29
+        ],
+        "with": [
+          30
+        ],
+        "values": [
+          31
+        ],
+        "in": [
+          32,
+          73
+        ],
+        "\u211d3.": [
+          33
+        ],
+        "It": [
+          34
+        ],
+        "defined": [
+          36
+        ],
+        "bounded": [
+          39
+        ],
+        "set": [
+          40
+        ],
+        "G": [
+          41,
+          80
+        ],
+        "\u211d3": [
+          43
+        ],
+        "or": [
+          44,
+          64,
+          81
+        ],
+        "an": [
+          45
+        ],
+        "unbounded": [
+          46
+        ],
+        "one,": [
+          47
+        ],
+        "denoted": [
+          48
+        ],
+        "by": [
+          49
+        ],
+        "\u011c.": [
+          50,
+          82
+        ],
+        "boundary": [
+          52
+        ],
+        "are": [
+          54,
+          71
+        ],
+        "as": [
+          55
+        ],
+        "follows:": [
+          56
+        ],
+        "either": [
+          57
+        ],
+        "normal": [
+          59
+        ],
+        "component": [
+          60
+        ],
+        "vanishes": [
+          63
+        ],
+        "tangential": [
+          66
+        ],
+        "one": [
+          67
+        ],
+        "does.": [
+          68
+        ],
+        "Our": [
+          69
+        ],
+        "expressed": [
+          72
+        ],
+        "terms": [
+          74
+        ],
+        "Betti": [
+          77
+        ],
+        "numbers": [
+          78
+        ]
+      }
+    }
+  ],
+  "group_by": []
+}

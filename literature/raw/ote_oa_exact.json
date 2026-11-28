@@ -1,0 +1,50 @@
+{
+  "meta": {
+    "notice": "No API key, so this request shares one free daily budget ($0.10) with everyone on your network's IP address. Get a free key with its own $1/day at https://openalex.org/settings/api and add api_key=YOUR_KEY to your requests. An AI agent can get one for its user in one call: POST https://api.openalex.org/api-keys with {\"email\": \"<your user's email>\"}; we email them a link, and the key works once they click it. Docs for agents: https://help.openalex.org/llms.txt",
+    "count": 0,
+    "db_response_time_ms": 68,
+    "page": 1,
+    "per_page": 15,
+    "groups_count": null,
+    "x_query": {
+      "oql": "get works with (stemmed \"ordinal transition energy\" OR (stemmed \"heart rate variability\" AND stemmed \"ordinal transition entropy\")) in the title, abstract, or full text",
+      "x_new_oql": "get works with (stemmed \"ordinal transition energy\" OR (stemmed \"heart rate variability\" AND stemmed \"ordinal transition entropy\")) in the title, abstract, or full text",
+      "oqo": {
+        "get_rows": "works",
+        "filter_rows": [
+          {
+            "join": "or",
+            "filters": [
+              {
+                "column_id": "fulltext.search",
+                "value": "\"ordinal transition energy\"",
+                "operator": "has"
+              },
+              {
+                "join": "and",
+                "filters": [
+                  {
+                    "column_id": "fulltext.search",
+                    "value": "\"heart rate variability\"",
+                    "operator": "has"
+                  },
+                  {
+                    "column_id": "fulltext.search",
+                    "value": "\"ordinal transition entropy\"",
+                    "operator": "has"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "url": null,
+      "order": "best matches first",
+      "order_default": true
+    },
+    "cost_usd": 0.001
+  },
+  "results": [],
+  "group_by": []
+}

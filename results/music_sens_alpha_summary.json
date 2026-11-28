@@ -1,0 +1,79 @@
+{
+  "definition": "docs/music_duyarlilik_ceza_izgarasi.md",
+  "type": "post-hoc sensitivity analysis (descriptive)",
+  "n": 508,
+  "n_events": 116,
+  "original_alphas": [
+    0.01,
+    0.1,
+    1.0,
+    10.0,
+    100.0
+  ],
+  "extended_alphas": [
+    0.01,
+    0.1,
+    1.0,
+    10.0,
+    100.0,
+    300.0,
+    1000.0,
+    3000.0,
+    10000.0
+  ],
+  "analyses": {
+    "v2_pfc": {
+      "proposed": "pfc_rms_multi",
+      "reproduction_max_abs_diff": 0.0,
+      "original_M3_vs_M1": {
+        "delta_c": -0.0019199498462080244,
+        "delta_c_ci_low": -0.004215806768497449,
+        "delta_c_ci_high": 0.0001177691068566541
+      },
+      "extended_M3_vs_M1": {
+        "delta_c": -0.0019199498462080244,
+        "delta_c_ci_low": -0.004215806768497449,
+        "delta_c_ci_high": 0.0001177691068566541
+      },
+      "lower_bound_same_side_of_zero": true,
+      "interpretation": "primary result insensitive to the upper grid limit",
+      "extended_max_chosen_alpha": 100.0,
+      "extended_alpha_at_new_upper_limit": false
+    },
+    "v3_otia": {
+      "proposed": "otia_jsd",
+      "reproduction_max_abs_diff": 0.0,
+      "original_M3_vs_M1": {
+        "delta_c": 0.0032913425934996132,
+        "delta_c_ci_low": -0.0031519233694580345,
+        "delta_c_ci_high": 0.008836135742576627
+      },
+      "extended_M3_vs_M1": {
+        "delta_c": 0.0032913425934996132,
+        "delta_c_ci_low": -0.0031519233694580345,
+        "delta_c_ci_high": 0.008836135742576627
+      },
+      "lower_bound_same_side_of_zero": true,
+      "interpretation": "primary result insensitive to the upper grid limit",
+      "extended_max_chosen_alpha": 100.0,
+      "extended_alpha_at_new_upper_limit": false
+    }
+  },
+  "run": {
+    "finished_utc": "2026-11-25T15:49:36Z",
+    "wall_sec": 19.2,
+    "n_boot": 1000,
+    "input_sha256": {
+      "manifest.csv": "94deabacdfbf070e0edd96234fb974edd63515ec525969836878606faa635e6b",
+      "windows.csv": "a5d6765e73a1ca0487093f4c2eaca7f6a0c6521a552ba05d80c380a5169237a2",
+      "subjects.csv": "938bb67e65407214662a85aa785f68732365923caa128fcb8d9430f89f9e7f8d",
+      "qc.csv": "7a8658398f0e5a746be6aa26f502ce7067ae6b71151b3fe966ee1a87aa24c853"
+    },
+    "definition_sha256": "388d0202d72ca98818a1e24b473459531e8e3cba29d339c376eab3b0bf01972a",
+    "script_sha256": "b1ef1edbac9d9a6da461010e81b361e63c82fe3c592a88592b32f23232193661",
+    "python": "3.12.13",
+    "outputs_sha256": {
+      "results/music_sens_alpha_models.csv": "66360d524b3d9ea781596e5f41c2d781b2af544fa140d9124465375d1651660c"
+    }
+  }
+}

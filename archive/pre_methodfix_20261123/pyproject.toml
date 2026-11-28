@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "hrv-dynamics"
+version = "0.1.0"
+description = "Reference implementation and synthetic/surrogate validation suite for dynamic HRV indices (PFC_asym, LH-PAC, OTIA, SBF, ERT)."
+readme = "docs/sentetik_dogrulama_raporu.md"
+requires-python = ">=3.11,<3.14"
+dependencies = [
+    "numpy>=1.26",
+    "scipy>=1.12",
+    "pandas>=2.2",
+    "matplotlib>=3.8",
+    "pytest>=8.0",
+    "wfdb>=4.1",
+    "scikit-learn>=1.5",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
