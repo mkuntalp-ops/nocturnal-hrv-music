@@ -19,8 +19,13 @@ record and `submission/bmjopen_v0.7/` are kept unchanged.
   repeated from the Results removed, penalty paragraph moved into Interpretation, cause-of-death definitions moved to
   Methods, Outcomes and follow-up; TRIPOD+AI 8b updated), rebuilt main document and supplement, this record and
   `submission/bmjopen_v0.8/`. **The submission files listed below are those of G34.**
-- Not pushed: the private repository is ahead of `origin/main` (`7d75f01`), and the public repository still holds the
-  G27 manuscript (`76380a6`, from `7e3577a`).
+- Pushed on 2026-11-28 with the researcher's approval: the development repository `origin/main` = `656000b` (pin of
+  G34). Public repository `mkuntalp-ops/nocturnal-hrv-music`: new commit
+  `14ed67c089b36c773bca36cd867e013bec1666a7` on top of `76380a6` (no history rewritten), a snapshot of development
+  commit `656000b` without `HANDOFF.md` and the 10 MIMIC-IV-derived exploratory files. Checked: the snapshot tree equals
+  `656000b` minus those 11 files (git blob identity, 380 files); through the GitHub API, visibility public, `main` at
+  `14ed67c`, 380 files, none matching `mimic4wdb_explore_`, `mimic4wdb_kesif_`, `HANDOFF` or `data/`. This record
+  update is a later development commit and is not in the public snapshot.
 
 ## Environment
 
@@ -114,10 +119,8 @@ copies were checked against the digests above on 2026-11-28. Only files 01 and 0
 
 ## Open items before submission
 
-- The abstract (Registration line), the Software and reproduction paragraph, the supplement introduction and the
-  data availability statement point to the public repository `mkuntalp-ops/nocturnal-hrv-music`, which still holds
-  the G27 manuscript. It does not yet contain v0.8, the build options of G30–G33, the protocol translations or the
-  digests of this record. Updating it is a separate publication step that needs the researcher's explicit approval.
+- The public repository linked from the abstract, Methods, supplement and data availability statement now holds the
+  v0.8 files, build options, protocol translations and this record as of G34 (snapshot `14ed67c`).
 - Abstract length: 337 words without headings and Registration line. BMJ Open's author page gives no abstract limit;
   whether the ScholarOne abstract box enforces a limit was not verified.
 - Main text about 6,740 words (Introduction to Conclusions), 26 references, 6 tables + 2 figures (limit 8).
